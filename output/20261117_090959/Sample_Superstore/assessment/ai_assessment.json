@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "Sample_Superstore",
+      "summary": "Deterministic assessment: score 3.5, classification AMBER, with recommendation \"Automation plus developer review.\" The workbook has 1 datasource, 3 physical source objects, 2 resolved source relationships, 28 calculations, 12 worksheets, and 1 dashboard. This is a static assessment, not evidence that a migration has been validated.",
+      "migration_risks": [
+        "The datasource contains three physical tables—Orders, People, and Returns—so datasource count must not be treated as target table count.",
+        "The deterministic assessment reports 53 fields and 25 physical field bindings; confirm target bindings and data behavior during implementation."
+      ],
+      "calculation_risks": [
+        "Eight LOD expressions need semantic review in DAX, including FIXED calculations using the maximum year and current/prior-year values; filter-context behavior may differ.",
+        "Two table calculations use RANK in ascending and descending order. Their addressing, partitioning, ties, and interaction with top_bottom_values require explicit validation.",
+        "The KPI calculations are parameter-driven: kpi selects among Discount, Sales, Profit, and Quantity, and affects values and displayed prefixes or suffixes. Preserve the parameter choices and formatting behavior.",
+        "Calculation dependency chains include 23 dependency relationships, 13 calculations with dependencies, and a maximum depth of 2. Translate and validate dependencies in order.",
+        "Some calculation names and referenced calculation names may not intuitively match the formula’s measure—for example, Profit % change references calculations named Profit CY and Profit PY whose formulas aggregate Sales. Confirm intended business meaning rather than correcting names or formulas by assumption.",
+        "The Last 12 months date calculation and date-based LOD logic need boundary and filter-context checks."
+      ],
+      "interaction_risks": [
+        "Two parameters, 16 worksheet filters, and 8 worksheet-to-parameter uses contribute to interaction complexity. Reproduce parameter controls and filter behavior where evidenced.",
+        "The kpi and top_bottom_values parameters are used by Consumer, Corporate, and HomeOffice; kpi is also linked to Sheet 10 and Sheet 6. Confirm the original control behavior and affected views.",
+        "The dashboard Sample SuperStore Dashboard contains 9 worksheets. Validate interactions among its components without assuming cross-filter behavior not supplied by the input."
+      ],
+      "visual_risks": [
+        "Preserve all worksheet names exactly, including \"HomeOffice\", \"Sheet 10\", \"Sheet 12\", \"Sheet 6\", \"discount trend\", and the trailing spaces in \"profit trend \" and \"sales by region\".",
+        "\"Sheet 12\" has a row field but no column field, and \"Sheet 6\" has a column field but no row field. Preserve this incomplete axis evidence and require review; do not invent a measure or axis.",
+        "The dashboard lists 9 of the 12 worksheets. Do not assume the remaining worksheets belong on that dashboard."
+      ],
+      "data_model_risks": [
+        "The resolved source relationship fields are Orders.Region = People.Region and Orders.Order ID = Returns.Order ID. These establish Tableau source topology only; target cardinality, filter direction, and active state are not supplied and must not be inferred.",
+        "The deterministic assessment reports zero composite relationships and zero unresolved source relationships. Confirm target relationship semantics against business and data evidence before implementation."
+      ],
+      "security_observation": "NOT_ASSESSED. Security metadata is unavailable in the supplied deterministic assessment; no security conclusion can be drawn.",
+      "automation_candidates": [
+        "Automate initial physical-table and field-binding setup for Orders, People, and Returns using the supplied resolved topology, while leaving target relationship cardinality and filter direction for evidence-based review.",
+        "Automate initial visual scaffolding for straightforward field-based views such as Sales by States, sales by region, and the sales, profit, quantity, and discount trend worksheets; preserve their exact names and validate filters, aggregation, and date behavior."
+      ],
+      "developer_review_items": [
+        "Review target relationship semantics for Orders.Region = People.Region and Orders.Order ID = Returns.Order ID; endpoint order does not establish Power BI cardinality or filter direction.",
+        "Review the LOD and table calculations, parameter-driven KPI logic, calculation dependency chains, and potentially mismatched calculation names and measure references.",
+        "Review the missing axis evidence in Sheet 12 and Sheet 6; do not fill missing bindings by guessing.",
+        "Confirm filter and parameter behavior for the dashboard worksheets and preserve source-facing worksheet and dashboard names exactly."
+      ],
+      "redesign_candidates": [
+        "Assess whether parameter-driven KPI selection and top/bottom ranking should be redesigned as Power BI measures and report controls; retain the evidenced choices and behavior unless a reviewed redesign is approved."
+      ],
+      "recommended_next_actions": [
+        "Map the three physical source tables and their resolved field pairs, then obtain evidence for target relationship semantics before configuring relationships.",
+        "Translate calculations in dependency order, prioritizing the parameter-driven KPI and high-impact calculations used across multiple worksheets; validate results and filter behavior against Tableau.",
+        "Resolve the incomplete worksheet axis evidence with workbook owners before implementing Sheet 12 or Sheet 6 visuals.",
+        "Test dashboard filters, parameter controls, ranking behavior, and date boundaries; do not treat static translation or this assessment as proof of parity or runtime success."
+      ],
+      "confidence": 0.91
+    }
+  ]
+}

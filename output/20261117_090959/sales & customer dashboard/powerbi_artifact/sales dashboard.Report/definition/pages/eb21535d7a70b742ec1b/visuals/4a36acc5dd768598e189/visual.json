@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "4a36acc5dd768598e189",
+  "position": {
+    "x": 83.2,
+    "y": 7.463750000000001,
+    "z": 2001,
+    "height": 60.77625,
+    "width": 819.2,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Customer Dashboard",
+                    "textStyle": {
+                      "fontSize": "24pt",
+                      "fontFamily": "Tableau Bold",
+                      "color": "#333333"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

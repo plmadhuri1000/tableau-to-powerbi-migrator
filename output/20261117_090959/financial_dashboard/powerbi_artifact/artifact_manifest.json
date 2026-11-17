@@ -1,0 +1,229 @@
+{
+  "artifact_type": "POWER_BI_PROJECT",
+  "generation_status": "GENERATED_WITH_REVIEW",
+  "workbook_name": "Portfolio",
+  "source_manifest": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\source_manifest.json",
+  "pbip_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.pbip",
+  "report_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.Report",
+  "semantic_model_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel",
+  "summary": {
+    "semantic_tables_generated": 8,
+    "physical_columns_generated": 43,
+    "calculated_columns_generated": 5,
+    "measures_generated": 24,
+    "parameters_generated": 2,
+    "pages_generated": 4,
+    "visuals_generated": 26,
+    "planned_visuals": 11,
+    "worksheet_visuals_generated": 4,
+    "worksheet_visual_keys_generated": [
+      "V006",
+      "V009",
+      "V010",
+      "V011"
+    ],
+    "worksheet_visual_previews_generated": 2,
+    "worksheet_visual_preview_keys": [
+      "V001",
+      "V002"
+    ],
+    "unfiltered_diagnostic_previews_generated": 0,
+    "worksheet_visuals_suppressed": 7,
+    "worksheet_visual_keys_suppressed": [
+      "V003",
+      "V004",
+      "V005",
+      "V007",
+      "V008",
+      "V012",
+      "V013"
+    ],
+    "parameter_controls_generated": 0,
+    "static_zones_generated": 20,
+    "review_item_count": 28
+  },
+  "review_items": [
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "hourly_heatmap.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "channel_performance.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "merchant_categories.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "monthly_trends.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "top_accounts.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "TRUE",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "FALSE",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+      "source": "Accounts Risk",
+      "message": "Native PBIR preview uses available Tableau-encoded fields only; missing calculations, filters, and interactions still require developer review. Not a migrated worksheet."
+    },
+    {
+      "code": "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+      "source": "Avg",
+      "message": "Native PBIR preview uses available Tableau-encoded fields only; missing calculations, filters, and interactions still require developer review. Not a migrated worksheet."
+    },
+    {
+      "code": "VISUAL_REVIEW_GATE",
+      "source": "Accounts Risk",
+      "message": "Status REVIEW_REQUIRED; not materialized."
+    },
+    {
+      "code": "VISUAL_REVIEW_GATE",
+      "source": "Avg",
+      "message": "Status REVIEW_REQUIRED; not materialized."
+    },
+    {
+      "code": "TABLEAU_MAPPED_BACKGROUND_IMAGE_MATERIALIZED",
+      "source": "Background",
+      "message": "The full-page Tableau coordinate scaffold anchors a mapped image. The packaged image was materialized as the Power BI dashboard background while the invisible coordinate worksheet itself was suppressed."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Dashboard 2",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Table Accounts",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Avg category",
+      "visual_key": "V003",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Avg category",
+      "visual_key": "V003",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Background",
+      "visual_key": "V004",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Background",
+      "visual_key": "V004",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Channel TX",
+      "visual_key": "V005",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Channel TX",
+      "visual_key": "V005",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_CALCULATION_REVIEW_REQUIRED', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Merchant",
+      "visual_key": "V007",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Merchant",
+      "visual_key": "V007",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Table Accounts",
+      "visual_key": "V008",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Table Accounts",
+      "visual_key": "V008",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Volume category",
+      "visual_key": "V012",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Volume category",
+      "visual_key": "V012",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "trx category",
+      "visual_key": "V013",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "trx category",
+      "visual_key": "V013",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED']."
+    }
+  ],
+  "structural_validation": {
+    "status": "PASS",
+    "issue_count": 0,
+    "issues": [],
+    "visuals_inspected": 32
+  },
+  "worksheet_emission_audit": {
+    "source_worksheets": 13,
+    "native_worksheet_visuals": 4,
+    "review_previews": 2,
+    "suppressed_worksheets": 7,
+    "other_report_visuals": 20,
+    "physically_verified": true
+  },
+  "worksheet_emission_audit_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\worksheet_emission_audit.json",
+  "data_source_portability": {
+    "embedded_extract_tables": [
+      "channel_performance.csv",
+      "hourly_heatmap.csv",
+      "merchant_categories.csv",
+      "monthly_trends.csv",
+      "top_accounts.csv"
+    ],
+    "local_path_required_tables": [],
+    "inline_limit_bytes": 8388608
+  },
+  "power_bi_desktop_validation": "NOT_RUN",
+  "pbix_generated": false
+}

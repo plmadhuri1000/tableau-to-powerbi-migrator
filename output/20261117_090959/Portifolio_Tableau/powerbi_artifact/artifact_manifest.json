@@ -1,0 +1,173 @@
+{
+  "artifact_type": "POWER_BI_PROJECT",
+  "generation_status": "GENERATED_WITH_REVIEW",
+  "workbook_name": "Portifolio_Tableau",
+  "source_manifest": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\materialized_source\\source_manifest.json",
+  "pbip_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\Portifolio_Tableau.pbip",
+  "report_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\Portifolio_Tableau.Report",
+  "semantic_model_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\Portifolio_Tableau.SemanticModel",
+  "summary": {
+    "semantic_tables_generated": 2,
+    "physical_columns_generated": 25,
+    "calculated_columns_generated": 2,
+    "measures_generated": 10,
+    "parameters_generated": 0,
+    "pages_generated": 7,
+    "visuals_generated": 27,
+    "planned_visuals": 20,
+    "worksheet_visuals_generated": 17,
+    "worksheet_visual_keys_generated": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V008",
+      "V009",
+      "V010",
+      "V012",
+      "V013",
+      "V014",
+      "V015",
+      "V017",
+      "V018",
+      "V019",
+      "V020"
+    ],
+    "worksheet_visual_previews_generated": 0,
+    "worksheet_visual_preview_keys": [],
+    "unfiltered_diagnostic_previews_generated": 0,
+    "worksheet_visuals_suppressed": 3,
+    "worksheet_visual_keys_suppressed": [
+      "V007",
+      "V011",
+      "V016"
+    ],
+    "parameter_controls_generated": 0,
+    "static_zones_generated": 10,
+    "review_item_count": 18
+  },
+  "review_items": [
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "superstore.csv",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "YoY Sales Growth",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Cumulative % of Sales",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "3-Month Moving Average",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Pareto",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Sales Trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Commercial Analysis",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Customers",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Executive Summary",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Price & Discount",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Pareto",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Sales Trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Loss Rate by Discount Band",
+      "visual_key": "V007",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Loss Rate by Discount Band",
+      "visual_key": "V007",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Pareto",
+      "visual_key": "V011",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Pareto",
+      "visual_key": "V011",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Sales Trend",
+      "visual_key": "V016",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Sales Trend",
+      "visual_key": "V016",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    }
+  ],
+  "structural_validation": {
+    "status": "PASS",
+    "issue_count": 0,
+    "issues": [],
+    "visuals_inspected": 31
+  },
+  "worksheet_emission_audit": {
+    "source_worksheets": 20,
+    "native_worksheet_visuals": 17,
+    "review_previews": 0,
+    "suppressed_worksheets": 3,
+    "other_report_visuals": 10,
+    "physically_verified": true
+  },
+  "worksheet_emission_audit_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\worksheet_emission_audit.json",
+  "data_source_portability": {
+    "embedded_extract_tables": [
+      "superstore.csv"
+    ],
+    "local_path_required_tables": [],
+    "inline_limit_bytes": 8388608
+  },
+  "power_bi_desktop_validation": "NOT_RUN",
+  "pbix_generated": false
+}

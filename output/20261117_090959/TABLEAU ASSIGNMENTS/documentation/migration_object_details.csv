@@ -1,0 +1,43 @@
+﻿run_id,workbook,object_type,source_object,target_object,status,authorship,python_validation_or_promotion,review_required,details
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Profit Margin,Profit Margin,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Metric Title,Metric Title,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Calculation1,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Calculation2,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,selected metric value,selected metric value,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Calculation3,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Calculation4,Calculation4,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,metricas for ranking,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,product sales total,,Not converted,not converted,-,false,no safe DAX could be generated; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,product profit total,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,product order total,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Selected Value,,Not converted,not converted,-,false,no safe DAX could be generated
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Dummy,Dummy,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Select Metric CF,Select Metric CF,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Order as per customer,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Customer Group,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Current year profit,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,previous year profit,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,View By,View By,Converted - needs review,unrecorded,not recorded in the run files,true,the model plan flagged it for review; its behaviour depends on a parameter
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Calculation5,Calculation5,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Product metric tools,Product metric tools,Converted - needs review,AI,deterministic validator; review still required,true,the model plan flagged it for review; unclear whether it belongs in the model as a measure or a column; it depends on a calculation that itself needs review
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Order as per customer (bin),Order as per customer (bin),Converted - needs review,AI,deterministic validator; review still required,true,it depends on a calculation that itself needs review
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,Total current year profit,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; depends on another calculation that is not converted; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,total previous year profit,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; depends on another calculation that is not converted; not displayed on any worksheet
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,% growth,% growth,Converted - needs review,AI,deterministic validator; review still required,true,it depends on a calculation that itself needs review
+20261117_090959,TABLEAU ASSIGNMENTS,calculation,KPI Field,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; depends on another calculation that is not converted
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS...6(1),None,Generated,unrecorded,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS...6(2),Clustered bar chart,Generated,unrecorded,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..5(1),Matrix,Generated,unrecorded,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..5(2),Table,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..5(3),Clustered column chart,Suppressed,not generated,,true,Order as per customer (bin) (no safe DAX could be generated for it)
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..5(4),Pie chart,Suppressed,not generated,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..5(5),Multi-row card,Suppressed,not generated,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,AS..6(1),Line chart,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,Order By State,Filled map,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,Order By Trend,Line chart,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,RRATE,KPI,Suppressed,not generated,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,SBCat,Clustered bar chart,Suppressed,not generated,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,Sales kpi,KPI,Generated,unrecorded,,true,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,Sls By Segment,Pie chart,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,TOP5,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,TABLEAU ASSIGNMENTS,worksheet,pmargin kpi,KPI,Suppressed,not generated,,false,

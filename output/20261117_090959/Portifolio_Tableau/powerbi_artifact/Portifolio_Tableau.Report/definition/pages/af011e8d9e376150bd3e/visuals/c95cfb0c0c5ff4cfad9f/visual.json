@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "c95cfb0c0c5ff4cfad9f",
+  "position": {
+    "x": 6.4,
+    "y": 628.59104,
+    "z": 5,
+    "height": 381.4525,
+    "width": 691.2,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "superstore.csv"
+                    }
+                  },
+                  "Property": "Order Date__TableauYear"
+                }
+              },
+              "queryRef": "superstore.csv.Order Date__TableauYear",
+              "nativeQueryRef": "Order Date__TableauYear"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "superstore.csv"
+                        }
+                      },
+                      "Property": "Sales"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(superstore.csv.Sales)",
+              "nativeQueryRef": "Sum of Sales"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Yearly Growth'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V020"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Yearly Growth"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

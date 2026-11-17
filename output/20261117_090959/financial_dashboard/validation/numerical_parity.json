@@ -1,0 +1,1429 @@
+{
+  "validation_type": "NUMERICAL_PARITY_VALIDATION",
+  "schema_version": "1.0",
+  "generation_status": "COMPLETED",
+  "summary": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 5,
+    "data_table_matches": 5,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 0,
+    "calculation_checks": 31,
+    "calculation_matches": 1,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 21,
+    "verdicts": {
+      "CONFIRMED": 1,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 21,
+      "NOT_APPLICABLE": 9
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 21,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  },
+  "data_materialization_checks": [
+    {
+      "target_table": "hourly_heatmap.csv",
+      "mapped_column_count": 5,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\01__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel\\Data\\hourly_heatmap.csv__093bf44a.csv",
+      "source_row_count": 168,
+      "target_row_count": 168,
+      "column_checks": [
+        {
+          "column": "day_of_week",
+          "source_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 7,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 7,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "day_of_week_num",
+          "source_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 7,
+            "numeric": true,
+            "sum": 672.0,
+            "min": 1.0,
+            "max": 7.0
+          },
+          "target_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 7,
+            "numeric": true,
+            "sum": 672.0,
+            "min": 1.0,
+            "max": 7.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "hour_of_day",
+          "source_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 24,
+            "numeric": true,
+            "sum": 1932.0,
+            "min": 0.0,
+            "max": 23.0
+          },
+          "target_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 24,
+            "numeric": true,
+            "sum": 1932.0,
+            "min": 0.0,
+            "max": 23.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "total_volume",
+          "source_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 168,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 107396277.92,
+            "max": 147591143.63
+          },
+          "target_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 168,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 107396277.92,
+            "max": 147591143.63
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_count",
+          "source_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 129,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 4698.0,
+            "max": 5049.0
+          },
+          "target_signature": {
+            "row_count": 168,
+            "nonblank_count": 168,
+            "distinct_count": 129,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 4698.0,
+            "max": 5049.0
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "channel_performance.csv",
+      "mapped_column_count": 8,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\02__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel\\Data\\channel_performance.csv__833151f2.csv",
+      "source_row_count": 32,
+      "target_row_count": 32,
+      "column_checks": [
+        {
+          "column": "account_type",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "avg_amount",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 2025626.48,
+            "min": 164.61,
+            "max": 254237.9
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 2025626.48,
+            "min": 164.61,
+            "max": 254237.9
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "channel",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "channel_label",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "path",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 5600000.0,
+            "min": 0.0,
+            "max": 350000.0
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 5600000.0,
+            "min": 0.0,
+            "max": 350000.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "pct_of_total",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 200.04,
+            "min": 0.01,
+            "max": 40.02
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 200.04,
+            "min": 0.01,
+            "max": 40.02
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "total_volume",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 41793428039.88,
+            "min": 1231784.18,
+            "max": 8363628417.59
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 41793428039.88,
+            "min": 1231784.18,
+            "max": 8363628417.59
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_count",
+          "source_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 1641620.0,
+            "min": 7314.0,
+            "max": 148605.0
+          },
+          "target_signature": {
+            "row_count": 32,
+            "nonblank_count": 32,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 1641620.0,
+            "min": 7314.0,
+            "max": 148605.0
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "merchant_categories.csv",
+      "mapped_column_count": 7,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\03__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel\\Data\\merchant_categories.csv__22901b06.csv",
+      "source_row_count": 20,
+      "target_row_count": 20,
+      "column_checks": [
+        {
+          "column": "avg_amount",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 509400.24,
+            "min": 24803.57,
+            "max": 26457.54
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 509400.24,
+            "min": 24803.57,
+            "max": 26457.54
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "fraud_count",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 17,
+            "numeric": true,
+            "sum": 4084.0,
+            "min": 169.0,
+            "max": 249.0
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 17,
+            "numeric": true,
+            "sum": 4084.0,
+            "min": 169.0,
+            "max": 249.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "fraud_rate",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 11,
+            "numeric": true,
+            "sum": 9.99,
+            "min": 0.42,
+            "max": 0.62
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 11,
+            "numeric": true,
+            "sum": 9.99,
+            "min": 0.42,
+            "max": 0.62
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "merchant_category",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "rank",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 210.0,
+            "min": 1.0,
+            "max": 20.0
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 210.0,
+            "min": 1.0,
+            "max": 20.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "total_volume",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 811622361.19,
+            "max": 1260050797.16
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 811622361.19,
+            "max": 1260050797.16
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_count",
+          "source_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 31967.0,
+            "max": 50381.0
+          },
+          "target_signature": {
+            "row_count": 20,
+            "nonblank_count": 20,
+            "distinct_count": 20,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 31967.0,
+            "max": 50381.0
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "monthly_trends.csv",
+      "mapped_column_count": 8,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\04__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel\\Data\\monthly_trends.csv__db1b5ef4.csv",
+      "source_row_count": 144,
+      "target_row_count": 144,
+      "column_checks": [
+        {
+          "column": "avg_amount",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 144,
+            "numeric": true,
+            "sum": 3659898.16,
+            "min": 19437.98,
+            "max": 29177.48
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 144,
+            "numeric": true,
+            "sum": 3659898.16,
+            "min": 19437.98,
+            "max": 29177.48
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "mom_volume_pct",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 140,
+            "distinct_count": 138,
+            "numeric": true,
+            "sum": 36.589999999999996,
+            "min": -28.78,
+            "max": 22.59
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 140,
+            "distinct_count": 138,
+            "numeric": true,
+            "sum": 36.589999999999996,
+            "min": -28.78,
+            "max": 22.59
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "total_volume",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 144,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 22081548.22,
+            "max": 346810904.55
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 144,
+            "numeric": true,
+            "sum": 20896714019.94,
+            "min": 22081548.22,
+            "max": 346810904.55
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "transaction_type",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_count",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 140,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 1064.0,
+            "max": 12995.0
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 140,
+            "numeric": true,
+            "sum": 820810.0,
+            "min": 1064.0,
+            "max": 12995.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_month",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 936.0,
+            "min": 1.0,
+            "max": 12.0
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 936.0,
+            "min": 1.0,
+            "max": 12.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_year",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 3,
+            "numeric": true,
+            "sum": 291312.0,
+            "min": 2022.0,
+            "max": 2024.0
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 3,
+            "numeric": true,
+            "sum": 291312.0,
+            "min": 2022.0,
+            "max": 2024.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "year_month",
+          "source_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 36,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 144,
+            "nonblank_count": 144,
+            "distinct_count": 36,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "top_accounts.csv",
+      "mapped_column_count": 9,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\05__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.SemanticModel\\Data\\top_accounts.csv__578b3e8e.csv",
+      "source_row_count": 25,
+      "target_row_count": 25,
+      "column_checks": [
+        {
+          "column": "account_id",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 13309.0,
+            "min": 143.0,
+            "max": 894.0
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 13309.0,
+            "min": 143.0,
+            "max": 894.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "account_type",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "avg_amount",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 818080.99,
+            "min": 30470.24,
+            "max": 35318.16
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 818080.99,
+            "min": 30470.24,
+            "max": 35318.16
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "fraud_count",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 8,
+            "numeric": true,
+            "sum": 115.0,
+            "min": 1.0,
+            "max": 9.0
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 8,
+            "numeric": true,
+            "sum": 115.0,
+            "min": 1.0,
+            "max": 9.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "max_single_tx",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 17421993.89,
+            "min": 482601.97,
+            "max": 1000000.0
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 17421993.89,
+            "min": 482601.97,
+            "max": 1000000.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "rank",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 325.0,
+            "min": 1.0,
+            "max": 25.0
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 325.0,
+            "min": 1.0,
+            "max": 25.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "risk_profile",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "total_volume",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 697414713.7,
+            "min": 26438274.54,
+            "max": 32007497.38
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 25,
+            "numeric": true,
+            "sum": 697414713.7,
+            "min": 26438274.54,
+            "max": 32007497.38
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "tx_count",
+          "source_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 22,
+            "numeric": true,
+            "sum": 21313.0,
+            "min": 813.0,
+            "max": 914.0
+          },
+          "target_signature": {
+            "row_count": 25,
+            "nonblank_count": 25,
+            "distinct_count": 22,
+            "numeric": true,
+            "sum": 21313.0,
+            "min": 813.0,
+            "max": 914.0
+          },
+          "status": "MATCH"
+        }
+      ]
+    }
+  ],
+  "calculation_checks": [
+    {
+      "source_calculation_id": "[Calculation_0208706954313736]",
+      "source_calculation_name": "Day ",
+      "target_name": "Day",
+      "source_formula": "DATEADD(\n    'day',\n    CASE LOWER([day_of_week])   \n        WHEN 'monday'    THEN 0\n        WHEN 'tuesday'   THEN 1\n        WHEN 'wednesday' THEN 2\n        WHEN 'thursday'  THEN 3\n        WHEN 'friday'    THEN 4\n        WHEN 'saturday'  THEN 5\n        WHEN 'sunday'    THEN 6\n    END,\n    #2024-01-01#   \n)",
+      "artifact_dax_expression": "SWITCH(LOWER('hourly_heatmap.csv'[day_of_week]), \"monday\", DATE(2024, 1, 1), \"tuesday\", DATE(2024, 1, 2), \"wednesday\", DATE(2024, 1, 3), \"thursday\", DATE(2024, 1, 4), \"friday\", DATE(2024, 1, 5), \"saturday\", DATE(2024, 1, 6), \"sunday\", DATE(2024, 1, 7), BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Path (bin)]",
+      "source_calculation_name": "Path (bin)",
+      "target_name": "Path (bin)",
+      "source_formula": "[path]",
+      "artifact_dax_expression": "INT(DIVIDE('channel_performance.csv'[path] - 0, 1)) * 1 + 0",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "[X Axis - Rank]",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "X Axis - Text",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "X Axis - Bar",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "Min(0.0)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889985904645]",
+      "source_calculation_name": "Current Year Profit",
+      "target_name": "Current Year Profit",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 273490.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889990430726]",
+      "source_calculation_name": "Current Year trx",
+      "target_name": "Current Year trx",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 273490.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889990877191]",
+      "source_calculation_name": "Previous Year trx",
+      "target_name": "Previous Year trx",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [tx_count] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 273336.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0730013218402304]",
+      "source_calculation_name": "Total Volume  ",
+      "target_name": "Total Volume",
+      "source_formula": "SUM([total_volume])",
+      "artifact_dax_expression": "SUM('monthly_trends.csv'[total_volume])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 20896714019.94,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 20896714019.94,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 20896.71401994,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "target_name": "X",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "Y",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Current Year Profit (copy)_0922977976049666]",
+      "source_calculation_name": "Current Year Profit Volume",
+      "target_name": "Current Year Profit Volume",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 6974383525.7,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Current Year Profit Volume (copy)_0922977985568772]",
+      "source_calculation_name": "Current Year Profit Avg",
+      "target_name": "Current Year Profit Avg",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 1231309.96,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Current Year Volume (copy)_0922977985863686]",
+      "source_calculation_name": "Current Year Avg",
+      "target_name": "Current Year Avg",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 1231309.96,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+      "source_calculation_name": "Current Year Volume",
+      "target_name": "Current Year Volume",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 6974383525.7,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Previous Year Volume (copy)_0922977985945607]",
+      "source_calculation_name": "Previous Year Avg",
+      "target_name": "Previous Year Avg",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [avg_amount] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 1208802.59,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Previous Year trx (copy)_0922977975717889]",
+      "source_calculation_name": "Previous Year Volume",
+      "target_name": "Previous Year Volume",
+      "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)",
+      "artifact_dax_expression": "CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 6949665025.85,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Tx Year (copy)_0208706969559049]",
+      "source_calculation_name": "Tx Year (copy)",
+      "target_name": "Tx Year (copy)",
+      "source_formula": "[tx_year]",
+      "artifact_dax_expression": "'monthly_trends.csv'[tx_year]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "Min(-1.0)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946881798146]",
+      "source_calculation_name": "Risk | int",
+      "target_name": "Risk | int",
+      "source_formula": "IF [account_type] = \"HIGH\"\nTHEN 1.5\nELSEIF [account_type] = \"LOW\"\nTHEN 4.5\nELSEIF [account_type] = \"MEDIUM\"\nTHEN 7.5\nEND",
+      "artifact_dax_expression": "SWITCH(TRUE(), 'top_accounts.csv'[account_type] = \"HIGH\", 1.5, 'top_accounts.csv'[account_type] = \"LOW\", 4.5, 'top_accounts.csv'[account_type] = \"MEDIUM\", 7.5)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946884128772]",
+      "source_calculation_name": "Risk | TF",
+      "target_name": "Risk | TF",
+      "source_formula": "[risk_profile] = [Parameters].[Parameter 2]",
+      "artifact_dax_expression": "'top_accounts.csv'[risk_profile] = SELECTEDVALUE('Parameter_Risk_Parameter'[Value], \"MEDIUM\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "TRUE",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "FALSE",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0922977995493390]",
+      "source_calculation_name": "Rows",
+      "target_name": "Rows",
+      "source_formula": "IF [Calculation_0922977995186188] <= [Calculation_0922977995317261] then\n[Calculation_0922977995186188]\nELSE\nNULL\nEND",
+      "artifact_dax_expression": "IF([Index] <= [Tx Value], [Index], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889991122952]",
+      "source_calculation_name": "Differences trx",
+      "target_name": "Differences trx",
+      "source_formula": "([Calculation_0147889990430726]) - ([Calculation_0147889990877191])",
+      "artifact_dax_expression": "[Current Year trx] - [Previous Year trx]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 154.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_DEPENDENCY_NOT_EVALUABLE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889992347658]",
+      "source_calculation_name": "Percentage Difference In trx",
+      "target_name": "Percentage Difference In trx",
+      "source_formula": "([Calculation_0147889990430726] - [Calculation_0147889990877191]) / ([Calculation_0147889990877191])",
+      "artifact_dax_expression": "DIVIDE([Current Year trx] - [Previous Year trx], [Previous Year trx])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.0005634091374718296,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_DEPENDENCY_NOT_EVALUABLE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+      "source_calculation_name": "Percentage Difference In Avg",
+      "target_name": "Percentage Difference In Avg",
+      "source_formula": "([Current Year Volume (copy)_0922977985863686] - [Previous Year Volume (copy)_0922977985945607]) / ([Previous Year Volume (copy)_0922977985945607])",
+      "artifact_dax_expression": "DIVIDE([Current Year Avg] - [Previous Year Avg], [Previous Year Avg])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.018619558053726438,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_DEPENDENCY_NOT_EVALUABLE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Percentage Difference In trx (copy)_0922977976344579]",
+      "source_calculation_name": "Percentage Difference In Volume",
+      "target_name": "Percentage Difference In Volume",
+      "source_formula": "([Current Year trx (copy)_0922977972490240] - [Previous Year trx (copy)_0922977975717889]) / ([Previous Year trx (copy)_0922977975717889])",
+      "artifact_dax_expression": "DIVIDE([Current Year Volume] - [Previous Year Volume], [Previous Year Volume])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.003556790112625055,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_DEPENDENCY_NOT_EVALUABLE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Tx Year (copy) (date)]",
+      "source_calculation_name": "[Tx Year (copy) (date)]",
+      "target_name": "[Tx Year (copy) (date)]",
+      "source_formula": "MAKEDATE( [Tx Year (copy)_0208706969559049], 1, 1 )",
+      "artifact_dax_expression": "DATE('monthly_trends.csv'[Tx Year (copy)], 1, 1)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889991389193]",
+      "source_calculation_name": "Color difference in trx",
+      "target_name": "Color difference in trx",
+      "source_formula": "IF [Calculation_0147889991122952] < 0 THEN \"negative\" ELSEIF \n[Calculation_0147889991122952] > 0 THEN \"positive\"\nELSE \"equal\" END",
+      "artifact_dax_expression": "SWITCH(TRUE(), [Differences trx] < 0, \"negative\", [Differences trx] > 0, \"positive\", \"equal\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    }
+  ],
+  "power_bi_runtime_validation": {
+    "status": "NOT_RUN",
+    "runtime_checked": false,
+    "reason": "No Power BI runtime value snapshot was supplied. Static parity does not execute the Power BI formula engine.",
+    "checks": []
+  },
+  "rules": {
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-06,
+    "rounding_tolerance": 0.01,
+    "static_emulation_is_not_power_bi_runtime_execution": true,
+    "context_sensitive_tableau_semantics_remain_review_required": true
+  }
+}

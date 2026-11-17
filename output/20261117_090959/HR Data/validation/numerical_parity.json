@@ -1,0 +1,955 @@
+{
+  "validation_type": "NUMERICAL_PARITY_VALIDATION",
+  "schema_version": "1.0",
+  "generation_status": "COMPLETED",
+  "summary": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 1,
+    "data_table_matches": 1,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 0,
+    "calculation_checks": 5,
+    "calculation_matches": 0,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 5,
+    "verdicts": {
+      "CONFIRMED": 0,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 5,
+      "NOT_APPLICABLE": 0
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 5,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  },
+  "data_materialization_checks": [
+    {
+      "target_table": "HR data",
+      "mapped_column_count": 39,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\materialized_source\\tables\\01__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\HR Data.SemanticModel\\Data\\HR data__77fc52df.csv",
+      "source_row_count": 1470,
+      "target_row_count": 1470,
+      "column_checks": [
+        {
+          "column": "Age",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 43,
+            "numeric": true,
+            "sum": 54278.0,
+            "min": 18.0,
+            "max": 60.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 43,
+            "numeric": true,
+            "sum": 54278.0,
+            "min": 18.0,
+            "max": 60.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Attrition",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Business Travel",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "CF_age band",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "CF_attrition label",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "CF_current Employee",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 1233.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 1233.0,
+            "min": 0.0,
+            "max": 1.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Daily Rate",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 886,
+            "numeric": true,
+            "sum": 1179654.0,
+            "min": 102.0,
+            "max": 1499.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 886,
+            "numeric": true,
+            "sum": 1179654.0,
+            "min": 102.0,
+            "max": 1499.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Department",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Distance From Home",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 29,
+            "numeric": true,
+            "sum": 13513.0,
+            "min": 1.0,
+            "max": 29.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 29,
+            "numeric": true,
+            "sum": 13513.0,
+            "min": 1.0,
+            "max": 29.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Education",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Education Field",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 6,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 6,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Employee Count",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": true,
+            "sum": 1470.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": true,
+            "sum": 1470.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Employee Number",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1470,
+            "numeric": true,
+            "sum": 1506552.0,
+            "min": 1.0,
+            "max": 2068.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1470,
+            "numeric": true,
+            "sum": 1506552.0,
+            "min": 1.0,
+            "max": 2068.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Environment Satisfaction",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4001.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4001.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Gender",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Hourly Rate",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 71,
+            "numeric": true,
+            "sum": 96860.0,
+            "min": 30.0,
+            "max": 100.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 71,
+            "numeric": true,
+            "sum": 96860.0,
+            "min": 30.0,
+            "max": 100.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Job Involvement",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4013.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4013.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Job Level",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": true,
+            "sum": 3034.0,
+            "min": 1.0,
+            "max": 5.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 5,
+            "numeric": true,
+            "sum": 3034.0,
+            "min": 1.0,
+            "max": 5.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Job Role",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 9,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 9,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Job Satisfaction",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4011.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4011.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Marital Status",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Monthly Income",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1349,
+            "numeric": true,
+            "sum": 9559309.0,
+            "min": 1009.0,
+            "max": 19999.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1349,
+            "numeric": true,
+            "sum": 9559309.0,
+            "min": 1009.0,
+            "max": 19999.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Monthly Rate",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1427,
+            "numeric": true,
+            "sum": 21040262.0,
+            "min": 2094.0,
+            "max": 26999.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1427,
+            "numeric": true,
+            "sum": 21040262.0,
+            "min": 2094.0,
+            "max": 26999.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Num Companies Worked",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 10,
+            "numeric": true,
+            "sum": 3959.0,
+            "min": 0.0,
+            "max": 9.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 10,
+            "numeric": true,
+            "sum": 3959.0,
+            "min": 0.0,
+            "max": 9.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Over Time",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Over18",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Percent Salary Hike",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 15,
+            "numeric": true,
+            "sum": 22358.0,
+            "min": 11.0,
+            "max": 25.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 15,
+            "numeric": true,
+            "sum": 22358.0,
+            "min": 11.0,
+            "max": 25.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Performance Rating",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 4636.0,
+            "min": 3.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 2,
+            "numeric": true,
+            "sum": 4636.0,
+            "min": 3.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Relationship Satisfaction",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 3987.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 3987.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Standard Hours",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": true,
+            "sum": 117600.0,
+            "min": 80.0,
+            "max": 80.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1,
+            "numeric": true,
+            "sum": 117600.0,
+            "min": 80.0,
+            "max": 80.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Stock Option Level",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 1167.0,
+            "min": 0.0,
+            "max": 3.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 1167.0,
+            "min": 0.0,
+            "max": 3.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Total Working Years",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 40,
+            "numeric": true,
+            "sum": 16581.0,
+            "min": 0.0,
+            "max": 40.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 40,
+            "numeric": true,
+            "sum": 16581.0,
+            "min": 0.0,
+            "max": 40.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Training Times Last Year",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 7,
+            "numeric": true,
+            "sum": 4115.0,
+            "min": 0.0,
+            "max": 6.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 7,
+            "numeric": true,
+            "sum": 4115.0,
+            "min": 0.0,
+            "max": 6.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Work Life Balance",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4059.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 4,
+            "numeric": true,
+            "sum": 4059.0,
+            "min": 1.0,
+            "max": 4.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Years At Company",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 37,
+            "numeric": true,
+            "sum": 10302.0,
+            "min": 0.0,
+            "max": 40.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 37,
+            "numeric": true,
+            "sum": 10302.0,
+            "min": 0.0,
+            "max": 40.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Years In Current Role",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 19,
+            "numeric": true,
+            "sum": 6217.0,
+            "min": 0.0,
+            "max": 18.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 19,
+            "numeric": true,
+            "sum": 6217.0,
+            "min": 0.0,
+            "max": 18.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Years Since Last Promotion",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 3216.0,
+            "min": 0.0,
+            "max": 15.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 16,
+            "numeric": true,
+            "sum": 3216.0,
+            "min": 0.0,
+            "max": 15.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Years With Curr Manager",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 18,
+            "numeric": true,
+            "sum": 6061.0,
+            "min": 0.0,
+            "max": 17.0
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 18,
+            "numeric": true,
+            "sum": 6061.0,
+            "min": 0.0,
+            "max": 17.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "emp no",
+          "source_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1470,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1470,
+            "nonblank_count": 1470,
+            "distinct_count": 1470,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    }
+  ],
+  "calculation_checks": [
+    {
+      "source_calculation_id": "[Age (bin)]",
+      "source_calculation_name": "Age (bin)",
+      "target_name": "Age (bin)",
+      "source_formula": "[Age]",
+      "artifact_dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_15903350600945857]",
+      "source_calculation_name": "Attrition  Count",
+      "target_name": "Attrition Count",
+      "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+      "artifact_dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_15903350619779270]",
+      "source_calculation_name": "Attrition Count",
+      "target_name": "Attrition Count (2)",
+      "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+      "artifact_dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_15903350602285250]",
+      "source_calculation_name": "Attrition Rate",
+      "target_name": "Attrition Rate",
+      "source_formula": "SUM([Calculation_15903350600945857])/SUM([Employee Count])",
+      "artifact_dax_expression": "DIVIDE(SUM('HR data'[Attrition Count]), SUM('HR data'[Employee Count]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_TABLE_OR_COLUMN_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_TABLE_OR_COLUMN_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_15903350602793155]",
+      "source_calculation_name": "Active Employees",
+      "target_name": "Active Employees",
+      "source_formula": "SUM([Employee Count])-SUM([Calculation_15903350600945857])",
+      "artifact_dax_expression": "SUM('HR data'[Employee Count]) - SUM('HR data'[Attrition Count])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    }
+  ],
+  "power_bi_runtime_validation": {
+    "status": "NOT_RUN",
+    "runtime_checked": false,
+    "reason": "No Power BI runtime value snapshot was supplied. Static parity does not execute the Power BI formula engine.",
+    "checks": []
+  },
+  "rules": {
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-06,
+    "rounding_tolerance": 0.01,
+    "static_emulation_is_not_power_bi_runtime_execution": true,
+    "context_sensitive_tableau_semantics_remain_review_required": true
+  }
+}

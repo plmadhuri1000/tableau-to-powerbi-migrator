@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "0fce958f78194e514f89",
+  "position": {
+    "x": 311.373,
+    "y": 919.0016,
+    "z": 29,
+    "height": 44.0,
+    "width": 80.0,
+    "tabOrder": 29
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Migrated Data"
+                    }
+                  },
+                  "Property": "[Order Date (Months)]"
+                }
+              },
+              "queryRef": "Migrated Data.[Order Date (Months)]",
+              "nativeQueryRef": "[Order Date (Months)]"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Profit Ratio"
+                }
+              },
+              "queryRef": "MigrationMeasures.Profit Ratio",
+              "nativeQueryRef": "Profit Ratio"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V045"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Sheet 123 (3)"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

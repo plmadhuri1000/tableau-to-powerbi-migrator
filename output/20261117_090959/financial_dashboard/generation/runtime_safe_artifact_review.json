@@ -1,0 +1,277 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 1,
+    "review_dax_unresolved": 6,
+    "review_visuals_forced_for_artifact": 8,
+    "deferred_filters": 4,
+    "omitted_calculations": 6
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [
+      {
+        "name": "Rows",
+        "missing_dependencies": [
+          "Index",
+          "Tx Value"
+        ]
+      }
+    ],
+    "materialized_review_objects": [
+      "Day",
+      "Path (bin)",
+      "Current Year Profit",
+      "Current Year trx",
+      "Previous Year trx",
+      "Current Year Profit Volume",
+      "Current Year Profit Avg",
+      "Current Year Avg",
+      "Current Year Volume",
+      "Previous Year Avg",
+      "Previous Year Volume",
+      "Tx Year (copy)",
+      "Risk | int",
+      "Risk | TF",
+      "TRUE",
+      "FALSE",
+      "Rows",
+      "Differences trx",
+      "Percentage Difference In trx",
+      "[Tx Year (copy) (date)]",
+      "Color difference in trx"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "Channel TX",
+        "calculation": "Rows",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Days Week",
+        "calculation": "Day",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "datetime"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "Avg",
+        "calculation": "Min(-1.0)"
+      },
+      {
+        "visual": "Avg",
+        "calculation": "Min(0.0)"
+      },
+      {
+        "visual": "Avg",
+        "calculation": "Current Year Profit Avg"
+      },
+      {
+        "visual": "Avg",
+        "calculation": "Current Year Avg"
+      },
+      {
+        "visual": "Avg",
+        "calculation": "Percentage Difference In Avg"
+      },
+      {
+        "visual": "Avg",
+        "calculation": "Previous Year Avg"
+      },
+      {
+        "visual": "Avg category",
+        "calculation": "Current Year Avg"
+      },
+      {
+        "visual": "Background",
+        "calculation": "X"
+      },
+      {
+        "visual": "Background",
+        "calculation": "Y"
+      },
+      {
+        "visual": "Channel TX",
+        "calculation": "Path (bin)"
+      },
+      {
+        "visual": "Merchant",
+        "calculation": "[X Axis - Rank]"
+      },
+      {
+        "visual": "Merchant",
+        "calculation": "X Axis - Text"
+      },
+      {
+        "visual": "Merchant",
+        "calculation": "X Axis - Bar"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Min(-1.0)"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Min(0.0)"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Current Year Profit"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Current Year trx"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Previous Year trx"
+      },
+      {
+        "visual": "Trx",
+        "calculation": "Percentage Difference In trx"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Min(-1.0)"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Min(0.0)"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Current Year Profit Volume"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Current Year Volume"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Percentage Difference In Volume"
+      },
+      {
+        "visual": "Volume",
+        "calculation": "Previous Year Volume"
+      },
+      {
+        "visual": "Volume Month",
+        "calculation": "Current Year Volume"
+      },
+      {
+        "visual": "Volume Month",
+        "calculation": "Previous Year Volume"
+      },
+      {
+        "visual": "Volume category",
+        "calculation": "Current Year trx"
+      },
+      {
+        "visual": "Volume category",
+        "calculation": "Current Year Volume"
+      },
+      {
+        "visual": "trx category",
+        "calculation": "Current Year trx"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "Volume Month",
+        "field": "Total Volume",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "Channel TX",
+        "visual_type": "TABLE"
+      },
+      {
+        "visual": "Days Week",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Volume Month",
+        "visual_type": "LINE_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "Channel TX",
+        "workbook": "Portfolio",
+        "removed": 1
+      },
+      {
+        "visual": "Days Week",
+        "workbook": "Portfolio",
+        "removed": 1
+      }
+    ],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "Volume Month",
+        "workbook": "Portfolio",
+        "removed": 1
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "Avg category",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "WINDOW_MAX(([Current Year Avg]))*1.5"
+      ]
+    },
+    {
+      "visual": "Channel TX",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Rows"
+      ]
+    },
+    {
+      "visual": "Merchant",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "CY Volume"
+      ]
+    },
+    {
+      "visual": "Volume category",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "WINDOW_MAX(([Current Year trx]))*1.5"
+      ]
+    },
+    {
+      "visual": "trx category",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "WINDOW_MAX(([Current Year trx]))*1.5"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "NOTHING_TO_APPLY",
+    "formats_applied": 0,
+    "data_categories_applied": 0,
+    "unmapped_formats": [],
+    "changes": [],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 8\nColumns      : 43\nCalculated cols: 5\nMeasures     : 24\nParameters   : 2\nPages        : 4\nVisuals      : 26\nReview items : 28\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\powerbi_artifact\\Portfolio.pbip"
+}

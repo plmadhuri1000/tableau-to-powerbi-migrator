@@ -1,0 +1,638 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 20,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[CY Profit (copy)_972777526772686849]",
+      "source_calculation_name": "PY Profit",
+      "target_name": "PY Profit",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[CY Quantity (copy)_972777526802776071]",
+      "source_calculation_name": "PY Quantity",
+      "target_name": "PY Quantity",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[CY Sales (copy)_1007398948515676161]",
+      "source_calculation_name": "PY Sales ",
+      "target_name": "PY Sales",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948514668544]",
+      "source_calculation_name": "CY Sales",
+      "target_name": "CY Sales",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948541779975]",
+      "source_calculation_name": "Current Year",
+      "target_name": "Current Year",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Current Year (copy)_1007398948541964296]",
+      "source_calculation_name": "Previous Year ",
+      "target_name": "Previous Year",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[CY Sales per Customer (copy)_721420373195313155]",
+      "source_calculation_name": "PY Sales per Customer",
+      "target_name": "PY Sales per Customer",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948519219203]",
+      "source_calculation_name": "% Diff Sales",
+      "target_name": "% Diff Sales",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948596215817]",
+      "source_calculation_name": "{SUM([CY Sales])}",
+      "target_name": "{SUM([CY Sales])}",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373194977282]",
+      "source_calculation_name": "CY Sales per Customer",
+      "target_name": "CY Sales per Customer",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373205065735]",
+      "source_calculation_name": "% Diff Customers",
+      "target_name": "% Diff Customers",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373206761480]",
+      "source_calculation_name": "{COUNTD([CY Customers])}",
+      "target_name": "{COUNTD([CY Customers])}",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[% Diff Sales (copy)_721420373243650064]",
+      "source_calculation_name": "% Diff Orders",
+      "target_name": "% Diff Orders",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373244915729]",
+      "source_calculation_name": "{COUNTD([CY Orders])}",
+      "target_name": "{COUNTD([CY Orders])}",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[% Diff Sales (copy)_972777526774366210]",
+      "source_calculation_name": "% Diff Profit",
+      "target_name": "% Diff Profit",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526781763588]",
+      "source_calculation_name": "{SUM([CY Profit])}",
+      "target_name": "{SUM([CY Profit])}",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[% Diff Profit (copy)_972777526803165192]",
+      "source_calculation_name": "% Diff Quantity",
+      "target_name": "% Diff Quantity",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373235511308]",
+      "source_calculation_name": "% Diff Sales per Customer",
+      "target_name": "% Diff Sales per Customer",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526806630410]",
+      "source_calculation_name": "{[% Diff Quantity]}",
+      "target_name": "{[% Diff Quantity]}",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373236867086]",
+      "source_calculation_name": "{[% Diff Sales per Customer]}",
+      "target_name": "{[% Diff Sales per Customer]}",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 22,
+  "period_comparison_candidates": [
+    {
+      "target_name": "PY Sales per Customer",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Sales",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{SUM([CY Sales])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "CY Sales per Customer",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Customers",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{COUNTD([CY Customers])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Orders",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{COUNTD([CY Orders])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Profit",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{SUM([CY Profit])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Quantity",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "PY Sales per Customer",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Sales",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{SUM([CY Sales])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "CY Sales per Customer",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Customers",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{COUNTD([CY Customers])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Orders",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{COUNTD([CY Orders])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Profit",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "{SUM([CY Profit])}",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "% Diff Quantity",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    }
+  ],
+  "blocked_dax_count": 23,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[CY Customers (copy)_721420373194637313]",
+      "source_calculation_name": "PY Customers ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[CY Orders (copy)_721420373200605190]",
+      "source_calculation_name": "PY Orders ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373194264576]",
+      "source_calculation_name": "CY Customers",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373198422021]",
+      "source_calculation_name": "CY Orders",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526772211712]",
+      "source_calculation_name": "CY Profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526802472966]",
+      "source_calculation_name": "CY Quantity",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526806581257]",
+      "source_calculation_name": "{SUM([Quantity])}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373258252310]",
+      "source_calculation_name": "INDEX()",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948535025668]",
+      "source_calculation_name": "Min/Max Sales",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_650770153684594688]",
+      "source_calculation_name": "KPI CY Less PY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_650770153708335105]",
+      "source_calculation_name": "KPI Sales Avg",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Min/Max Orders (copy)_721420373273571353]",
+      "source_calculation_name": "Min/Max Customers",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_721420373194264576]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373208702987]",
+      "source_calculation_name": "Min/Max Orders",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_721420373198422021]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373254098963]",
+      "source_calculation_name": "Nr. of Orders per Customers",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_721420373194264576],[Calculation_721420373198422021]",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[KPI Sales Avg (copy)_650770153709445122]",
+      "source_calculation_name": "KPI Profit Avg ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_972777526772211712]",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Min/Max Sales (copy)_972777526779850755]",
+      "source_calculation_name": "Min/Max Profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_972777526772211712]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526815907852]",
+      "source_calculation_name": "Min/Max Quantity",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_972777526802472966]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948596293642]",
+      "source_calculation_name": "{[% Diff Sales]}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Min/Max Customers (copy)_721420373237055503]",
+      "source_calculation_name": "Min/Max Sales per Customers",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373236813837]",
+      "source_calculation_name": "{[CY Sales per Customer]}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373207134218]",
+      "source_calculation_name": "{[% Diff Customers]}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373244952594]",
+      "source_calculation_name": "{[% Diff Orders]}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526781886469]",
+      "source_calculation_name": "{[% Diff Profit]}",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 96,
+  "artifact_dax_available_count": 21,
+  "artifact_dax_review_count": 0,
+  "artifact_dax_deferred_count": 23,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[CY Customers (copy)_721420373194637313]",
+        "source_calculation_name": "PY Customers ",
+        "target_name": "PY Customers",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[CY Orders (copy)_721420373200605190]",
+        "source_calculation_name": "PY Orders ",
+        "target_name": "PY Orders",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373194264576]",
+        "source_calculation_name": "CY Customers",
+        "target_name": "CY Customers",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373198422021]",
+        "source_calculation_name": "CY Orders",
+        "target_name": "CY Orders",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_972777526772211712]",
+        "source_calculation_name": "CY Profit",
+        "target_name": "CY Profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_972777526802472966]",
+        "source_calculation_name": "CY Quantity",
+        "target_name": "CY Quantity",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_972777526806581257]",
+        "source_calculation_name": "{SUM([Quantity])}",
+        "target_name": "{SUM([Quantity])}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373258252310]",
+        "source_calculation_name": "INDEX()",
+        "target_name": "INDEX()",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_1007398948535025668]",
+        "source_calculation_name": "Min/Max Sales",
+        "target_name": "Min/Max Sales",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_650770153684594688]",
+        "source_calculation_name": "KPI CY Less PY",
+        "target_name": "KPI CY Less PY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_650770153708335105]",
+        "source_calculation_name": "KPI Sales Avg",
+        "target_name": "KPI Sales Avg",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Min/Max Orders (copy)_721420373273571353]",
+        "source_calculation_name": "Min/Max Customers",
+        "target_name": "Min/Max Customers",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373208702987]",
+        "source_calculation_name": "Min/Max Orders",
+        "target_name": "Min/Max Orders",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373254098963]",
+        "source_calculation_name": "Nr. of Orders per Customers",
+        "target_name": "Nr. of Orders per Customers",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[KPI Sales Avg (copy)_650770153709445122]",
+        "source_calculation_name": "KPI Profit Avg ",
+        "target_name": "KPI Profit Avg",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Min/Max Sales (copy)_972777526779850755]",
+        "source_calculation_name": "Min/Max Profit",
+        "target_name": "Min/Max Profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_972777526815907852]",
+        "source_calculation_name": "Min/Max Quantity",
+        "target_name": "Min/Max Quantity",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_1007398948596293642]",
+        "source_calculation_name": "{[% Diff Sales]}",
+        "target_name": "{[% Diff Sales]}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Min/Max Customers (copy)_721420373237055503]",
+        "source_calculation_name": "Min/Max Sales per Customers",
+        "target_name": "Min/Max Sales per Customers",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373236813837]",
+        "source_calculation_name": "{[CY Sales per Customer]}",
+        "target_name": "{[CY Sales per Customer]}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373207134218]",
+        "source_calculation_name": "{[% Diff Customers]}",
+        "target_name": "{[% Diff Customers]}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_721420373244952594]",
+        "source_calculation_name": "{[% Diff Orders]}",
+        "target_name": "{[% Diff Orders]}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "sales dashboard",
+        "source_calculation_id": "[Calculation_972777526781886469]",
+        "source_calculation_name": "{[% Diff Profit]}",
+        "target_name": "{[% Diff Profit]}",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 0,
+      "review_dax_unresolved": 23
+    }
+  }
+}

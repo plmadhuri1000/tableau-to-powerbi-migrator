@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "ed983d6e3a6fee75dfc3",
+  "position": {
+    "x": 25.587200000000003,
+    "y": 480.87874999999997,
+    "z": 2002,
+    "height": 42.650000000000006,
+    "width": 596.288,
+    "tabOrder": 2002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Customer Distribution by Nr. of Orders",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "fontFamily": "Tableau Medium",
+                      "color": "#333333"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

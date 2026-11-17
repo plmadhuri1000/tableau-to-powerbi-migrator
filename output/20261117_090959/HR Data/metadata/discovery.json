@@ -1,0 +1,78 @@
+{
+  "input_file": "HR Data.twbx",
+  "packaged_files": [
+    "Data/1827w050i7y81n1avlve91b1w6ku/HR Data.xlsx",
+    "Data/Extracts/federated_092vy9n0lnd62s1acef5t0.hyper",
+    "Image/HR background.pptx.png",
+    "HR Data.twb"
+  ],
+  "hyper_files": [
+    "Data/Extracts/federated_092vy9n0lnd62s1acef5t0.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Attrition Rate by Gender For Different Age Group",
+        "Attrition by Gender",
+        "Department Wise Attrition",
+        "Education Field Wise Attrition",
+        "Job Satisfaction Rating",
+        "KPI",
+        "No. Of Employee By Age Group",
+        "kpi"
+      ],
+      "dashboards": [
+        "Dashboard 1"
+      ],
+      "data_sources": [
+        {
+          "id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "name": "HR data (HR Data)",
+          "declared_column_count": 15,
+          "calculated_fields": [
+            {
+              "id": "[Age (bin)]",
+              "name": "Age (bin)",
+              "formula": "[Age]"
+            },
+            {
+              "id": "[Calculation_15903350600945857]",
+              "name": "Attrition  Count",
+              "formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END"
+            },
+            {
+              "id": "[Calculation_15903350602285250]",
+              "name": "Attrition Rate",
+              "formula": "SUM([Calculation_15903350600945857])/SUM([Employee Count])"
+            },
+            {
+              "id": "[Calculation_15903350602793155]",
+              "name": "Active Employees",
+              "formula": "SUM([Employee Count])-SUM([Calculation_15903350600945857])"
+            },
+            {
+              "id": "[Calculation_15903350619779270]",
+              "name": "Attrition Count",
+              "formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END"
+            },
+            {
+              "id": "[Calculation_1055545676771477]",
+              "name": "MIN(1)",
+              "formula": "MIN(1)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Attrition Rate by Gender For Different Age Group"
+              ]
+            }
+          ]
+        }
+      ],
+      "definition_file": "HR Data.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 4,
+    "total_uncompressed_bytes": 1082147,
+    "max_compression_ratio": 9.111601397315683
+  }
+}

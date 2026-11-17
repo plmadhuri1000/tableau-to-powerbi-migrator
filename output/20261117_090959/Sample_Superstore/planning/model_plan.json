@@ -1,0 +1,1849 @@
+{
+  "schema_version": "1.4",
+  "plan_type": "power_bi_semantic_model_plan",
+  "architecture": "hybrid_deterministic_physical_topology_plus_batched_ai",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment+ai_assessment",
+  "generation_status": "PLANNING_ONLY",
+  "table_mapping_method": "DETERMINISTIC_PHYSICAL_OBJECT_MAPPING",
+  "field_mapping_method": "DETERMINISTIC_PHYSICAL_BINDING",
+  "relationship_mapping_method": "DETERMINISTIC_SOURCE_TOPOLOGY",
+  "calculation_modeling_method": "BATCHED_AI_REASONING_WITH_DETERMINISTIC_DEPENDENCIES",
+  "calculation_batch_size": 10,
+  "strict_calculation_coverage": true,
+  "strict_relationship_coverage": true,
+  "relationships_planned": true,
+  "relationships_generated": false,
+  "relationship_target_semantics_inferred": false,
+  "dax_generated": false,
+  "pbip_generated": false,
+  "workbooks": [
+    {
+      "workbook_name": "Sample_Superstore",
+      "model_strategy": {
+        "approach": "Preserve the three deterministic physical-table mappings as separate Power BI model tables and review the two supplied source relationships without inferring target semantics.",
+        "summary": "Use an evidence-led semantic-model plan. Deterministic complexity remains 3.5 (AMBER), with automation plus developer review recommended.",
+        "rationale": "One Tableau datasource contains three distinct physical objects; datasource membership is not a reason to collapse them or infer a star schema. Physical table and field mappings remain deterministic. Relationship endpoints and columns are supplied, but cardinality, cross-filter direction, and active state are not."
+      },
+      "tables": [
+        {
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_data_source_name": "Orders+ (Sample - Superstore)",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_table": "[Orders$]",
+          "relation_type": "table",
+          "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+          "target_table": "Orders",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_data_source_name": "Orders+ (Sample - Superstore)",
+          "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+          "source_object_name": "People",
+          "source_physical_table": "[People$]",
+          "relation_type": "table",
+          "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+          "target_table": "People",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_data_source_name": "Orders+ (Sample - Superstore)",
+          "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+          "source_object_name": "Returns",
+          "source_physical_table": "[Returns$]",
+          "relation_type": "table",
+          "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+          "target_table": "Returns",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        }
+      ],
+      "field_mappings": [
+        {
+          "source_field_id": "[Row ID]",
+          "source_field_name": "[Row ID]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Row ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Row ID",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Order ID]",
+          "source_field_name": "Order ID",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Order ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Order ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Order Date]",
+          "source_field_name": "Order Date",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Order Date",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Order Date",
+          "target_object_type": "COLUMN",
+          "datatype": "date",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Ship Date]",
+          "source_field_name": "Ship Date",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Ship Date",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Ship Date",
+          "target_object_type": "COLUMN",
+          "datatype": "date",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Ship Mode]",
+          "source_field_name": "Ship Mode",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Ship Mode",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Ship Mode",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Customer ID]",
+          "source_field_name": "Customer ID",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Customer ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Customer ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Customer Name]",
+          "source_field_name": "Customer Name",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Customer Name",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Customer Name",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Segment]",
+          "source_field_name": "[Segment]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Segment",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Segment",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Country]",
+          "source_field_name": "[Country]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Country",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Country",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[City]",
+          "source_field_name": "[City]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "City",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "City",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[State]",
+          "source_field_name": "[State]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "State",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "State",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Postal Code]",
+          "source_field_name": "[Postal Code]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Postal Code",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Postal Code",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Region]",
+          "source_field_name": "Region",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Region",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Region",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Product ID]",
+          "source_field_name": "Product ID",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Product ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Product ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Category]",
+          "source_field_name": "Category",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Category",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Category",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Sub-Category]",
+          "source_field_name": "[Sub-Category]",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Sub-Category",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Sub-Category",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Product Name]",
+          "source_field_name": "Product Name",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Product Name",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Product Name",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Sales]",
+          "source_field_name": "Sales",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Sales",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Sales",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Quantity]",
+          "source_field_name": "Quantity",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Quantity",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Quantity",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Discount]",
+          "source_field_name": "Discount",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Discount",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Discount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Profit]",
+          "source_field_name": "Profit",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "source_object_name": "Orders",
+          "source_physical_column": "Profit",
+          "physical_binding_status": "BOUND",
+          "target_table": "Orders",
+          "target_field_name": "Profit",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Person]",
+          "source_field_name": "Person",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+          "source_object_name": "People",
+          "source_physical_column": "Person",
+          "physical_binding_status": "BOUND",
+          "target_table": "People",
+          "target_field_name": "Person",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Region (People)]",
+          "source_field_name": "Region",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+          "source_object_name": "People",
+          "source_physical_column": "Region",
+          "physical_binding_status": "BOUND",
+          "target_table": "People",
+          "target_field_name": "Region",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Returned]",
+          "source_field_name": "Returned",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+          "source_object_name": "Returns",
+          "source_physical_column": "Returned",
+          "physical_binding_status": "BOUND",
+          "target_table": "Returns",
+          "target_field_name": "Returned",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Order ID (Returns)]",
+          "source_field_name": "Order ID",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+          "source_object_name": "Returns",
+          "source_physical_column": "Order ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "Returns",
+          "target_field_name": "Order ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        }
+      ],
+      "relationships": [
+        {
+          "source_relationship_id": "relationship_1",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_relationship_status": "SOURCE_DEFINED",
+          "physical_resolution_status": "RESOLVED",
+          "first_source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "first_source_object_name": "Orders",
+          "second_source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+          "second_source_object_name": "People",
+          "target_first_table": "Orders",
+          "target_second_table": "People",
+          "column_pairs": [
+            {
+              "pair_index": 1,
+              "operator": "=",
+              "source_left_expression": "[Region]",
+              "source_right_expression": "[Region (People)]",
+              "endpoint_alignment": "DIRECT",
+              "resolution_status": "RESOLVED",
+              "first_object_field_id": "[Region]",
+              "first_object_column": "Region",
+              "second_object_field_id": "[Region (People)]",
+              "second_object_column": "Region"
+            }
+          ],
+          "composite_relationship": false,
+          "topology_mapping_status": "PLANNED",
+          "target_semantics_status": "REVIEW_REQUIRED",
+          "cardinality": null,
+          "cross_filter_direction": null,
+          "active_state": null,
+          "primary_key_role": null,
+          "foreign_key_role": null,
+          "status": "REVIEW_REQUIRED",
+          "mapping_method": "DETERMINISTIC_SOURCE_TOPOLOGY",
+          "rationale": "Source relationship endpoints and equality columns were resolved deterministically from Tableau metadata. Target cardinality, cross-filter direction, active state, and key roles remain unasserted."
+        },
+        {
+          "source_relationship_id": "relationship_2",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "source_relationship_status": "SOURCE_DEFINED",
+          "physical_resolution_status": "RESOLVED",
+          "first_source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "first_source_object_name": "Orders",
+          "second_source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+          "second_source_object_name": "Returns",
+          "target_first_table": "Orders",
+          "target_second_table": "Returns",
+          "column_pairs": [
+            {
+              "pair_index": 1,
+              "operator": "=",
+              "source_left_expression": "[Order ID]",
+              "source_right_expression": "[Order ID (Returns)]",
+              "endpoint_alignment": "DIRECT",
+              "resolution_status": "RESOLVED",
+              "first_object_field_id": "[Order ID]",
+              "first_object_column": "Order ID",
+              "second_object_field_id": "[Order ID (Returns)]",
+              "second_object_column": "Order ID"
+            }
+          ],
+          "composite_relationship": false,
+          "topology_mapping_status": "PLANNED",
+          "target_semantics_status": "REVIEW_REQUIRED",
+          "cardinality": null,
+          "cross_filter_direction": null,
+          "active_state": null,
+          "primary_key_role": null,
+          "foreign_key_role": null,
+          "status": "REVIEW_REQUIRED",
+          "mapping_method": "DETERMINISTIC_SOURCE_TOPOLOGY",
+          "rationale": "Source relationship endpoints and equality columns were resolved deterministically from Tableau metadata. Target cardinality, cross-filter direction, active state, and key roles remain unasserted."
+        }
+      ],
+      "relationship_assessment": {
+        "status": "REVIEW_REQUIRED",
+        "rationale": "Both supplied source relationships have resolved endpoint columns and planned topology mapping. Review Orders.Region = People.Region and Orders.Order ID = Returns.Order ID against target data and business evidence; no cardinality, filter direction, active state, or PK/FK roles are supplied."
+      },
+      "calculation_mappings": [
+        {
+          "source_calculation_id": "[Avg discount  (copy)_613052546083786763]",
+          "source_calculation_name": "Avg discount CY",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Avg discount CY",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit CY  (copy)_204069404693295128]",
+              "name": "Discount CY "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula aggregates a referenced calculation, but its dependency and referenced calculation name do not clearly align."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404656209920]",
+          "source_calculation_name": "Sales CY",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Sales CY",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales]",
+              "name": "Sales",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The FIXED LOD uses the maximum Order Date, so its filter-context behavior needs validation."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404658851842]",
+          "source_calculation_name": "Sales % change",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Sales % change",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_204069404656209920]",
+              "name": "Sales CY"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales CY (copy)_204069404658286593]",
+              "name": "Sales PY trial"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Although aggregate-based, its dependencies and referenced calculation names do not clearly establish the intended comparison."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404661219331]",
+          "source_calculation_name": "Last 12 months",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Last 12 months",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The date flag depends on the dataset's maximum month, and its refresh and filter-boundary behavior need validation."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404690632724]",
+          "source_calculation_name": "sales",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "sales",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales]",
+              "name": "Sales",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It formats an aggregate Sales sum, so its value depends on the report's filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404691746837]",
+          "source_calculation_name": "profit",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "profit",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit]",
+              "name": "Profit",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Profit"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It formats an aggregate Profit sum, so its value depends on the report's filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404692279319]",
+          "source_calculation_name": "profit CY",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "profit CY",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales CY (copy)_204069404667527172]",
+              "name": "Profit CY "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula aggregates a Sales-based calculation despite the Profit name, so intended business meaning is unclear."
+        },
+        {
+          "source_calculation_id": "[Calculation_204069404695203867]",
+          "source_calculation_name": "Avg discount ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Avg discount ",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Discount]",
+              "name": "Discount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It formats the aggregate average Discount, so its value depends on the report's filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_613052546052227073]",
+          "source_calculation_name": "% change kpi",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "% change kpi",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales % change (copy)_204069404667842566]",
+              "name": "Profit % change"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_204069404658851842]",
+              "name": "Sales % change"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales % change (copy)_204069404670652425]",
+              "name": "Quantity % change"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit % change (copy)_204069404693823514]",
+              "name": "Discount % change "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "kpi"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The selected change calculation depends on the kpi parameter."
+        },
+        {
+          "source_calculation_id": "[Calculation_613052546079019017]",
+          "source_calculation_name": "dis CY",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "dis CY",
+          "target_object_type": "MEASURE",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit CY  (copy)_204069404693295128]",
+              "name": "Discount CY "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It computes an aggregate ratio over a referenced calculation, so its value depends on the report's filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_85005489413836800]",
+          "source_calculation_name": "kpi calculation",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "kpi calculation",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Discount]",
+              "name": "Discount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Discount"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales]",
+              "name": "Sales",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Sales"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit]",
+              "name": "Profit",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Profit"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Quantity]",
+              "name": "Quantity",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Quantity"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "kpi"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Its aggregation and output depend on the kpi parameter selection."
+        },
+        {
+          "source_calculation_id": "[Calculation_85005489419415555]",
+          "source_calculation_name": "kpi combine",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "kpi combine",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[kpi suffix (copy)_85005489419104258]",
+              "name": "kpi prefix"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_85005489413836800]",
+              "name": "kpi calculation"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[kpi calculation (copy)_85005489418260481]",
+              "name": "kpi suffix"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It combines parameter-driven prefix, suffix, and KPI value calculations."
+        },
+        {
+          "source_calculation_id": "[Calculation_85005489425653764]",
+          "source_calculation_name": "bottom_rank_asc",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "bottom_rank_asc",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_85005489413836800]",
+              "name": "kpi calculation"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "RANK is a table calculation whose addressing, partitioning, and tie behavior are unspecified."
+        },
+        {
+          "source_calculation_id": "[Calculation_85005489428291591]",
+          "source_calculation_name": "top_bottom_ranks ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "top_bottom_ranks ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_85005489425653764]",
+              "name": "bottom_rank_asc"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[top_bottom_rank (copy)_85005489426309125]",
+              "name": "top_rank_desc  "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 2]",
+              "name": "top_bottom_values"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "It combines rank-based table calculations with the top_bottom_values parameter."
+        },
+        {
+          "source_calculation_id": "[Profit % change (copy)_204069404693823514]",
+          "source_calculation_name": "Discount % change ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Discount % change ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit CY  (copy)_204069404693295128]",
+              "name": "Discount CY "
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit PY  (copy)_204069404693614617]",
+              "name": "Discount PY  "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula references Profit CY/PY calculations while the declared dependencies are Discount CY/PY, so intended semantics need confirmation."
+        },
+        {
+          "source_calculation_id": "[Profit CY  (copy)_204069404670267399]",
+          "source_calculation_name": "Quantity CY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Quantity CY ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Quantity]",
+              "name": "Quantity",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Quantity"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Its FIXED LOD and maximum-year date logic need filter-context behavior validated."
+        },
+        {
+          "source_calculation_id": "[Profit CY  (copy)_204069404693295128]",
+          "source_calculation_name": "Discount CY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Discount CY ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Discount]",
+              "name": "Discount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Its FIXED LOD and maximum-year date logic need filter-context behavior validated."
+        },
+        {
+          "source_calculation_id": "[Profit PY  (copy)_204069404670500872]",
+          "source_calculation_name": "Quanity PY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Quanity PY ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Quantity]",
+              "name": "Quantity",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Quantity"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Its FIXED LOD and prior-year date logic need filter-context behavior validated."
+        },
+        {
+          "source_calculation_id": "[Profit PY  (copy)_204069404693614617]",
+          "source_calculation_name": "Discount PY  ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Discount PY  ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Discount]",
+              "name": "Discount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Its FIXED LOD and prior-year date logic need filter-context behavior validated."
+        },
+        {
+          "source_calculation_id": "[Sales % change (copy)_204069404667842566]",
+          "source_calculation_name": "Profit % change",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Profit % change",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales CY (copy)_204069404667527172]",
+              "name": "Profit CY "
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales PY  (copy)_204069404667682821]",
+              "name": "Profit PY "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula references Sales CY/PY calculations while declared dependencies are Profit CY/PY, so intended semantics need confirmation."
+        },
+        {
+          "source_calculation_id": "[Sales % change (copy)_204069404670652425]",
+          "source_calculation_name": "Quantity % change",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Quantity % change",
+          "target_object_type": "MEASURE",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit CY  (copy)_204069404670267399]",
+              "name": "Quantity CY "
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit PY  (copy)_204069404670500872]",
+              "name": "Quanity PY "
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The ratio of aggregated values is measure-like, but its formula references differ from the supplied dependency names and require reconciliation."
+        },
+        {
+          "source_calculation_id": "[Sales CY (copy)_204069404658286593]",
+          "source_calculation_name": "Sales PY trial",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Sales PY trial",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Sales]",
+              "name": "Sales",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The FIXED LOD uses a maximum-year calculation whose filter-context behavior needs validation."
+        },
+        {
+          "source_calculation_id": "[Sales CY (copy)_204069404667527172]",
+          "source_calculation_name": "Profit CY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Profit CY ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit]",
+              "name": "Profit",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Profit"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The FIXED LOD uses the maximum year and requires filter-context validation."
+        },
+        {
+          "source_calculation_id": "[Sales CY (copy)_204069404688375827]",
+          "source_calculation_name": "Sales CY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Sales CY ",
+          "target_object_type": "MEASURE",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_204069404656209920]",
+              "name": "Sales CY"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula formats an aggregated value, but its referenced calculation and supplied dependency name do not align."
+        },
+        {
+          "source_calculation_id": "[Sales PY  (copy)_204069404667682821]",
+          "source_calculation_name": "Profit PY ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Profit PY ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Profit]",
+              "name": "Profit",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "physical_column": "Profit"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The FIXED LOD uses a maximum-year calculation whose filter-context behavior needs validation."
+        },
+        {
+          "source_calculation_id": "[kpi calculation (copy)_85005489418260481]",
+          "source_calculation_name": "kpi suffix",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "kpi suffix",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "kpi"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The displayed suffix is selected by the kpi parameter."
+        },
+        {
+          "source_calculation_id": "[kpi suffix (copy)_85005489419104258]",
+          "source_calculation_name": "kpi prefix",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "kpi prefix",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "kpi"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The displayed prefix is selected by the kpi parameter."
+        },
+        {
+          "source_calculation_id": "[top_bottom_rank (copy)_85005489426309125]",
+          "source_calculation_name": "top_rank_desc  ",
+          "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+              "source_object_name": "Orders",
+              "target_table": "Orders",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "top_rank_desc  ",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+              "id": "[Calculation_85005489413836800]",
+              "name": "kpi calculation"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The RANK table calculation's addressing, partitioning, ties, and parameter interactions are unspecified."
+        }
+      ],
+      "parameter_mappings": [
+        {
+          "source_parameter_id": "[Parameter 1]",
+          "source_parameter_name": "kpi",
+          "datatype": "string",
+          "domain_type": "list",
+          "default_value": "Sales",
+          "allowed_values": [
+            "Discount",
+            "Sales",
+            "Profit",
+            "Quantity"
+          ],
+          "range": null,
+          "target_strategy": "POWER_BI_TEXT_SELECTOR",
+          "target_table": "Parameter_kpi",
+          "target_column": "Value",
+          "target_binding_status": "PLANNED",
+          "behavior_review_status": "REVIEW_REQUIRED",
+          "behavior_review_required": true,
+          "status": "PLANNED",
+          "mapping_method": "AI_STRATEGY_WITH_DETERMINISTIC_BINDING",
+          "rationale": "The string list parameter has four supplied choices and default Sales. Review KPI calculation and display-format behavior before confirming semantic parity."
+        },
+        {
+          "source_parameter_id": "[Parameter 2]",
+          "source_parameter_name": "top_bottom_values",
+          "datatype": "integer",
+          "domain_type": "range",
+          "default_value": 6,
+          "allowed_values": [],
+          "range": {
+            "min": 1,
+            "max": 10,
+            "step": 1
+          },
+          "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+          "target_table": "Parameter_top_bottom_values",
+          "target_column": "Value",
+          "target_binding_status": "PLANNED",
+          "behavior_review_status": "REVIEW_REQUIRED",
+          "behavior_review_required": true,
+          "status": "PLANNED",
+          "mapping_method": "AI_STRATEGY_WITH_DETERMINISTIC_BINDING",
+          "rationale": "The integer range is 1–10 in steps of 1, defaulting to 6. Review its interaction with ranking behavior and validate the resulting selection semantics."
+        }
+      ],
+      "assumptions": [
+        "The supplied physical-object and field mappings are authoritative and should remain unchanged.",
+        "Parameter choices, defaults, and range are authoritative source evidence; target binding readiness is determined separately."
+      ],
+      "developer_review_items": [
+        "Confirm target semantics for both supplied relationships using business and data evidence.",
+        "Review KPI selection, formatting, and ranking behavior against the supplied parameter domains."
+      ],
+      "unsupported_or_uncertain_items": [
+        "Power BI relationship cardinality, cross-filter direction, and active state are unspecified.",
+        "Parameter behavioral parity is not established by the supplied definitions alone."
+      ],
+      "recommended_next_actions": [
+        "Validate both relationship semantics before configuring target relationships.",
+        "Review parameter-driven calculation behavior and test the supplied choices, defaults, and range during implementation."
+      ],
+      "confidence": 0.94
+    }
+  ]
+}

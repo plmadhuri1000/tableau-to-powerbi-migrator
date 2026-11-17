@@ -1,0 +1,21 @@
+table Parameter_top_bottom_values
+	lineageTag: 285a82ba-486a-4d5c-a1c1-1bb027a16bc3
+
+	column Value
+		dataType: int64
+		lineageTag: 356da286-cff4-4871-91bc-4223249a2848
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_top_bottom_values_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", Int64.Type}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

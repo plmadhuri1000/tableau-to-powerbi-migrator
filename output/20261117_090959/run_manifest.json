@@ -1,0 +1,1134 @@
+{
+  "schema_version": "1.0",
+  "run_status": "COMPLETED",
+  "started_at": "2026-11-17T09:09:59+00:00",
+  "finished_at": "2026-11-17T11:02:23+00:00",
+  "total_stages": 20,
+  "pid": 1740,
+  "inputs": [
+    {
+      "name": "financial_dashboard.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\financial_dashboard.twbx",
+      "size_bytes": 541265,
+      "sha256": "e7e033b33bfa6a9c48c0cdb60fdba18b1524a05a135a673fd111eabe7c388f81"
+    },
+    {
+      "name": "HR Data.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\HR Data.twbx",
+      "size_bytes": 825752,
+      "sha256": "ab07f343c3325ad1bc09851a748655dd6822233d1d7e0774615a4b66d220c2ef"
+    },
+    {
+      "name": "KPI Designs.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\KPI Designs.twbx",
+      "size_bytes": 3614866,
+      "sha256": "d84cc15c60c07f8db4b87eeb200c1418ab35f5d45458167a5d3d5b637c394b64"
+    },
+    {
+      "name": "Portifolio_Tableau.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\Portifolio_Tableau.twbx",
+      "size_bytes": 1234991,
+      "sha256": "0d56a3c47d3d354ed958693cf639836f8d6b1106da2d1591d2d29a4e0894ce0e"
+    },
+    {
+      "name": "sales & customer dashboard.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\sales & customer dashboard.twbx",
+      "size_bytes": 493588,
+      "sha256": "40a10009d2ffd943bfc43ee14f0a9e4253821c65a8a9a4d230d1cfccc2621259"
+    },
+    {
+      "name": "Sample_Superstore.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\Sample_Superstore.twbx",
+      "size_bytes": 410860,
+      "sha256": "c4b20e5571dd89d0f0d037161b7c40a54c101f94a21dea0f1477786c20de8ace"
+    },
+    {
+      "name": "TABLEAU ASSIGNMENTS.twbx",
+      "path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\TABLEAU ASSIGNMENTS.twbx",
+      "size_bytes": 1819328,
+      "sha256": "26db9048e23fcb2c62da0055bfa3bc48b8606971139caf4b03525ce57d1fc54f"
+    }
+  ],
+  "workbooks": {
+    "financial_dashboard": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\financial_dashboard.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard",
+      "started_at": "2026-11-17T09:10:00+00:00",
+      "finished_at": "2026-11-17T09:21:27+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:00+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:00+00:00",
+          "finished_at": "2026-11-17T09:10:44+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:10:44+00:00",
+          "finished_at": "2026-11-17T09:13:37+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:13:37+00:00",
+          "finished_at": "2026-11-17T09:17:56+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:17:56+00:00",
+          "finished_at": "2026-11-17T09:20:05+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:05+00:00",
+          "finished_at": "2026-11-17T09:20:08+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:08+00:00",
+          "finished_at": "2026-11-17T09:20:08+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:08+00:00",
+          "finished_at": "2026-11-17T09:20:09+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:09+00:00",
+          "finished_at": "2026-11-17T09:20:10+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:10+00:00",
+          "finished_at": "2026-11-17T09:20:11+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:11+00:00",
+          "finished_at": "2026-11-17T09:20:12+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:12+00:00",
+          "finished_at": "2026-11-17T09:20:12+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:12+00:00",
+          "finished_at": "2026-11-17T09:20:52+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:20:52+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        }
+      ],
+      "error": null
+    },
+    "HR Data": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\HR Data.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data",
+      "started_at": "2026-11-17T09:21:27+00:00",
+      "finished_at": "2026-11-17T09:26:33+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:21:27+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:21:27+00:00",
+          "finished_at": "2026-11-17T09:22:11+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:22:11+00:00",
+          "finished_at": "2026-11-17T09:23:21+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:23:21+00:00",
+          "finished_at": "2026-11-17T09:23:56+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:23:56+00:00",
+          "finished_at": "2026-11-17T09:25:13+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:13+00:00",
+          "finished_at": "2026-11-17T09:25:14+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:14+00:00",
+          "finished_at": "2026-11-17T09:25:15+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:15+00:00",
+          "finished_at": "2026-11-17T09:25:15+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:15+00:00",
+          "finished_at": "2026-11-17T09:25:16+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:16+00:00",
+          "finished_at": "2026-11-17T09:25:17+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:17+00:00",
+          "finished_at": "2026-11-17T09:25:17+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:17+00:00",
+          "finished_at": "2026-11-17T09:25:18+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:18+00:00",
+          "finished_at": "2026-11-17T09:25:59+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:25:59+00:00",
+          "finished_at": "2026-11-17T09:26:33+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:33+00:00",
+          "finished_at": "2026-11-17T09:26:33+00:00"
+        }
+      ],
+      "error": null
+    },
+    "KPI Designs": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\KPI Designs.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\KPI Designs",
+      "started_at": "2026-11-17T09:26:33+00:00",
+      "finished_at": "2026-11-17T10:22:46+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:33+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:26:34+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:26:34+00:00",
+          "finished_at": "2026-11-17T09:27:28+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:27:28+00:00",
+          "finished_at": "2026-11-17T09:45:06+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T09:45:06+00:00",
+          "finished_at": "2026-11-17T10:13:26+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:13:26+00:00",
+          "finished_at": "2026-11-17T10:21:15+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:15+00:00",
+          "finished_at": "2026-11-17T10:21:16+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:16+00:00",
+          "finished_at": "2026-11-17T10:21:17+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:17+00:00",
+          "finished_at": "2026-11-17T10:21:17+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:17+00:00",
+          "finished_at": "2026-11-17T10:21:23+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:23+00:00",
+          "finished_at": "2026-11-17T10:21:25+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:25+00:00",
+          "finished_at": "2026-11-17T10:21:26+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:26+00:00",
+          "finished_at": "2026-11-17T10:21:26+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:21:26+00:00",
+          "finished_at": "2026-11-17T10:22:11+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:11+00:00",
+          "finished_at": "2026-11-17T10:22:45+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:45+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        }
+      ],
+      "error": null
+    },
+    "Portifolio_Tableau": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\Portifolio_Tableau.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau",
+      "started_at": "2026-11-17T10:22:46+00:00",
+      "finished_at": "2026-11-17T10:30:59+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:22:46+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:22:46+00:00",
+          "finished_at": "2026-11-17T10:23:31+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:23:31+00:00",
+          "finished_at": "2026-11-17T10:25:04+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:25:04+00:00",
+          "finished_at": "2026-11-17T10:26:47+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:26:47+00:00",
+          "finished_at": "2026-11-17T10:29:37+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:37+00:00",
+          "finished_at": "2026-11-17T10:29:38+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:38+00:00",
+          "finished_at": "2026-11-17T10:29:38+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:38+00:00",
+          "finished_at": "2026-11-17T10:29:38+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:38+00:00",
+          "finished_at": "2026-11-17T10:29:40+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:40+00:00",
+          "finished_at": "2026-11-17T10:29:41+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:41+00:00",
+          "finished_at": "2026-11-17T10:29:41+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:41+00:00",
+          "finished_at": "2026-11-17T10:29:41+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:29:41+00:00",
+          "finished_at": "2026-11-17T10:30:23+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:23+00:00",
+          "finished_at": "2026-11-17T10:30:58+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:58+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        }
+      ],
+      "error": null
+    },
+    "sales & customer dashboard": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\sales & customer dashboard.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard",
+      "started_at": "2026-11-17T10:30:59+00:00",
+      "finished_at": "2026-11-17T10:43:49+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:30:59+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:30:59+00:00",
+          "finished_at": "2026-11-17T10:31:42+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:31:42+00:00",
+          "finished_at": "2026-11-17T10:35:46+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:35:46+00:00",
+          "finished_at": "2026-11-17T10:41:00+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:41:00+00:00",
+          "finished_at": "2026-11-17T10:42:25+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:25+00:00",
+          "finished_at": "2026-11-17T10:42:26+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:26+00:00",
+          "finished_at": "2026-11-17T10:42:26+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:26+00:00",
+          "finished_at": "2026-11-17T10:42:26+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:26+00:00",
+          "finished_at": "2026-11-17T10:42:28+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:28+00:00",
+          "finished_at": "2026-11-17T10:42:30+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:30+00:00",
+          "finished_at": "2026-11-17T10:42:30+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:30+00:00",
+          "finished_at": "2026-11-17T10:42:30+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:42:30+00:00",
+          "finished_at": "2026-11-17T10:43:14+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:14+00:00",
+          "finished_at": "2026-11-17T10:43:48+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:48+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        }
+      ],
+      "error": null
+    },
+    "Sample_Superstore": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\Sample_Superstore.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore",
+      "started_at": "2026-11-17T10:43:49+00:00",
+      "finished_at": "2026-11-17T10:52:21+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:43:49+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:43:49+00:00",
+          "finished_at": "2026-11-17T10:44:33+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:44:33+00:00",
+          "finished_at": "2026-11-17T10:46:47+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:46:47+00:00",
+          "finished_at": "2026-11-17T10:49:43+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:49:43+00:00",
+          "finished_at": "2026-11-17T10:51:01+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:01+00:00",
+          "finished_at": "2026-11-17T10:51:02+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:02+00:00",
+          "finished_at": "2026-11-17T10:51:02+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:02+00:00",
+          "finished_at": "2026-11-17T10:51:02+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:02+00:00",
+          "finished_at": "2026-11-17T10:51:03+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:03+00:00",
+          "finished_at": "2026-11-17T10:51:05+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:05+00:00",
+          "finished_at": "2026-11-17T10:51:05+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:05+00:00",
+          "finished_at": "2026-11-17T10:51:05+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:05+00:00",
+          "finished_at": "2026-11-17T10:51:44+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:51:44+00:00",
+          "finished_at": "2026-11-17T10:52:20+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:20+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        }
+      ],
+      "error": null
+    },
+    "TABLEAU ASSIGNMENTS": {
+      "status": "COMPLETED",
+      "input_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\TABLEAU ASSIGNMENTS.twbx",
+      "output_folder": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS",
+      "started_at": "2026-11-17T10:52:21+00:00",
+      "finished_at": "2026-11-17T11:02:23+00:00",
+      "current_stage": null,
+      "completed_stages": [
+        {
+          "number": 1,
+          "name": "Discovery",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 2,
+          "name": "Metadata Extraction",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 3,
+          "name": "Canonical Model",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 4,
+          "name": "Canonical Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 5,
+          "name": "Knowledge Graph",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 6,
+          "name": "Complexity Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:52:21+00:00"
+        },
+        {
+          "number": 7,
+          "name": "AI Assessment Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:52:21+00:00",
+          "finished_at": "2026-11-17T10:53:08+00:00"
+        },
+        {
+          "number": 8,
+          "name": "Data Model Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:53:08+00:00",
+          "finished_at": "2026-11-17T10:55:29+00:00"
+        },
+        {
+          "number": 9,
+          "name": "DAX Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:55:29+00:00",
+          "finished_at": "2026-11-17T10:58:19+00:00"
+        },
+        {
+          "number": 10,
+          "name": "Visual Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T10:58:19+00:00",
+          "finished_at": "2026-11-17T11:00:55+00:00"
+        },
+        {
+          "number": 11,
+          "name": "Source Materialization",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:00:55+00:00",
+          "finished_at": "2026-11-17T11:00:57+00:00"
+        },
+        {
+          "number": 12,
+          "name": "DAX Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:00:57+00:00",
+          "finished_at": "2026-11-17T11:00:58+00:00"
+        },
+        {
+          "number": 13,
+          "name": "Visual Review Resolution",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:00:58+00:00",
+          "finished_at": "2026-11-17T11:00:58+00:00"
+        },
+        {
+          "number": 14,
+          "name": "Security Assessment",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:00:58+00:00",
+          "finished_at": "2026-11-17T11:01:00+00:00"
+        },
+        {
+          "number": 15,
+          "name": "Power BI Artifact Generation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:01:00+00:00",
+          "finished_at": "2026-11-17T11:01:03+00:00"
+        },
+        {
+          "number": 16,
+          "name": "Optimization Analyzer",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:01:03+00:00",
+          "finished_at": "2026-11-17T11:01:03+00:00"
+        },
+        {
+          "number": 17,
+          "name": "Artifact Validator",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:01:03+00:00",
+          "finished_at": "2026-11-17T11:01:04+00:00"
+        },
+        {
+          "number": 18,
+          "name": "AI Review Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:01:04+00:00",
+          "finished_at": "2026-11-17T11:01:45+00:00"
+        },
+        {
+          "number": 19,
+          "name": "Documentation Agent",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:01:45+00:00",
+          "finished_at": "2026-11-17T11:02:21+00:00"
+        },
+        {
+          "number": 20,
+          "name": "Numerical Parity Validation",
+          "status": "COMPLETED",
+          "started_at": "2026-11-17T11:02:21+00:00",
+          "finished_at": "2026-11-17T11:02:23+00:00"
+        }
+      ],
+      "error": null
+    }
+  },
+  "summary": {
+    "input_workbook_count": 7,
+    "completed_workbook_count": 7,
+    "failed_workbook_count": 0
+  },
+  "ai": {
+    "policy_version": "3.1",
+    "call_count": 168,
+    "successful_calls": 168,
+    "failed_calls": 0,
+    "cache_hits": 0,
+    "agents": {
+      "a Tableau-to-Power-BI Migration Assessment Agent": 7,
+      "a Tableau-to-Power-BI Data Model Planning Agent": 8,
+      "the calculation-modeling part of a": 47,
+      "a Tableau-to-Power-BI DAX Translation Agent": 79,
+      "a Tableau-to-Power-BI Visual Migration Agent": 27
+    },
+    "models": {
+      "auto": 168
+    },
+    "provenance_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\ai\\ai_calls.jsonl"
+  }
+}

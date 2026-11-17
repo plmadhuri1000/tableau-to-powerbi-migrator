@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU08",
+      "reportVersionAtImport": {
+        "visual": "2.12.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU08",
+          "path": "BaseThemes/Fluent2-CY26SU08.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "tab_cabecalho_1_executi_1cbe54d53b73.png",
+          "path": "tab_cabecalho_1_executi_1cbe54d53b73.png",
+          "type": "Image"
+        },
+        {
+          "name": "tab_cabecalho_2_commerc_dce1d1483d4d.png",
+          "path": "tab_cabecalho_2_commerc_dce1d1483d4d.png",
+          "type": "Image"
+        },
+        {
+          "name": "tab_cabecalho_3_custome_83383f24b525.png",
+          "path": "tab_cabecalho_3_custome_83383f24b525.png",
+          "type": "Image"
+        },
+        {
+          "name": "tab_cabecalho_4_price_d_e1697f1e4109.png",
+          "path": "tab_cabecalho_4_price_d_e1697f1e4109.png",
+          "type": "Image"
+        },
+        {
+          "name": "tab_home_82e8aa8581f7.png",
+          "path": "tab_home_82e8aa8581f7.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

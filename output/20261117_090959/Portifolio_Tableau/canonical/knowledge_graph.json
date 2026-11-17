@@ -1,0 +1,2451 @@
+{
+  "schema_version": "1.3",
+  "graph_type": "tableau_migration_knowledge_graph",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "Portifolio_Tableau.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "canonical_schema_version": "1.4",
+  "statistics": {
+    "node_count": 65,
+    "edge_count": 267,
+    "node_types": {
+      "workbook": 1,
+      "datasource": 1,
+      "physical_object": 1,
+      "field": 21,
+      "calculation": 16,
+      "worksheet": 20,
+      "dashboard": 5
+    },
+    "relationships": {
+      "CONTAINS": 26,
+      "HAS_PHYSICAL_OBJECT": 1,
+      "HAS_FIELD": 21,
+      "HAS_BOUND_FIELD": 21,
+      "HAS_CALCULATION": 16,
+      "REFERENCES_FIELD": 22,
+      "USES": 140,
+      "CONTAINS_WORKSHEET": 20
+    }
+  },
+  "diagnostics": {
+    "formula_reference_occurrences": 30,
+    "resolved_formula_reference_count": 30,
+    "unresolved_formula_reference_count": 0,
+    "ambiguous_formula_reference_count": 0,
+    "self_reference_count": 0,
+    "unresolved_worksheet_dependency_count": 0,
+    "ambiguous_worksheet_dependency_count": 0,
+    "physical_bound_field_count": 21,
+    "unresolved_physical_field_binding_count": 0,
+    "source_relationship_count": 0,
+    "resolved_source_relationship_count": 0,
+    "unresolved_source_relationship_count": 0,
+    "unresolved_formula_references": [],
+    "ambiguous_formula_references": [],
+    "self_references": [],
+    "unresolved_worksheet_dependencies": [],
+    "ambiguous_worksheet_dependencies": [],
+    "unresolved_physical_field_bindings": [],
+    "unresolved_source_relationships": [],
+    "quality_status": "PASS",
+    "warnings": []
+  },
+  "nodes": [
+    {
+      "id": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "type": "workbook",
+      "name": "Portifolio_Tableau"
+    },
+    {
+      "id": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "type": "datasource",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "name": "superstore"
+    },
+    {
+      "id": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "type": "physical_object",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "name": "superstore.csv",
+      "relation_type": "table",
+      "relation_name": "superstore.csv",
+      "physical_table": "[superstore#csv]",
+      "connection_id": "textscan.1nejz651tokgsf19x7r5g02isjek",
+      "column_count": 21,
+      "columns": [
+        {
+          "name": "Row ID",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "Order Date",
+          "datatype": "date",
+          "ordinal": "2"
+        },
+        {
+          "name": "Ship Date",
+          "datatype": "date",
+          "ordinal": "3"
+        },
+        {
+          "name": "Ship Mode",
+          "datatype": "string",
+          "ordinal": "4"
+        },
+        {
+          "name": "Customer ID",
+          "datatype": "string",
+          "ordinal": "5"
+        },
+        {
+          "name": "Customer Name",
+          "datatype": "string",
+          "ordinal": "6"
+        },
+        {
+          "name": "Segment",
+          "datatype": "string",
+          "ordinal": "7"
+        },
+        {
+          "name": "Country",
+          "datatype": "string",
+          "ordinal": "8"
+        },
+        {
+          "name": "City",
+          "datatype": "string",
+          "ordinal": "9"
+        },
+        {
+          "name": "State",
+          "datatype": "string",
+          "ordinal": "10"
+        },
+        {
+          "name": "Postal Code",
+          "datatype": "string",
+          "ordinal": "11"
+        },
+        {
+          "name": "Region",
+          "datatype": "string",
+          "ordinal": "12"
+        },
+        {
+          "name": "Product ID",
+          "datatype": "string",
+          "ordinal": "13"
+        },
+        {
+          "name": "Category",
+          "datatype": "string",
+          "ordinal": "14"
+        },
+        {
+          "name": "Sub-Category",
+          "datatype": "string",
+          "ordinal": "15"
+        },
+        {
+          "name": "Product Name",
+          "datatype": "string",
+          "ordinal": "16"
+        },
+        {
+          "name": "Sales",
+          "datatype": "real",
+          "ordinal": "17"
+        },
+        {
+          "name": "Quantity",
+          "datatype": "integer",
+          "ordinal": "18"
+        },
+        {
+          "name": "Discount",
+          "datatype": "real",
+          "ordinal": "19"
+        },
+        {
+          "name": "Profit",
+          "datatype": "real",
+          "ordinal": "20"
+        }
+      ]
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Row ID]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Row ID]",
+      "name": "Row ID",
+      "datatype": "integer",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Row ID",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Order ID]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Order ID",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Order Date]",
+      "name": "Order Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Order Date",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Date]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Ship Date]",
+      "name": "Ship Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Ship Date",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Mode]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Ship Mode]",
+      "name": "Ship Mode",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Ship Mode",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Customer ID]",
+      "name": "Customer ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Customer ID",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer Name]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Customer Name]",
+      "name": "Customer Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Customer Name",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Segment]",
+      "name": "Segment",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Segment",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Country]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Country]",
+      "name": "[Country]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Country",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[City]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[City]",
+      "name": "[City]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "City",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[State]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[State]",
+      "name": "[State]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "State",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Postal Code]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Postal Code]",
+      "name": "[Postal Code]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Postal Code",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Region]",
+      "name": "Region",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Region",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product ID]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Product ID]",
+      "name": "Product ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Product ID",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Category]",
+      "name": "Category",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Category",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Sub-Category]",
+      "name": "Sub-Category",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Sub-Category",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product Name]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Product Name]",
+      "name": "Product Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Product Name",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Sales]",
+      "name": "[Sales]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Sales",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Quantity]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Quantity]",
+      "name": "Quantity",
+      "datatype": "integer",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Quantity",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Discount]",
+      "name": "[Discount]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Discount",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "type": "field",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Profit]",
+      "name": "[Profit]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "source_object_name": "superstore.csv",
+      "remote_name": "Profit",
+      "parent_name": "[superstore.csv]",
+      "family": null
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_1081400412794880]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_1081400412794880]",
+      "name": "Total Orders",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "COUNTD([Order ID])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679443968]",
+      "name": "Profit Margin %",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Profit]) / SUM([Sales])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679505409]",
+      "name": "Profit or Loss",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF SUM([Profit]) < 0 THEN \"Loss\" ELSE \"Profit\" END"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679591426]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679591426]",
+      "name": "Avg Discount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "AVG([Discount])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679665155]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679665155]",
+      "name": "YoY Sales Growth",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Sales]) - LOOKUP(SUM([Sales]), -1)) / LOOKUP(SUM([Sales]), -1)"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679734788]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679734788]",
+      "name": "Running Total of Sales",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "RUNNING_SUM(SUM([Sales]))"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679775749]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679775749]",
+      "name": "Cumulative % of Sales",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "RUNNING_SUM(SUM([Sales])) / TOTAL(SUM([Sales]))"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679841286]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_2233413679841286]",
+      "name": "3-Month Moving Average",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "WINDOW_AVG(SUM([Sales]), -2, 0)"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000101]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000101]",
+      "name": "Days to Ship",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "DATEDIFF('day', [Order Date], [Ship Date])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000102]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000102]",
+      "name": "Total Customers",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "COUNTD([Customer ID])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000103]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000103]",
+      "name": "Avg Order Value",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Sales]) / COUNTD([Order ID])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000104]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000104]",
+      "name": "Revenue per Customer",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Sales]) / COUNTD([Customer ID])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000201]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000201]",
+      "name": "Discount Band",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Discount] = 0 THEN \"1. No discount\" ELSEIF [Discount] <= 0.1 THEN \"2. Up to 10%\" ELSEIF [Discount] <= 0.2 THEN \"3. 11-20%\" ELSEIF [Discount] <= 0.3 THEN \"4. 21-30%\" ELSE \"5. Over 30%\" END"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000202]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000202]",
+      "name": "Loss-Making Orders %",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "COUNTD(IF [Profit] < 0 THEN [Order ID] END) / COUNTD([Order ID])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000203]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000203]",
+      "name": "Revenue Lost to Discount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Sales] * [Discount])"
+    },
+    {
+      "id": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000204]",
+      "type": "calculation",
+      "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "field_id": "[Calculation_900000000000204]",
+      "name": "Loss from Unprofitable Orders",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF [Profit] < 0 THEN [Profit] END)"
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "type": "worksheet",
+      "name": "Avg Days to Ship",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Calculation_900000000000101:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Category Profitability",
+      "type": "worksheet",
+      "name": "Category Profitability",
+      "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk] / [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk])",
+      "columns": null,
+      "mark_classes": [
+        "Square"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "type": "worksheet",
+      "name": "Customers by Segment",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000102:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Discount by Category",
+      "type": "worksheet",
+      "name": "Discount by Category",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Discount:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "type": "worksheet",
+      "name": "Discount vs Margin",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Discount:qk]",
+      "mark_classes": [
+        "Circle"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::KPIs",
+      "type": "worksheet",
+      "name": "KPIs",
+      "rows": null,
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "type": "worksheet",
+      "name": "Loss Rate by Discount Band",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000202:qk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Calculation_900000000000201:nk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Margin Trend",
+      "type": "worksheet",
+      "name": "Margin Trend",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Line"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "type": "worksheet",
+      "name": "Margin by Segment and Region",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+      "mark_classes": [
+        "Square"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Money at Stake",
+      "type": "worksheet",
+      "name": "Money at Stake",
+      "rows": null,
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Pareto",
+      "type": "worksheet",
+      "name": "Pareto",
+      "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk] + [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679775749:qk])",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+      "mark_classes": [
+        "Automatic",
+        "Bar",
+        "Line"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Profit by State",
+      "type": "worksheet",
+      "name": "Profit by State",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Latitude (generated)]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Longitude (generated)]",
+      "mark_classes": [
+        "Multipolygon"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "type": "worksheet",
+      "name": "Profit by Sub-Category",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Region x Category",
+      "type": "worksheet",
+      "name": "Region x Category",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+      "mark_classes": [
+        "Square"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "type": "worksheet",
+      "name": "Revenue per Customer by Region",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000104:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Sales Trend",
+      "type": "worksheet",
+      "name": "Sales Trend",
+      "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk] + [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679841286:qk])",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Bar",
+        "Bar",
+        "Line"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Segment Performance",
+      "type": "worksheet",
+      "name": "Segment Performance",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "type": "worksheet",
+      "name": "Ship Mode Performance",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Top Customers",
+      "type": "worksheet",
+      "name": "Top Customers",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Customer Name:nk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "type": "worksheet",
+      "name": "Yearly Growth",
+      "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+      "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[yr:Order Date:ok]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "type": "dashboard",
+      "name": "Commercial Analysis"
+    },
+    {
+      "id": "Portifolio_Tableau::dashboard::Customers",
+      "type": "dashboard",
+      "name": "Customers"
+    },
+    {
+      "id": "Portifolio_Tableau::dashboard::Executive Summary",
+      "type": "dashboard",
+      "name": "Executive Summary"
+    },
+    {
+      "id": "Portifolio_Tableau::dashboard::Home",
+      "type": "dashboard",
+      "name": "Home"
+    },
+    {
+      "id": "Portifolio_Tableau::dashboard::Price & Discount",
+      "type": "dashboard",
+      "name": "Price & Discount"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Row ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Row ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Row ID",
+        "tableau_field_id": "[Row ID]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order Date",
+        "tableau_field_id": "[Order Date]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Date",
+        "tableau_field_id": "[Ship Date]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Mode]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Mode]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Mode",
+        "tableau_field_id": "[Ship Mode]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer ID",
+        "tableau_field_id": "[Customer ID]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer Name",
+        "tableau_field_id": "[Customer Name]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Segment",
+        "tableau_field_id": "[Segment]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Country]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Country]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Country",
+        "tableau_field_id": "[Country]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[City]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[City]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "City",
+        "tableau_field_id": "[City]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[State]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[State]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "State",
+        "tableau_field_id": "[State]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Postal Code]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Postal Code]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Postal Code",
+        "tableau_field_id": "[Postal Code]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Region",
+        "tableau_field_id": "[Region]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product ID",
+        "tableau_field_id": "[Product ID]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Category",
+        "tableau_field_id": "[Category]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sub-Category",
+        "tableau_field_id": "[Sub-Category]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Product Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product Name",
+        "tableau_field_id": "[Product Name]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sales",
+        "tableau_field_id": "[Sales]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Quantity]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Quantity]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Quantity",
+        "tableau_field_id": "[Quantity]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Discount",
+        "tableau_field_id": "[Discount]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portifolio_Tableau::physical_object::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Profit",
+        "tableau_field_id": "[Profit]"
+      }
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_1081400412794880]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679591426]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679665155]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679734788]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679775749]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679841286]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000101]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000102]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000103]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000104]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000201]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000202]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000203]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::datasource::federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000204]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_1081400412794880]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679591426]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679665155]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679734788]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679775749]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679841286]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000101]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000101]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Ship Date]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000102]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Customer ID]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000103]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000103]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000104]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000104]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Customer ID]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000201]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000202]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000202]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000203]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000203]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000204]",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000101]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Mode]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Category Profitability",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Category Profitability",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000102]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000103]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Discount by Category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount by Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::KPIs",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_1081400412794880]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679665155]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679734788]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679775749]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::KPIs",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000201]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000202]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Margin Trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Money at Stake",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000203]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000204]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Money at Stake",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Pareto",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679775749]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Pareto",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Profit by State",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Country]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by State",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Region x Category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Region x Category",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000102]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_900000000000104]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Sales Trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Sales Trend",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679841286]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Sales Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Sales Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Sales Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Sales Trend",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Segment Performance",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Segment Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679443968]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Ship Mode]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Top Customers",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679505409]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Customer Name]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Top Customers",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "to": "Portifolio_Tableau::calculation::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Calculation_2233413679665155]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "to": "Portifolio_Tableau::field::federated.16w0p6v0q6rwfk17lnc7v18z6fqj::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Margin Trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Pareto",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Profit by Sub-Category",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Region x Category",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Sales Trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Commercial Analysis",
+      "to": "Portifolio_Tableau::worksheet::Segment Performance",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::dashboard::Customers",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Customers",
+      "to": "Portifolio_Tableau::worksheet::Customers by Segment",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Customers",
+      "to": "Portifolio_Tableau::worksheet::Margin by Segment and Region",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Customers",
+      "to": "Portifolio_Tableau::worksheet::Revenue per Customer by Region",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Customers",
+      "to": "Portifolio_Tableau::worksheet::Top Customers",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::dashboard::Executive Summary",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::Category Profitability",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::Discount vs Margin",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::KPIs",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::Money at Stake",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::Profit by State",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Executive Summary",
+      "to": "Portifolio_Tableau::worksheet::Yearly Growth",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::dashboard::Home",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::workbook::Portifolio_Tableau",
+      "to": "Portifolio_Tableau::dashboard::Price & Discount",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Price & Discount",
+      "to": "Portifolio_Tableau::worksheet::Avg Days to Ship",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Price & Discount",
+      "to": "Portifolio_Tableau::worksheet::Discount by Category",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Price & Discount",
+      "to": "Portifolio_Tableau::worksheet::Loss Rate by Discount Band",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portifolio_Tableau::dashboard::Price & Discount",
+      "to": "Portifolio_Tableau::worksheet::Ship Mode Performance",
+      "relationship": "CONTAINS_WORKSHEET"
+    }
+  ]
+}

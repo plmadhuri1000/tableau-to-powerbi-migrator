@@ -1,0 +1,149 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "Portfolio",
+      "review_visuals_evaluated": 13,
+      "promoted_to_planned": 3,
+      "remaining_review_required": 10,
+      "visuals": [
+        {
+          "source_worksheet_name": "Accounts Risk",
+          "target_visual_type": null,
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+            "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None"
+          ]
+        },
+        {
+          "source_worksheet_name": "Avg",
+          "target_visual_type": null,
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+            "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None"
+          ]
+        },
+        {
+          "source_worksheet_name": "Avg category",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year Avg]))*1.5"
+          ]
+        },
+        {
+          "source_worksheet_name": "Background",
+          "target_visual_type": null,
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": [],
+          "resolution_kind": "FULL_PAGE_COORDINATE_SCAFFOLD"
+        },
+        {
+          "source_worksheet_name": "Channel TX",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Rows",
+            "FILTER_NOT_PLANNED:F001",
+            "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN"
+          ]
+        },
+        {
+          "source_worksheet_name": "Days Week",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Merchant",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:CY Volume",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Table Accounts",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Trx",
+          "target_visual_type": "MULTI_ROW_CARD",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Volume",
+          "target_visual_type": "MULTI_ROW_CARD",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Volume Month",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Volume category",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year trx]))*1.5"
+          ]
+        },
+        {
+          "source_worksheet_name": "trx category",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year trx]))*1.5"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 13,
+    "promoted_to_planned": 3,
+    "remaining_review_required": 10
+  }
+}

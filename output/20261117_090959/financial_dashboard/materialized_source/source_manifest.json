@@ -1,0 +1,243 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\financial_dashboard.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/Datasources/hourly_heatmap.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\raw_hyper\\d228f710c3__hourly_heatmap.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\01__Extract__Extract.csv",
+          "row_count": 168,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "day_of_week",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "day_of_week_num",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "hour_of_day",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "tx_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "total_volume",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive_member": "Data/tableau-temp/#TableauTemp_0hauxwh1x7rlwt0zton47061klaw.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\raw_hyper\\504c9135bb__#TableauTemp_0hauxwh1x7rlwt0zton47061klaw.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\02__Extract__Extract.csv",
+          "row_count": 32,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "channel",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "channel_label",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "account_type",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "tx_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "total_volume",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "avg_amount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "pct_of_total",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "path",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive_member": "Data/tableau-temp/#TableauTemp_10qaxiz1ry7tcj10j3zyp06of3ox.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\raw_hyper\\e42b38e630__#TableauTemp_10qaxiz1ry7tcj10j3zyp06of3ox.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\03__Extract__Extract.csv",
+          "row_count": 20,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "merchant_category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "tx_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "total_volume",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "avg_amount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "fraud_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "fraud_rate",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "rank",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive_member": "Data/tableau-temp/#TableauTemp_07xkxpm1g7dgup15k0uvf1be2yll.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\raw_hyper\\0d616f7caa__#TableauTemp_07xkxpm1g7dgup15k0uvf1be2yll.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\04__Extract__Extract.csv",
+          "row_count": 144,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "tx_year",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "tx_month",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "transaction_type",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "tx_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "total_volume",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "avg_amount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "year_month",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "mom_volume_pct",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive_member": "Data/.~Portfolio__4735.twbr Files/top_accounts.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\raw_hyper\\a60cf6c4cb__top_accounts.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\financial_dashboard\\materialized_source\\tables\\05__Extract__Extract.csv",
+          "row_count": 25,
+          "column_count": 9,
+          "columns": [
+            {
+              "name": "account_id",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "account_type",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "risk_profile",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "tx_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "total_volume",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "avg_amount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "max_single_tx",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "fraud_count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "rank",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 5,
+    "table_count": 5,
+    "total_row_count": 389,
+    "total_column_count": 37
+  },
+  "review_items": []
+}

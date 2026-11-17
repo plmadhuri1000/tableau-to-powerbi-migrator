@@ -1,0 +1,3037 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "KPI Designs": 57
+  },
+  "issues": [
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "F001",
+      "affected_worksheets": [
+        "Customer Line Delta",
+        "Customer Name Blue",
+        "Customer Name Blue Text",
+        "Customers AM Line",
+        "Customers Basic KPI",
+        "Customers Delta KPI",
+        "Customers Line % Change",
+        "Customers | AM KPI",
+        "Profit AM Line",
+        "Profit Basic KPI",
+        "Profit Blue",
+        "Profit Blue Text",
+        "Profit Delta KPI",
+        "Profit Line % Change",
+        "Profit Line Delta",
+        "Profit Ratio AM Line",
+        "Profit Ratio Basic KPI",
+        "Profit Ratio Blue",
+        "Profit Ratio Blue Text",
+        "Profit Ratio Delta KPI",
+        "Profit Ratio Line % Change",
+        "Profit Ratio Line Delta",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales AM Line",
+        "Sales Basic KPI",
+        "Sales Blue",
+        "Sales Blue Text",
+        "Sales Delta KPI",
+        "Sales Line % Change",
+        "Sales Line Delta",
+        "Sales | AM KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ],
+      "affected_count": 39
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM",
+      "affected_worksheets": [
+        "John KPI Sales",
+        "Sales Basic KPI",
+        "Sales Blue Text",
+        "Sales Color",
+        "Toan | KPI",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ],
+      "affected_count": 13
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | LM",
+      "affected_worksheets": [
+        "John KPI Profit Margin",
+        "Profit Ratio Basic KPI",
+        "Profit Ratio Blue Text",
+        "Toan | KPI",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ],
+      "affected_count": 12
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | LM",
+      "affected_worksheets": [
+        "John KPI Profit",
+        "Profit Basic KPI",
+        "Profit Blue Text",
+        "Toan | KPI",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ],
+      "affected_count": 12
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_NOT_PLANNED",
+      "source_reference": "F002",
+      "affected_worksheets": [
+        "Customer Name Blue",
+        "Customers Line % Change",
+        "Profit Blue",
+        "Profit Line % Change",
+        "Profit Ratio Blue",
+        "Profit Ratio Line % Change",
+        "Sales Blue",
+        "Sales Line % Change",
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)"
+      ],
+      "affected_count": 12
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | % LMLY",
+      "affected_worksheets": [
+        "Profit | AM KPI",
+        "Toan | KPI",
+        "Twilio | Detail",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "original",
+        "pct to total",
+        "project"
+      ],
+      "affected_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales | % LMLY",
+      "affected_worksheets": [
+        "John KPI Sales",
+        "Sales | AM KPI",
+        "Toan | KPI",
+        "Twilio | Detail",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "original",
+        "project"
+      ],
+      "affected_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Orders | LM",
+      "affected_worksheets": [
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ],
+      "affected_count": 7
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | % LMLY",
+      "affected_worksheets": [
+        "Profit Ratio | AM KPI",
+        "Twilio | Detail",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "original",
+        "project"
+      ],
+      "affected_count": 7
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "PARAMETER_BINDING_NOT_PLANNED",
+      "source_reference": "Sales Target",
+      "affected_worksheets": [
+        "Customers | AM KPI",
+        "Percent of Total",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales | AM KPI",
+        "pct to total"
+      ],
+      "affected_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "UNCLASSIFIED_REVIEW_REASON",
+      "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED",
+      "affected_worksheets": [
+        "Customers | AM KPI",
+        "Percent of Total",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales | AM KPI",
+        "pct to total"
+      ],
+      "affected_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | LM",
+      "affected_worksheets": [
+        "Customer Name Blue Text",
+        "Customers Basic KPI",
+        "John KPI Customers",
+        "Toan | KPI",
+        "Twilio | KPI"
+      ],
+      "affected_count": 5
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Delta Delta",
+      "affected_worksheets": [
+        "Customers Delta KPI",
+        "Profit Delta KPI",
+        "Profit Ratio Delta KPI",
+        "Sales Delta KPI",
+        "Sales Line Delta"
+      ],
+      "affected_count": 5
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Orders | % LMLY",
+      "affected_worksheets": [
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "original",
+        "project"
+      ],
+      "affected_count": 5
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "source_reference": "",
+      "affected_worksheets": [
+        "Customers Delta KPI",
+        "Profit Delta KPI",
+        "Profit Ratio Delta KPI",
+        "Sales Delta KPI",
+        "Twilio | Detail"
+      ],
+      "affected_count": 5
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+      "affected_worksheets": [
+        "Customer Name Blue",
+        "Profit Blue",
+        "Profit Ratio Blue",
+        "Sales Blue"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Full Months",
+      "affected_worksheets": [
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "LAST() < 11",
+      "affected_worksheets": [
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "R13 | TF",
+      "affected_worksheets": [
+        "Customers Line % Change",
+        "Profit Line % Change",
+        "Profit Ratio Line % Change",
+        "Sales Line % Change"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Rolling Month",
+      "affected_worksheets": [
+        "Customer Line Delta",
+        "Profit Line Delta",
+        "Profit Ratio Line Delta",
+        "Sales Line Delta"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "most recent year",
+      "affected_worksheets": [
+        "Customer Name Blue",
+        "Profit Blue",
+        "Profit Ratio Blue",
+        "Sales Blue"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+      "source_reference": "F002",
+      "affected_worksheets": [
+        "Customers Delta KPI",
+        "Profit Delta KPI",
+        "Profit Ratio Delta KPI",
+        "Sales Delta KPI"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_NOT_PLANNED",
+      "source_reference": "F001",
+      "affected_worksheets": [
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+      "affected_worksheets": [
+        "Profit AM Line",
+        "Profit Ratio AM Line",
+        "Sales AM Line"
+      ],
+      "affected_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+      "affected_worksheets": [
+        "Profit AM Line",
+        "Profit Ratio AM Line",
+        "Sales AM Line"
+      ],
+      "affected_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail",
+        "gov",
+        "nytimes"
+      ],
+      "affected_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | % Target",
+      "affected_worksheets": [
+        "Percent of Total",
+        "pct to total"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | % Target",
+      "affected_worksheets": [
+        "Percent of Total",
+        "pct to total"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LY",
+      "affected_worksheets": [
+        "Sales Color",
+        "Twilio | Detail"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | % LMLY",
+      "affected_worksheets": [
+        "Customers | AM KPI",
+        "Twilio | Detail"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+      "affected_worksheets": [
+        "gov",
+        "nytimes"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+      "affected_worksheets": [
+        "gov",
+        "nytimes"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+      "affected_worksheets": [
+        "gov",
+        "nytimes"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | % Target",
+      "affected_worksheets": [
+        "Percent of Total",
+        "pct to total"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "source_reference": "None",
+      "affected_worksheets": [
+        "Customers Color",
+        "Labels"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+      "affected_worksheets": [
+        "Customers Line % Change"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+      "affected_worksheets": [
+        "Profit Line % Change"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+      "affected_worksheets": [
+        "Profit Ratio Line % Change"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "([Profit Ratio | LM])",
+      "affected_worksheets": [
+        "Profit Ratio Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "([Profit | LM])",
+      "affected_worksheets": [
+        "Profit Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "([Profit | LY])",
+      "affected_worksheets": [
+        "Profit Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+      "affected_worksheets": [
+        "Customers AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customer Name | AM | Lines",
+      "affected_worksheets": [
+        "Customers AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | % Expected",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | % Target",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | LM | Goal",
+      "affected_worksheets": [
+        "Customers | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | LY",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | Month | YoY | Ref +",
+      "affected_worksheets": [
+        "Customer Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | Month | YoY | Ref -",
+      "affected_worksheets": [
+        "Customer Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | Target",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customers | YTD Actual",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+      "affected_worksheets": [
+        "Customers AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | AM | Lines",
+      "affected_worksheets": [
+        "Profit Ratio AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | LM | Delta Delta",
+      "affected_worksheets": [
+        "Profit Ratio Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | LM | Goal",
+      "affected_worksheets": [
+        "Profit Ratio | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | LY",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | Month | YoY | Ref +",
+      "affected_worksheets": [
+        "Profit Ratio Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit Ratio | Month | YoY | Ref -",
+      "affected_worksheets": [
+        "Profit Ratio Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | % Expected",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | AM | Lines",
+      "affected_worksheets": [
+        "Profit AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | LM | Goal",
+      "affected_worksheets": [
+        "Profit | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | LM | Hit Target?",
+      "affected_worksheets": [
+        "Profit | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | Month | YoY | Ref +",
+      "affected_worksheets": [
+        "Profit Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | Month | YoY | Ref -",
+      "affected_worksheets": [
+        "Profit Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | Target",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Profit | YTD",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | % Expected",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | AM | Lines",
+      "affected_worksheets": [
+        "Sales AM Line"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Arrow Down",
+      "affected_worksheets": [
+        "Sales Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Arrow Up",
+      "affected_worksheets": [
+        "Sales Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Goal",
+      "affected_worksheets": [
+        "Sales | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Hit Target | +",
+      "affected_worksheets": [
+        "Sales | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Hit Target | -",
+      "affected_worksheets": [
+        "Sales | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | LM | Hit Target?",
+      "affected_worksheets": [
+        "Sales | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | Month | YoY | Ref +",
+      "affected_worksheets": [
+        "Sales Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | Month | YoY | Ref -",
+      "affected_worksheets": [
+        "Sales Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | Target",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Sales | YTD",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "([Customers | LM])",
+      "affected_worksheets": [
+        "Customers Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "([Customers | LY])",
+      "affected_worksheets": [
+        "Customers Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "([Profit Ratio | LY])",
+      "affected_worksheets": [
+        "Profit Ratio Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | % Expected vs Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | % Target | Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | LM | Delta Delta",
+      "affected_worksheets": [
+        "Customers Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | LM | Hit Target?",
+      "affected_worksheets": [
+        "Customers | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Customers | Month | YoY",
+      "affected_worksheets": [
+        "Customer Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+      "affected_worksheets": [
+        "Customer Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+      "affected_worksheets": [
+        "Profit Ratio Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+      "affected_worksheets": [
+        "Profit Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | % Expected",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | LM | Hit Target?",
+      "affected_worksheets": [
+        "Profit Ratio | AM KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | Month | YoY",
+      "affected_worksheets": [
+        "Profit Ratio Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | Target",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit Ratio | YTD",
+      "affected_worksheets": [
+        "pct to total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | % Expected vs Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | % Target | Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | LM | Delta Delta",
+      "affected_worksheets": [
+        "Profit Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | LY",
+      "affected_worksheets": [
+        "Twilio | Detail"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | Loc",
+      "affected_worksheets": [
+        "Profit Color"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit | Month | YoY",
+      "affected_worksheets": [
+        "Profit Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "SIGN([Customers | LM | Delta Delta])",
+      "affected_worksheets": [
+        "Customers Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "SIGN([Profit Ratio | LM | Delta Delta])",
+      "affected_worksheets": [
+        "Profit Ratio Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "SIGN([Profit | LM | Delta Delta])",
+      "affected_worksheets": [
+        "Profit Delta KPI"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales | % Expected vs Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales | % Target | Capped",
+      "affected_worksheets": [
+        "Percent of Total"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales | Month | YoY",
+      "affected_worksheets": [
+        "Sales Line Delta"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "[Customers | % LMLY] > 0",
+      "affected_worksheets": [
+        "basic (2)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "[Profit | % LMLY] > 0",
+      "affected_worksheets": [
+        "basic (2)"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "affected_count": 49,
+      "affected_worksheets": [
+        "Customer Line Delta",
+        "Customer Name Blue",
+        "Customer Name Blue Text",
+        "Customers AM Line",
+        "Customers Basic KPI",
+        "Customers Delta KPI",
+        "Customers Line % Change",
+        "Customers | AM KPI",
+        "John KPI Customers",
+        "John KPI Sales",
+        "Percent of Total",
+        "Profit AM Line",
+        "Profit Blue",
+        "Profit Color",
+        "Profit Delta KPI",
+        "Profit Line % Change",
+        "Profit Line Delta",
+        "Profit Ratio AM Line",
+        "Profit Ratio Blue",
+        "Profit Ratio Color",
+        "Profit Ratio Delta KPI",
+        "Profit Ratio Line % Change",
+        "Profit Ratio Line Delta",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales AM Line",
+        "Sales Basic KPI",
+        "Sales Blue",
+        "Sales Blue Text",
+        "Sales Color",
+        "Sales Delta KPI",
+        "Sales Line % Change",
+        "Sales Line Delta",
+        "Sales | AM KPI",
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)",
+        "Toan | KPI",
+        "Twilio | Detail",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "pct to total",
+        "project"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 39,
+      "affected_worksheets": [
+        "Customer Line Delta",
+        "Customer Name Blue",
+        "Customer Name Blue Text",
+        "Customers AM Line",
+        "Customers Basic KPI",
+        "Customers Delta KPI",
+        "Customers Line % Change",
+        "Customers | AM KPI",
+        "Profit AM Line",
+        "Profit Basic KPI",
+        "Profit Blue",
+        "Profit Blue Text",
+        "Profit Delta KPI",
+        "Profit Line % Change",
+        "Profit Line Delta",
+        "Profit Ratio AM Line",
+        "Profit Ratio Basic KPI",
+        "Profit Ratio Blue",
+        "Profit Ratio Blue Text",
+        "Profit Ratio Delta KPI",
+        "Profit Ratio Line % Change",
+        "Profit Ratio Line Delta",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales AM Line",
+        "Sales Basic KPI",
+        "Sales Blue",
+        "Sales Blue Text",
+        "Sales Delta KPI",
+        "Sales Line % Change",
+        "Sales Line Delta",
+        "Sales | AM KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "project"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 33,
+      "affected_worksheets": [
+        "Customer Line Delta",
+        "Customers Color",
+        "Customers Delta KPI",
+        "Customers | AM KPI",
+        "John KPI Profit",
+        "John KPI Profit Margin",
+        "John KPI Sales",
+        "Percent of Total",
+        "Profit Basic KPI",
+        "Profit Blue Text",
+        "Profit Color",
+        "Profit Delta KPI",
+        "Profit Line Delta",
+        "Profit Ratio Basic KPI",
+        "Profit Ratio Blue Text",
+        "Profit Ratio Color",
+        "Profit Ratio Delta KPI",
+        "Profit Ratio Line Delta",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales Line Delta",
+        "Sales | AM KPI",
+        "Toan | KPI",
+        "Twilio | Detail",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "pct to total",
+        "project"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_NOT_PLANNED",
+      "affected_count": 12,
+      "affected_worksheets": [
+        "Customer Name Blue",
+        "Customers Line % Change",
+        "Profit Blue",
+        "Profit Line % Change",
+        "Profit Ratio Blue",
+        "Profit Ratio Line % Change",
+        "Sales Blue",
+        "Sales Line % Change",
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "PARAMETER_BINDING_NOT_PLANNED",
+      "affected_count": 6,
+      "affected_worksheets": [
+        "Customers | AM KPI",
+        "Percent of Total",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales | AM KPI",
+        "pct to total"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "UNCLASSIFIED_REVIEW_REASON",
+      "affected_count": 6,
+      "affected_worksheets": [
+        "Customers | AM KPI",
+        "Percent of Total",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales | AM KPI",
+        "pct to total"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "affected_count": 5,
+      "affected_worksheets": [
+        "Customers Delta KPI",
+        "Profit Delta KPI",
+        "Profit Ratio Delta KPI",
+        "Sales Delta KPI",
+        "Twilio | Detail"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+      "affected_count": 4,
+      "affected_worksheets": [
+        "Customers Delta KPI",
+        "Profit Delta KPI",
+        "Profit Ratio Delta KPI",
+        "Sales Delta KPI"
+      ]
+    },
+    {
+      "workbook": "KPI Designs",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "affected_count": 2,
+      "affected_worksheets": [
+        "Customers Color",
+        "Labels"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Percent of Total",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | % Expected"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | % Expected"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | % Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | % Expected"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | % Target"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | % Expected vs Capped"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | % Target | Capped"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % Expected"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % Target"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % Expected vs Capped"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % Target | Capped"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % Expected vs Capped"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % Target | Capped"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 15
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Twilio | Detail",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LY"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | LY"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 15
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "pct to total",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | % Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | YTD Actual"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | % Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | YTD"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | % Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | Target"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | YTD"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % Target"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | Target"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | YTD"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 15
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "basic (2)",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "[Customers | % LMLY] > 0"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "[Profit | % LMLY] > 0"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 11
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "basic",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "blue kpis",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "gov",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "nytimes",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "original",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "project",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Orders | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 9
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales | AM KPI",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Goal"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Hit Target | +"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Hit Target | -"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Hit Target?"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 8
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customer Line Delta",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | Month | YoY | Ref +"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | Month | YoY | Ref -"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Rolling Month"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | Month | YoY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers Delta KPI",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "SIGN([Customers | LM | Delta Delta])"
+        },
+        {
+          "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers | AM KPI",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM | Goal"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Customers | LM | Hit Target?"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Delta KPI",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "SIGN([Profit | LM | Delta Delta])"
+        },
+        {
+          "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Line Delta",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | Month | YoY | Ref +"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | Month | YoY | Ref -"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Rolling Month"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | Month | YoY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Delta KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "SIGN([Profit Ratio | LM | Delta Delta])"
+        },
+        {
+          "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Line Delta",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | Month | YoY | Ref +"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | Month | YoY | Ref -"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Rolling Month"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | Month | YoY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio | AM KPI",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | LM | Goal"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM | Hit Target?"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit | AM KPI",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | LM | Goal"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | LM | Hit Target?"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "PARAMETER_BINDING_NOT_PLANNED",
+          "source_reference": "Sales Target"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "PARAMETER_BINDING_REVIEW_REQUIRED"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Line Delta",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Rolling Month"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Delta Delta"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | Month | YoY | Ref +"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | Month | YoY | Ref -"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | Month | YoY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Toan | KPI",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | % LMLY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customer Name Blue",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "most recent year"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers AM Line",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customer Name | AM | Lines"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A..."
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers Line % Change",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "R13 | TF"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit AM Line",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit | AM | Lines"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or..."
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Blue",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "most recent year"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Line % Change",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "R13 | TF"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio AM Line",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Profit Ratio | AM | Lines"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or..."
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Blue",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "most recent year"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Line % Change",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "R13 | TF"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales AM Line",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | AM | Lines"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Blue",
+      "target_visual_type": "AREA_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "most recent year"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Color",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Arrow Down"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Arrow Up"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LY"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Delta KPI",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM | Delta Delta"
+        },
+        {
+          "code": "FILTER_BINDING_KIND_NOT_SUPPORTED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sheet 123",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Full Months"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "LAST() < 11"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sheet 123 (2)",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Full Months"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "LAST() < 11"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sheet 123 (3)",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Full Months"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "LAST() < 11"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sheet 123 (4)",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Full Months"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "LAST() < 11"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Twilio | KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers Color",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "([Customers | LM])"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "([Customers | LY])"
+        },
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Color",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "([Profit | LM])"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "([Profit | LY])"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | Loc"
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Line % Change",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "R13 | TF"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F002"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customer Name Blue Text",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Customers Basic KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "John KPI Sales",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales | % LMLY"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Basic KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Blue Text",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Basic KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Blue Text",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Profit Ratio Color",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "([Profit Ratio | LM])"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "([Profit Ratio | LY])"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Basic KPI",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Sales Blue Text",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Sales | LM"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "John KPI Customers",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customers | LM"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "John KPI Profit",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit | LM"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "John KPI Profit Margin",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit Ratio | LM"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "KPI Designs",
+      "source_worksheet_name": "Labels",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

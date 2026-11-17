@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "c5969ce9512d6c5cfcca",
+  "position": {
+    "x": 389.412,
+    "y": 903.3087999999999,
+    "z": 2005,
+    "height": 15.68,
+    "width": 128.412,
+    "tabOrder": 2005
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "CUSTOMERS",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "fontFamily": "Tableau Semibold",
+                      "color": "#437c90"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

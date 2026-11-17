@@ -1,0 +1,117 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "Portifolio_Tableau",
+      "review_visuals_evaluated": 12,
+      "promoted_to_planned": 11,
+      "remaining_review_required": 1,
+      "visuals": [
+        {
+          "source_worksheet_name": "Category Profitability",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Customers by Segment",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "KPIs",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Loss Rate by Discount Band",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Loss-Making Orders %"
+          ]
+        },
+        {
+          "source_worksheet_name": "Margin by Segment and Region",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Money at Stake",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Pareto",
+          "target_visual_type": "LINE_AND_CLUSTERED_COLUMN_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Profit by State",
+          "target_visual_type": "FILLED_MAP",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Region x Category",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Revenue per Customer by Region",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Sales Trend",
+          "target_visual_type": "LINE_AND_CLUSTERED_COLUMN_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Yearly Growth",
+          "target_visual_type": "CLUSTERED_COLUMN_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 12,
+    "promoted_to_planned": 11,
+    "remaining_review_required": 1
+  }
+}

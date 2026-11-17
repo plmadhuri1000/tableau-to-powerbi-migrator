@@ -1,0 +1,174 @@
+{
+  "source_worksheets": 13,
+  "native_worksheet_visuals": 4,
+  "review_previews": 2,
+  "suppressed_worksheets": 7,
+  "other_report_visuals": 20,
+  "worksheets": [
+    {
+      "visual_key": "V001",
+      "source_worksheet_name": "Accounts Risk",
+      "planned_status": "REVIEW_REQUIRED",
+      "actual_status": "REVIEW_PREVIEW",
+      "target_visual_type": null,
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None",
+        "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+        "VISUAL_REVIEW_GATE"
+      ]
+    },
+    {
+      "visual_key": "V002",
+      "source_worksheet_name": "Avg",
+      "planned_status": "REVIEW_REQUIRED",
+      "actual_status": "REVIEW_PREVIEW",
+      "target_visual_type": null,
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None",
+        "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+        "VISUAL_REVIEW_GATE"
+      ]
+    },
+    {
+      "visual_key": "V003",
+      "source_worksheet_name": "Avg category",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year Avg]))*1.5",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V004",
+      "source_worksheet_name": "Background",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": null,
+      "reasons": [
+        "TABLEAU_MAPPED_BACKGROUND_IMAGE_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V005",
+      "source_worksheet_name": "Channel TX",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Rows",
+        "FILTER_NOT_PLANNED:F001",
+        "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V006",
+      "source_worksheet_name": "Days Week",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+      ]
+    },
+    {
+      "visual_key": "V007",
+      "source_worksheet_name": "Merchant",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:CY Volume",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V008",
+      "source_worksheet_name": "Table Accounts",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V009",
+      "source_worksheet_name": "Trx",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+      ]
+    },
+    {
+      "visual_key": "V010",
+      "source_worksheet_name": "Volume",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+      ]
+    },
+    {
+      "visual_key": "V011",
+      "source_worksheet_name": "Volume Month",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": []
+    },
+    {
+      "visual_key": "V012",
+      "source_worksheet_name": "Volume category",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year trx]))*1.5",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V013",
+      "source_worksheet_name": "trx category",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:WINDOW_MAX(([Current Year trx]))*1.5",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    }
+  ],
+  "physically_verified": true
+}

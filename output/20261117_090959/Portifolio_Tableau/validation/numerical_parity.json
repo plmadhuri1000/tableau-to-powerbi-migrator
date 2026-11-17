@@ -1,0 +1,759 @@
+{
+  "validation_type": "NUMERICAL_PARITY_VALIDATION",
+  "schema_version": "1.0",
+  "generation_status": "COMPLETED",
+  "summary": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 1,
+    "data_table_matches": 1,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 0,
+    "calculation_checks": 14,
+    "calculation_matches": 5,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 9,
+    "verdicts": {
+      "CONFIRMED": 5,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 9,
+      "NOT_APPLICABLE": 0
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 9,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  },
+  "data_materialization_checks": [
+    {
+      "target_table": "superstore.csv",
+      "mapped_column_count": 21,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\materialized_source\\tables\\01__Extract__Extract.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\Portifolio_Tableau.SemanticModel\\Data\\superstore.csv__42230f7f.csv",
+      "source_row_count": 9994,
+      "target_row_count": 9994,
+      "column_checks": [
+        {
+          "column": "Category",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "City",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 531,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 531,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Country",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Customer ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Customer Name",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Discount",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 1561.09,
+            "min": 0.0,
+            "max": 0.8
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 1561.09,
+            "min": 0.0,
+            "max": 0.8
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Order Date",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1236,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1236,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Order ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5009,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5009,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Postal Code",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9983,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 551513164.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9983,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 551513164.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Product ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Product Name",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1850,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1850,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Profit",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 7287,
+            "numeric": true,
+            "sum": 286397.0217,
+            "min": -6599.978,
+            "max": 8399.976
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 7287,
+            "numeric": true,
+            "sum": 286397.0217,
+            "min": -6599.978,
+            "max": 8399.976
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Quantity",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 14,
+            "numeric": true,
+            "sum": 37873.0,
+            "min": 1.0,
+            "max": 14.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 14,
+            "numeric": true,
+            "sum": 37873.0,
+            "min": 1.0,
+            "max": 14.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Region",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Row ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 9994,
+            "numeric": true,
+            "sum": 49945015.0,
+            "min": 1.0,
+            "max": 9994.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 9994,
+            "numeric": true,
+            "sum": 49945015.0,
+            "min": 1.0,
+            "max": 9994.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Sales",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5825,
+            "numeric": true,
+            "sum": 2297200.8603,
+            "min": 0.444,
+            "max": 22638.48
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5825,
+            "numeric": true,
+            "sum": 2297200.8603,
+            "min": 0.444,
+            "max": 22638.48
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Segment",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Ship Date",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1334,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1334,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Ship Mode",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "State",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 49,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 49,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Sub-Category",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 17,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 17,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    }
+  ],
+  "calculation_checks": [
+    {
+      "source_calculation_id": "[Calculation_1081400412794880]",
+      "source_calculation_name": "Total Orders",
+      "target_name": "Total Orders",
+      "source_formula": "COUNTD([Order ID])",
+      "artifact_dax_expression": "DISTINCTCOUNTNOBLANK('superstore.csv'[Order ID])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 5009.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679443968]",
+      "source_calculation_name": "Profit Margin %",
+      "target_name": "Profit Margin %",
+      "source_formula": "SUM([Profit]) / SUM([Sales])",
+      "artifact_dax_expression": "DIVIDE(SUM('superstore.csv'[Profit]), SUM('superstore.csv'[Sales]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.12467217240315605,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 0.12467217240315605,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 1e-06,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679505409]",
+      "source_calculation_name": "Profit or Loss",
+      "target_name": "Profit or Loss",
+      "source_formula": "IF SUM([Profit]) < 0 THEN \"Loss\" ELSE \"Profit\" END",
+      "artifact_dax_expression": "IF(SUM('superstore.csv'[Profit]) < 0, \"Loss\", \"Profit\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679591426]",
+      "source_calculation_name": "Avg Discount",
+      "target_name": "Avg Discount",
+      "source_formula": "AVG([Discount])",
+      "artifact_dax_expression": "AVERAGE('superstore.csv'[Discount])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.1562027216329798,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 0.1562027216329798,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 1e-06,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679665155]",
+      "source_calculation_name": "YoY Sales Growth",
+      "target_name": "YoY Sales Growth",
+      "source_formula": "(SUM([Sales]) - LOOKUP(SUM([Sales]), -1)) / LOOKUP(SUM([Sales]), -1)",
+      "artifact_dax_expression": "VAR __CurrentPeriod = MAX('superstore.csv'[Order Date__TableauYear])\nVAR __PreviousPeriod = MAXX(FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauYear]), 'superstore.csv'[Order Date__TableauYear] < __CurrentPeriod), 'superstore.csv'[Order Date__TableauYear])\nVAR __CurrentValue = SUM('superstore.csv'[Sales])\nVAR __PreviousValue = CALCULATE(SUM('superstore.csv'[Sales]), FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauYear]), 'superstore.csv'[Order Date__TableauYear] = __PreviousPeriod))\nRETURN DIVIDE(__CurrentValue - __PreviousValue, __PreviousValue)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:TABLEAU_TABLE_CALCULATION_CONTEXT; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679775749]",
+      "source_calculation_name": "Cumulative % of Sales",
+      "target_name": "Cumulative % of Sales",
+      "source_formula": "RUNNING_SUM(SUM([Sales])) / TOTAL(SUM([Sales]))",
+      "artifact_dax_expression": "VAR __CurrentValue = SUM('superstore.csv'[Sales])\nVAR __Running = SUMX(FILTER(ALLSELECTED('superstore.csv'[Sub-Category]), CALCULATE(SUM('superstore.csv'[Sales])) >= __CurrentValue), CALCULATE(SUM('superstore.csv'[Sales])))\nVAR __Total = CALCULATE(SUM('superstore.csv'[Sales]), ALLSELECTED('superstore.csv'[Sub-Category]))\nRETURN DIVIDE(__Running, __Total)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:TABLEAU_TABLE_CALCULATION_CONTEXT; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679841286]",
+      "source_calculation_name": "3-Month Moving Average",
+      "target_name": "3-Month Moving Average",
+      "source_formula": "WINDOW_AVG(SUM([Sales]), -2, 0)",
+      "artifact_dax_expression": "VAR __CurrentPeriod = MAX('superstore.csv'[Order Date__TableauMonth])\nVAR __Window = TOPN(3, FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauMonth]), 'superstore.csv'[Order Date__TableauMonth] <= __CurrentPeriod), 'superstore.csv'[Order Date__TableauMonth], DESC)\nRETURN AVERAGEX(__Window, CALCULATE(SUM('superstore.csv'[Sales])))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "TABLEAU_TABLE_CALCULATION_CONTEXT",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:TABLEAU_TABLE_CALCULATION_CONTEXT; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000101]",
+      "source_calculation_name": "Days to Ship",
+      "target_name": "Days to Ship",
+      "source_formula": "DATEDIFF('day', [Order Date], [Ship Date])",
+      "artifact_dax_expression": "DATEDIFF('superstore.csv'[Order Date], 'superstore.csv'[Ship Date], DAY)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000102]",
+      "source_calculation_name": "Total Customers",
+      "target_name": "Total Customers",
+      "source_formula": "COUNTD([Customer ID])",
+      "artifact_dax_expression": "DISTINCTCOUNT('superstore.csv'[Customer ID])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 793.0,
+        "reason": null,
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 793.0,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 0.000793,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000103]",
+      "source_calculation_name": "Avg Order Value",
+      "target_name": "Avg Order Value",
+      "source_formula": "SUM([Sales]) / COUNTD([Order ID])",
+      "artifact_dax_expression": "DIVIDE(SUM('superstore.csv'[Sales]), DISTINCTCOUNT('superstore.csv'[Order ID]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 458.6146656618088,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 458.6146656618088,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 0.00045861466566180875,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000104]",
+      "source_calculation_name": "Revenue per Customer",
+      "target_name": "Revenue per Customer",
+      "source_formula": "SUM([Sales]) / COUNTD([Customer ID])",
+      "artifact_dax_expression": "DIVIDE(SUM('superstore.csv'[Sales]), DISTINCTCOUNT('superstore.csv'[Customer ID]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 2896.848499747793,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 2896.848499747793,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 0.002896848499747793,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000201]",
+      "source_calculation_name": "Discount Band",
+      "target_name": "Discount Band",
+      "source_formula": "IF [Discount] = 0 THEN \"1. No discount\" ELSEIF [Discount] <= 0.1 THEN \"2. Up to 10%\" ELSEIF [Discount] <= 0.2 THEN \"3. 11-20%\" ELSEIF [Discount] <= 0.3 THEN \"4. 21-30%\" ELSE \"5. Over 30%\" END",
+      "artifact_dax_expression": "IF('superstore.csv'[Discount] = 0, \"1. No discount\", IF('superstore.csv'[Discount] <= 0.1, \"2. Up to 10%\", IF('superstore.csv'[Discount] <= 0.2, \"3. 11-20%\", IF('superstore.csv'[Discount] <= 0.3, \"4. 21-30%\", \"5. Over 30%\"))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000203]",
+      "source_calculation_name": "Revenue Lost to Discount",
+      "target_name": "Revenue Lost to Discount",
+      "source_formula": "SUM([Sales] * [Discount])",
+      "artifact_dax_expression": "SUMX('superstore.csv', 'superstore.csv'[Sales] * 'superstore.csv'[Discount])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 322582.134341,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000204]",
+      "source_calculation_name": "Loss from Unprofitable Orders",
+      "target_name": "Loss from Unprofitable Orders",
+      "source_formula": "SUM(IF [Profit] < 0 THEN [Profit] END)",
+      "artifact_dax_expression": "SUMX('superstore.csv', IF('superstore.csv'[Profit] < 0, 'superstore.csv'[Profit], BLANK()))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": -156131.2857,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    }
+  ],
+  "power_bi_runtime_validation": {
+    "status": "NOT_RUN",
+    "runtime_checked": false,
+    "reason": "No Power BI runtime value snapshot was supplied. Static parity does not execute the Power BI formula engine.",
+    "checks": []
+  },
+  "rules": {
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-06,
+    "rounding_tolerance": 0.01,
+    "static_emulation_is_not_power_bi_runtime_execution": true,
+    "context_sensitive_tableau_semantics_remain_review_required": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "124edd13645d5d7b9973",
+  "position": {
+    "x": 4.176,
+    "y": 56.435199999999995,
+    "z": 2001,
+    "height": 62.1696,
+    "width": 513.648,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Using the Sample - Superstore dataset, I've put together 15 different ways to display KPIs. For me, KPIs are more than just the KPI, they combine formatting and context.",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

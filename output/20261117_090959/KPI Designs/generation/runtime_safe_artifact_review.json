@@ -1,0 +1,3713 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 56,
+    "review_dax_unresolved": 121,
+    "review_visuals_forced_for_artifact": 55,
+    "deferred_filters": 20,
+    "omitted_calculations": 237
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [
+      {
+        "name": "Orders | LM",
+        "missing_dependencies": [
+          "Recent Full Month"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM",
+        "missing_dependencies": [
+          "Recent Full Month"
+        ]
+      },
+      {
+        "name": "Profit | LM",
+        "missing_dependencies": [
+          "Recent Full Month"
+        ]
+      },
+      {
+        "name": "Sales | RM",
+        "missing_dependencies": [
+          "Most Recent Full Month"
+        ]
+      },
+      {
+        "name": "Profit Ratio | Month | YoY",
+        "missing_dependencies": [
+          "Profit Ratio | Month | MRY",
+          "Profit Ratio | Month | MRY - 1"
+        ]
+      },
+      {
+        "name": "Customers | Month | YoY",
+        "missing_dependencies": [
+          "Customers | Month | MRY",
+          "Customers | Month | MRY - 1"
+        ]
+      },
+      {
+        "name": "Profit | LY",
+        "missing_dependencies": [
+          "Last Year Full Month"
+        ]
+      },
+      {
+        "name": "Sales | Month | YoY",
+        "missing_dependencies": [
+          "Sales | Month | MRY",
+          "Sales | Month | MRY - 1"
+        ]
+      },
+      {
+        "name": "Profit | Month | YoY",
+        "missing_dependencies": [
+          "Profit | Month | MRY",
+          "Profit | Month | MRY - 1"
+        ]
+      },
+      {
+        "name": "Profit Ratio | Target",
+        "missing_dependencies": [
+          "Profit | Target",
+          "Sales | Target"
+        ]
+      },
+      {
+        "name": "([Customers | LM])",
+        "missing_dependencies": [
+          "Customers | LM"
+        ]
+      },
+      {
+        "name": "Profit Ratio | YTD",
+        "missing_dependencies": [
+          "Profit | YTD",
+          "Sales | YTD"
+        ]
+      },
+      {
+        "name": "Sales | % Target | Capped",
+        "missing_dependencies": [
+          "Sales | % Target"
+        ]
+      },
+      {
+        "name": "Customers | % Target | Capped",
+        "missing_dependencies": [
+          "Customers | % Target"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % Target",
+        "missing_dependencies": [
+          "Profit | % Target",
+          "Sales | % Target"
+        ]
+      },
+      {
+        "name": "Profit | % Target | Capped",
+        "missing_dependencies": [
+          "Profit | % Target"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % Expected",
+        "missing_dependencies": [
+          "Profit | % Expected",
+          "Sales | % Expected"
+        ]
+      },
+      {
+        "name": "Sales | % Change",
+        "missing_dependencies": [
+          "Sales | STLY"
+        ]
+      },
+      {
+        "name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "missing_dependencies": [
+          "Rolling Month"
+        ]
+      },
+      {
+        "name": "Customers | LM | Delta Delta",
+        "missing_dependencies": [
+          "Rolling Month"
+        ]
+      },
+      {
+        "name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "missing_dependencies": [
+          "Rolling Month"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY",
+        "missing_dependencies": [
+          "Sales | LM",
+          "Sales | LY"
+        ]
+      },
+      {
+        "name": "Quantity | % LMLY",
+        "missing_dependencies": [
+          "Quantity | LM",
+          "Quantity | LMLY"
+        ]
+      },
+      {
+        "name": "Quantity | LM | Arrow Down",
+        "missing_dependencies": [
+          "Quantity | LM",
+          "Quantity | LMLY"
+        ]
+      },
+      {
+        "name": "Quantity | LM | Arrow Up",
+        "missing_dependencies": [
+          "Quantity | LM",
+          "Quantity | LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY",
+        "missing_dependencies": [
+          "Customers | LM",
+          "Customers | LY"
+        ]
+      },
+      {
+        "name": "([Customers | LY])",
+        "missing_dependencies": [
+          "Customers | LY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY",
+        "missing_dependencies": [
+          "Profit Ratio | LY"
+        ]
+      },
+      {
+        "name": "([Profit Ratio | LY])",
+        "missing_dependencies": [
+          "Profit Ratio | LY"
+        ]
+      },
+      {
+        "name": "Profit | LM | Delta Delta",
+        "missing_dependencies": [
+          "Rolling Month"
+        ]
+      },
+      {
+        "name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "missing_dependencies": [
+          "Rolling Month"
+        ]
+      },
+      {
+        "name": "Sales | % Expected vs Capped",
+        "missing_dependencies": [
+          "Sales | % Expected"
+        ]
+      },
+      {
+        "name": "Customers | % Expected vs Capped",
+        "missing_dependencies": [
+          "Customers | % Expected"
+        ]
+      },
+      {
+        "name": "Profit | % Expected vs Capped",
+        "missing_dependencies": [
+          "Profit | % Expected"
+        ]
+      },
+      {
+        "name": "SIGN([Profit Ratio | LM | Delta Delta])",
+        "missing_dependencies": [
+          "Profit Ratio | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "Customers | LM | Hit Target?",
+        "missing_dependencies": [
+          "Customers | LM",
+          "Customers | LM | Goal"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM | Hit Target?",
+        "missing_dependencies": [
+          "Profit Ratio | LM | Goal"
+        ]
+      },
+      {
+        "name": "SIGN([Sales | LM | Delta Delta])",
+        "missing_dependencies": [
+          "Sales | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "SIGN([Sales | LM | Delta Delta]) (2)",
+        "missing_dependencies": [
+          "Sales | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "Customers | LM | Hit Target | +",
+        "missing_dependencies": [
+          "Customers | LM"
+        ]
+      },
+      {
+        "name": "Customers | LM | Hit Target | -",
+        "missing_dependencies": [
+          "Customers | LM"
+        ]
+      },
+      {
+        "name": "Profit | LM | Hit Target | +",
+        "missing_dependencies": [
+          "Profit | LM | Hit Target?"
+        ]
+      },
+      {
+        "name": "Profit | LM | Hit Target | -",
+        "missing_dependencies": [
+          "Profit | LM | Hit Target?"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM > 0",
+        "missing_dependencies": [
+          "Profit Ratio | LM"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM | +",
+        "missing_dependencies": [
+          "Profit Ratio | LM"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM | -",
+        "missing_dependencies": [
+          "Profit Ratio | LM"
+        ]
+      },
+      {
+        "name": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+        "missing_dependencies": [
+          "Profit Ratio | % Expected",
+          "Profit Ratio | % Target"
+        ]
+      },
+      {
+        "name": "Sales | % Change | Up",
+        "missing_dependencies": [
+          "Sales | % Change"
+        ]
+      },
+      {
+        "name": "Sales | % Change | Down",
+        "missing_dependencies": [
+          "Sales | % Change"
+        ]
+      },
+      {
+        "name": "SIGN([Customers | LM | Delta Delta])",
+        "missing_dependencies": [
+          "Customers | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "SIGN([Customers | LM | Delta Delta]) (2)",
+        "missing_dependencies": [
+          "Customers | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY | Up",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Sales | Loc",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY | +",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY | -",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY | =",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Sales | % LMLY | Down",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "[Sales | % LMLY] > 0",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END (2)",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+        "missing_dependencies": [
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | Loc",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY | +",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY | -",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY | =",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY | Down",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Customers | % LMLY | Up",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "[Customers | % LMLY] > 0",
+        "missing_dependencies": [
+          "Customers | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY | +",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY | -",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY | =",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY | Down",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | % LMLY | Up",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Profit Ratio | Loc",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "[Profit Ratio | % LMLY] > 0",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END (2)",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+        "missing_dependencies": [
+          "Profit Ratio | % LMLY"
+        ]
+      },
+      {
+        "name": "Total Percentage",
+        "missing_dependencies": [
+          "Quantity | % LMLY",
+          "Sales | % LMLY"
+        ]
+      },
+      {
+        "name": "SIGN([Profit | LM | Delta Delta])",
+        "missing_dependencies": [
+          "Profit | LM | Delta Delta"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM | Hit Target | +",
+        "missing_dependencies": [
+          "Profit Ratio | LM",
+          "Profit Ratio | LM | Hit Target?"
+        ]
+      },
+      {
+        "name": "Profit Ratio | LM | Hit Target | -",
+        "missing_dependencies": [
+          "Profit Ratio | LM",
+          "Profit Ratio | LM | Hit Target?"
+        ]
+      },
+      {
+        "name": "Alert Dot",
+        "missing_dependencies": [
+          "Total Percentage"
+        ]
+      }
+    ],
+    "materialized_review_objects": [
+      "02. Background",
+      "color",
+      "Date | TF",
+      "\"Sales\"",
+      "TRUE",
+      "FALSE",
+      "Sub-Category | TF",
+      "\"B\"",
+      "[Number of Records]",
+      "[Order Date (Months)]",
+      "Profit (bin)",
+      "FLOAT(DATEPART('month', [Order Date]))",
+      "\"Sales\" (2)",
+      "\"Customers\"",
+      "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ...",
+      "\"Customers\" (2)",
+      "\"Profit\"",
+      "\"Profit Margin\"",
+      "\"Sales\" (3)",
+      "\"Monthly Revenue\"",
+      "\"Monthly Profit\"",
+      "\"Monthly Profit (%)\"",
+      "\"Monthly Customers\"",
+      "FLOAT(DATEPART('month', [Order Date])) (2)",
+      "\"Profit\" (2)",
+      "FLOAT(DATEPART('month', [Order Date])) (3)",
+      "\"Margin (%)\"",
+      "FLOAT(DATEPART('month', [Order Date])) (4)",
+      "\"Profit\" (3)",
+      "\"Profit Margin\" (2)",
+      "\"Customers\" (3)",
+      "Orders | LM",
+      "Profit | LM",
+      "Profit | LY",
+      "Sales | Month | YoY",
+      "Profit | Month | YoY",
+      "([Customers | LM])",
+      "Customers | LM | Delta Delta",
+      "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+      "([Customers | LY])",
+      "([Profit Ratio | LY])",
+      "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+      "Customers | % Expected vs Capped",
+      "SIGN([Customers | LM | Delta Delta])",
+      "SIGN([Customers | LM | Delta Delta]) (2)",
+      "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+      "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+      "[Customers | % LMLY] > 0",
+      "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+      "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+      "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END (2)",
+      "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+      "SIGN([Profit | LM | Delta Delta])"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "Customer Line Delta",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Customer Line Delta",
+        "calculation": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customer Line Delta",
+        "calculation": "Customers | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Recent Full Month",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "([Customers | LM])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "([Customers | LY])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | Loc",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Last Year Full Month",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "Customers | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "Sales | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "SIGN([Sales | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "SIGN([Customers | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "SIGN([Customers | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "Customers | LM | Delta Delta",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "Customers | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers Line % Change",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Customers Line % Change",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "Customers | LM | Hit Target | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "Customers | LM | Hit Target | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "Customers | LM | Hit Target?",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "Customers | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "Customers | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "Customers | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "Profit Ratio | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "Profit Ratio | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "Profit Ratio | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "Sales | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "Sales | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "Sales | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Labels",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Sales | % Target | Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Sales | % Expected vs Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Profit Ratio | % Target",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Profit Ratio | % Expected",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Customers | % Expected vs Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Customers | % Target | Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Profit | % Expected vs Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Percent of Total",
+        "calculation": "Profit | % Target | Capped",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Basic KPI",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Blue Text",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "Sales | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "SIGN([Sales | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "SIGN([Profit | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "Profit | LM | Delta Delta",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "Profit | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Line % Change",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Line % Change",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Profit Line Delta",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Line Delta",
+        "calculation": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Line Delta",
+        "calculation": "Profit | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Basic KPI",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Blue Text",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "([Profit Ratio | LY])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "Profit Ratio | Loc",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "Sales | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "SIGN([Sales | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "SIGN([Profit Ratio | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "Profit Ratio | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Profit Ratio Line Delta",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Ratio Line Delta",
+        "calculation": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio Line Delta",
+        "calculation": "Profit Ratio | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit Ratio | LM | Hit Target | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit Ratio | LM | Hit Target | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit Ratio | LM | Hit Target?",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Profit | LM | Hit Target | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Profit | LM | Hit Target | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Color",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Color",
+        "calculation": "Sales | Loc",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "Sales | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "SIGN([Sales | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "SIGN([Sales | LM | Delta Delta])",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales Line % Change",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Sales Line % Change",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Sales Line Delta",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Sales Line Delta",
+        "calculation": "Sales | Month | YoY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales | AM KPI",
+        "calculation": "Date | TF",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Sales | AM KPI",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sales | AM KPI",
+        "calculation": "MIN(1.0)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Sheet 123",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Sheet 123 (2)",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Sheet 123 (4)",
+        "calculation": "[Order Date (Months)]",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "date"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Sales | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit Ratio | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit Ratio | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit Ratio | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Sales | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Customers | % LMLY | +",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Sales | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Customers | % LMLY | -",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Customers | % LMLY | =",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Sales | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Customers | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Sales | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Sales | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "[Sales | % LMLY] > 0",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "[Profit Ratio | % LMLY] > 0",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "[Customers | % LMLY] > 0",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Customers | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Sales | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Sales | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Sales | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Sales | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | % Target",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | YTD",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | Target",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Sales | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit Ratio | % LMLY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Sales | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit Ratio | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit Ratio | % LMLY | Up",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Sales | % LMLY | Down",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Orders | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit Ratio | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit | LM",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit | LY",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "Customer Name Blue",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Customer Name Blue Text",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Customers AM Line",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Customers AM Line",
+        "calculation": "FLOAT(DATEPART('month', [Order Date]))"
+      },
+      {
+        "visual": "Customers Basic KPI",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "\"Sales\" (2)"
+      },
+      {
+        "visual": "Customers Color",
+        "calculation": "\"Customers\""
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "MIN(.5)"
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "calculation": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ..."
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "MIN(0.0) (2)"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "MIN(0.0) (3)"
+      },
+      {
+        "visual": "John KPI Customers",
+        "calculation": "\"Customers\" (2)"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "MIN(0.0) (2)"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "MIN(0.0) (3)"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "\"Profit\""
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | % LMLY | +"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | % LMLY | -"
+      },
+      {
+        "visual": "John KPI Profit",
+        "calculation": "Profit | % LMLY | ="
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "MIN(0.0) (2)"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "MIN(0.0) (3)"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "calculation": "\"Profit Margin\""
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "MIN(0.0) (2)"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "MIN(0.0) (3)"
+      },
+      {
+        "visual": "John KPI Sales",
+        "calculation": "\"Sales\" (3)"
+      },
+      {
+        "visual": "Labels",
+        "calculation": "MIN(0.0) (4)"
+      },
+      {
+        "visual": "Labels",
+        "calculation": "\"Monthly Revenue\""
+      },
+      {
+        "visual": "Labels",
+        "calculation": "\"Monthly Profit\""
+      },
+      {
+        "visual": "Labels",
+        "calculation": "\"Monthly Profit (%)\""
+      },
+      {
+        "visual": "Labels",
+        "calculation": "\"Monthly Customers\""
+      },
+      {
+        "visual": "Profit AM Line",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit AM Line",
+        "calculation": "FLOAT(DATEPART('month', [Order Date])) (2)"
+      },
+      {
+        "visual": "Profit Basic KPI",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Blue",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Blue Text",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "\"Sales\" (2)"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "\"Profit\" (2)"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "Profit Color",
+        "calculation": "Profit | Loc"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "MIN(.5)"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "calculation": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ..."
+      },
+      {
+        "visual": "Profit Ratio AM Line",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Ratio AM Line",
+        "calculation": "FLOAT(DATEPART('month', [Order Date])) (3)"
+      },
+      {
+        "visual": "Profit Ratio Basic KPI",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Ratio Blue",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Ratio Blue",
+        "calculation": "Profit Ratio"
+      },
+      {
+        "visual": "Profit Ratio Blue Text",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "\"Sales\" (2)"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "calculation": "\"Margin (%)\""
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "MIN(.5)"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "calculation": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ..."
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "calculation": "Profit Ratio"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "Sales AM Line",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Sales AM Line",
+        "calculation": "FLOAT(DATEPART('month', [Order Date])) (4)"
+      },
+      {
+        "visual": "Sales Basic KPI",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Sales Blue",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Sales Blue Text",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "Sales Color",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Sales Color",
+        "calculation": "\"Sales\" (2)"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "MIN(.5)"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "calculation": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ..."
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "calculation": "Profit Ratio"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "MIN(0.0) (2)"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "MIN(0.0) (3)"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "\"Sales\" (3)"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "\"Profit\""
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "\"Profit Margin\""
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "\"Customers\" (2)"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | % LMLY | +"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | % LMLY | -"
+      },
+      {
+        "visual": "Toan | KPI",
+        "calculation": "Profit | % LMLY | ="
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "MIN(-2.5)"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "1.5"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "MIN(0.0)"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "\"Sales\""
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "\"Profit\" (3)"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "\"Profit Margin\" (2)"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "calculation": "\"Customers\" (3)"
+      },
+      {
+        "visual": "basic",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Orders | % LMLY | Down"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Orders | % LMLY | Up"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "basic",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "[Profit | % LMLY] > 0"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "MIN(.015)"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "basic (2)",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Orders | % LMLY | Down"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Orders | % LMLY | Up"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "blue kpis",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "gov",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END (2)"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END"
+      },
+      {
+        "visual": "gov",
+        "calculation": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "gov",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END (2)"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "nytimes",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "original",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "original",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "original",
+        "calculation": "Orders | % LMLY | Down"
+      },
+      {
+        "visual": "original",
+        "calculation": "Orders | % LMLY | Up"
+      },
+      {
+        "visual": "original",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "original",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "MIN(-1.0)"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Orders | % LMLY | Down"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Orders | % LMLY | Up"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "pct to total",
+        "calculation": "Profit | % LMLY | Up"
+      },
+      {
+        "visual": "project",
+        "calculation": "MIN(0.0) (5)"
+      },
+      {
+        "visual": "project",
+        "calculation": "Date | TF"
+      },
+      {
+        "visual": "project",
+        "calculation": "Orders | % LMLY | Down"
+      },
+      {
+        "visual": "project",
+        "calculation": "Orders | % LMLY | Up"
+      },
+      {
+        "visual": "project",
+        "calculation": "Orders | % LMLY"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit | % LMLY"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit | % LMLY | Down"
+      },
+      {
+        "visual": "project",
+        "calculation": "Profit | % LMLY | Up"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "Customers Delta KPI",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "field": "[Profit]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "field": "[Profit]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "field": "[Profit]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "Customer Line Delta",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Customers Color",
+        "visual_type": ""
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Customers Line % Change",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "John KPI Customers",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "John KPI Profit",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "John KPI Sales",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Labels",
+        "visual_type": ""
+      },
+      {
+        "visual": "Percent of Total",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "Profit Basic KPI",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Blue Text",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Color",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit Line % Change",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit Line Delta",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit Ratio Basic KPI",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Ratio Blue Text",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit Ratio Line Delta",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "visual_type": "CLUSTERED_COLUMN_CHART"
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "visual_type": "CLUSTERED_COLUMN_CHART"
+      },
+      {
+        "visual": "Sales Color",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sales Line % Change",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sales Line Delta",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sales | AM KPI",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "Sheet 123",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sheet 123 (2)",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Sheet 123 (4)",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Toan | KPI",
+        "visual_type": "TABLE"
+      },
+      {
+        "visual": "Twilio | Detail",
+        "visual_type": "TABLE"
+      },
+      {
+        "visual": "Twilio | KPI",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "basic",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "basic (2)",
+        "visual_type": "TABLE"
+      },
+      {
+        "visual": "blue kpis",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "gov",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "nytimes",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "original",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "pct to total",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "project",
+        "visual_type": "MULTI_ROW_CARD"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "Customer Line Delta",
+        "workbook": "KPI Designs",
+        "removed": 3
+      },
+      {
+        "visual": "Customers Color",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "Customers Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 8
+      },
+      {
+        "visual": "Customers Line % Change",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Customers | AM KPI",
+        "workbook": "KPI Designs",
+        "removed": 6
+      },
+      {
+        "visual": "John KPI Customers",
+        "workbook": "KPI Designs",
+        "removed": 4
+      },
+      {
+        "visual": "John KPI Profit",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "John KPI Profit Margin",
+        "workbook": "KPI Designs",
+        "removed": 5
+      },
+      {
+        "visual": "John KPI Sales",
+        "workbook": "KPI Designs",
+        "removed": 4
+      },
+      {
+        "visual": "Labels",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Percent of Total",
+        "workbook": "KPI Designs",
+        "removed": 11
+      },
+      {
+        "visual": "Profit Basic KPI",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Profit Blue Text",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Profit Color",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 7
+      },
+      {
+        "visual": "Profit Line % Change",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Profit Line Delta",
+        "workbook": "KPI Designs",
+        "removed": 3
+      },
+      {
+        "visual": "Profit Ratio Basic KPI",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Profit Ratio Blue Text",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Profit Ratio Color",
+        "workbook": "KPI Designs",
+        "removed": 6
+      },
+      {
+        "visual": "Profit Ratio Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 5
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Profit Ratio Line Delta",
+        "workbook": "KPI Designs",
+        "removed": 3
+      },
+      {
+        "visual": "Profit Ratio | AM KPI",
+        "workbook": "KPI Designs",
+        "removed": 8
+      },
+      {
+        "visual": "Profit | AM KPI",
+        "workbook": "KPI Designs",
+        "removed": 6
+      },
+      {
+        "visual": "Sales Color",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 5
+      },
+      {
+        "visual": "Sales Line % Change",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Sales Line Delta",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Sales | AM KPI",
+        "workbook": "KPI Designs",
+        "removed": 3
+      },
+      {
+        "visual": "Sheet 123",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Sheet 123 (2)",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Sheet 123 (4)",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Toan | KPI",
+        "workbook": "KPI Designs",
+        "removed": 15
+      },
+      {
+        "visual": "Twilio | Detail",
+        "workbook": "KPI Designs",
+        "removed": 18
+      },
+      {
+        "visual": "Twilio | KPI",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "basic",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "basic (2)",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "blue kpis",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "gov",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "nytimes",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "original",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "pct to total",
+        "workbook": "KPI Designs",
+        "removed": 10
+      },
+      {
+        "visual": "project",
+        "workbook": "KPI Designs",
+        "removed": 10
+      }
+    ],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "Customers Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Profit Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Profit Ratio Line % Change",
+        "workbook": "KPI Designs",
+        "removed": 2
+      },
+      {
+        "visual": "Sales Delta KPI",
+        "workbook": "KPI Designs",
+        "removed": 1
+      },
+      {
+        "visual": "Sheet 123 (3)",
+        "workbook": "KPI Designs",
+        "removed": 2
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "Customer Line Delta",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | Month | YoY",
+        "Customers | Month | YoY | Ref +",
+        "Customers | Month | YoY | Ref -",
+        "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "Rolling Month"
+      ]
+    },
+    {
+      "visual": "Customer Name Blue",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+      ]
+    },
+    {
+      "visual": "Customer Name Blue Text",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | LM"
+      ]
+    },
+    {
+      "visual": "Customers AM Line",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+        "Customer Name | AM | Lines",
+        "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A..."
+      ]
+    },
+    {
+      "visual": "Customers Basic KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | LM"
+      ]
+    },
+    {
+      "visual": "Customers Delta KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | LM | Delta Delta",
+        "MIN(1.0)",
+        "SIGN([Customers | LM | Delta Delta])"
+      ]
+    },
+    {
+      "visual": "Customers Line % Change",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam..."
+      ]
+    },
+    {
+      "visual": "Customers | AM KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % LMLY",
+        "Customers | LM | Goal",
+        "Customers | LM | Hit Target | +",
+        "Customers | LM | Hit Target | -",
+        "Customers | LM | Hit Target?",
+        "MIN(1.0)"
+      ]
+    },
+    {
+      "visual": "John KPI Customers",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % LMLY | +",
+        "Customers | % LMLY | -",
+        "Customers | % LMLY | =",
+        "Customers | LM"
+      ]
+    },
+    {
+      "visual": "John KPI Profit",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit | LM"
+      ]
+    },
+    {
+      "visual": "John KPI Profit Margin",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit Ratio | % LMLY | +",
+        "Profit Ratio | % LMLY | -",
+        "Profit Ratio | % LMLY | =",
+        "Profit Ratio | LM"
+      ]
+    },
+    {
+      "visual": "John KPI Sales",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Sales | % LMLY | +",
+        "Sales | % LMLY | -",
+        "Sales | % LMLY | =",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "Percent of Total",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % Expected",
+        "Customers | % Expected vs Capped",
+        "Customers | % Target | Capped",
+        "MIN(1.0)",
+        "Profit Ratio | % Expected",
+        "Profit Ratio | % Target",
+        "Profit | % Expected vs Capped",
+        "Profit | % Target | Capped",
+        "Sales | % Expected",
+        "Sales | % Expected vs Capped",
+        "Sales | % Target | Capped",
+        "[Profit Ratio | % Target] > [Profit Ratio | % Expected]"
+      ]
+    },
+    {
+      "visual": "Profit AM Line",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit | AM | Lines",
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or..."
+      ]
+    },
+    {
+      "visual": "Profit Basic KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit | LM"
+      ]
+    },
+    {
+      "visual": "Profit Blue",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+      ]
+    },
+    {
+      "visual": "Profit Blue Text",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit | LM"
+      ]
+    },
+    {
+      "visual": "Profit Color",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "([Profit | LM])",
+        "([Profit | LY])"
+      ]
+    },
+    {
+      "visual": "Profit Delta KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "Profit | LM | Delta Delta",
+        "SIGN([Profit | LM | Delta Delta])"
+      ]
+    },
+    {
+      "visual": "Profit Line % Change",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB..."
+      ]
+    },
+    {
+      "visual": "Profit Line Delta",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "Profit | Month | YoY",
+        "Profit | Month | YoY | Ref +",
+        "Profit | Month | YoY | Ref -",
+        "Rolling Month"
+      ]
+    },
+    {
+      "visual": "Profit Ratio AM Line",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit Ratio | AM | Lines",
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or..."
+      ]
+    },
+    {
+      "visual": "Profit Ratio Basic KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit Ratio | LM"
+      ]
+    },
+    {
+      "visual": "Profit Ratio Blue",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+      ]
+    },
+    {
+      "visual": "Profit Ratio Blue Text",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Profit Ratio | LM"
+      ]
+    },
+    {
+      "visual": "Profit Ratio Color",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "([Profit Ratio | LM])",
+        "([Profit Ratio | LY])",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | Loc"
+      ]
+    },
+    {
+      "visual": "Profit Ratio Delta KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "Profit Ratio | LM | Delta Delta",
+        "SIGN([Profit Ratio | LM | Delta Delta])"
+      ]
+    },
+    {
+      "visual": "Profit Ratio Line % Change",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ..."
+      ]
+    },
+    {
+      "visual": "Profit Ratio Line Delta",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "Profit Ratio | Month | YoY",
+        "Profit Ratio | Month | YoY | Ref +",
+        "Profit Ratio | Month | YoY | Ref -",
+        "Rolling Month"
+      ]
+    },
+    {
+      "visual": "Profit Ratio | AM KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | LM | Goal",
+        "Profit Ratio | LM | Hit Target | +",
+        "Profit Ratio | LM | Hit Target | -",
+        "Profit Ratio | LM | Hit Target?"
+      ]
+    },
+    {
+      "visual": "Profit | AM KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "Profit | LM | Goal",
+        "Profit | LM | Hit Target | +",
+        "Profit | LM | Hit Target | -",
+        "Profit | LM | Hit Target?"
+      ]
+    },
+    {
+      "visual": "Sales AM Line",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "Sales | AM | Lines"
+      ]
+    },
+    {
+      "visual": "Sales Basic KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "Sales Blue",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA..."
+      ]
+    },
+    {
+      "visual": "Sales Blue Text",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "Sales Color",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Sales | LM",
+        "Sales | LM | Arrow Down",
+        "Sales | LM | Arrow Up",
+        "Sales | LY",
+        "Sales | Loc"
+      ]
+    },
+    {
+      "visual": "Sales Delta KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "SIGN([Sales | LM | Delta Delta])",
+        "Sales | LM | Delta Delta"
+      ]
+    },
+    {
+      "visual": "Sales Line Delta",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Rolling Month",
+        "Sales | LM | Delta Delta",
+        "Sales | Month | YoY",
+        "Sales | Month | YoY | Ref +",
+        "Sales | Month | YoY | Ref -"
+      ]
+    },
+    {
+      "visual": "Sales | AM KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1.0)",
+        "Sales | % LMLY",
+        "Sales | LM | Goal",
+        "Sales | LM | Hit Target | +",
+        "Sales | LM | Hit Target | -",
+        "Sales | LM | Hit Target?"
+      ]
+    },
+    {
+      "visual": "Toan | KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % LMLY | +",
+        "Customers | % LMLY | -",
+        "Customers | % LMLY | =",
+        "Customers | LM",
+        "Profit Ratio | % LMLY | +",
+        "Profit Ratio | % LMLY | -",
+        "Profit Ratio | % LMLY | =",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY | +",
+        "Sales | % LMLY | -",
+        "Sales | % LMLY | =",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "Twilio | Detail",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % LMLY",
+        "Customers | % LMLY | Up",
+        "Customers | LY",
+        "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+        "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+        "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | LY",
+        "Profit | LY",
+        "Sales | % LMLY | Up",
+        "Sales | LY"
+      ]
+    },
+    {
+      "visual": "Twilio | KPI",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | LM",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "basic",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Orders | LM",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY",
+        "Sales | % LMLY | Down",
+        "Sales | % LMLY | Up",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "basic (2)",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Orders | LM",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY",
+        "Sales | LM",
+        "[Customers | % LMLY] > 0",
+        "[Profit Ratio | % LMLY] > 0",
+        "[Sales | % LMLY] > 0"
+      ]
+    },
+    {
+      "visual": "blue kpis",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Orders | LM",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY",
+        "Sales | % LMLY | Down",
+        "Sales | % LMLY | Up",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "gov",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+        "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "Orders | LM",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "nytimes",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+        "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+        "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+        "Orders | LM",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "original",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Orders | LM",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY",
+        "Sales | % LMLY | Down",
+        "Sales | % LMLY | Up",
+        "Sales | LM"
+      ]
+    },
+    {
+      "visual": "pct to total",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customers | % Target",
+        "Customers | Target",
+        "Customers | YTD Actual",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | % Target",
+        "Profit Ratio | Target",
+        "Profit Ratio | YTD",
+        "Profit | % Target",
+        "Profit | Target",
+        "Profit | YTD",
+        "Sales | % Target",
+        "Sales | Target",
+        "Sales | YTD"
+      ]
+    },
+    {
+      "visual": "project",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Orders | LM",
+        "Profit Ratio | % LMLY",
+        "Profit Ratio | % LMLY | Down",
+        "Profit Ratio | % LMLY | Up",
+        "Profit Ratio | LM",
+        "Profit | LM",
+        "Sales | % LMLY",
+        "Sales | % LMLY | Down",
+        "Sales | % LMLY | Up",
+        "Sales | LM"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "APPLIED",
+    "formats_applied": 4,
+    "data_categories_applied": 4,
+    "unmapped_formats": [
+      {
+        "field": "Sales",
+        "tableau_format": "c\"$\"#,##0"
+      },
+      {
+        "field": "Profit",
+        "tableau_format": "c\"$\"#,##0"
+      },
+      {
+        "field": "Bars  (copy)_149603969495539721",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_149603969486077952",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_149603969488035845",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_149603971973562388",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_149603971973980182",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_149603972008431670",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_3034229909841956943",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_3034229909843132501",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_3034229909843193943",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_6643513161317765137",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Calculation_6643513161850691776",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | % Target (copy)_3034229910295949485",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | % Target (copy)_3034229910297772209",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | + (copy)_6643513161317941266",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | % Target (copy)_3034229910295949483",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | % Target (copy)_3034229910297772207",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM (copy)_149603971982536728",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Bold (copy)_6643513161851027649",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Goal (copy)_3034229909848522840",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Hit Target | + (copy)_3034229909848666202",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Hit Target | - (copy)_3034229909848666203",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Labels",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "01. Bars",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "03. Label",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | Target",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | Target",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | RM",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | YTD",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | YTD",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LY",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Bold",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Normal",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Goal",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | Goal",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | +",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | -",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Hit Target | +",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Sales | LM | Hit Target | -",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | Hit Target | +",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      },
+      {
+        "field": "Profit | LM | Hit Target | -",
+        "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+      }
+    ],
+    "changes": [
+      {
+        "table": "Migrated Data",
+        "object": "Country/Region",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "Migrated Data",
+        "object": "City",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "City"
+      },
+      {
+        "table": "Migrated Data",
+        "object": "State",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "StateOrProvince"
+      },
+      {
+        "table": "Migrated Data",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      },
+      {
+        "table": "Migrated Data",
+        "object": "Quantity",
+        "kind": "column",
+        "property": "formatString",
+        "value": "#,##0"
+      },
+      {
+        "table": "Migrated Data",
+        "object": "Discount",
+        "kind": "column",
+        "property": "formatString",
+        "value": "0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Profit Ratio",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Profit | % LMLY | =",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      }
+    ],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 6\nColumns      : 30\nCalculated cols: 9\nMeasures     : 30\nParameters   : 4\nPages        : 18\nVisuals      : 20\nReview items : 166\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\KPI Designs\\powerbi_artifact\\KPI Designs.pbip"
+}

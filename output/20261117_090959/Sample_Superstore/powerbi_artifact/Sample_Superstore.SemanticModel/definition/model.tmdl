@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Orders", "People", "Returns", "Parameter_kpi", "Parameter_top_bottom_values", "MigrationMeasures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Orders
+ref table People
+ref table Returns
+ref table Parameter_kpi
+ref table Parameter_top_bottom_values
+ref table MigrationMeasures
+
+ref cultureInfo en-US

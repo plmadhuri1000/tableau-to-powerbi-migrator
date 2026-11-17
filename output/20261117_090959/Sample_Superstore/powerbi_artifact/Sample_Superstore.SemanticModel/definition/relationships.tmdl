@@ -1,0 +1,7 @@
+relationship 11b8eff4-82e3-45e1-95cc-4e94c1faef38
+	fromColumn: Orders.Region
+	toColumn: People.Region
+
+relationship 7600e5d5-2a8a-4ca8-9c44-4f5c74cc094e
+	fromColumn: Orders.'Order ID'
+	toColumn: Returns.'Order ID'

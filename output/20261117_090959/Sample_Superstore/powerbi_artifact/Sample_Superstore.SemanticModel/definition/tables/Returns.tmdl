@@ -1,0 +1,40 @@
+table Returns
+	lineageTag: 66f21df3-a3f6-4d2a-9aa1-0862c5b536bb
+
+	column Returned
+		dataType: string
+		lineageTag: 57bfe2fe-015b-43e0-84bb-ae4296c69291
+		summarizeBy: none
+		sourceColumn: "Returned"
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order ID'
+		dataType: string
+		lineageTag: 6195faa5-0341-4f5e-b7c8-c447dae96ff5
+		summarizeBy: none
+		sourceColumn: "Order ID"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Returns_Partition = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "H4sIAAAAAAAC/21YsY6mNQzskXgHHuBOcuzYsUsEDRUSiIL+tqU44Omu4JF4BSaLbnf/mW2jfF8cezwzzr9f/vnl6a+/P//x9OnDz58/PX3+7qcfv/3m96c/P/zw/Ue3dT6ujHanNZ9j5+3axj6PnW/XEmu1t/2/9tuvX/+XM8PfnvFNZ8TqxzMK5+70w/uyxul/Hu5J+3ae429jwT7LFfw/w7lJ565V7RLffjwX97WN1NC+hbvV23Pv/3KSv808tTgWw9Gcq4o9HF/38LnWPpty79Gx6dzq3cb1dTPOi/cU17cm5sj/UHWK2bwe73tjBl6M1/b5Wt+XXOVqZxyk99qc0+1hFMuu3UVrq2y4lqtzcz22TTMm/YQVfzsu+9JwCOOlKpesZXAvLDuPMV8817bgHBxvzl/5ipachvQqUj+8D+l7XEN8tSb5vrHXMIZQyZNct5pm3BtA3rQWiHAIp/v0OzkI6Q+E4twLO7ODe2uDsDhX56T0zFgnnbv9FMeHEnUzxmdWC0fUav52PIP3WcWifaChFv6rE075A8Mm76seX7QGOBvn1HZr/k4czkGgLwX3B+RJfBp9sqVuKfoB/nvE0MVBu3BsoZocX6CnuRdW5WYeAuqbNaDS7KEed995WXvdNz3CYZAewVDGI+fc/l19FuPv9HLB6eh9cWHRsrNCcB/W3IO53slB1+F71NhizgHbF2vjle4SnUECmSfBJSb13c6xOHAq/QEi4jNwwhHtQSzCnWcv5t3tuDBz8VnDGrAntuoRaFF4aB458Wp8nCX/215H+61G6tvKsRPiaYA/4SbgVPCc4F3pI9uHY0H/PvLz5aE0yX2U+rCClHG/WU2a+CtYBNXkCb3HSE9HKCZRYPEqUDjGFVJv3G+o5Rbcwwos6n0o6HD/Wqt277PFrzmMJ9fSPBd/62ga1iPg/mzqtwSNc8w3ZKkHxGxJ/tqEY9ELKdio5v6F0dlyj55QrxLWokfpXLfrx0d8mKf4cbPHvNz7AgisM5CKZIyDi4fjyz7ive06Nq5HaB9h1nDOAS58OFcBb2Hsc47yH3hI/EHGSvnWLZfgfsQX59BsdXFwQ+I8d8t9YRmGvZmfrfORKycmbITwJH7IvHFpdwn+TgZ7lZ7k/gXYlvbqce5VcJP4oTu+Oc+X92T6FoApxmRiRhTdOnTfZwylcGzeDuaY64WvXvlviGPzeeYUHbTbwOwt1pFv8UPp1ehVwi/bTbgOw4HwC3LPnhAdOByL2wuuXvUjfIvWQmzZn8KpJPMQstLcq+lQGqn52cIlUeaiby3zUWDsHn0XyNCZKYdnEgxXrAvowWAvj5nucHxYFC6BFXX21AXPpf4q1hIfu7NEF0h/83kOXVvWRuZ4KI/L7NJdS7UiWnLvsmZDfHDzjPq2arzoZfWaUP2QeQZepYXvt94XKT18xrWxW3r6mLw9BCZbzj3uJms+sg/6VsKTOYvfMtZ9uVDedcnzRZv4CJfZai+dy6BaFtRHBck7Mn94vcPZnjqniKeBG0/OAfyVzDP3nWHJPGOiKfBSeo/LJszZ4CF5Y8S4YOSlYGnEr+2pFK9nOi/gbi0epGJ0pjtHdN+mQnA68l5XsLHJMQMG8qYKtXXh3Zb+3dHblF/ECwB/8p5zx7IUDxJH3pvGPAQb+523tOU8wwKUnTJfHsmVO4YSeUubxVwHzi5+W0LdjrzHLvr2uZaTLfxCOXj2KuedubEu1/0HoKJQgTYXAAA=",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"Returned", "Order ID"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"Returned", type text}, {"Order ID", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

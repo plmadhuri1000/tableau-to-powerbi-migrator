@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "d069580f2385e04f0e4f",
+  "position": {
+    "x": 4.176,
+    "y": 4.1856,
+    "z": 2000,
+    "height": 52.2496,
+    "width": 513.648,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "KPI Design Ideas",
+                    "textStyle": {
+                      "fontSize": "40pt",
+                      "fontFamily": "Tableau Bold",
+                      "color": "#4e79a7"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

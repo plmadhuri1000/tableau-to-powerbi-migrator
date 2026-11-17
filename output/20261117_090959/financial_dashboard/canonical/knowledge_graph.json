@@ -1,0 +1,3325 @@
+{
+  "schema_version": "1.3",
+  "graph_type": "tableau_migration_knowledge_graph",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "financial_dashboard.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "canonical_schema_version": "1.4",
+  "statistics": {
+    "node_count": 101,
+    "edge_count": 285,
+    "node_types": {
+      "workbook": 1,
+      "datasource": 5,
+      "physical_object": 5,
+      "field": 37,
+      "calculation": 37,
+      "parameter": 2,
+      "worksheet": 13,
+      "dashboard": 1
+    },
+    "relationships": {
+      "CONTAINS": 21,
+      "HAS_PHYSICAL_OBJECT": 5,
+      "HAS_FIELD": 37,
+      "HAS_BOUND_FIELD": 37,
+      "HAS_CALCULATION": 37,
+      "REFERENCES_FIELD": 29,
+      "DEPENDS_ON": 15,
+      "REFERENCES_PARAMETER": 11,
+      "USES": 74,
+      "USES_PARAMETER": 7,
+      "CONTAINS_WORKSHEET": 12
+    }
+  },
+  "diagnostics": {
+    "formula_reference_occurrences": 68,
+    "resolved_formula_reference_count": 68,
+    "unresolved_formula_reference_count": 0,
+    "ambiguous_formula_reference_count": 0,
+    "self_reference_count": 0,
+    "unresolved_worksheet_dependency_count": 0,
+    "ambiguous_worksheet_dependency_count": 0,
+    "physical_bound_field_count": 37,
+    "unresolved_physical_field_binding_count": 0,
+    "source_relationship_count": 0,
+    "resolved_source_relationship_count": 0,
+    "unresolved_source_relationship_count": 0,
+    "unresolved_formula_references": [],
+    "ambiguous_formula_references": [],
+    "self_references": [],
+    "unresolved_worksheet_dependencies": [],
+    "ambiguous_worksheet_dependencies": [],
+    "unresolved_physical_field_bindings": [],
+    "unresolved_source_relationships": [],
+    "quality_status": "PASS",
+    "warnings": []
+  },
+  "nodes": [
+    {
+      "id": "Portfolio::workbook::Portfolio",
+      "type": "workbook",
+      "name": "Portfolio"
+    },
+    {
+      "id": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "type": "datasource",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "name": "hourly_heatmap"
+    },
+    {
+      "id": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "type": "physical_object",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "name": "hourly_heatmap.csv",
+      "relation_type": "table",
+      "relation_name": "hourly_heatmap.csv",
+      "physical_table": "[hourly_heatmap#csv]",
+      "connection_id": "textscan.1bcrkik1xxaa0619b30wh00922b5",
+      "column_count": 5,
+      "columns": [
+        {
+          "name": "day_of_week",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "day_of_week_num",
+          "datatype": "integer",
+          "ordinal": "1"
+        },
+        {
+          "name": "hour_of_day",
+          "datatype": "integer",
+          "ordinal": "2"
+        },
+        {
+          "name": "tx_count",
+          "datatype": "integer",
+          "ordinal": "3"
+        },
+        {
+          "name": "total_volume",
+          "datatype": "real",
+          "ordinal": "4"
+        }
+      ]
+    },
+    {
+      "id": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "type": "datasource",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "name": "channel_performance"
+    },
+    {
+      "id": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "type": "physical_object",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "name": "channel_performance.csv",
+      "relation_type": "join",
+      "relation_name": null,
+      "physical_table": null,
+      "connection_id": null,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "channel",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "channel_label",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "account_type",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "tx_count",
+          "datatype": "integer",
+          "ordinal": "3"
+        },
+        {
+          "name": "total_volume",
+          "datatype": "real",
+          "ordinal": "4"
+        },
+        {
+          "name": "avg_amount",
+          "datatype": "real",
+          "ordinal": "5"
+        },
+        {
+          "name": "pct_of_total",
+          "datatype": "real",
+          "ordinal": "6"
+        },
+        {
+          "name": "path",
+          "datatype": "integer",
+          "ordinal": "0"
+        }
+      ]
+    },
+    {
+      "id": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "type": "datasource",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "name": "merchant_categories"
+    },
+    {
+      "id": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "type": "physical_object",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "name": "merchant_categories.csv",
+      "relation_type": "table",
+      "relation_name": "merchant_categories.csv",
+      "physical_table": "[merchant_categories#csv]",
+      "connection_id": "textscan.128s30d0p4aumq13ahv5a0pm0i82",
+      "column_count": 7,
+      "columns": [
+        {
+          "name": "merchant_category",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "tx_count",
+          "datatype": "integer",
+          "ordinal": "1"
+        },
+        {
+          "name": "total_volume",
+          "datatype": "real",
+          "ordinal": "2"
+        },
+        {
+          "name": "avg_amount",
+          "datatype": "real",
+          "ordinal": "3"
+        },
+        {
+          "name": "fraud_count",
+          "datatype": "integer",
+          "ordinal": "4"
+        },
+        {
+          "name": "fraud_rate",
+          "datatype": "real",
+          "ordinal": "5"
+        },
+        {
+          "name": "rank",
+          "datatype": "integer",
+          "ordinal": "6"
+        }
+      ]
+    },
+    {
+      "id": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "type": "datasource",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "name": "monthly_trends"
+    },
+    {
+      "id": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "type": "physical_object",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "name": "monthly_trends.csv",
+      "relation_type": "table",
+      "relation_name": "monthly_trends.csv",
+      "physical_table": "[monthly_trends#csv]",
+      "connection_id": "textscan.0f3dn6i1qv04bw11cdbsg1pwd4jg",
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "tx_year",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "tx_month",
+          "datatype": "integer",
+          "ordinal": "1"
+        },
+        {
+          "name": "transaction_type",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "tx_count",
+          "datatype": "integer",
+          "ordinal": "3"
+        },
+        {
+          "name": "total_volume",
+          "datatype": "real",
+          "ordinal": "4"
+        },
+        {
+          "name": "avg_amount",
+          "datatype": "real",
+          "ordinal": "5"
+        },
+        {
+          "name": "year_month",
+          "datatype": "date",
+          "ordinal": "6"
+        },
+        {
+          "name": "mom_volume_pct",
+          "datatype": "real",
+          "ordinal": "7"
+        }
+      ]
+    },
+    {
+      "id": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "type": "datasource",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "name": "top_accounts"
+    },
+    {
+      "id": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "type": "physical_object",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "name": "top_accounts.csv",
+      "relation_type": "table",
+      "relation_name": "top_accounts.csv",
+      "physical_table": "[top_accounts#csv]",
+      "connection_id": "textscan.1gm6zmr0q5eqq91dxmpc70bhbmx7",
+      "column_count": 9,
+      "columns": [
+        {
+          "name": "account_id",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "account_type",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "risk_profile",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "tx_count",
+          "datatype": "integer",
+          "ordinal": "3"
+        },
+        {
+          "name": "total_volume",
+          "datatype": "real",
+          "ordinal": "4"
+        },
+        {
+          "name": "avg_amount",
+          "datatype": "real",
+          "ordinal": "5"
+        },
+        {
+          "name": "max_single_tx",
+          "datatype": "real",
+          "ordinal": "6"
+        },
+        {
+          "name": "fraud_count",
+          "datatype": "integer",
+          "ordinal": "7"
+        },
+        {
+          "name": "rank",
+          "datatype": "integer",
+          "ordinal": "8"
+        }
+      ]
+    },
+    {
+      "id": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week]",
+      "type": "field",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[day_of_week]",
+      "name": "Day Of Week",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "source_object_name": "hourly_heatmap.csv",
+      "remote_name": "day_of_week",
+      "parent_name": "[hourly_heatmap.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week_num]",
+      "type": "field",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[day_of_week_num]",
+      "name": "Day Of Week Num",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "source_object_name": "hourly_heatmap.csv",
+      "remote_name": "day_of_week_num",
+      "parent_name": "[hourly_heatmap.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[hour_of_day]",
+      "type": "field",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[hour_of_day]",
+      "name": "Hour Of Day",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "source_object_name": "hourly_heatmap.csv",
+      "remote_name": "hour_of_day",
+      "parent_name": "[hourly_heatmap.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[tx_count]",
+      "type": "field",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[tx_count]",
+      "name": "Tx Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "source_object_name": "hourly_heatmap.csv",
+      "remote_name": "tx_count",
+      "parent_name": "[hourly_heatmap.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[total_volume]",
+      "type": "field",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[total_volume]",
+      "name": "Total Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "source_object_name": "hourly_heatmap.csv",
+      "remote_name": "total_volume",
+      "parent_name": "[hourly_heatmap.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::calculation::federated.0se6z0605uzf9f1cakfyq07p8mas::[Calculation_0208706954313736]",
+      "type": "calculation",
+      "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "field_id": "[Calculation_0208706954313736]",
+      "name": "Day ",
+      "datatype": "datetime",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "DATEADD(\n    'day',\n    CASE LOWER([day_of_week])   \n        WHEN 'monday'    THEN 0\n        WHEN 'tuesday'   THEN 1\n        WHEN 'wednesday' THEN 2\n        WHEN 'thursday'  THEN 3\n        WHEN 'friday'    THEN 4\n        WHEN 'saturday'  THEN 5\n        WHEN 'sunday'    THEN 6\n    END,\n    #2024-01-01#   \n)"
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[channel]",
+      "name": "Channel",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "channel",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel_label]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[channel_label]",
+      "name": "Channel Label",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "channel_label",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[account_type]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[account_type]",
+      "name": "Account Type",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "account_type",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[tx_count]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[tx_count]",
+      "name": "Tx Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "tx_count",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[total_volume]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[total_volume]",
+      "name": "Total Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "total_volume",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[avg_amount]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[avg_amount]",
+      "name": "Avg Amount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "avg_amount",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[pct_of_total]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[pct_of_total]",
+      "name": "Pct Of Total",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "pct_of_total",
+      "parent_name": "[channel_performance.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[path]",
+      "type": "field",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[path]",
+      "name": "Path",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "source_object_name": "channel_performance.csv",
+      "remote_name": "path",
+      "parent_name": "[Sheet1]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995186188]",
+      "type": "calculation",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[Calculation_0922977995186188]",
+      "name": "Index",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "350000- INDEX()"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995317261]",
+      "type": "calculation",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[Calculation_0922977995317261]",
+      "name": "Tx Value",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "WINDOW_MAX(MAX([tx_count]))"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995493390]",
+      "type": "calculation",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[Calculation_0922977995493390]",
+      "name": "Rows",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Calculation_0922977995186188] <= [Calculation_0922977995317261] then\n[Calculation_0922977995186188]\nELSE\nNULL\nEND"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Path (bin)]",
+      "type": "calculation",
+      "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "field_id": "[Path (bin)]",
+      "name": "Path (bin)",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[path]"
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[merchant_category]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[merchant_category]",
+      "name": "Merchant Category",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "merchant_category",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[tx_count]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[tx_count]",
+      "name": "Tx Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "tx_count",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[total_volume]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[total_volume]",
+      "name": "Total Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "total_volume",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[avg_amount]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[avg_amount]",
+      "name": "Avg Amount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "avg_amount",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_count]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[fraud_count]",
+      "name": "Fraud Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "fraud_count",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_rate]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[fraud_rate]",
+      "name": "Fraud Rate",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "fraud_rate",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[rank]",
+      "type": "field",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[rank]",
+      "name": "Rank",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "source_object_name": "merchant_categories.csv",
+      "remote_name": "rank",
+      "parent_name": "[merchant_categories.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924564482]",
+      "type": "calculation",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[Calculation_0208706924564482]",
+      "name": "[X Axis - Rank]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "MIN(0.0)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924806147]",
+      "type": "calculation",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[Calculation_0208706924806147]",
+      "name": "X Axis - Text ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "MIN(0.0)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924941316]",
+      "type": "calculation",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[Calculation_0208706924941316]",
+      "name": "X Axis - Bar",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "MIN(0.0)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706928971781]",
+      "type": "calculation",
+      "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "field_id": "[Calculation_0208706928971781]",
+      "name": "CY Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM({FIXED [merchant_category] : SUM ([total_volume])})"
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_year]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[tx_year]",
+      "name": "Tx Year",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "tx_year",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_month]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[tx_month]",
+      "name": "Tx Month",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "tx_month",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[transaction_type]",
+      "name": "Transaction Type",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "transaction_type",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[tx_count]",
+      "name": "Tx Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "tx_count",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[total_volume]",
+      "name": "Total Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "total_volume",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[avg_amount]",
+      "name": "Avg Amount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "avg_amount",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[year_month]",
+      "name": "Year Month",
+      "datatype": "date",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "year_month",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[mom_volume_pct]",
+      "type": "field",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[mom_volume_pct]",
+      "name": "Mom Volume Pct",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "source_object_name": "monthly_trends.csv",
+      "remote_name": "mom_volume_pct",
+      "parent_name": "[monthly_trends.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985499140]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889985499140]",
+      "name": "Min(0.0)",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "Min(0.0)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889985904645]",
+      "name": "Current Year Profit",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889990430726]",
+      "name": "Current Year trx",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889990877191]",
+      "name": "Previous Year trx",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [tx_count] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991122952]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889991122952]",
+      "name": "Differences trx",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Calculation_0147889990430726]) - ([Calculation_0147889990877191])"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991389193]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889991389193]",
+      "name": "Color difference in trx",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Calculation_0147889991122952] < 0 THEN \"negative\" ELSEIF \n[Calculation_0147889991122952] > 0 THEN \"positive\"\nELSE \"equal\" END"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889992347658]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889992347658]",
+      "name": "Percentage Difference In trx",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Calculation_0147889990430726] - [Calculation_0147889990877191]) / ([Calculation_0147889990877191])"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0730013218402304]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0730013218402304]",
+      "name": "Total Volume  ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([total_volume])"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136671232]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0784920136671232]",
+      "name": "X",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "1080"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136794113]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0784920136794113]",
+      "name": "Y",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "1460"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Current Year Profit (copy)_0922977976049666]",
+      "name": "Current Year Profit Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Current Year Profit Volume (copy)_0922977985568772]",
+      "name": "Current Year Profit Avg",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Current Year Volume (copy)_0922977985863686]",
+      "name": "Current Year Avg",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Current Year trx (copy)_0922977972490240]",
+      "name": "Current Year Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In Volume (copy)_0922977985748997]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+      "name": "Percentage Difference In Avg",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Current Year Volume (copy)_0922977985863686] - [Previous Year Volume (copy)_0922977985945607]) / ([Previous Year Volume (copy)_0922977985945607])"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In trx (copy)_0922977976344579]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Percentage Difference In trx (copy)_0922977976344579]",
+      "name": "Percentage Difference In Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Current Year trx (copy)_0922977972490240] - [Previous Year trx (copy)_0922977975717889]) / ([Previous Year trx (copy)_0922977975717889])"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Previous Year Volume (copy)_0922977985945607]",
+      "name": "Previous Year Avg",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [avg_amount] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Previous Year trx (copy)_0922977975717889]",
+      "name": "Previous Year Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy) (date)]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Tx Year (copy) (date)]",
+      "name": "[Tx Year (copy) (date)]",
+      "datatype": "date",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "MAKEDATE( [Tx Year (copy)_0208706969559049], 1, 1 )"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy)_0208706969559049]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Tx Year (copy)_0208706969559049]",
+      "name": "Tx Year (copy)",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[tx_year]"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985028097]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889985028097]",
+      "name": "Min(-1.0)",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "Min(-1.0)"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0922977987624971]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0922977987624971]",
+      "name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "WINDOW_MAX(([Current Year Volume (copy)_0922977985863686]))*1.5"
+    },
+    {
+      "id": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889995083788]",
+      "type": "calculation",
+      "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "field_id": "[Calculation_0147889995083788]",
+      "name": "WINDOW_MAX(([Current Year trx]))*1.5",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "WINDOW_MAX(([Calculation_0147889990430726]))*1.5"
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_id]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[account_id]",
+      "name": "Account Id",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "account_id",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[account_type]",
+      "name": "Account Type",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "account_type",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[risk_profile]",
+      "name": "Risk Profile",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "risk_profile",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[tx_count]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[tx_count]",
+      "name": "Tx Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "tx_count",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[total_volume]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[total_volume]",
+      "name": "Total Volume",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "total_volume",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[avg_amount]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[avg_amount]",
+      "name": "Avg Amount",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "avg_amount",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[max_single_tx]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[max_single_tx]",
+      "name": "Max Single Tx",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "max_single_tx",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[fraud_count]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[fraud_count]",
+      "name": "Fraud Count",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "fraud_count",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[rank]",
+      "type": "field",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[rank]",
+      "name": "Rank",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "source_object_name": "top_accounts.csv",
+      "remote_name": "rank",
+      "parent_name": "[top_accounts.csv]",
+      "family": null
+    },
+    {
+      "id": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "type": "calculation",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[Calculation_0613946879557633]",
+      "name": "Int Risk",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [account_type] = \"CHECKING\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 0.5\nELSEIF [account_type] = \"SAVINGS\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 8.5\nELSEIF [account_type] = \"INVESTMENT\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN -1 + [Calculation_0613946881798146]\nEND"
+    },
+    {
+      "id": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946881798146]",
+      "type": "calculation",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[Calculation_0613946881798146]",
+      "name": "Risk | int",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [account_type] = \"HIGH\"\nTHEN 1.5\nELSEIF [account_type] = \"LOW\"\nTHEN 4.5\nELSEIF [account_type] = \"MEDIUM\"\nTHEN 7.5\nEND"
+    },
+    {
+      "id": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946884128772]",
+      "type": "calculation",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[Calculation_0613946884128772]",
+      "name": "Risk | TF",
+      "datatype": "boolean",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[risk_profile] = [Parameters].[Parameter 2]"
+    },
+    {
+      "id": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946885046277]",
+      "type": "calculation",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[Calculation_0613946885046277]",
+      "name": "TRUE",
+      "datatype": "boolean",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "TRUE"
+    },
+    {
+      "id": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946885099526]",
+      "type": "calculation",
+      "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+      "field_id": "[Calculation_0613946885099526]",
+      "name": "FALSE",
+      "datatype": "boolean",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "FALSE"
+    },
+    {
+      "id": "Portfolio::parameter::[Parameter 1]",
+      "type": "parameter",
+      "parameter_id": "[Parameter 1]",
+      "name": "Current Year",
+      "datatype": "integer",
+      "allowed_values": [
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "Portfolio::parameter::[Parameter 2]",
+      "type": "parameter",
+      "parameter_id": "[Parameter 2]",
+      "name": "Risk Parameter",
+      "datatype": "string",
+      "allowed_values": [
+        "HIGH",
+        "LOW",
+        "MEDIUM"
+      ]
+    },
+    {
+      "id": "Portfolio::worksheet::Accounts Risk",
+      "type": "worksheet",
+      "name": "Accounts Risk",
+      "rows": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+      "columns": "([federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk] * ([federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk] + [federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]))",
+      "mark_classes": [
+        "GanttBar",
+        "Bar",
+        "GanttBar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Avg",
+      "type": "worksheet",
+      "name": "Avg",
+      "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+      "columns": null,
+      "mark_classes": [
+        "Automatic",
+        "Text",
+        "Shape",
+        "Text"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Avg category",
+      "type": "worksheet",
+      "name": "Avg category",
+      "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+      "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0922977987624971:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Volume (copy)_0922977985863686:qk])",
+      "mark_classes": [
+        "Bar",
+        "Bar",
+        "Bar"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portfolio::worksheet::Background",
+      "type": "worksheet",
+      "name": "Background",
+      "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136794113:qk]",
+      "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136671232:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Channel TX",
+      "type": "worksheet",
+      "name": "Channel TX",
+      "rows": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+      "columns": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]",
+      "mark_classes": [
+        "Shape"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portfolio::worksheet::Days Week",
+      "type": "worksheet",
+      "name": "Days Week",
+      "rows": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk] + [federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk])",
+      "columns": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[dy:Calculation_0208706954313736:ok] / [federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk])",
+      "mark_classes": [
+        "Line",
+        "Circle",
+        "Bar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Merchant",
+      "type": "worksheet",
+      "name": "Merchant",
+      "rows": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]",
+      "columns": "([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924564482:qk] + ([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924806147:qk] + [federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924941316:qk]))",
+      "mark_classes": [
+        "Shape",
+        "Shape",
+        "Shape",
+        "GanttBar"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Table Accounts",
+      "type": "worksheet",
+      "name": "Table Accounts",
+      "rows": "([federated.08zkm120gp8the146940x0pqduh2].[none:account_id:ok] / ([federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk] / [federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]))",
+      "columns": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Portfolio::worksheet::Trx",
+      "type": "worksheet",
+      "name": "Trx",
+      "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+      "columns": null,
+      "mark_classes": [
+        "Automatic",
+        "Text",
+        "Shape",
+        "Text"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Volume",
+      "type": "worksheet",
+      "name": "Volume",
+      "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+      "columns": null,
+      "mark_classes": [
+        "Automatic",
+        "Text",
+        "Shape",
+        "Text"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Volume Month",
+      "type": "worksheet",
+      "name": "Volume Month",
+      "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Previous Year trx (copy)_0922977975717889:qk])",
+      "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[mn:year_month:qk]",
+      "mark_classes": [
+        "Automatic",
+        "Automatic",
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Portfolio::worksheet::Volume category",
+      "type": "worksheet",
+      "name": "Volume category",
+      "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+      "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk])",
+      "mark_classes": [
+        "Bar",
+        "Bar",
+        "Bar"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portfolio::worksheet::trx category",
+      "type": "worksheet",
+      "name": "trx category",
+      "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+      "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889990430726:qk])",
+      "mark_classes": [
+        "Bar",
+        "Bar",
+        "Bar"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Portfolio::dashboard::Dashboard 2",
+      "type": "dashboard",
+      "name": "Dashboard 2"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "day_of_week",
+        "tableau_field_id": "[day_of_week]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week_num]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week_num]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "day_of_week_num",
+        "tableau_field_id": "[day_of_week_num]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[hour_of_day]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[hour_of_day]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "hour_of_day",
+        "tableau_field_id": "[hour_of_day]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[tx_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[tx_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_count",
+        "tableau_field_id": "[tx_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[total_volume]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0se6z0605uzf9f1cakfyq07p8mas::hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[total_volume]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "total_volume",
+        "tableau_field_id": "[total_volume]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0se6z0605uzf9f1cakfyq07p8mas",
+      "to": "Portfolio::calculation::federated.0se6z0605uzf9f1cakfyq07p8mas::[Calculation_0208706954313736]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "channel",
+        "tableau_field_id": "[channel]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel_label]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel_label]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "channel_label",
+        "tableau_field_id": "[channel_label]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[account_type]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[account_type]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "account_type",
+        "tableau_field_id": "[account_type]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[tx_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[tx_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_count",
+        "tableau_field_id": "[tx_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[total_volume]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[total_volume]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "total_volume",
+        "tableau_field_id": "[total_volume]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[avg_amount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[avg_amount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "avg_amount",
+        "tableau_field_id": "[avg_amount]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[pct_of_total]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[pct_of_total]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "pct_of_total",
+        "tableau_field_id": "[pct_of_total]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[path]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[path]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "path",
+        "tableau_field_id": "[path]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995186188]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995317261]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995493390]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Path (bin)]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[merchant_category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[merchant_category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "merchant_category",
+        "tableau_field_id": "[merchant_category]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[tx_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[tx_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_count",
+        "tableau_field_id": "[tx_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[total_volume]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[total_volume]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "total_volume",
+        "tableau_field_id": "[total_volume]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[avg_amount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[avg_amount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "avg_amount",
+        "tableau_field_id": "[avg_amount]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "fraud_count",
+        "tableau_field_id": "[fraud_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_rate]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[fraud_rate]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "fraud_rate",
+        "tableau_field_id": "[fraud_rate]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[rank]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.0f3kpys168hbf21an9oxv0q6gz8l::merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[rank]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "rank",
+        "tableau_field_id": "[rank]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924564482]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924806147]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924941316]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.0f3kpys168hbf21an9oxv0q6gz8l",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706928971781]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_year]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_year]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_year",
+        "tableau_field_id": "[tx_year]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_month]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_month]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_month",
+        "tableau_field_id": "[tx_month]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "transaction_type",
+        "tableau_field_id": "[transaction_type]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_count",
+        "tableau_field_id": "[tx_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "total_volume",
+        "tableau_field_id": "[total_volume]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "avg_amount",
+        "tableau_field_id": "[avg_amount]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "year_month",
+        "tableau_field_id": "[year_month]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[mom_volume_pct]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.1gicadk0v3kekz18q38eb1rj2gux::monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[mom_volume_pct]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "mom_volume_pct",
+        "tableau_field_id": "[mom_volume_pct]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985499140]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991122952]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991389193]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889992347658]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0730013218402304]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136671232]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136794113]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In Volume (copy)_0922977985748997]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In trx (copy)_0922977976344579]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy) (date)]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy)_0208706969559049]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985028097]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0922977987624971]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.1gicadk0v3kekz18q38eb1rj2gux",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889995083788]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_id]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_id]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "account_id",
+        "tableau_field_id": "[account_id]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "account_type",
+        "tableau_field_id": "[account_type]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "risk_profile",
+        "tableau_field_id": "[risk_profile]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[tx_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[tx_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "tx_count",
+        "tableau_field_id": "[tx_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[total_volume]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[total_volume]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "total_volume",
+        "tableau_field_id": "[total_volume]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[avg_amount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[avg_amount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "avg_amount",
+        "tableau_field_id": "[avg_amount]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[max_single_tx]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[max_single_tx]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "max_single_tx",
+        "tableau_field_id": "[max_single_tx]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[fraud_count]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[fraud_count]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "fraud_count",
+        "tableau_field_id": "[fraud_count]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[rank]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Portfolio::physical_object::federated.08zkm120gp8the146940x0pqduh2::top_accounts.csv_B9B26535041448288A18B691076E398B",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[rank]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "rank",
+        "tableau_field_id": "[rank]"
+      }
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946881798146]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946884128772]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946885046277]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::datasource::federated.08zkm120gp8the146940x0pqduh2",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946885099526]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::parameter::[Parameter 2]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::calculation::federated.0se6z0605uzf9f1cakfyq07p8mas::[Calculation_0208706954313736]",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[day_of_week]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995317261]",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[tx_count]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[tx_count]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995493390]",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995186188]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0922977995186188]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995493390]",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995317261]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0922977995317261]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Path (bin)]",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[path]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[path]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706928971781]",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[merchant_category]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[merchant_category]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706928971781]",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[total_volume]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[total_volume]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[tx_count]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[tx_count]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[tx_count]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991122952]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889990430726]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991122952]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889990877191]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991389193]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889991122952]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889991122952]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889992347658]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889990430726]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889992347658]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889990877191]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0730013218402304]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[total_volume]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[total_volume]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[avg_amount]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[avg_amount]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[total_volume]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In Volume (copy)_0922977985748997]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Current Year Volume (copy)_0922977985863686]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In Volume (copy)_0922977985748997]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Previous Year Volume (copy)_0922977985945607]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In trx (copy)_0922977976344579]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Current Year trx (copy)_0922977972490240]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In trx (copy)_0922977976344579]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Previous Year trx (copy)_0922977975717889]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[avg_amount]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[year_month]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[total_volume]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy) (date)]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy)_0208706969559049]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Tx Year (copy)_0208706969559049]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Tx Year (copy)_0208706969559049]",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_year]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[tx_year]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0922977987624971]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Current Year Volume (copy)_0922977985863686]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889995083788]",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0147889990430726]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[account_type]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[risk_profile]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "to": "Portfolio::parameter::[Parameter 2]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 2]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946879557633]",
+      "to": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946881798146]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_0613946881798146]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946881798146]",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[account_type]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946884128772]",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[risk_profile]"
+    },
+    {
+      "from": "Portfolio::calculation::federated.08zkm120gp8the146940x0pqduh2::[Calculation_0613946884128772]",
+      "to": "Portfolio::parameter::[Parameter 2]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 2]"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Accounts Risk",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Accounts Risk",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_id]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Accounts Risk",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Accounts Risk",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[fraud_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Accounts Risk",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Avg",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985028097]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985499140]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit Volume (copy)_0922977985568772]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In Volume (copy)_0922977985748997]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year Volume (copy)_0922977985945607]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Avg category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0922977987624971]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Volume (copy)_0922977985863686]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[avg_amount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Avg category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Background",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Background",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136671232]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Background",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0784920136794113]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Channel TX",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995186188]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995317261]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Calculation_0922977995493390]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::calculation::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[Path (bin)]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[channel_label]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[path]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Channel TX",
+      "to": "Portfolio::field::federated.1ky4hcc0v57dqo0zr0zwr0avqvyy::[tx_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Days Week",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Days Week",
+      "to": "Portfolio::calculation::federated.0se6z0605uzf9f1cakfyq07p8mas::[Calculation_0208706954313736]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Days Week",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[day_of_week]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Days Week",
+      "to": "Portfolio::field::federated.0se6z0605uzf9f1cakfyq07p8mas::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Merchant",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924564482]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924806147]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706924941316]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::calculation::federated.0f3kpys168hbf21an9oxv0q6gz8l::[Calculation_0208706928971781]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[merchant_category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[rank]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Merchant",
+      "to": "Portfolio::field::federated.0f3kpys168hbf21an9oxv0q6gz8l::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Table Accounts",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_id]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[account_type]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[avg_amount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[risk_profile]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Table Accounts",
+      "to": "Portfolio::field::federated.08zkm120gp8the146940x0pqduh2::[tx_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Trx",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985028097]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985499140]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985904645]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990877191]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889992347658]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Trx",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Volume",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985028097]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889985499140]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year Profit (copy)_0922977976049666]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Percentage Difference In trx (copy)_0922977976344579]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Volume Month",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume Month",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume Month",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume Month",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Previous Year trx (copy)_0922977975717889]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume Month",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume Month",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::Volume category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889995083788]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Current Year trx (copy)_0922977972490240]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[total_volume]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::Volume category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::worksheet::trx category",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889990430726]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::calculation::federated.1gicadk0v3kekz18q38eb1rj2gux::[Calculation_0147889995083788]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[transaction_type]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[tx_count]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::worksheet::trx category",
+      "to": "Portfolio::field::federated.1gicadk0v3kekz18q38eb1rj2gux::[year_month]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Portfolio::workbook::Portfolio",
+      "to": "Portfolio::dashboard::Dashboard 2",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Accounts Risk",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Avg",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Avg category",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Background",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Channel TX",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Days Week",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Merchant",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Trx",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Volume",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Volume Month",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::Volume category",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Portfolio::dashboard::Dashboard 2",
+      "to": "Portfolio::worksheet::trx category",
+      "relationship": "CONTAINS_WORKSHEET"
+    }
+  ]
+}

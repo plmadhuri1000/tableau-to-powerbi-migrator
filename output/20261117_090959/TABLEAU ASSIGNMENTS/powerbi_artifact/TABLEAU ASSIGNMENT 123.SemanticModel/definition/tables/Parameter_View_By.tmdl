@@ -1,0 +1,36 @@
+table Parameter_View_By
+	lineageTag: 777a8b79-cf44-456b-a2a0-86d3778afa52
+
+	column 'Value Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+	column 'Value Fields'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Value Order'
+		extendedProperty ParameterMetadata = {"version":3,"kind":2}
+
+	column Value
+		dataType: string
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Value Order'
+		relatedColumnDetails
+			groupByColumn: 'Value Fields'
+
+	partition Parameter_View_By = calculated
+		mode: import
+		source =
+			{
+				("Region", NAMEOF('Orders'[Region]), 0),
+				("Category", NAMEOF('Orders'[Category]), 1),
+				("Sub-Category", NAMEOF('Orders'[Sub-Category]), 2)
+			}
+
+	annotation PBI_ResultType = Table

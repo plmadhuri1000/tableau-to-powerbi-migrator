@@ -1,0 +1,245 @@
+{
+  "status": "APPLIED",
+  "formats_applied": 4,
+  "data_categories_applied": 4,
+  "unmapped_formats": [
+    {
+      "field": "Sales",
+      "tableau_format": "c\"$\"#,##0"
+    },
+    {
+      "field": "Profit",
+      "tableau_format": "c\"$\"#,##0"
+    },
+    {
+      "field": "Bars  (copy)_149603969495539721",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_149603969486077952",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_149603969488035845",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_149603971973562388",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_149603971973980182",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_149603972008431670",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_3034229909841956943",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_3034229909843132501",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_3034229909843193943",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_6643513161317765137",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Calculation_6643513161850691776",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | % Target (copy)_3034229910295949485",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | % Target (copy)_3034229910297772209",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | + (copy)_6643513161317941266",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | % Target (copy)_3034229910295949483",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | % Target (copy)_3034229910297772207",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM (copy)_149603971982536728",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Bold (copy)_6643513161851027649",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Goal (copy)_3034229909848522840",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Hit Target | + (copy)_3034229909848666202",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Hit Target | - (copy)_3034229909848666203",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Labels",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "01. Bars",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "03. Label",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | Target",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | Target",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | RM",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | YTD",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | YTD",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LY",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Bold",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Normal",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Goal",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | Goal",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | +",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | -",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Hit Target | +",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Sales | LM | Hit Target | -",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | Hit Target | +",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    },
+    {
+      "field": "Profit | LM | Hit Target | -",
+      "tableau_format": "c\"$\"#,##0;(\"$\"#,##0)"
+    }
+  ],
+  "changes": [
+    {
+      "table": "Migrated Data",
+      "object": "Country/Region",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "Country"
+    },
+    {
+      "table": "Migrated Data",
+      "object": "City",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "City"
+    },
+    {
+      "table": "Migrated Data",
+      "object": "State",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "StateOrProvince"
+    },
+    {
+      "table": "Migrated Data",
+      "object": "Postal Code",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "PostalCode"
+    },
+    {
+      "table": "Migrated Data",
+      "object": "Quantity",
+      "kind": "column",
+      "property": "formatString",
+      "value": "#,##0"
+    },
+    {
+      "table": "Migrated Data",
+      "object": "Discount",
+      "kind": "column",
+      "property": "formatString",
+      "value": "0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Profit Ratio",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Profit | % LMLY | =",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    }
+  ],
+  "assumptions": [
+    "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+    "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+  ]
+}

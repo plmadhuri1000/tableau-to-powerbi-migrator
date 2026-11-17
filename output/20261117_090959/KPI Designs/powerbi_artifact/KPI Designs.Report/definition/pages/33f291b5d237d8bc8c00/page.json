@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "33f291b5d237d8bc8c00",
+  "displayName": "12",
+  "displayOption": "FitToPage",
+  "height": 480,
+  "width": 1280
+}

@@ -1,0 +1,202 @@
+{
+  "input_file": "Sample_Superstore.twbx",
+  "packaged_files": [
+    "Data/tableau/Orders+ (Sample - Superstore).hyper",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/1318999420/.bin",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/1318999420/.key",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/2635913546/.bin",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/2635913546/.key",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/3365467967/.bin",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/3365467967/.key",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/4048764001/.bin",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/4048764001/.key",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/2437272760/.bin",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/2437272760/.key",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/2723845606/.bin",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/2723845606/.key",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/3819643901/.bin",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/3819643901/.key",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/921209839/.bin",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/921209839/.key",
+    "Sample_Superstore.twb"
+  ],
+  "hyper_files": [
+    "Data/tableau/Orders+ (Sample - Superstore).hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice",
+        "Sales by States",
+        "Sheet 10",
+        "Sheet 12",
+        "Sheet 6",
+        "discount trend",
+        "profit trend ",
+        "quantity trend",
+        "sales by region",
+        "sales trend"
+      ],
+      "dashboards": [
+        "Sample SuperStore Dashboard"
+      ],
+      "data_sources": [
+        {
+          "id": "federated.1a58itr1hxeua0165jq7y09p692o",
+          "name": "Orders+ (Sample - Superstore)",
+          "declared_column_count": 35,
+          "calculated_fields": [
+            {
+              "id": "[Avg discount  (copy)_613052546083786763]",
+              "name": "Avg discount CY",
+              "formula": "STR(ROUND(AVG([Profit CY  (copy)_204069404693295128])*100 , 1)) + \" %\""
+            },
+            {
+              "id": "[Calculation_204069404656209920]",
+              "name": "Sales CY",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Sales]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Calculation_204069404658851842]",
+              "name": "Sales % change",
+              "formula": "(SUM([Calculation_204069404656209920]) - SUM([Sales CY (copy)_204069404658286593])) / SUM([Sales CY (copy)_204069404658286593])"
+            },
+            {
+              "id": "[Calculation_204069404661219331]",
+              "name": "Last 12 months",
+              "formula": "DATETRUNC('month',[Order Date])\r\n>=\r\nDATEADD('month',-11,{MAX(DATETRUNC('month',[Order Date]))})"
+            },
+            {
+              "id": "[Calculation_204069404690632724]",
+              "name": "sales",
+              "formula": "\"$ \" + STR(ROUND(SUM([Sales])/1000 ,2)) + \" k\""
+            },
+            {
+              "id": "[Calculation_204069404691746837]",
+              "name": "profit",
+              "formula": "\"$ \" + STR(ROUND(SUM([Profit])/1000 , 2)) + \" k\""
+            },
+            {
+              "id": "[Calculation_204069404692279319]",
+              "name": "profit CY",
+              "formula": "\"$ \" + STR(ROUND(SUM([Sales CY (copy)_204069404667527172])/1000 , 2)) + \" k\""
+            },
+            {
+              "id": "[Calculation_204069404695203867]",
+              "name": "Avg discount ",
+              "formula": "STR(ROUND(AVG([Discount])*100 , 1)) + \" %\""
+            },
+            {
+              "id": "[Calculation_613052546052227073]",
+              "name": "% change kpi",
+              "formula": "CASE [Parameters].[Parameter 1]\r\nWHEN 'Profit' THEN [Sales % change (copy)_204069404667842566]\r\nWHEN 'Sales' THEN [Calculation_204069404658851842]\r\nWHEN 'Quantity' THEN [Sales % change (copy)_204069404670652425]\r\nELSE [Profit % change (copy)_204069404693823514]\r\nEND"
+            },
+            {
+              "id": "[Calculation_613052546079019017]",
+              "name": "dis CY",
+              "formula": "SUM([Profit CY  (copy)_204069404693295128]) / COUNT([Profit CY  (copy)_204069404693295128])"
+            },
+            {
+              "id": "[Calculation_85005489413836800]",
+              "name": "kpi calculation",
+              "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ROUND(AVG([Discount]) * 100 , 2)\r\nWHEN 'Sales' THEN ROUND(SUM([Sales]) / 1000 , 1)\r\nWHEN 'Profit' THEN ROUND(SUM([Profit]) / 1000 , 1)\r\nELSE SUM([Quantity])\r\nEND"
+            },
+            {
+              "id": "[Calculation_85005489419415555]",
+              "name": "kpi combine",
+              "formula": "[kpi suffix (copy)_85005489419104258] + STR([Calculation_85005489413836800]) + [kpi calculation (copy)_85005489418260481]"
+            },
+            {
+              "id": "[Calculation_85005489425653764]",
+              "name": "bottom_rank_asc",
+              "formula": "RANK([Calculation_85005489413836800],'asc')"
+            },
+            {
+              "id": "[Calculation_85005489428291591]",
+              "name": "top_bottom_ranks ",
+              "formula": "[Calculation_85005489425653764] <= [Parameters].[Parameter 2] OR \r\n[top_bottom_rank (copy)_85005489426309125] <= [Parameters].[Parameter 2]"
+            },
+            {
+              "id": "[Profit % change (copy)_204069404693823514]",
+              "name": "Discount % change ",
+              "formula": "(SUM([Profit CY  (copy)_204069404693295128]) - SUM([Profit PY  (copy)_204069404693614617])) / SUM([Profit PY  (copy)_204069404693614617])"
+            },
+            {
+              "id": "[Profit CY  (copy)_204069404670267399]",
+              "name": "Quantity CY ",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Quantity]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Profit CY  (copy)_204069404693295128]",
+              "name": "Discount CY ",
+              "formula": "{ FIXED : AVG(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Discount]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Profit PY  (copy)_204069404670500872]",
+              "name": "Quanity PY ",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Quantity]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Profit PY  (copy)_204069404693614617]",
+              "name": "Discount PY  ",
+              "formula": "{ FIXED : AVG(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Discount]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Sales % change (copy)_204069404667842566]",
+              "name": "Profit % change",
+              "formula": "(SUM([Sales CY (copy)_204069404667527172]) - SUM([Sales PY  (copy)_204069404667682821])) / SUM([Sales PY  (copy)_204069404667682821])"
+            },
+            {
+              "id": "[Sales % change (copy)_204069404670652425]",
+              "name": "Quantity % change",
+              "formula": "(SUM([Profit CY  (copy)_204069404670267399]) - SUM([Profit PY  (copy)_204069404670500872])) / SUM([Profit PY  (copy)_204069404670500872])"
+            },
+            {
+              "id": "[Sales CY (copy)_204069404658286593]",
+              "name": "Sales PY trial",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Sales]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Sales CY (copy)_204069404667527172]",
+              "name": "Profit CY ",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Profit]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[Sales CY (copy)_204069404688375827]",
+              "name": "Sales CY ",
+              "formula": "\"$ \" + STR(ROUND(SUM([Calculation_204069404656209920] / 1000),2)) + \" k\""
+            },
+            {
+              "id": "[Sales PY  (copy)_204069404667682821]",
+              "name": "Profit PY ",
+              "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Profit]\r\nEND\r\n)}"
+            },
+            {
+              "id": "[kpi calculation (copy)_85005489418260481]",
+              "name": "kpi suffix",
+              "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ' %'\r\nWHEN 'Sales' THEN ' k'\r\nWHEN 'Profit' THEN ' k'\r\nELSE \"\"\r\nEND"
+            },
+            {
+              "id": "[kpi suffix (copy)_85005489419104258]",
+              "name": "kpi prefix",
+              "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ''\r\nWHEN 'Sales' THEN '$'\r\nWHEN 'Profit' THEN '$'\r\nELSE \"\"\r\nEND"
+            },
+            {
+              "id": "[top_bottom_rank (copy)_85005489426309125]",
+              "name": "top_rank_desc  ",
+              "formula": "RANK([Calculation_85005489413836800],'desc')"
+            }
+          ]
+        }
+      ],
+      "definition_file": "Sample_Superstore.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 18,
+    "total_uncompressed_bytes": 1226980,
+    "max_compression_ratio": 9.393430099312452
+  }
+}

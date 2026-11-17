@@ -1,0 +1,376 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 5,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[Calculation_1044835178486972419]",
+      "source_calculation_name": "Metric Title",
+      "target_name": "Metric Title",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178501206029]",
+      "source_calculation_name": " selected metric value",
+      "target_name": "selected metric value",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178577846288]",
+      "source_calculation_name": "Calculation4",
+      "target_name": "Calculation4",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1423418957683609600]",
+      "source_calculation_name": "Select Metric CF",
+      "target_name": "Select Metric CF",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_814588649998356486]",
+      "source_calculation_name": "Calculation5",
+      "target_name": "Calculation5",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 0,
+  "period_comparison_candidates": [],
+  "blocked_dax_count": 19,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[Calculation_1044835178496471048]",
+      "source_calculation_name": "Calculation1",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178496847882]",
+      "source_calculation_name": "Calculation2",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178577412111]",
+      "source_calculation_name": "Calculation3",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178584571921]",
+      "source_calculation_name": "metricas for ranking",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178589204498]",
+      "source_calculation_name": " product sales total",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178590924819]",
+      "source_calculation_name": "product profit total",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178591137812]",
+      "source_calculation_name": "product order total",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178607570972]",
+      "source_calculation_name": "Selected  Value",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1521935263109967873]",
+      "source_calculation_name": "Order as per customer",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1521935263121551364]",
+      "source_calculation_name": "Customer Group",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607251013632]",
+      "source_calculation_name": "Current year profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607251599361]",
+      "source_calculation_name": "previous year profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_562105593061060608]",
+      "source_calculation_name": "View By",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_1044835178591309845]",
+      "source_calculation_name": "Product metric tools",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_1044835178589204498],[Calculation_1044835178590924819],[Calculation_1044835178591137812]",
+        "UNSAFE_SEMANTIC_REASON:TARGET_OBJECT_TYPE_REVIEW_REQUIRED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Order as per customer (bin)]",
+      "source_calculation_name": "Order as per customer (bin)",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_1521935263109967873]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607251935234]",
+      "source_calculation_name": "Total current year profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3407817607251013632]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607252365315]",
+      "source_calculation_name": "total previous year profit",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3407817607251599361]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607252615172]",
+      "source_calculation_name": "% growth",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3407817607251935234],[Calculation_3407817607252365315]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3407817607267926022]",
+      "source_calculation_name": "KPI Field",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3407817607251935234],[Calculation_3407817607252365315],[Calculation_3407817607252615172]"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 37,
+  "artifact_dax_available_count": 11,
+  "artifact_dax_review_count": 4,
+  "artifact_dax_deferred_count": 15,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_562105593061060608]",
+        "source_calculation_name": "View By",
+        "target_name": "View By",
+        "method": "PARAMETER_CASE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178591309845]",
+        "source_calculation_name": "Product metric tools",
+        "target_name": "Product metric tools",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Order as per customer (bin)]",
+        "source_calculation_name": "Order as per customer (bin)",
+        "target_name": "Order as per customer (bin)",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607252615172]",
+        "source_calculation_name": "% growth",
+        "target_name": "% growth",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178496471048]",
+        "source_calculation_name": "Calculation1",
+        "target_name": "Calculation1",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178496847882]",
+        "source_calculation_name": "Calculation2",
+        "target_name": "Calculation2",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178577412111]",
+        "source_calculation_name": "Calculation3",
+        "target_name": "Calculation3",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178584571921]",
+        "source_calculation_name": "metricas for ranking",
+        "target_name": "metricas for ranking",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178589204498]",
+        "source_calculation_name": " product sales total",
+        "target_name": "product sales total",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178590924819]",
+        "source_calculation_name": "product profit total",
+        "target_name": "product profit total",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178591137812]",
+        "source_calculation_name": "product order total",
+        "target_name": "product order total",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1044835178607570972]",
+        "source_calculation_name": "Selected  Value",
+        "target_name": "Selected Value",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1521935263109967873]",
+        "source_calculation_name": "Order as per customer",
+        "target_name": "Order as per customer",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_1521935263121551364]",
+        "source_calculation_name": "Customer Group",
+        "target_name": "Customer Group",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607251013632]",
+        "source_calculation_name": "Current year profit",
+        "target_name": "Current year profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607251599361]",
+        "source_calculation_name": "previous year profit",
+        "target_name": "previous year profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607251935234]",
+        "source_calculation_name": "Total current year profit",
+        "target_name": "Total current year profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607252365315]",
+        "source_calculation_name": "total previous year profit",
+        "target_name": "total previous year profit",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "TABLEAU ASSIGNMENT 123",
+        "source_calculation_id": "[Calculation_3407817607267926022]",
+        "source_calculation_name": "KPI Field",
+        "target_name": "KPI Field",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 4,
+      "review_dax_unresolved": 15
+    }
+  }
+}

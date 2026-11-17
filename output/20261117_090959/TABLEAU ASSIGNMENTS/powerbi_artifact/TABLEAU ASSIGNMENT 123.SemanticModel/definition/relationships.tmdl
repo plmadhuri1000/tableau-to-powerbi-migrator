@@ -1,0 +1,11 @@
+relationship 666caa45-447d-4e05-90a1-4c06c4398f1b
+	fromColumn: Orders.'Order ID'
+	toColumn: Returns.'Order ID'
+
+relationship 8e7dc858-6832-40e1-9f52-78304439cfbb
+	fromColumn: netflix_titles_cast.show_id
+	toColumn: RelKey_6360c56d0de1.RelationshipKey
+
+relationship b7ef5b44-c0b0-4df2-86a4-a8dfc0f86ad2
+	fromColumn: netflix_titles_category.show_id
+	toColumn: RelKey_6360c56d0de1.RelationshipKey

@@ -1,0 +1,3017 @@
+{
+  "plan_type": "power_bi_visual_migration_plan",
+  "generation_status": "PLANNING_COMPLETE",
+  "planning_method": "AI_VISUAL_REASONING_WITH_DETERMINISTIC_CANONICAL_BINDINGS",
+  "strict_worksheet_coverage": true,
+  "report_generated": false,
+  "pbir_generated": false,
+  "pbip_generated": false,
+  "pbix_generated": false,
+  "summary": {
+    "worksheet_count": 8,
+    "planned_visual_count": 6,
+    "review_required_visual_count": 2,
+    "unsupported_visual_count": 0,
+    "dashboard_count": 1,
+    "review_required_dashboard_count": 1,
+    "dashboard_layout_evidence_available_count": 1
+  },
+  "workbooks": [
+    {
+      "workbook_name": "HR Data",
+      "summary": {
+        "worksheet_count": 8,
+        "planned_visual_count": 6,
+        "review_required_visual_count": 2,
+        "unsupported_visual_count": 0,
+        "dashboard_count": 1,
+        "review_required_dashboard_count": 1,
+        "dashboard_layout_evidence_available_count": 1
+      },
+      "visuals": [
+        {
+          "visual_key": "V001",
+          "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+          "source_visual_evidence": {
+            "rows": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk])",
+            "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:CF_age band:nk]",
+            "row_axis": {
+              "raw_expression": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "usr:Calculation_1055545676771477:qk",
+                "field_name": "Calculation_1055545676771477",
+                "source_field_id": "[Calculation_1055545676771477]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[MIN(1)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "MIN(1)",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED",
+                "artifact_dax_available": false,
+                "artifact_semantic_review_required": false
+              },
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "usr:Calculation_1055545676771477:qk",
+                "field_name": "Calculation_1055545676771477",
+                "source_field_id": "[Calculation_1055545676771477]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[MIN(1)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "MIN(1)",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED",
+                "artifact_dax_available": false,
+                "artifact_semantic_review_required": false
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:CF_age band:nk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:CF_age band:nk",
+                "field_name": "CF_age band",
+                "source_field_id": "[CF_age band]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[CF_age band]",
+                "target_table": "HR data",
+                "target_column": "CF_age band",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:CF_age band:nk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:CF_age band:nk",
+              "field_name": "CF_age band",
+              "source_field_id": "[CF_age band]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[CF_age band]",
+              "target_table": "HR data",
+              "target_column": "CF_age band",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Pie",
+              "Pie",
+              "Pie"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[pcto:sum:Calculation_15903350619779270:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 2,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "PIE_CHART",
+          "target_title": "Attrition Rate by Gender For Different Age Group",
+          "ai_suggested_title": "Attrition Rate by Gender For Different Age Group",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Attrition]",
+                "source_field_name": "Attrition",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Attrition",
+                "target_reference": "'HR data'[Attrition]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[CF_age band]",
+                "source_field_name": "CF age band",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "CF_age band",
+                "target_reference": "'HR data'[CF_age band]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Gender]",
+                "source_field_name": "[Gender]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Gender",
+                "target_reference": "'HR data'[Gender]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_1055545676771477]",
+                "source_calculation_name": "MIN(1)",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "MIN(1)",
+                "target_name": "MIN(1)",
+                "target_reference": "[MIN(1)]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false,
+                "artifact_dax_available": false,
+                "artifact_semantic_review_required": false,
+                "validation_status": "NOT_APPLICABLE"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350600945857]",
+                "source_calculation_name": "Attrition  Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count",
+                "target_reference": "'HR data'[Attrition Count]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350619779270]",
+                "source_calculation_name": "Attrition Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count (2)",
+                "target_reference": "'HR data'[Attrition Count (2)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Preserve and resolve both MIN(1) components and their addition before confirming the visual mapping.",
+            "Both action filters have unresolved bindings and require review.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "Pie marks and bound age-band and gender encodings support a pie-chart candidate, but the row axis is a repeated compound MIN(1) calculation with review-required translation.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "AXIS_BINDING_UNRESOLVED",
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        },
+        {
+          "visual_key": "V002",
+          "source_worksheet_name": "Attrition by Gender",
+          "source_visual_evidence": {
+            "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]",
+            "columns": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk])",
+            "row_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:Gender:nk",
+              "field_name": "Gender",
+              "source_field_id": "[Gender]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Gender]",
+              "target_table": "HR data",
+              "target_column": "Gender",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:Gender:nk",
+                "field_name": "Gender",
+                "source_field_id": "[Gender]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Gender]",
+                "target_table": "HR data",
+                "target_column": "Gender",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "sum:Calculation_15903350600945857:qk",
+                "field_name": "Calculation_15903350600945857",
+                "source_field_id": "[Calculation_15903350600945857]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Attrition Count]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Attrition Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "GENERATED",
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false
+              },
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "sum:Calculation_15903350600945857:qk",
+                "field_name": "Calculation_15903350600945857",
+                "source_field_id": "[Calculation_15903350600945857]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Attrition Count]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Attrition Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "GENERATED",
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Bar",
+              "Circle",
+              "Bar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 2,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "target_title": "Attrition by Gender",
+          "ai_suggested_title": "Attrition by Gender",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Attrition]",
+                "source_field_name": "Attrition",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Attrition",
+                "target_reference": "'HR data'[Attrition]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Gender]",
+                "source_field_name": "[Gender]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Gender",
+                "target_reference": "'HR data'[Gender]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350600945857]",
+                "source_calculation_name": "Attrition  Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count",
+                "target_reference": "'HR data'[Attrition Count]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED",
+            "FILTER_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Resolve the repeated SUM expression and mixed mark classes without dropping or simplifying source semantics.",
+            "Both action filters have unresolved bindings and require review."
+          ],
+          "rationale": "Bar marks, bound Gender, and SUM of the generated Attrition Count support a bar-chart candidate; the column axis repeats the measure in a compound expression and the mark classes also include Circle.",
+          "review_resolution": {
+            "status": "REVIEW_REQUIRED",
+            "blockers": [
+              "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+            ],
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW"
+          }
+        },
+        {
+          "visual_key": "V003",
+          "source_worksheet_name": "Department Wise Attrition",
+          "source_visual_evidence": {
+            "rows": null,
+            "columns": null,
+            "row_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [],
+            "column_axis_components": [],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Pie"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Department:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[pcto:sum:Calculation_15903350600945857:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "PIE_CHART",
+          "target_title": "Department Wise Attrition",
+          "ai_suggested_title": "Department Wise Attrition",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Attrition]",
+                "source_field_name": "Attrition",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Attrition",
+                "target_reference": "'HR data'[Attrition]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350600945857]",
+                "source_calculation_name": "Attrition  Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count",
+                "target_reference": "'HR data'[Attrition Count]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Confirm how the source percent-of-total text encoding should be preserved.",
+            "The Age (bin) action filter has an unresolved binding and requires review.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "Pie marks with Department color and generated Attrition Count text support a pie-chart candidate; the source axes are empty and the action filter is unresolved.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        },
+        {
+          "visual_key": "V004",
+          "source_worksheet_name": "Education Field Wise Attrition",
+          "source_visual_evidence": {
+            "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Education Field:nk]",
+            "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+            "row_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Education Field:nk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:Education Field:nk",
+              "field_name": "Education Field",
+              "source_field_id": "[Education Field]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Education Field]",
+              "target_table": "HR data",
+              "target_column": "Education Field",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Education Field:nk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:Education Field:nk",
+                "field_name": "Education Field",
+                "source_field_id": "[Education Field]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Education Field]",
+                "target_table": "HR data",
+                "target_column": "Education Field",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": null,
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "sum:Calculation_15903350600945857:qk",
+                "field_name": "Calculation_15903350600945857",
+                "source_field_id": "[Calculation_15903350600945857]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Attrition Count]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Attrition Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "GENERATED",
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "sum:Calculation_15903350600945857:qk",
+              "field_name": "Calculation_15903350600945857",
+              "source_field_id": "[Calculation_15903350600945857]",
+              "aggregation_token": "sum",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk"
+              ],
+              "special_field": null,
+              "binding_kind": "CALCULATION",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Attrition Count]",
+              "target_table": null,
+              "target_column": null,
+              "target_name": "Attrition Count",
+              "source_datatype": "integer",
+              "source_role": "measure",
+              "translation_status": "GENERATED",
+              "artifact_dax_available": true,
+              "artifact_semantic_review_required": false
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 2,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "target_title": "Education Field Wise Attrition",
+          "ai_suggested_title": "Education Field Wise Attrition",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Attrition]",
+                "source_field_name": "Attrition",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Attrition",
+                "target_reference": "'HR data'[Attrition]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education Field]",
+                "source_field_name": "Education Field",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education Field",
+                "target_reference": "'HR data'[Education Field]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350600945857]",
+                "source_calculation_name": "Attrition  Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count",
+                "target_reference": "'HR data'[Attrition Count]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Both action filters have unresolved bindings and require review.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "The bound Education Field category and SUM of the generated Attrition Count support a clustered bar chart; Automatic marks do not specify a more precise visual type.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        },
+        {
+          "visual_key": "V005",
+          "source_worksheet_name": "Job Satisfaction Rating",
+          "source_visual_evidence": {
+            "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Role:nk]",
+            "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Satisfaction:ok]",
+            "row_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Role:nk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:Job Role:nk",
+              "field_name": "Job Role",
+              "source_field_id": "[Job Role]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Job Role]",
+              "target_table": "HR data",
+              "target_column": "Job Role",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Role:nk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:Job Role:nk",
+                "field_name": "Job Role",
+                "source_field_id": "[Job Role]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Job Role]",
+                "target_table": "HR data",
+                "target_column": "Job Role",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": null,
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Satisfaction:ok]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:Job Satisfaction:ok",
+                "field_name": "Job Satisfaction",
+                "source_field_id": "[Job Satisfaction]",
+                "aggregation_token": "none",
+                "type_token": "ok",
+                "token_suffix": [
+                  "ok"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Job Satisfaction]",
+                "target_table": "HR data",
+                "target_column": "Job Satisfaction",
+                "target_name": null,
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Satisfaction:ok]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:Job Satisfaction:ok",
+              "field_name": "Job Satisfaction",
+              "source_field_id": "[Job Satisfaction]",
+              "aggregation_token": "none",
+              "type_token": "ok",
+              "token_suffix": [
+                "ok"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Job Satisfaction]",
+              "target_table": "HR data",
+              "target_column": "Job Satisfaction",
+              "target_name": null,
+              "source_datatype": "integer",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Square"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 2,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "MATRIX",
+          "target_title": "Job Satisfaction Rating",
+          "ai_suggested_title": "Job Satisfaction Rating",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Employee Count]",
+                "source_field_name": "Employee Count",
+                "source_datatype": "integer",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Employee Count",
+                "target_reference": "'HR data'[Employee Count]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Job Role]",
+                "source_field_name": "Job Role",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Job Role",
+                "target_reference": "'HR data'[Job Role]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Job Satisfaction]",
+                "source_field_name": "[Job Satisfaction]",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Job Satisfaction",
+                "target_reference": "'HR data'[Job Satisfaction]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Both action filters have unresolved bindings and require review.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "Job Role rows, Job Satisfaction columns, and SUM(Employee Count) color/text encodings support a matrix candidate for the square-mark display.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        },
+        {
+          "visual_key": "V006",
+          "source_worksheet_name": "KPI",
+          "source_visual_evidence": {
+            "rows": null,
+            "columns": null,
+            "row_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [],
+            "column_axis_components": [],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": null,
+          "target_title": "KPI",
+          "ai_suggested_title": "KPI",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION"
+          ],
+          "review_notes": [],
+          "rationale": "No axes or mark encodings supply a metric or other data role for a functioning KPI visual; the only supplied target field is Education.",
+          "review_resolution": {
+            "status": "REVIEW_REQUIRED",
+            "blockers": [
+              "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None"
+            ],
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW"
+          }
+        },
+        {
+          "visual_key": "V007",
+          "source_worksheet_name": "No. Of Employee By Age Group",
+          "source_visual_evidence": {
+            "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+            "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Age (bin):ok]",
+            "row_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "sum:Employee Count:qk",
+              "field_name": "Employee Count",
+              "source_field_id": "[Employee Count]",
+              "aggregation_token": "sum",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Employee Count]",
+              "target_table": "HR data",
+              "target_column": "Employee Count",
+              "target_name": null,
+              "source_datatype": "integer",
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "sum:Employee Count:qk",
+                "field_name": "Employee Count",
+                "source_field_id": "[Employee Count]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Employee Count]",
+                "target_table": "HR data",
+                "target_column": "Employee Count",
+                "target_name": null,
+                "source_datatype": "integer",
+                "source_role": null,
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Age (bin):ok]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": "none:Age (bin):ok",
+                "field_name": "Age (bin)",
+                "source_field_id": "[Age (bin)]",
+                "aggregation_token": "none",
+                "type_token": "ok",
+                "token_suffix": [
+                  "ok"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "PLANNED",
+                "target_reference": "'HR data'[Age (bin)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "translation_status": "GENERATED",
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Age (bin):ok]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": "none:Age (bin):ok",
+              "field_name": "Age (bin)",
+              "source_field_id": "[Age (bin)]",
+              "aggregation_token": "none",
+              "type_token": "ok",
+              "token_suffix": [
+                "ok"
+              ],
+              "special_field": null,
+              "binding_kind": "CALCULATION",
+              "binding_status": "PLANNED",
+              "target_reference": "'HR data'[Age (bin)]",
+              "target_table": null,
+              "target_column": null,
+              "target_name": "Age (bin)",
+              "source_datatype": "integer",
+              "source_role": "dimension",
+              "translation_status": "GENERATED",
+              "artifact_dax_available": true,
+              "artifact_semantic_review_required": false
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_COLUMN_CHART",
+          "target_title": "No. Of Employee By Age Group",
+          "ai_suggested_title": "No. Of Employee By Age Group",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Employee Count]",
+                "source_field_name": "Employee Count",
+                "source_datatype": "integer",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Employee Count",
+                "target_reference": "'HR data'[Employee Count]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Bin Size",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Bin_Size",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Bin_Size'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Resolve the Action (Department) filter binding before claiming full migration.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "Age (bin) on Columns and SUM(Employee Count) on Rows support a column comparison; the generated bin calculation is bound. The Action (Department) filter is unresolved.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        },
+        {
+          "visual_key": "V008",
+          "source_worksheet_name": "kpi",
+          "source_visual_evidence": {
+            "rows": null,
+            "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+            "row_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "token": ":Measure Names",
+                "field_name": null,
+                "source_field_id": null,
+                "aggregation_token": null,
+                "type_token": null,
+                "token_suffix": [],
+                "special_field": "Measure Names",
+                "binding_kind": "TABLEAU_SPECIAL_FIELD",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": null,
+                "target_table": null,
+                "target_column": null,
+                "target_name": null,
+                "source_datatype": null,
+                "source_role": null,
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "token": ":Measure Names",
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": "Measure Names",
+              "binding_kind": "TABLEAU_SPECIAL_FIELD",
+              "binding_status": "REVIEW_REQUIRED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Multiple Values]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 3,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "union",
+                  "member"
+                ],
+                "members": [
+                  "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+                  "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]",
+                  "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602285250:qk]",
+                  "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602793155:qk]",
+                  "[federated.092vy9n0lnd62s1acef5t0npzg8q].[avg:Age:qk]"
+                ],
+                "group_filters": [
+                  {
+                    "function": "union",
+                    "level": null,
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602285250:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602793155:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[avg:Age:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": ":Measure Names",
+                  "field_name": null,
+                  "source_field_id": null,
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": "Measure Names",
+                  "binding_kind": "TABLEAU_SPECIAL_FIELD",
+                  "binding_status": "REVIEW_REQUIRED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [
+                  {
+                    "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+                    "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                    "token": "sum:Employee Count:qk",
+                    "field_name": "Employee Count",
+                    "source_field_id": "[Employee Count]",
+                    "aggregation_token": "sum",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "FIELD",
+                    "binding_status": "PLANNED",
+                    "target_reference": "'HR data'[Employee Count]",
+                    "target_table": "HR data",
+                    "target_column": "Employee Count",
+                    "target_name": null,
+                    "source_datatype": "integer",
+                    "source_role": null,
+                    "translation_status": null
+                  },
+                  {
+                    "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]",
+                    "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                    "token": "sum:Calculation_15903350619779270:qk",
+                    "field_name": "Calculation_15903350619779270",
+                    "source_field_id": "[Calculation_15903350619779270]",
+                    "aggregation_token": "sum",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "CALCULATION",
+                    "binding_status": "GENERATED",
+                    "target_reference": "'HR data'[Attrition Count (2)]",
+                    "target_table": null,
+                    "target_column": null,
+                    "target_name": "Attrition Count (2)",
+                    "source_datatype": "integer",
+                    "source_role": "measure",
+                    "translation_status": "GENERATED"
+                  },
+                  {
+                    "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602285250:qk]",
+                    "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                    "token": "usr:Calculation_15903350602285250:qk",
+                    "field_name": "Calculation_15903350602285250",
+                    "source_field_id": "[Calculation_15903350602285250]",
+                    "aggregation_token": "usr",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "CALCULATION",
+                    "binding_status": "GENERATED",
+                    "target_reference": "[Attrition Rate]",
+                    "target_table": null,
+                    "target_column": null,
+                    "target_name": "Attrition Rate",
+                    "source_datatype": "real",
+                    "source_role": "measure",
+                    "translation_status": "GENERATED"
+                  },
+                  {
+                    "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602793155:qk]",
+                    "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                    "token": "usr:Calculation_15903350602793155:qk",
+                    "field_name": "Calculation_15903350602793155",
+                    "source_field_id": "[Calculation_15903350602793155]",
+                    "aggregation_token": "usr",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "CALCULATION",
+                    "binding_status": "GENERATED",
+                    "target_reference": "[Active Employees]",
+                    "target_table": null,
+                    "target_column": null,
+                    "target_name": "Active Employees",
+                    "source_datatype": "integer",
+                    "source_role": "measure",
+                    "translation_status": "GENERATED"
+                  },
+                  {
+                    "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[avg:Age:qk]",
+                    "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                    "token": "avg:Age:qk",
+                    "field_name": "Age",
+                    "source_field_id": "[Age]",
+                    "aggregation_token": "avg",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "FIELD",
+                    "binding_status": "PLANNED",
+                    "target_reference": "'HR data'[Age]",
+                    "target_table": "HR data",
+                    "target_column": "Age",
+                    "target_name": null,
+                    "source_datatype": "integer",
+                    "source_role": "measure",
+                    "translation_status": null
+                  }
+                ],
+                "target_strategy": "POWER_BI_EXPLICIT_FIELD_SELECTION",
+                "migration_status": "PLANNED",
+                "review_reason": null
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Age (bin)]",
+                    "member": null,
+                    "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Age (bin))",
+                  "field_name": "Action (Age (bin))",
+                  "source_field_id": "[Action (Age (bin))]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              },
+              {
+                "filter_key": "F003",
+                "filter_class": "categorical",
+                "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[Department]",
+                    "member": null,
+                    "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                "binding": {
+                  "raw_expression": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+                  "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                  "token": "Action (Department)",
+                  "field_name": "Action (Department)",
+                  "source_field_id": "[Action (Department)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "TABLE",
+          "target_title": "kpi",
+          "ai_suggested_title": "kpi",
+          "status": "PLANNED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Age]",
+                "source_field_name": "[Age]",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "HR data",
+                "target_column": "Age",
+                "target_reference": "'HR data'[Age]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Attrition]",
+                "source_field_name": "Attrition",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Attrition",
+                "target_reference": "'HR data'[Attrition]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Department]",
+                "source_field_name": "[Department]",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "HR data",
+                "target_column": "Department",
+                "target_reference": "'HR data'[Department]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Education]",
+                "source_field_name": "Education",
+                "source_datatype": "string",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Education",
+                "target_reference": "'HR data'[Education]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_field_id": "[Employee Count]",
+                "source_field_name": "Employee Count",
+                "source_datatype": "integer",
+                "source_role": null,
+                "target_table": "HR data",
+                "target_column": "Employee Count",
+                "target_reference": "'HR data'[Employee Count]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Age (bin)]",
+                "source_calculation_name": "Age (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[Age]",
+                "target_name": "Age (bin)",
+                "target_reference": "'HR data'[Age (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "INT(DIVIDE('HR data'[Age] - 0, 3)) * 3 + 0"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350600945857]",
+                "source_calculation_name": "Attrition  Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count",
+                "target_reference": "'HR data'[Attrition Count]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350602285250]",
+                "source_calculation_name": "Attrition Rate",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM([Calculation_15903350600945857])/SUM([Employee Count])",
+                "target_name": "Attrition Rate",
+                "target_reference": "[Attrition Rate]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "DIVIDE(SUM('HR data'[Attrition Count]), SUM('HR data'[Employee Count]))"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350602793155]",
+                "source_calculation_name": "Active Employees",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM([Employee Count])-SUM([Calculation_15903350600945857])",
+                "target_name": "Active Employees",
+                "target_reference": "[Active Employees]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "SUM('HR data'[Employee Count]) - SUM('HR data'[Attrition Count])"
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+                "source_calculation_id": "[Calculation_15903350619779270]",
+                "source_calculation_name": "Attrition Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+                "target_name": "Attrition Count (2)",
+                "target_reference": "'HR data'[Attrition Count (2)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true,
+                "artifact_dax_available": true,
+                "artifact_semantic_review_required": false,
+                "validation_status": "PASS",
+                "dax_expression": "IF('HR data'[Attrition] = \"Yes\", 1, 0)"
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [],
+          "review_notes": [
+            "Verify the Measure Names-to-table role mapping and preserve the supplied member order and aggregation intent.",
+            "Resolve the Action (Age (bin)) and Action (Department) filter bindings.",
+            "Automatically promoted after deterministic review confirmed supported visual type, resolved target bindings, generated DAX where required, resolved parameter bindings, and supported PBIR filter semantics."
+          ],
+          "rationale": "The Measure Names filter supplies five ordered, bound members, which can be proposed as a table of measures while preserving their supplied aggregations. Measure Names is Tableau-specific, and two action filters have unresolved bindings.",
+          "review_resolution": {
+            "status": "PROMOTED_TO_PLANNED",
+            "method": "DETERMINISTIC_EVIDENCE_REVIEW",
+            "original_review_reasons": [
+              "TABLEAU_SPECIAL_FIELD_USAGE",
+              "FILTER_BINDING_UNRESOLVED"
+            ],
+            "blockers": []
+          }
+        }
+      ],
+      "dashboards": [
+        {
+          "dashboard_key": "D001",
+          "source_dashboard_name": "Dashboard 1",
+          "status": "REVIEW_REQUIRED",
+          "visuals": [
+            {
+              "visual_key": "V001",
+              "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+              "target_visual_type": "PIE_CHART",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "25",
+                "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+                "normalized_worksheet_name": "attrition rate by gender for different age group",
+                "x": 87975,
+                "y": 69667,
+                "width": 10570,
+                "height": 4000,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V002",
+              "source_worksheet_name": "Attrition by Gender",
+              "target_visual_type": "CLUSTERED_BAR_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "13",
+                "source_worksheet_name": "Attrition by Gender",
+                "normalized_worksheet_name": "attrition by gender",
+                "x": 86013,
+                "y": 11111,
+                "width": 12722,
+                "height": 14778,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V003",
+              "source_worksheet_name": "Department Wise Attrition",
+              "target_visual_type": "PIE_CHART",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "26",
+                "source_worksheet_name": "Department Wise Attrition",
+                "normalized_worksheet_name": "department wise attrition",
+                "x": 62152,
+                "y": 2222,
+                "width": 10127,
+                "height": 8222,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V004",
+              "source_worksheet_name": "Education Field Wise Attrition",
+              "target_visual_type": "CLUSTERED_BAR_CHART",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "23",
+                "source_worksheet_name": "Education Field Wise Attrition",
+                "normalized_worksheet_name": "education field wise attrition",
+                "x": 1392,
+                "y": 69000,
+                "width": 27089,
+                "height": 28667,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V005",
+              "source_worksheet_name": "Job Satisfaction Rating",
+              "target_visual_type": "MATRIX",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "22",
+                "source_worksheet_name": "Job Satisfaction Rating",
+                "normalized_worksheet_name": "job satisfaction rating",
+                "x": 66013,
+                "y": 27667,
+                "width": 32848,
+                "height": 39778,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V007",
+              "source_worksheet_name": "No. Of Employee By Age Group",
+              "target_visual_type": "CLUSTERED_COLUMN_CHART",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "21",
+                "source_worksheet_name": "No. Of Employee By Age Group",
+                "normalized_worksheet_name": "no. of employee by age group",
+                "x": 54873,
+                "y": 40222,
+                "width": 8861,
+                "height": 8889,
+                "show_title": null
+              }
+            },
+            {
+              "visual_key": "V008",
+              "source_worksheet_name": "kpi",
+              "target_visual_type": "TABLE",
+              "status": "PLANNED",
+              "source_placement": {
+                "source_placement_id": "12",
+                "source_worksheet_name": "kpi",
+                "normalized_worksheet_name": "kpi",
+                "x": 1392,
+                "y": 10889,
+                "width": 83481,
+                "height": 15222,
+                "show_title": false
+              }
+            }
+          ],
+          "missing_source_worksheets": [],
+          "missing_source_placements": [],
+          "review_reasons": [
+            "DASHBOARD_CONTAINS_REVIEW_REQUIRED_VISUALS"
+          ],
+          "source_layout": {
+            "coordinate_space": "TABLEAU_LAYOUT_COORDINATE_SPACE",
+            "dashboard_size": {
+              "sizing_mode": "fixed",
+              "min_width": 1580,
+              "min_height": 900,
+              "max_width": 1580,
+              "max_height": 900,
+              "preset_index": null
+            },
+            "worksheet_placements": [
+              {
+                "source_placement_id": "12",
+                "source_worksheet_name": "kpi",
+                "normalized_worksheet_name": "kpi",
+                "x": 1392,
+                "y": 10889,
+                "width": 83481,
+                "height": 15222,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "13",
+                "source_worksheet_name": "Attrition by Gender",
+                "normalized_worksheet_name": "attrition by gender",
+                "x": 86013,
+                "y": 11111,
+                "width": 12722,
+                "height": 14778,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "17",
+                "source_worksheet_name": "Department Wise Attrition",
+                "normalized_worksheet_name": "department wise attrition",
+                "x": 1456,
+                "y": 27667,
+                "width": 28101,
+                "height": 39778,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "18",
+                "source_worksheet_name": "Department Wise Attrition",
+                "normalized_worksheet_name": "department wise attrition",
+                "x": 2025,
+                "y": 58222,
+                "width": 8861,
+                "height": 8889,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "19",
+                "source_worksheet_name": "No. Of Employee By Age Group",
+                "normalized_worksheet_name": "no. of employee by age group",
+                "x": 30886,
+                "y": 27556,
+                "width": 33987,
+                "height": 39667,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "21",
+                "source_worksheet_name": "No. Of Employee By Age Group",
+                "normalized_worksheet_name": "no. of employee by age group",
+                "x": 54873,
+                "y": 40222,
+                "width": 8861,
+                "height": 8889,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "22",
+                "source_worksheet_name": "Job Satisfaction Rating",
+                "normalized_worksheet_name": "job satisfaction rating",
+                "x": 66013,
+                "y": 27667,
+                "width": 32848,
+                "height": 39778,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "23",
+                "source_worksheet_name": "Education Field Wise Attrition",
+                "normalized_worksheet_name": "education field wise attrition",
+                "x": 1392,
+                "y": 69000,
+                "width": 27089,
+                "height": 28667,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "24",
+                "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+                "normalized_worksheet_name": "attrition rate by gender for different age group",
+                "x": 29241,
+                "y": 69222,
+                "width": 69494,
+                "height": 28333,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "25",
+                "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+                "normalized_worksheet_name": "attrition rate by gender for different age group",
+                "x": 87975,
+                "y": 69667,
+                "width": 10570,
+                "height": 4000,
+                "show_title": null
+              },
+              {
+                "source_placement_id": "26",
+                "source_worksheet_name": "Department Wise Attrition",
+                "normalized_worksheet_name": "department wise attrition",
+                "x": 62152,
+                "y": 2222,
+                "width": 10127,
+                "height": 8222,
+                "show_title": null
+              }
+            ],
+            "parameter_controls": [
+              {
+                "source_control_id": "20",
+                "source_parameter_id": "[Parameter 1]",
+                "mode": "slider",
+                "custom_title": null,
+                "title_text": null,
+                "x": 54430,
+                "y": 32778,
+                "width": 10127,
+                "height": 7556,
+                "fixed_size": null
+              }
+            ],
+            "static_zones": [
+              {
+                "source_zone_id": "3",
+                "zone_type": "bitmap",
+                "asset_path": "Image/HR background.pptx.png",
+                "title_text": null,
+                "text_runs": [],
+                "x": 506,
+                "y": 889,
+                "width": 98988,
+                "height": 98222,
+                "is_scaled": "1"
+              },
+              {
+                "source_zone_id": "14",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "HR ANALYTICS DASHBOARD",
+                "text_runs": [
+                  {
+                    "text": "HR ANALYTICS DASHBOARD",
+                    "fontcolor": "#ffffff",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 1646,
+                "y": 2556,
+                "width": 96329,
+                "height": 6667,
+                "is_scaled": null
+              }
+            ]
+          },
+          "layout_evidence_status": "WORKSHEET_PLACEMENTS_AVAILABLE",
+          "layout_fidelity": "WORKSHEET_AND_STATIC_ZONE_PLACEMENT",
+          "layout_generation_status": "SOURCE_PLACEMENTS_READY_FOR_TRANSFORMATION",
+          "target_layout_generated": false
+        }
+      ]
+    }
+  ]
+}

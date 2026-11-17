@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ff12b358013628c9ce09",
+  "displayName": "Review required",
+  "displayOption": "FitToPage",
+  "height": 744,
+  "width": 1280
+}

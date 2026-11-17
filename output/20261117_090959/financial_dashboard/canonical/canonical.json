@@ -1,0 +1,3982 @@
+{
+  "schema_version": "1.4",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "financial_dashboard.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "workbooks": [
+    {
+      "name": "Portfolio",
+      "definition_file": "Portfolio.twb",
+      "tableau_version": "18.1",
+      "source_build": "2026.1.2 (20261.26.0512.1636)",
+      "data_sources": [
+        {
+          "id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "name": "hourly_heatmap",
+          "physical_objects": [
+            {
+              "id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+              "name": "hourly_heatmap.csv",
+              "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+              "relation_type": "table",
+              "relation_name": "hourly_heatmap.csv",
+              "physical_table": "[hourly_heatmap#csv]",
+              "connection_id": "textscan.1bcrkik1xxaa0619b30wh00922b5",
+              "columns": [
+                {
+                  "name": "day_of_week",
+                  "datatype": "string",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "day_of_week_num",
+                  "datatype": "integer",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "hour_of_day",
+                  "datatype": "integer",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "tx_count",
+                  "datatype": "integer",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "total_volume",
+                  "datatype": "real",
+                  "ordinal": "4"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        },
+        {
+          "id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "name": "channel_performance",
+          "physical_objects": [
+            {
+              "id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "name": "channel_performance.csv",
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "relation_type": "join",
+              "relation_name": null,
+              "physical_table": null,
+              "connection_id": null,
+              "columns": [
+                {
+                  "name": "channel",
+                  "datatype": "string",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "channel_label",
+                  "datatype": "string",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "account_type",
+                  "datatype": "string",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "tx_count",
+                  "datatype": "integer",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "total_volume",
+                  "datatype": "real",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "avg_amount",
+                  "datatype": "real",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "pct_of_total",
+                  "datatype": "real",
+                  "ordinal": "6"
+                },
+                {
+                  "name": "path",
+                  "datatype": "integer",
+                  "ordinal": "0"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        },
+        {
+          "id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "name": "merchant_categories",
+          "physical_objects": [
+            {
+              "id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+              "name": "merchant_categories.csv",
+              "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "relation_type": "table",
+              "relation_name": "merchant_categories.csv",
+              "physical_table": "[merchant_categories#csv]",
+              "connection_id": "textscan.128s30d0p4aumq13ahv5a0pm0i82",
+              "columns": [
+                {
+                  "name": "merchant_category",
+                  "datatype": "string",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "tx_count",
+                  "datatype": "integer",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "total_volume",
+                  "datatype": "real",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "avg_amount",
+                  "datatype": "real",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "fraud_count",
+                  "datatype": "integer",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "fraud_rate",
+                  "datatype": "real",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "rank",
+                  "datatype": "integer",
+                  "ordinal": "6"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        },
+        {
+          "id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "name": "monthly_trends",
+          "physical_objects": [
+            {
+              "id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "name": "monthly_trends.csv",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "relation_type": "table",
+              "relation_name": "monthly_trends.csv",
+              "physical_table": "[monthly_trends#csv]",
+              "connection_id": "textscan.0f3dn6i1qv04bw11cdbsg1pwd4jg",
+              "columns": [
+                {
+                  "name": "tx_year",
+                  "datatype": "integer",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "tx_month",
+                  "datatype": "integer",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "transaction_type",
+                  "datatype": "string",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "tx_count",
+                  "datatype": "integer",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "total_volume",
+                  "datatype": "real",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "avg_amount",
+                  "datatype": "real",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "year_month",
+                  "datatype": "date",
+                  "ordinal": "6"
+                },
+                {
+                  "name": "mom_volume_pct",
+                  "datatype": "real",
+                  "ordinal": "7"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": [
+            {
+              "name": "[MappedImage1]",
+              "caption": "Tableau Dashboard UI",
+              "expression": "file:Image/Tableau_Dashboard.png",
+              "asset_path": "Image/Tableau_Dashboard.png",
+              "mapping": {
+                "bottom": "0",
+                "left": "0",
+                "right": "1080",
+                "top": "1460",
+                "x": "[Calculation_0784920136671232]",
+                "y": "[Calculation_0784920136794113]"
+              },
+              "image_options": {
+                "lock-aspect-ratio": "false",
+                "show-entire-image": "true"
+              }
+            }
+          ]
+        },
+        {
+          "id": "federated.08zkm120gp8the146940x0pqduh2",
+          "name": "top_accounts",
+          "physical_objects": [
+            {
+              "id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "name": "top_accounts.csv",
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "relation_type": "table",
+              "relation_name": "top_accounts.csv",
+              "physical_table": "[top_accounts#csv]",
+              "connection_id": "textscan.1gm6zmr0q5eqq91dxmpc70bhbmx7",
+              "columns": [
+                {
+                  "name": "account_id",
+                  "datatype": "integer",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "account_type",
+                  "datatype": "string",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "risk_profile",
+                  "datatype": "string",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "tx_count",
+                  "datatype": "integer",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "total_volume",
+                  "datatype": "real",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "avg_amount",
+                  "datatype": "real",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "max_single_tx",
+                  "datatype": "real",
+                  "ordinal": "6"
+                },
+                {
+                  "name": "fraud_count",
+                  "datatype": "integer",
+                  "ordinal": "7"
+                },
+                {
+                  "name": "rank",
+                  "datatype": "integer",
+                  "ordinal": "8"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        }
+      ],
+      "fields": [
+        {
+          "id": "[day_of_week]",
+          "name": "Day Of Week",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "remote_name": "day_of_week",
+          "parent_name": "[hourly_heatmap.csv]",
+          "family": null
+        },
+        {
+          "id": "[day_of_week_num]",
+          "name": "Day Of Week Num",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "remote_name": "day_of_week_num",
+          "parent_name": "[hourly_heatmap.csv]",
+          "family": null
+        },
+        {
+          "id": "[hour_of_day]",
+          "name": "Hour Of Day",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "remote_name": "hour_of_day",
+          "parent_name": "[hourly_heatmap.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_count]",
+          "name": "Tx Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "remote_name": "tx_count",
+          "parent_name": "[hourly_heatmap.csv]",
+          "family": null
+        },
+        {
+          "id": "[total_volume]",
+          "name": "Total Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "remote_name": "total_volume",
+          "parent_name": "[hourly_heatmap.csv]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_0208706954313736]",
+          "name": "Day ",
+          "datatype": "datetime",
+          "role": "dimension",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[channel]",
+          "name": "Channel",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "channel",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[channel_label]",
+          "name": "Channel Label",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "channel_label",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[account_type]",
+          "name": "Account Type",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "account_type",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_count]",
+          "name": "Tx Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "tx_count",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[total_volume]",
+          "name": "Total Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "total_volume",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[avg_amount]",
+          "name": "Avg Amount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "avg_amount",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[pct_of_total]",
+          "name": "Pct Of Total",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "pct_of_total",
+          "parent_name": "[channel_performance.csv]",
+          "family": null
+        },
+        {
+          "id": "[path]",
+          "name": "Path",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "remote_name": "path",
+          "parent_name": "[Sheet1]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_0922977995186188]",
+          "name": "Index",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0922977995317261]",
+          "name": "Tx Value",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0922977995493390]",
+          "name": "Rows",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Path (bin)]",
+          "name": "Path (bin)",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[merchant_category]",
+          "name": "Merchant Category",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "merchant_category",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_count]",
+          "name": "Tx Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "tx_count",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[total_volume]",
+          "name": "Total Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "total_volume",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[avg_amount]",
+          "name": "Avg Amount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "avg_amount",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[fraud_count]",
+          "name": "Fraud Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "fraud_count",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[fraud_rate]",
+          "name": "Fraud Rate",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "fraud_rate",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[rank]",
+          "name": "Rank",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "remote_name": "rank",
+          "parent_name": "[merchant_categories.csv]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_0208706924564482]",
+          "name": "[X Axis - Rank]",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0208706924806147]",
+          "name": "X Axis - Text ",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0208706924941316]",
+          "name": "X Axis - Bar",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0208706928971781]",
+          "name": "CY Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[tx_year]",
+          "name": "Tx Year",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "tx_year",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_month]",
+          "name": "Tx Month",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "tx_month",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[transaction_type]",
+          "name": "Transaction Type",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "transaction_type",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_count]",
+          "name": "Tx Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "tx_count",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[total_volume]",
+          "name": "Total Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "total_volume",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[avg_amount]",
+          "name": "Avg Amount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "avg_amount",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[year_month]",
+          "name": "Year Month",
+          "datatype": "date",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "year_month",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[mom_volume_pct]",
+          "name": "Mom Volume Pct",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "remote_name": "mom_volume_pct",
+          "parent_name": "[monthly_trends.csv]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889985499140]",
+          "name": "Min(0.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889985904645]",
+          "name": "Current Year Profit",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889990430726]",
+          "name": "Current Year trx",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889990877191]",
+          "name": "Previous Year trx",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889991122952]",
+          "name": "Differences trx",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889991389193]",
+          "name": "Color difference in trx",
+          "datatype": "string",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889992347658]",
+          "name": "Percentage Difference In trx",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0730013218402304]",
+          "name": "Total Volume  ",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0784920136671232]",
+          "name": "X",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0784920136794113]",
+          "name": "Y",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Current Year Profit (copy)_0922977976049666]",
+          "name": "Current Year Profit Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Current Year Profit Volume (copy)_0922977985568772]",
+          "name": "Current Year Profit Avg",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Current Year Volume (copy)_0922977985863686]",
+          "name": "Current Year Avg",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Current Year trx (copy)_0922977972490240]",
+          "name": "Current Year Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+          "name": "Percentage Difference In Avg",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Percentage Difference In trx (copy)_0922977976344579]",
+          "name": "Percentage Difference In Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Previous Year Volume (copy)_0922977985945607]",
+          "name": "Previous Year Avg",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Previous Year trx (copy)_0922977975717889]",
+          "name": "Previous Year Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Tx Year (copy) (date)]",
+          "name": "[Tx Year (copy) (date)]",
+          "datatype": "date",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Tx Year (copy)_0208706969559049]",
+          "name": "Tx Year (copy)",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889985028097]",
+          "name": "Min(-1.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0922977987624971]",
+          "name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0147889995083788]",
+          "name": "WINDOW_MAX(([Current Year trx]))*1.5",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[account_id]",
+          "name": "Account Id",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "account_id",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[account_type]",
+          "name": "Account Type",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "account_type",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[risk_profile]",
+          "name": "Risk Profile",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "risk_profile",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[tx_count]",
+          "name": "Tx Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "tx_count",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[total_volume]",
+          "name": "Total Volume",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "total_volume",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[avg_amount]",
+          "name": "Avg Amount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "avg_amount",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[max_single_tx]",
+          "name": "Max Single Tx",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "max_single_tx",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[fraud_count]",
+          "name": "Fraud Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "fraud_count",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[rank]",
+          "name": "Rank",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "remote_name": "rank",
+          "parent_name": "[top_accounts.csv]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_0613946879557633]",
+          "name": "Int Risk",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0613946881798146]",
+          "name": "Risk | int",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0613946884128772]",
+          "name": "Risk | TF",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0613946885046277]",
+          "name": "TRUE",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_0613946885099526]",
+          "name": "FALSE",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        }
+      ],
+      "calculations": [
+        {
+          "id": "[Calculation_0208706954313736]",
+          "name": "Day ",
+          "formula": "DATEADD(\n    'day',\n    CASE LOWER([day_of_week])   \n        WHEN 'monday'    THEN 0\n        WHEN 'tuesday'   THEN 1\n        WHEN 'wednesday' THEN 2\n        WHEN 'thursday'  THEN 3\n        WHEN 'friday'    THEN 4\n        WHEN 'saturday'  THEN 5\n        WHEN 'sunday'    THEN 6\n    END,\n    #2024-01-01#   \n)",
+          "datatype": "datetime",
+          "role": "dimension",
+          "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0922977995186188]",
+          "name": "Index",
+          "formula": "350000- INDEX()",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0922977995317261]",
+          "name": "Tx Value",
+          "formula": "WINDOW_MAX(MAX([tx_count]))",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0922977995493390]",
+          "name": "Rows",
+          "formula": "IF [Calculation_0922977995186188] <= [Calculation_0922977995317261] then\n[Calculation_0922977995186188]\nELSE\nNULL\nEND",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Path (bin)]",
+          "name": "Path (bin)",
+          "formula": "[path]",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "bin",
+          "bin_size": "1",
+          "bin_peg": "0",
+          "bin_decimals": "0"
+        },
+        {
+          "id": "[Calculation_0208706924564482]",
+          "name": "[X Axis - Rank]",
+          "formula": "MIN(0.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0208706924806147]",
+          "name": "X Axis - Text ",
+          "formula": "MIN(0.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0208706924941316]",
+          "name": "X Axis - Bar",
+          "formula": "MIN(0.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0208706928971781]",
+          "name": "CY Volume",
+          "formula": "SUM({FIXED [merchant_category] : SUM ([total_volume])})",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889985499140]",
+          "name": "Min(0.0)",
+          "formula": "Min(0.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889985904645]",
+          "name": "Current Year Profit",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889990430726]",
+          "name": "Current Year trx",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889990877191]",
+          "name": "Previous Year trx",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [tx_count] END)",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889991122952]",
+          "name": "Differences trx",
+          "formula": "([Calculation_0147889990430726]) - ([Calculation_0147889990877191])",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889991389193]",
+          "name": "Color difference in trx",
+          "formula": "IF [Calculation_0147889991122952] < 0 THEN \"negative\" ELSEIF \n[Calculation_0147889991122952] > 0 THEN \"positive\"\nELSE \"equal\" END",
+          "datatype": "string",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889992347658]",
+          "name": "Percentage Difference In trx",
+          "formula": "([Calculation_0147889990430726] - [Calculation_0147889990877191]) / ([Calculation_0147889990877191])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0730013218402304]",
+          "name": "Total Volume  ",
+          "formula": "SUM([total_volume])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0784920136671232]",
+          "name": "X",
+          "formula": "1080",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0784920136794113]",
+          "name": "Y",
+          "formula": "1460",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Current Year Profit (copy)_0922977976049666]",
+          "name": "Current Year Profit Volume",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Current Year Profit Volume (copy)_0922977985568772]",
+          "name": "Current Year Profit Avg",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Current Year Volume (copy)_0922977985863686]",
+          "name": "Current Year Avg",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Current Year trx (copy)_0922977972490240]",
+          "name": "Current Year Volume",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+          "name": "Percentage Difference In Avg",
+          "formula": "([Current Year Volume (copy)_0922977985863686] - [Previous Year Volume (copy)_0922977985945607]) / ([Previous Year Volume (copy)_0922977985945607])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Percentage Difference In trx (copy)_0922977976344579]",
+          "name": "Percentage Difference In Volume",
+          "formula": "([Current Year trx (copy)_0922977972490240] - [Previous Year trx (copy)_0922977975717889]) / ([Previous Year trx (copy)_0922977975717889])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Previous Year Volume (copy)_0922977985945607]",
+          "name": "Previous Year Avg",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [avg_amount] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Previous Year trx (copy)_0922977975717889]",
+          "name": "Previous Year Volume",
+          "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Tx Year (copy) (date)]",
+          "name": "[Tx Year (copy) (date)]",
+          "formula": "MAKEDATE( [Tx Year (copy)_0208706969559049], 1, 1 )",
+          "datatype": "date",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Tx Year (copy)_0208706969559049]",
+          "name": "Tx Year (copy)",
+          "formula": "[tx_year]",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889985028097]",
+          "name": "Min(-1.0)",
+          "formula": "Min(-1.0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0922977987624971]",
+          "name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+          "formula": "WINDOW_MAX(([Current Year Volume (copy)_0922977985863686]))*1.5",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0147889995083788]",
+          "name": "WINDOW_MAX(([Current Year trx]))*1.5",
+          "formula": "WINDOW_MAX(([Calculation_0147889990430726]))*1.5",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0613946879557633]",
+          "name": "Int Risk",
+          "formula": "IF [account_type] = \"CHECKING\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 0.5\nELSEIF [account_type] = \"SAVINGS\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 8.5\nELSEIF [account_type] = \"INVESTMENT\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN -1 + [Calculation_0613946881798146]\nEND",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0613946881798146]",
+          "name": "Risk | int",
+          "formula": "IF [account_type] = \"HIGH\"\nTHEN 1.5\nELSEIF [account_type] = \"LOW\"\nTHEN 4.5\nELSEIF [account_type] = \"MEDIUM\"\nTHEN 7.5\nEND",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0613946884128772]",
+          "name": "Risk | TF",
+          "formula": "[risk_profile] = [Parameters].[Parameter 2]",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0613946885046277]",
+          "name": "TRUE",
+          "formula": "TRUE",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_0613946885099526]",
+          "name": "FALSE",
+          "formula": "FALSE",
+          "datatype": "boolean",
+          "role": "dimension",
+          "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        }
+      ],
+      "parameters": [
+        {
+          "id": "[Parameter 1]",
+          "name": "Current Year",
+          "datatype": "integer",
+          "domain_type": "list",
+          "default_value": 2024,
+          "allowed_values": [
+            2022,
+            2023,
+            2024
+          ],
+          "range": null
+        },
+        {
+          "id": "[Parameter 2]",
+          "name": "Risk Parameter",
+          "datatype": "string",
+          "domain_type": "list",
+          "default_value": "MEDIUM",
+          "allowed_values": [
+            "HIGH",
+            "LOW",
+            "MEDIUM"
+          ],
+          "range": null
+        }
+      ],
+      "worksheets": [
+        {
+          "name": "Accounts Risk",
+          "rows": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+          "columns": "([federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk] * ([federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk] + [federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]))",
+          "mark_classes": [
+            "GanttBar",
+            "Bar",
+            "GanttBar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[ctd:account_id:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [
+            "Table Accounts"
+          ],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "fields": [
+                "[account_id]",
+                "[account_type]",
+                "[fraud_count]",
+                "[risk_profile]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Avg",
+          "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+          "columns": null,
+          "mark_classes": [
+            "Automatic",
+            "Text",
+            "Shape",
+            "Text"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Profit Volume (copy)_0922977985568772:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Percentage Difference In Volume (copy)_0922977985748997:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0147889985028097]",
+                "[Calculation_0147889985499140]",
+                "[Current Year Profit Volume (copy)_0922977985568772]",
+                "[Current Year Volume (copy)_0922977985863686]",
+                "[Percentage Difference In Volume (copy)_0922977985748997]",
+                "[Previous Year Volume (copy)_0922977985945607]",
+                "[avg_amount]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Avg category",
+          "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+          "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0922977987624971:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Volume (copy)_0922977985863686:qk])",
+          "mark_classes": [
+            "Bar",
+            "Bar",
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[none:transaction_type:nk]",
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[none:transaction_type:nk]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0922977987624971]",
+                "[Current Year Volume (copy)_0922977985863686]",
+                "[avg_amount]",
+                "[transaction_type]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Background",
+          "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136794113:qk]",
+          "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136671232:qk]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0784920136671232]",
+                "[Calculation_0784920136794113]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Channel TX",
+          "rows": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+          "columns": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]",
+          "mark_classes": [
+            "Shape"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "SHAPE",
+              "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[sum:tx_count:qk]"
+            },
+            {
+              "channel": "LOD",
+              "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:Path (bin):ok]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "quantitative",
+              "column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+              "included_values": "non-null",
+              "min": null,
+              "max": null,
+              "group_filters": [],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "quantitative",
+                  "column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+                  "included-values": "non-null"
+                }
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "fields": [
+                "[Calculation_0922977995186188]",
+                "[Calculation_0922977995317261]",
+                "[Calculation_0922977995493390]",
+                "[Path (bin)]",
+                "[channel_label]",
+                "[path]",
+                "[tx_count]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Days Week",
+          "rows": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk] + [federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk])",
+          "columns": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[dy:Calculation_0208706954313736:ok] / [federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk])",
+          "mark_classes": [
+            "Line",
+            "Circle",
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]"
+            },
+            {
+              "channel": "LOD",
+              "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+              "fields": [
+                "[Calculation_0208706954313736]",
+                "[day_of_week]",
+                "[total_volume]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Merchant",
+          "rows": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]",
+          "columns": "([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924564482:qk] + ([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924806147:qk] + [federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924941316:qk]))",
+          "mark_classes": [
+            "Shape",
+            "Shape",
+            "Shape",
+            "GanttBar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[sum:rank:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]"
+            },
+            {
+              "channel": "SIZE",
+              "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[win:usr:Calculation_0208706928971781:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[sum:total_volume:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "fields": [
+                "[Calculation_0208706924564482]",
+                "[Calculation_0208706924806147]",
+                "[Calculation_0208706924941316]",
+                "[Calculation_0208706928971781]",
+                "[merchant_category]",
+                "[rank]",
+                "[total_volume]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Table Accounts",
+          "rows": "([federated.08zkm120gp8the146940x0pqduh2].[none:account_id:ok] / ([federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk] / [federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]))",
+          "columns": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[Multiple Values]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "union",
+                  "level": null,
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:avg_amount:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:total_volume:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:tx_count:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "union",
+                      "{http://www.tableausoftware.com/xml/user}op": "manual"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:avg_amount:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:total_volume:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.08zkm120gp8the146940x0pqduh2].[sum:tx_count:qk]\""
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.08zkm120gp8the146940x0pqduh2].[Tooltip (Account Type,Risk Profile)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "crossjoin",
+                  "level": null,
+                  "member": null,
+                  "action_filter": "[Action - Table Accounts]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "level-members",
+                  "level": "[account_type]",
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "level-members",
+                  "level": "[risk_profile]",
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.08zkm120gp8the146940x0pqduh2].[Tooltip (Account Type,Risk Profile)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "crossjoin",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action - Table Accounts]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "level-members",
+                          "level": "[account_type]"
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "level-members",
+                          "level": "[risk_profile]"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 2,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "fields": [
+                "[account_id]",
+                "[account_type]",
+                "[avg_amount]",
+                "[risk_profile]",
+                "[total_volume]",
+                "[tx_count]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Trx",
+          "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+          "columns": null,
+          "mark_classes": [
+            "Automatic",
+            "Text",
+            "Shape",
+            "Text"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985904645:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889992347658:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0147889985028097]",
+                "[Calculation_0147889985499140]",
+                "[Calculation_0147889985904645]",
+                "[Calculation_0147889990430726]",
+                "[Calculation_0147889990877191]",
+                "[Calculation_0147889992347658]",
+                "[tx_count]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Volume",
+          "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+          "columns": null,
+          "mark_classes": [
+            "Automatic",
+            "Text",
+            "Shape",
+            "Text"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Profit (copy)_0922977976049666:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Percentage Difference In trx (copy)_0922977976344579:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0147889985028097]",
+                "[Calculation_0147889985499140]",
+                "[Current Year Profit (copy)_0922977976049666]",
+                "[Current Year trx (copy)_0922977972490240]",
+                "[Percentage Difference In trx (copy)_0922977976344579]",
+                "[Previous Year trx (copy)_0922977975717889]",
+                "[total_volume]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Volume Month",
+          "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Previous Year trx (copy)_0922977975717889:qk])",
+          "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[mn:year_month:qk]",
+          "mark_classes": [
+            "Automatic",
+            "Automatic",
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[:Measure Names]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Current Year trx (copy)_0922977972490240]",
+                "[Previous Year trx (copy)_0922977975717889]",
+                "[total_volume]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Volume category",
+          "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+          "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk])",
+          "mark_classes": [
+            "Bar",
+            "Bar",
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[none:transaction_type:nk]",
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[none:transaction_type:nk]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0147889990430726]",
+                "[Calculation_0147889995083788]",
+                "[Current Year trx (copy)_0922977972490240]",
+                "[total_volume]",
+                "[transaction_type]",
+                "[tx_count]",
+                "[year_month]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "trx category",
+          "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+          "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889990430726:qk])",
+          "mark_classes": [
+            "Bar",
+            "Bar",
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[none:transaction_type:nk]",
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[none:transaction_type:nk]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "fields": [
+                "[Calculation_0147889990430726]",
+                "[Calculation_0147889995083788]",
+                "[transaction_type]",
+                "[tx_count]",
+                "[year_month]"
+              ]
+            }
+          ]
+        }
+      ],
+      "dashboards": [
+        {
+          "name": "Dashboard 2",
+          "worksheets": [
+            "Accounts Risk",
+            "Avg",
+            "Avg category",
+            "Background",
+            "Channel TX",
+            "Days Week",
+            "Merchant",
+            "Trx",
+            "Volume",
+            "Volume Month",
+            "Volume category",
+            "trx category"
+          ],
+          "size": {
+            "sizing_mode": "automatic",
+            "min_width": null,
+            "min_height": null,
+            "max_width": null,
+            "max_height": null,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "sizing-mode": "automatic"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "11",
+              "worksheet_name": "Background",
+              "normalized_worksheet_name": "Background",
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 100000,
+              "show_title": false,
+              "raw_placement": {
+                "h": "100000",
+                "id": "11",
+                "name": "Background",
+                "show-title": "false",
+                "w": "100000",
+                "x": "0",
+                "y": "0"
+              }
+            },
+            {
+              "id": "16",
+              "worksheet_name": "Days Week",
+              "normalized_worksheet_name": "Days Week",
+              "x": 5739,
+              "y": 76129,
+              "width": 47327,
+              "height": 20000,
+              "show_title": false,
+              "raw_placement": {
+                "h": "20000",
+                "id": "16",
+                "name": "Days Week",
+                "show-title": "false",
+                "w": "47327",
+                "x": "5739",
+                "y": "76129"
+              }
+            },
+            {
+              "id": "17",
+              "worksheet_name": "Merchant",
+              "normalized_worksheet_name": "Merchant",
+              "x": 53815,
+              "y": 43742,
+              "width": 41345,
+              "height": 24258,
+              "show_title": false,
+              "raw_placement": {
+                "h": "24258",
+                "id": "17",
+                "name": "Merchant",
+                "show-title": "false",
+                "w": "41345",
+                "x": "53815",
+                "y": "43742"
+              }
+            },
+            {
+              "id": "19",
+              "worksheet_name": "Trx",
+              "normalized_worksheet_name": "Trx",
+              "x": 51354,
+              "y": 13161,
+              "width": 9984,
+              "height": 19484,
+              "show_title": false,
+              "raw_placement": {
+                "fixed-size": "119",
+                "h": "19484",
+                "id": "19",
+                "is-fixed": "true",
+                "name": "Trx",
+                "show-title": "false",
+                "w": "9984",
+                "x": "51354",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "25",
+              "worksheet_name": "trx category",
+              "normalized_worksheet_name": "trx category",
+              "x": 61338,
+              "y": 13161,
+              "width": 10935,
+              "height": 19484,
+              "show_title": false,
+              "raw_placement": {
+                "h": "19484",
+                "id": "25",
+                "name": "trx category",
+                "show-title": "false",
+                "w": "10935",
+                "x": "61338",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "45",
+              "worksheet_name": "Volume",
+              "normalized_worksheet_name": "Volume",
+              "x": 27646,
+              "y": 13161,
+              "width": 9984,
+              "height": 20000,
+              "show_title": false,
+              "raw_placement": {
+                "fixed-size": "119",
+                "h": "20000",
+                "id": "45",
+                "is-fixed": "true",
+                "name": "Volume",
+                "show-title": "false",
+                "w": "9984",
+                "x": "27646",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "42",
+              "worksheet_name": "Volume category",
+              "normalized_worksheet_name": "Volume category",
+              "x": 37630,
+              "y": 13161,
+              "width": 10935,
+              "height": 20000,
+              "show_title": false,
+              "raw_placement": {
+                "h": "20000",
+                "id": "42",
+                "name": "Volume category",
+                "show-title": "false",
+                "w": "10935",
+                "x": "37630",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "53",
+              "worksheet_name": "Avg",
+              "normalized_worksheet_name": "Avg",
+              "x": 4020,
+              "y": 13161,
+              "width": 9198,
+              "height": 20000,
+              "show_title": false,
+              "raw_placement": {
+                "fixed-size": "109",
+                "h": "20000",
+                "id": "53",
+                "is-fixed": "true",
+                "name": "Avg",
+                "show-title": "false",
+                "w": "9198",
+                "x": "4020",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "56",
+              "worksheet_name": "Avg category",
+              "normalized_worksheet_name": "Avg category",
+              "x": 13218,
+              "y": 13161,
+              "width": 11721,
+              "height": 20000,
+              "show_title": false,
+              "raw_placement": {
+                "h": "20000",
+                "id": "56",
+                "name": "Avg category",
+                "show-title": "false",
+                "w": "11721",
+                "x": "13218",
+                "y": "13161"
+              }
+            },
+            {
+              "id": "67",
+              "worksheet_name": "Channel TX",
+              "normalized_worksheet_name": "Channel TX",
+              "x": 75144,
+              "y": 13290,
+              "width": 21329,
+              "height": 20387,
+              "show_title": false,
+              "raw_placement": {
+                "h": "20387",
+                "id": "67",
+                "name": "Channel TX",
+                "show-title": "false",
+                "w": "21329",
+                "x": "75144",
+                "y": "13290"
+              }
+            },
+            {
+              "id": "94",
+              "worksheet_name": "Volume Month",
+              "normalized_worksheet_name": "Volume Month",
+              "x": 4512,
+              "y": 44903,
+              "width": 49057,
+              "height": 19742,
+              "show_title": false,
+              "raw_placement": {
+                "h": "19742",
+                "id": "94",
+                "name": "Volume Month",
+                "show-title": "false",
+                "w": "49057",
+                "x": "4512",
+                "y": "44903"
+              }
+            },
+            {
+              "id": "146",
+              "worksheet_name": "Accounts Risk",
+              "normalized_worksheet_name": "Accounts Risk",
+              "x": 59984,
+              "y": 78839,
+              "width": 35849,
+              "height": 17419,
+              "show_title": false,
+              "raw_placement": {
+                "h": "17419",
+                "id": "146",
+                "name": "Accounts Risk",
+                "show-title": "false",
+                "w": "35849",
+                "x": "59984",
+                "y": "78839"
+              }
+            }
+          ],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "48",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "TXNS Transactions",
+              "text_runs": [
+                {
+                  "text": "TXNS",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " Transactions",
+                  "fontcolor": "#d4d4d4",
+                  "fontsize": "8",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 51518,
+              "y": 10968,
+              "width": 8203,
+              "height": 3871,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3871",
+                "id": "48",
+                "type-v2": "text",
+                "w": "8203",
+                "x": "51518",
+                "y": "10968",
+                "_normalized_type": "text",
+                "_title_text": "TXNS Transactions",
+                "_text_runs": [
+                  {
+                    "text": "TXNS",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " Transactions",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "49",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Amount Volume",
+              "text_runs": [
+                {
+                  "text": "Amount ",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Volume",
+                  "fontcolor": "#d4d4d4",
+                  "fontsize": "8",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 27810,
+              "y": 10839,
+              "width": 10172,
+              "height": 3484,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3484",
+                "id": "49",
+                "type-v2": "text",
+                "w": "10172",
+                "x": "27810",
+                "y": "10839",
+                "_normalized_type": "text",
+                "_title_text": "Amount Volume",
+                "_text_runs": [
+                  {
+                    "text": "Amount ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Volume",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "50",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Financial Analytics Dashboard",
+              "text_runs": [
+                {
+                  "text": "Financial Analytics Dashboard",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "36",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 3938,
+              "y": 774,
+              "width": 67514,
+              "height": 6323,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "6323",
+                "id": "50",
+                "type-v2": "text",
+                "w": "67514",
+                "x": "3938",
+                "y": "774",
+                "_normalized_type": "text",
+                "_title_text": "Financial Analytics Dashboard",
+                "_text_runs": [
+                  {
+                    "text": "Financial Analytics Dashboard",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "36",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "51",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "AVG Volume",
+              "text_runs": [
+                {
+                  "text": "AVG ",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Volume",
+                  "fontcolor": "#d4d4d4",
+                  "fontsize": "8",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 4102,
+              "y": 11097,
+              "width": 10172,
+              "height": 3484,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3484",
+                "id": "51",
+                "type-v2": "text",
+                "w": "10172",
+                "x": "4102",
+                "y": "11097",
+                "_normalized_type": "text",
+                "_title_text": "AVG Volume",
+                "_text_runs": [
+                  {
+                    "text": "AVG ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Volume",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "68",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "TXNS Channel",
+              "text_runs": [
+                {
+                  "text": "TXNS ",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Channel",
+                  "fontcolor": "#e6e6e6",
+                  "fontsize": "8",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 75144,
+              "y": 11097,
+              "width": 10172,
+              "height": 3484,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3484",
+                "id": "68",
+                "type-v2": "text",
+                "w": "10172",
+                "x": "75144",
+                "y": "11097",
+                "_normalized_type": "text",
+                "_title_text": "TXNS Channel",
+                "_text_runs": [
+                  {
+                    "text": "TXNS ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Channel",
+                    "fontcolor": "#e6e6e6",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "80",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Rank",
+              "text_runs": [
+                {
+                  "text": "Rank",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "11",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 61280,
+              "y": 40774,
+              "width": 4676,
+              "height": 2452,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2452",
+                "id": "80",
+                "type-v2": "text",
+                "w": "4676",
+                "x": "61280",
+                "y": "40774",
+                "_normalized_type": "text",
+                "_title_text": "Rank",
+                "_text_runs": [
+                  {
+                    "text": "Rank",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "81",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Merchant Category",
+              "text_runs": [
+                {
+                  "text": "Merchant Category",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "11",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 67350,
+              "y": 40774,
+              "width": 11649,
+              "height": 2323,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2323",
+                "id": "81",
+                "type-v2": "text",
+                "w": "11649",
+                "x": "67350",
+                "y": "40774",
+                "_normalized_type": "text",
+                "_title_text": "Merchant Category",
+                "_text_runs": [
+                  {
+                    "text": "Merchant Category",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "82",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Total Volume",
+              "text_runs": [
+                {
+                  "text": "Total Volume",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "11",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 83593,
+              "y": 40903,
+              "width": 10500,
+              "height": 2194,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2194",
+                "id": "82",
+                "type-v2": "text",
+                "w": "10500",
+                "x": "83593",
+                "y": "40903",
+                "_normalized_type": "text",
+                "_title_text": "Total Volume",
+                "_text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "89",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Total Volume Month/Year",
+              "text_runs": [
+                {
+                  "text": "Total Volume",
+                  "fontcolor": "#005064",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": null,
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Month/Year",
+                  "fontcolor": "#30b1d4",
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 4676,
+              "y": 40774,
+              "width": 16079,
+              "height": 3871,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3871",
+                "id": "89",
+                "type-v2": "text",
+                "w": "16079",
+                "x": "4676",
+                "y": "40774",
+                "_normalized_type": "text",
+                "_title_text": "Total Volume Month/Year",
+                "_text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Month/Year",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "90",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Total Volume Day/Week",
+              "text_runs": [
+                {
+                  "text": "Total Volume",
+                  "fontcolor": "#005064",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": null,
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Day/Week",
+                  "fontcolor": "#30b1d4",
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 5086,
+              "y": 75097,
+              "width": 15587,
+              "height": 3871,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3871",
+                "id": "90",
+                "type-v2": "text",
+                "w": "15587",
+                "x": "5086",
+                "y": "75097",
+                "_normalized_type": "text",
+                "_title_text": "Total Volume Day/Week",
+                "_text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Day/Week",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "91",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Account Risk",
+              "text_runs": [
+                {
+                  "text": "Account",
+                  "fontcolor": "#005064",
+                  "fontsize": "14",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": null,
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "Risk",
+                  "fontcolor": "#30b1d4",
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 60049,
+              "y": 75355,
+              "width": 15587,
+              "height": 3871,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "3871",
+                "id": "91",
+                "type-v2": "text",
+                "w": "15587",
+                "x": "60049",
+                "y": "75355",
+                "_normalized_type": "text",
+                "_title_text": "Account Risk",
+                "_text_runs": [
+                  {
+                    "text": "Account",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Risk",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "95",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "• 2023 • 2024",
+              "text_runs": [
+                {
+                  "text": "• ",
+                  "fontcolor": "#fdc484",
+                  "fontsize": "20",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "2023        ",
+                  "fontcolor": "#005064",
+                  "fontsize": "10",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "•",
+                  "fontcolor": "#db5e20",
+                  "fontsize": "20",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": null,
+                  "fontsize": "10",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "2024",
+                  "fontcolor": "#005064",
+                  "fontsize": "10",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": null,
+                  "fontsize": "10",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 22395,
+              "y": 65548,
+              "width": 14684,
+              "height": 2452,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2452",
+                "id": "95",
+                "type-v2": "text",
+                "w": "14684",
+                "x": "22395",
+                "y": "65548",
+                "_normalized_type": "text",
+                "_title_text": "• 2023 • 2024",
+                "_text_runs": [
+                  {
+                    "text": "• ",
+                    "fontcolor": "#fdc484",
+                    "fontsize": "20",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2023        ",
+                    "fontcolor": "#005064",
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "•",
+                    "fontcolor": "#db5e20",
+                    "fontsize": "20",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2024",
+                    "fontcolor": "#005064",
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "100",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Reporting Period 2024",
+              "text_runs": [
+                {
+                  "text": "Reporting Period",
+                  "fontcolor": "#c0c0c0",
+                  "fontsize": "12",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": " ",
+                  "fontcolor": "#c0c0c0",
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                },
+                {
+                  "text": "2024",
+                  "fontcolor": "#c0c0c0",
+                  "fontsize": "12",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 5818,
+              "y": 5806,
+              "width": 13208,
+              "height": 2968,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2968",
+                "id": "100",
+                "type-v2": "text",
+                "w": "13208",
+                "x": "5818",
+                "y": "5806",
+                "_normalized_type": "text",
+                "_title_text": "Reporting Period 2024",
+                "_text_runs": [
+                  {
+                    "text": "Reporting Period",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2024",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "101",
+              "zone_type": "bitmap",
+              "asset_path": "Image/date_range_97dp_999999_FILL0_wght400_GRAD0_opsz48.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 4184,
+              "y": 5935,
+              "width": 1723,
+              "height": 2452,
+              "is_scaled": "1",
+              "raw_zone": {
+                "h": "2452",
+                "id": "101",
+                "is-centered": "0",
+                "is-scaled": "1",
+                "param": "Image/date_range_97dp_999999_FILL0_wght400_GRAD0_opsz48.png",
+                "type-v2": "bitmap",
+                "w": "1723",
+                "x": "4184",
+                "y": "5935",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            },
+            {
+              "id": "104",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Designed By: Ludin Castillo",
+              "text_runs": [
+                {
+                  "text": "Designed By: Ludin Castillo",
+                  "fontcolor": "#005064",
+                  "fontsize": null,
+                  "fontname": "Bradley Hand",
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 84742,
+              "y": 97548,
+              "width": 13043,
+              "height": 2194,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "2194",
+                "id": "104",
+                "type-v2": "text",
+                "w": "13043",
+                "x": "84742",
+                "y": "97548",
+                "_normalized_type": "text",
+                "_title_text": "Designed By: Ludin Castillo",
+                "_text_runs": [
+                  {
+                    "text": "Designed By: Ludin Castillo",
+                    "fontcolor": "#005064",
+                    "fontsize": null,
+                    "fontname": "Bradley Hand",
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "75",
+              "zone_type": "dashboard-object",
+              "asset_path": "Image/download_for_offline_97dp_FFFFFF_FILL0_wght400_GRAD0_opsz48.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 78917,
+              "y": 2323,
+              "width": 2987,
+              "height": 5290,
+              "is_scaled": null,
+              "raw_zone": {
+                "fixed-size": "30",
+                "h": "5290",
+                "id": "75",
+                "is-fixed": "true",
+                "type-v2": "dashboard-object",
+                "w": "2987",
+                "x": "78917",
+                "y": "2323",
+                "_normalized_type": "dashboard-object",
+                "_title_text": null,
+                "_text_runs": [],
+                "_asset_path": "Image/download_for_offline_97dp_FFFFFF_FILL0_wght400_GRAD0_opsz48.png"
+              }
+            },
+            {
+              "id": "111",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Donwload",
+              "text_runs": [
+                {
+                  "text": "Donwload",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "12",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 81904,
+              "y": 2323,
+              "width": 5703,
+              "height": 5290,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "5290",
+                "id": "111",
+                "type-v2": "text",
+                "w": "5703",
+                "x": "81904",
+                "y": "2323",
+                "_normalized_type": "text",
+                "_title_text": "Donwload",
+                "_text_runs": [
+                  {
+                    "text": "Donwload",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "115",
+              "zone_type": "bitmap",
+              "asset_path": "Image/linkedin_logo_icon_189254.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 87607,
+              "y": 2323,
+              "width": 3381,
+              "height": 5290,
+              "is_scaled": "1",
+              "raw_zone": {
+                "fixed-size": "35",
+                "h": "5290",
+                "id": "115",
+                "is-centered": "0",
+                "is-fixed": "true",
+                "is-scaled": "1",
+                "param": "Image/linkedin_logo_icon_189254.png",
+                "type-v2": "bitmap",
+                "url": "https://github.com/ludinecg",
+                "w": "3381",
+                "x": "87607",
+                "y": "2323",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            },
+            {
+              "id": "116",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Connect",
+              "text_runs": [
+                {
+                  "text": "Connect",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "12",
+                  "fontname": null,
+                  "bold": "true",
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 90988,
+              "y": 2323,
+              "width": 5074,
+              "height": 5290,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "5290",
+                "id": "116",
+                "type-v2": "text",
+                "w": "5074",
+                "x": "90988",
+                "y": "2323",
+                "_normalized_type": "text",
+                "_title_text": "Connect",
+                "_text_runs": [
+                  {
+                    "text": "Connect",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

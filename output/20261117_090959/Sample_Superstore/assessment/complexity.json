@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "rule_and_graph_based_complexity",
+  "scoring_note": "POC heuristic scoring. Data-model scoring uses the strongest structural signal to reduce double-counting of correlated topology metrics. Thresholds should be calibrated using real migration outcomes before production use.",
+  "workbooks": [
+    {
+      "workbook_name": "Sample_Superstore",
+      "graph_metrics": {
+        "status": "AVAILABLE",
+        "graph_quality_status": "PASS",
+        "physical_object_count": 3,
+        "physical_bound_field_count": 25,
+        "source_relationship_count": 2,
+        "resolved_source_relationship_count": 2,
+        "unresolved_source_relationship_count": 0,
+        "source_relationship_field_pair_count": 2,
+        "composite_relationship_count": 0,
+        "calculation_dependency_count": 23,
+        "calculations_with_dependencies": 13,
+        "field_reference_count": 24,
+        "parameter_reference_count": 5,
+        "worksheet_calculation_use_count": 57,
+        "worksheet_parameter_use_count": 8,
+        "dashboard_worksheet_count": 9,
+        "max_dependency_depth": 2,
+        "cycle_detected": false
+      },
+      "scores": {
+        "data_model": {
+          "score": 2,
+          "data_source_count": 1,
+          "physical_object_count": 3,
+          "source_relationship_count": 2,
+          "resolved_source_relationship_count": 2,
+          "unresolved_source_relationship_count": 0,
+          "source_relationship_field_pair_count": 2,
+          "composite_relationship_count": 0,
+          "physical_bound_field_count": 25,
+          "field_count": 53,
+          "datasource_band": 0,
+          "topology_band": 1,
+          "field_volume_band": 1,
+          "structural_band": 1,
+          "topology_consistency_status": "PASS",
+          "reasons": [
+            "Tableau datasource containers: 1.",
+            "Physical source objects detected: 3.",
+            "Source relationships detected: 2 (2 resolved, 0 unresolved).",
+            "High field count detected: 53."
+          ]
+        },
+        "calculations": {
+          "score": 5,
+          "calculation_count": 28,
+          "lod_count": 8,
+          "table_calculation_count": 2,
+          "parameter_calculation_count": 5,
+          "date_calculation_count": 9,
+          "calculation_dependency_count": 23,
+          "calculations_with_dependencies": 13,
+          "max_dependency_depth": 2,
+          "cycle_detected": false,
+          "reasons": [
+            "Calculation count is 28.",
+            "LOD expressions detected: 8",
+            "Table calculations detected: 2",
+            "Parameter-driven calculations detected: 5",
+            "Date calculations detected: 9",
+            "Calculation dependency relationships detected: 23",
+            "Calculations depending on other calculations: 13",
+            "Maximum calculation dependency depth: 2"
+          ]
+        },
+        "visuals": {
+          "score": 2,
+          "worksheet_count": 12,
+          "dashboard_count": 1,
+          "mark_classes": [
+            "Automatic",
+            "Bar"
+          ],
+          "mark_class_count": 2,
+          "reasons": [
+            "Worksheet count is 12."
+          ]
+        },
+        "interactions": {
+          "score": 5,
+          "parameter_count": 2,
+          "filter_count": 16,
+          "dashboard_worksheet_count": 9,
+          "parameter_reference_count": 5,
+          "worksheet_parameter_use_count": 8,
+          "reasons": [
+            "Parameters detected: 2",
+            "Worksheet filters detected: 16",
+            "High number of worksheet filters detected.",
+            "Dashboard worksheet components detected: 9",
+            "Calculation-to-parameter relationships detected: 5",
+            "Worksheet-to-parameter relationships detected: 8"
+          ]
+        },
+        "security": {
+          "score": null,
+          "status": "NOT_ASSESSED",
+          "reasons": [
+            "Security metadata is not yet available in the canonical model."
+          ]
+        }
+      },
+      "assessed_categories": [
+        "data_model",
+        "calculations",
+        "visuals",
+        "interactions"
+      ],
+      "unassessed_categories": [
+        "security"
+      ],
+      "overall_score": 3.5,
+      "classification": "AMBER",
+      "recommendation": "Automation plus developer review"
+    }
+  ]
+}

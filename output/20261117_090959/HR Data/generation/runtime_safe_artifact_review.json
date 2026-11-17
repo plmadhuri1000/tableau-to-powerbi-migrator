@@ -1,0 +1,136 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 0,
+    "review_dax_unresolved": 1,
+    "review_visuals_forced_for_artifact": 1,
+    "deferred_filters": 2,
+    "omitted_calculations": 0
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [],
+    "materialized_review_objects": [
+      "Age (bin)",
+      "Attrition Count",
+      "Attrition Count (2)"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "calculation": "MIN(1)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "calculation": "Attrition Count"
+      },
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "calculation": "Attrition Count (2)"
+      },
+      {
+        "visual": "Attrition by Gender",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "Attrition by Gender",
+        "calculation": "Attrition Count"
+      },
+      {
+        "visual": "Department Wise Attrition",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "Department Wise Attrition",
+        "calculation": "Attrition Count"
+      },
+      {
+        "visual": "Education Field Wise Attrition",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "Education Field Wise Attrition",
+        "calculation": "Attrition Count"
+      },
+      {
+        "visual": "Job Satisfaction Rating",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "No. Of Employee By Age Group",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "kpi",
+        "calculation": "Age (bin)"
+      },
+      {
+        "visual": "kpi",
+        "calculation": "Attrition Count"
+      },
+      {
+        "visual": "kpi",
+        "calculation": "Attrition Rate"
+      },
+      {
+        "visual": "kpi",
+        "calculation": "Active Employees"
+      },
+      {
+        "visual": "kpi",
+        "calculation": "Attrition Count (2)"
+      }
+    ],
+    "field_bindings_removed": [],
+    "visuals_sanitized": [
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "visual_type": "PIE_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "Attrition Rate by Gender For Different Age Group",
+        "workbook": "HR Data",
+        "removed": 1
+      }
+    ],
+    "visuals_losing_field_bindings": []
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "Attrition Rate by Gender For Different Age Group",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "MIN(1)"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "NOTHING_TO_APPLY",
+    "formats_applied": 0,
+    "data_categories_applied": 0,
+    "unmapped_formats": [],
+    "changes": [],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 3\nColumns      : 42\nCalculated cols: 3\nMeasures     : 2\nParameters   : 1\nPages        : 2\nVisuals      : 9\nReview items : 11\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\HR Data.pbip"
+}

@@ -1,0 +1,103 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\KPI Designs.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/tableau-temp/TEMP_00va74o1qglszu17rfuve0mq9mlj.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\KPI Designs\\materialized_source\\raw_hyper\\bf27db65d1__TEMP_00va74o1qglszu17rfuve0mq9mlj.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\KPI Designs\\materialized_source\\tables\\01__Extract__Extract.csv",
+          "row_count": 7514,
+          "column_count": 18,
+          "columns": [
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Mode",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Segment",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Country/Region",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "City",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "State",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Postal Code",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Region",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sub-Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sales",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Quantity",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Discount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Profit",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 1,
+    "table_count": 1,
+    "total_row_count": 7514,
+    "total_column_count": 18
+  },
+  "review_items": []
+}

@@ -1,0 +1,187 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\HR Data.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/Extracts/federated_092vy9n0lnd62s1acef5t0.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\materialized_source\\raw_hyper\\0284a9e4a1__federated_092vy9n0lnd62s1acef5t0.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Extract",
+          "hyper_table_reference": "\"Extract\".\"Extract\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\materialized_source\\tables\\01__Extract__Extract.csv",
+          "row_count": 1470,
+          "column_count": 39,
+          "columns": [
+            {
+              "name": "Attrition",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Business Travel",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "CF_age band",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "CF_attrition label",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Department",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Education Field",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "emp no",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Employee Number",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Gender",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Job Role",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Marital Status",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Over Time",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Over18",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Training Times Last Year",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Age",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "CF_current Employee",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Daily Rate",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Distance From Home",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Education",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Employee Count",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Environment Satisfaction",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Hourly Rate",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Job Involvement",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Job Level",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Job Satisfaction",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Monthly Income",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Monthly Rate",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Num Companies Worked",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Percent Salary Hike",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Performance Rating",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Relationship Satisfaction",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Standard Hours",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Stock Option Level",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Total Working Years",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Work Life Balance",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Years At Company",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Years In Current Role",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Years Since Last Promotion",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Years With Curr Manager",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 1,
+    "table_count": 1,
+    "total_row_count": 1470,
+    "total_column_count": 39
+  },
+  "review_items": []
+}

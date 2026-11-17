@@ -1,0 +1,157 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "sales dashboard",
+      "review_visuals_evaluated": 12,
+      "promoted_to_planned": 2,
+      "remaining_review_required": 10,
+      "visuals": [
+        {
+          "source_worksheet_name": "Customer Distribution",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Nr. of Orders per Customers"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Customers",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:PY Customers ",
+            "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Customers]}",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Orders",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Customers",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Orders",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:PY Orders ",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Orders",
+            "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Orders]}",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Profit",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Profit]}",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Profit",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Quantity",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:CY Quantity",
+            "CALCULATION_NOT_MATERIALIZABLE:{SUM([Quantity])}",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Quantity",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Sales",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Sales",
+            "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Sales]}",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Quantity",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "KPI Sales Per Customers",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:{[CY Sales per Customer]}",
+            "CALCULATION_NOT_MATERIALIZABLE:Min/Max Sales per Customers",
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Legend KPI",
+          "target_visual_type": "MULTI_ROW_CARD",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Legend Subcategory",
+          "target_visual_type": "MULTI_ROW_CARD",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Subcategory Comparison",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:KPI CY Less PY"
+          ]
+        },
+        {
+          "source_worksheet_name": "Top Customers",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:CY Orders",
+            "CALCULATION_NOT_MATERIALIZABLE:INDEX()",
+            "CALCULATION_NOT_MATERIALIZABLE:CY Profit",
+            "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN"
+          ]
+        },
+        {
+          "source_worksheet_name": "Weekly Trends",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:KPI Sales Avg",
+            "CALCULATION_NOT_MATERIALIZABLE:KPI Profit Avg ",
+            "TABLEAU_WEEK_GRAIN_NOT_MATERIALIZED:Order Date"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 12,
+    "promoted_to_planned": 2,
+    "remaining_review_required": 10
+  }
+}

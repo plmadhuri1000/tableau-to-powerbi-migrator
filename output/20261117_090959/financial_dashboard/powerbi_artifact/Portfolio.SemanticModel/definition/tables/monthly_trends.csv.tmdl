@@ -1,0 +1,112 @@
+table 'monthly_trends.csv'
+	lineageTag: c9e3a77c-97bf-415b-8305-b02708a15bf2
+
+	column tx_year
+		dataType: int64
+		lineageTag: 0469a126-9a37-4efb-b8bd-ee88d58716ce
+		summarizeBy: none
+		sourceColumn: "tx_year"
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_month
+		dataType: int64
+		lineageTag: 2f1dafc8-6e8e-4fe4-b136-7682f0d8da9d
+		summarizeBy: none
+		sourceColumn: "tx_month"
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_type
+		dataType: string
+		lineageTag: ffea27fe-2d10-412f-a7c5-355d6a0b7920
+		summarizeBy: none
+		sourceColumn: "transaction_type"
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_count
+		dataType: int64
+		lineageTag: 793d7345-a48d-4c13-b967-b9efe5ef83d4
+		summarizeBy: sum
+		sourceColumn: "tx_count"
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_volume
+		dataType: double
+		lineageTag: 63204033-a324-4f87-a188-df9af56711d5
+		summarizeBy: sum
+		sourceColumn: "total_volume"
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_amount
+		dataType: double
+		lineageTag: 47db2ec9-808a-4434-96f6-550af0a07bbc
+		summarizeBy: sum
+		sourceColumn: "avg_amount"
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_month
+		dataType: dateTime
+		lineageTag: 190732f2-d1d7-4117-910e-7e4716038b82
+		summarizeBy: none
+		sourceColumn: "year_month"
+
+		annotation SummarizationSetBy = Automatic
+
+	column mom_volume_pct
+		dataType: double
+		lineageTag: 0900f1a3-18de-43b6-b65d-01ddeb3ea274
+		summarizeBy: sum
+		sourceColumn: "mom_volume_pct"
+
+		annotation SummarizationSetBy = Automatic
+
+	column year_month__TableauMonthOfYear
+		dataType: int64
+		isHidden
+		lineageTag: 04bf4e1c-be5d-4b02-9e11-e9ec04be03ac
+		summarizeBy: none
+		sourceColumn: "year_month__TableauMonthOfYear"
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tx Year (copy)' = 'monthly_trends.csv'[tx_year]
+		dataType: int64
+		lineageTag: c2c28501-82ce-45e7-93b9-95850a6557f9
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column '[Tx Year (copy) (date)]' = DATE('monthly_trends.csv'[Tx Year (copy)], 1, 1)
+		dataType: dateTime
+		lineageTag: 36605887-b1c4-41a4-9107-cd0684e2a74a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'monthly_trends.csv_Partition' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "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",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"tx_year", "tx_month", "transaction_type", "tx_count", "total_volume", "avg_amount", "year_month", "mom_volume_pct"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"tx_year", Int64.Type}, {"tx_month", Int64.Type}, {"transaction_type", type text}, {"tx_count", Int64.Type}, {"total_volume", type number}, {"avg_amount", type number}, {"year_month", type date}, {"mom_volume_pct", type number}}),
+			    DatePart1 = Table.AddColumn(Typed, "year_month__TableauMonthOfYear", each let v = Record.Field(_, "year_month") in if v = null then null else Date.Month(Date.From(v)), Int64.Type)
+			in
+			    DatePart1
+
+	annotation PBI_ResultType = Table

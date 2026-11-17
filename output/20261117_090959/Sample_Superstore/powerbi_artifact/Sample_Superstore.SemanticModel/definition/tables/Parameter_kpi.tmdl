@@ -1,0 +1,21 @@
+table Parameter_kpi
+	lineageTag: c17d5857-c295-47ee-93e6-5a6d7a9a92a8
+
+	column Value
+		dataType: string
+		lineageTag: f36727e0-d7a1-46ea-ad55-b7102e3a1352
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_kpi_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{"Discount"}, {"Sales"}, {"Profit"}, {"Quantity"}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

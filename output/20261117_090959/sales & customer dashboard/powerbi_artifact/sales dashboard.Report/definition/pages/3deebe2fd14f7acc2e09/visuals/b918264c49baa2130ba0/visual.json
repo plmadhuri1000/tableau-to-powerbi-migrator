@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "b918264c49baa2130ba0",
+  "position": {
+    "x": 24.0,
+    "y": 488.0,
+    "z": 4,
+    "height": 156.0,
+    "width": 1232.0,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "PY Customers   -  REVIEW_ONLY_PERIOD_DISTINCT_COUNT"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Axis: unknown"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOT converted into the model. Check values against Tableau before adopting this DAX."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Check: Counts distinct Customer ID for the year selected in the parameter. Confirm the date column and that the Tableau calculation is only used as a distinct count."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = (SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1)))"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "status": "APPLIED",
+  "formats_applied": 10,
+  "data_categories_applied": 4,
+  "unmapped_formats": [],
+  "changes": [
+    {
+      "table": "MigrationMeasures",
+      "object": "Profit Margin %",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Avg Discount",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Avg Order Value",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\\$#,0"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Revenue per Customer",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\\$#,0"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Revenue Lost to Discount",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\\$#,0.00"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Loss from Unprofitable Orders",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\\$#,0.00"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Country",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "Country"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "City",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "City"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "State",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "StateOrProvince"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Postal Code",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "PostalCode"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Sales",
+      "kind": "column",
+      "property": "formatString",
+      "value": "\\$#,0.00"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Discount",
+      "kind": "column",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Profit",
+      "kind": "column",
+      "property": "formatString",
+      "value": "\\$#,0.00"
+    },
+    {
+      "table": "superstore.csv",
+      "object": "Days to Ship",
+      "kind": "column",
+      "property": "formatString",
+      "value": "#,##0.0;-#,##0.0"
+    }
+  ],
+  "assumptions": [
+    "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+    "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+  ]
+}

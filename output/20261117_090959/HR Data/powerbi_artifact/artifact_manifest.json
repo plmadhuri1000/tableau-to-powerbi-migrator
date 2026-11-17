@@ -1,0 +1,128 @@
+{
+  "artifact_type": "POWER_BI_PROJECT",
+  "generation_status": "GENERATED_WITH_REVIEW",
+  "workbook_name": "HR Data",
+  "source_manifest": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\materialized_source\\source_manifest.json",
+  "pbip_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\HR Data.pbip",
+  "report_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\HR Data.Report",
+  "semantic_model_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\HR Data.SemanticModel",
+  "summary": {
+    "semantic_tables_generated": 3,
+    "physical_columns_generated": 42,
+    "calculated_columns_generated": 3,
+    "measures_generated": 2,
+    "parameters_generated": 1,
+    "pages_generated": 2,
+    "visuals_generated": 9,
+    "planned_visuals": 7,
+    "worksheet_visuals_generated": 6,
+    "worksheet_visual_keys_generated": [
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V007",
+      "V008"
+    ],
+    "worksheet_visual_previews_generated": 0,
+    "worksheet_visual_preview_keys": [],
+    "unfiltered_diagnostic_previews_generated": 0,
+    "worksheet_visuals_suppressed": 2,
+    "worksheet_visual_keys_suppressed": [
+      "V001",
+      "V006"
+    ],
+    "parameter_controls_generated": 1,
+    "static_zones_generated": 2,
+    "review_item_count": 11
+  },
+  "review_items": [
+    {
+      "code": "SOURCE_TABLE_MATCHED_BY_COLUMN_LINEAGE",
+      "source": "HR data",
+      "message": "The packaged Hyper extract used a different physical table name; the source table was matched deterministically from its planned physical-column lineage."
+    },
+    {
+      "code": "VISUAL_REVIEW_GATE",
+      "source": "KPI",
+      "message": "Status REVIEW_REQUIRED; not materialized."
+    },
+    {
+      "code": "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED",
+      "source": "kpi",
+      "visual_key": "V008",
+      "message": "Initial unselected action filter has no fixed row restriction. Default chart view retained, but the interactive Tableau dashboard action is not recreated; requires developer review."
+    },
+    {
+      "code": "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED",
+      "source": "Department Wise Attrition",
+      "visual_key": "V003",
+      "message": "Initial unselected action filter has no fixed row restriction. Default chart view retained, but the interactive Tableau dashboard action is not recreated; requires developer review."
+    },
+    {
+      "code": "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED",
+      "source": "No. Of Employee By Age Group",
+      "visual_key": "V007",
+      "message": "Initial unselected action filter has no fixed row restriction. Default chart view retained, but the interactive Tableau dashboard action is not recreated; requires developer review."
+    },
+    {
+      "code": "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED",
+      "source": "Job Satisfaction Rating",
+      "visual_key": "V005",
+      "message": "Initial unselected action filter has no fixed row restriction. Default chart view retained, but the interactive Tableau dashboard action is not recreated; requires developer review."
+    },
+    {
+      "code": "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED",
+      "source": "Education Field Wise Attrition",
+      "visual_key": "V004",
+      "message": "Initial unselected action filter has no fixed row restriction. Default chart view retained, but the interactive Tableau dashboard action is not recreated; requires developer review."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Dashboard 1",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Attrition Rate by Gender For Different Age Group",
+      "visual_key": "V001",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Attrition Rate by Gender For Different Age Group",
+      "visual_key": "V001",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "KPI",
+      "visual_key": "V006",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=REVIEW_REQUIRED; reason=TARGET_VISUAL_TYPE_NOT_MATERIALIZABLE."
+    }
+  ],
+  "structural_validation": {
+    "status": "PASS",
+    "issue_count": 0,
+    "issues": [],
+    "visuals_inspected": 13
+  },
+  "worksheet_emission_audit": {
+    "source_worksheets": 8,
+    "native_worksheet_visuals": 6,
+    "review_previews": 0,
+    "suppressed_worksheets": 2,
+    "other_report_visuals": 3,
+    "physically_verified": true
+  },
+  "worksheet_emission_audit_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\HR Data\\powerbi_artifact\\worksheet_emission_audit.json",
+  "data_source_portability": {
+    "embedded_extract_tables": [
+      "HR data"
+    ],
+    "local_path_required_tables": [],
+    "inline_limit_bytes": 8388608
+  },
+  "power_bi_desktop_validation": "NOT_RUN",
+  "pbix_generated": false
+}

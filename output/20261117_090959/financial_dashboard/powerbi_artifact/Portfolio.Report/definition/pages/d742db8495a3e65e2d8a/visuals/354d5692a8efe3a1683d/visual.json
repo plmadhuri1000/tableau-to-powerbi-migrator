@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "354d5692a8efe3a1683d",
+  "position": {
+    "x": 961.8432,
+    "y": 105.08859,
+    "z": 2004,
+    "height": 32.993480000000005,
+    "width": 130.2016,
+    "tabOrder": 2004
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "TXNS",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#ffffff",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "Channel",
+                    "textStyle": {
+                      "fontSize": "8pt",
+                      "color": "#e6e6e6"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

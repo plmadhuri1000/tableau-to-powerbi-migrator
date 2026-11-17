@@ -1,0 +1,40 @@
+table People
+	lineageTag: 52865b62-7f0d-49c6-8349-a93fca57098f
+
+	column Person
+		dataType: string
+		lineageTag: 97de5401-f9d4-4388-b963-a69cc92c06fd
+		summarizeBy: none
+		sourceColumn: "Person"
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: e640208e-a6ca-4e34-9bd2-e74e35d9fc98
+		summarizeBy: none
+		sourceColumn: "Region"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition People_Partition = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "H4sIAAAAAAAC/3u/e39AalFxfp5OUGp6Zn4eL5djXl6igmNeSlFqYkqmTnhqcQkvl3NGaXK2gm9iemqqjmsiSMQ7NSenUiE8MycnMzG3WMc5Na+kKDEHqDKxuDgRqDlRwakISOeX6wTnl5Zk8HIBAPwS0GBpAAAA",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"Person", "Region"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"Person", type text}, {"Region", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

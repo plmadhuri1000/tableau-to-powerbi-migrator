@@ -1,0 +1,11 @@
+{
+  "status": "NOTHING_TO_APPLY",
+  "formats_applied": 0,
+  "data_categories_applied": 0,
+  "unmapped_formats": [],
+  "changes": [],
+  "assumptions": [
+    "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+    "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+  ]
+}

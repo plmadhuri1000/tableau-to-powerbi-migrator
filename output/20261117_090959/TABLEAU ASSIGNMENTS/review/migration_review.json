@@ -1,0 +1,112 @@
+{
+  "review_type": "AI_MIGRATION_REVIEW",
+  "generation_status": "COMPLETED",
+  "workbook_name": "TABLEAU ASSIGNMENT 123",
+  "readiness": "READY_WITH_REVIEW",
+  "deterministic_assessment": {
+    "readiness": "READY_WITH_REVIEW",
+    "hard_blockers": [],
+    "review_items": [
+      "8 worksheet visual(s) remain semantically review-required.",
+      "Security requires Power BI developer validation before deployment."
+    ],
+    "facts": {
+      "artifact_validation_status": "PASS_WITH_REVIEW",
+      "artifact_validation_errors": 0,
+      "artifact_validation_blockers": 0,
+      "optimization_blockers": 0,
+      "security_status": "NOT_ASSESSED",
+      "review_required_visual_count": 8,
+      "unsupported_visual_count": 0
+    }
+  },
+  "ai_review": {
+    "readiness": "READY_WITH_REVIEW",
+    "executive_summary": "Structural validation passed with review items and no deployment blockers. Functional migration is not established: 6 of 16 source worksheet visuals were suppressed, 8 remain semantically review-required, and security is not assessed.",
+    "migration_strengths": [
+      "Artifact validation reported zero errors and zero deployment blockers.",
+      "The generated artifact contains 4 pages, 19 visuals, 12 semantic tables, 13 measures, and 3 relationships.",
+      "No unsupported visuals or unsupported DAX translations were reported."
+    ],
+    "developer_review_priorities": [
+      {
+        "priority": "HIGH",
+        "category": "VISUAL",
+        "title": "Validate review-required worksheet visuals",
+        "reason": "Eight visuals remain semantically review-required: AS...6(1), AS...6(2), AS..5(1), AS..5(3), AS..5(4), AS..5(5), SBCat, and Sales kpi. Some have unresolved axes, filters, or Tableau special-filter members.",
+        "developer_action": "Compare values, bindings, filters, parameter behavior, ranking, sorting, labels, and totals with Tableau; resolve missing or ambiguous bindings without substituting unrelated measures.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "DAX",
+        "title": "Validate review-required calculations and missing dependencies",
+        "reason": "19 calculations require review. Product metric tools is deferred due to missing product order total, product profit total, and product sales total; Order as per customer (bin) lacks Order as per customer; % growth lacks Total current year profit and total previous year profit. Bindings for Order as per customer (bin) and % growth were removed from AS..5(3) and AS..5(5), respectively.",
+        "developer_action": "Reconcile calculations with Tableau semantics and results, resolve the listed dependencies, and verify affected visuals retain the required data bindings.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "SECURITY",
+        "title": "Assess and validate Power BI security",
+        "reason": "Security status is NOT_ASSESSED; workbook metadata does not establish whether user filters, entitlements, permissions, or external security rules apply.",
+        "developer_action": "Confirm source security requirements and implement and test the required Power BI RLS and permissions before deployment.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "MODEL",
+        "title": "Validate relationship semantics",
+        "reason": "Three relationships were generated, but cardinality, filter direction, active state, and key-role semantics remain review-gated.",
+        "developer_action": "Verify one-side uniqueness, cardinality, cross-filter direction, and active state against source behavior and business expectations.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "MODEL",
+        "title": "Test migrated parameter behavior",
+        "reason": "Generated parameter artifacts do not establish equivalent Tableau interaction behavior.",
+        "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions for Metrics, View By, Metric, and Select Metrics.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VISUAL",
+        "title": "Review dashboard layout fidelity",
+        "reason": "Transformed Tableau placements do not guarantee pixel-perfect layout or responsive behavior.",
+        "developer_action": "Inspect spacing, overlap, titles, alignment, responsiveness, and readability for AS..5(5) and Dashboard in Power BI Desktop.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "LOW",
+        "category": "PERFORMANCE",
+        "title": "Review dense visual bindings",
+        "reason": "Several report objects have many bound fields or calculations, which may affect maintainability or query complexity.",
+        "developer_action": "Inspect bindings on AS...6(1), AS..5(5), Order By State, SBCat, and Sls By Segment; simplify only where intended Tableau behavior is preserved.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "VALIDATION",
+        "title": "Investigate suppressed source worksheet visuals",
+        "reason": "6 of 16 source worksheet visuals were suppressed; structural validity does not establish functional dashboard migration.",
+        "developer_action": "Review source-to-target coverage and determine whether the suppressed visuals are required before approving functional completeness.",
+        "deployment_blocker": false
+      }
+    ],
+    "deployment_recommendation": "Do not treat structural validation as proof of functional or semantic parity. Complete the developer reviews, including security validation and investigation of suppressed visuals, before deployment; deterministic evidence reports no hard deployment blockers.",
+    "confidence": 0.98,
+    "ai_proposed_readiness": "READY_WITH_REVIEW",
+    "deterministic_readiness": "READY_WITH_REVIEW",
+    "deterministic_gate_applied": false,
+    "ai_status": "COMPLETED"
+  },
+  "ai_error": null,
+  "review_rules": {
+    "deterministic_validation_authoritative": true,
+    "ai_cannot_promote_blocked_to_ready": true,
+    "ai_cannot_remove_review_requirements": true,
+    "security_review_preserved": true,
+    "human_signoff_required_before_deployment": true
+  }
+}

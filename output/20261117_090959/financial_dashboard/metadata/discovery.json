@@ -1,0 +1,287 @@
+{
+  "input_file": "financial_dashboard.twbx",
+  "packaged_files": [
+    "Portfolio.twb",
+    "Data/Datasources/hourly_heatmap.hyper",
+    "Data/tableau-temp/#TableauTemp_0hauxwh1x7rlwt0zton47061klaw.hyper",
+    "Data/tableau-temp/#TableauTemp_10qaxiz1ry7tcj10j3zyp06of3ox.hyper",
+    "Data/tableau-temp/#TableauTemp_07xkxpm1g7dgup15k0uvf1be2yll.hyper",
+    "Image/Tableau_Dashboard.png",
+    "Data/.~Portfolio__4735.twbr Files/top_accounts.hyper",
+    "Image/date_range_97dp_999999_FILL0_wght400_GRAD0_opsz48.png",
+    "Image/download_for_offline_97dp_FFFFFF_FILL0_wght400_GRAD0_opsz48.png",
+    "Image/linkedin_logo_icon_189254.png"
+  ],
+  "hyper_files": [
+    "Data/Datasources/hourly_heatmap.hyper",
+    "Data/tableau-temp/#TableauTemp_0hauxwh1x7rlwt0zton47061klaw.hyper",
+    "Data/tableau-temp/#TableauTemp_10qaxiz1ry7tcj10j3zyp06of3ox.hyper",
+    "Data/tableau-temp/#TableauTemp_07xkxpm1g7dgup15k0uvf1be2yll.hyper",
+    "Data/.~Portfolio__4735.twbr Files/top_accounts.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Accounts Risk",
+        "Avg",
+        "Avg category",
+        "Background",
+        "Channel TX",
+        "Days Week",
+        "Merchant",
+        "Table Accounts",
+        "Trx",
+        "Volume",
+        "Volume Month",
+        "Volume category",
+        "trx category"
+      ],
+      "dashboards": [
+        "Dashboard 2"
+      ],
+      "data_sources": [
+        {
+          "id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "name": "hourly_heatmap",
+          "declared_column_count": 7,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_0208706954313736]",
+              "name": "Day ",
+              "formula": "DATEADD(\n    'day',\n    CASE LOWER([day_of_week])   \n        WHEN 'monday'    THEN 0\n        WHEN 'tuesday'   THEN 1\n        WHEN 'wednesday' THEN 2\n        WHEN 'thursday'  THEN 3\n        WHEN 'friday'    THEN 4\n        WHEN 'saturday'  THEN 5\n        WHEN 'sunday'    THEN 6\n    END,\n    #2024-01-01#   \n)"
+            }
+          ]
+        },
+        {
+          "id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "name": "channel_performance",
+          "declared_column_count": 13,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_0922977995186188]",
+              "name": "Index",
+              "formula": "350000- INDEX()"
+            },
+            {
+              "id": "[Calculation_0922977995317261]",
+              "name": "Tx Value",
+              "formula": "WINDOW_MAX(MAX([tx_count]))"
+            },
+            {
+              "id": "[Calculation_0922977995493390]",
+              "name": "Rows",
+              "formula": "IF [Calculation_0922977995186188] <= [Calculation_0922977995317261] then\n[Calculation_0922977995186188]\nELSE\nNULL\nEND"
+            },
+            {
+              "id": "[Path (bin)]",
+              "name": "Path (bin)",
+              "formula": "[path]"
+            }
+          ]
+        },
+        {
+          "id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "name": "merchant_categories",
+          "declared_column_count": 12,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_0208706924564482]",
+              "name": "[X Axis - Rank]",
+              "formula": "MIN(0.0)"
+            },
+            {
+              "id": "[Calculation_0208706924806147]",
+              "name": "X Axis - Text ",
+              "formula": "MIN(0.0)"
+            },
+            {
+              "id": "[Calculation_0208706924941316]",
+              "name": "X Axis - Bar",
+              "formula": "MIN(0.0)"
+            },
+            {
+              "id": "[Calculation_0208706928971781]",
+              "name": "CY Volume",
+              "formula": "SUM({FIXED [merchant_category] : SUM ([total_volume])})"
+            }
+          ]
+        },
+        {
+          "id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "name": "monthly_trends",
+          "declared_column_count": 29,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_0147889985499140]",
+              "name": "Min(0.0)",
+              "formula": "Min(0.0)"
+            },
+            {
+              "id": "[Calculation_0147889985904645]",
+              "name": "Current Year Profit",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)"
+            },
+            {
+              "id": "[Calculation_0147889990430726]",
+              "name": "Current Year trx",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)"
+            },
+            {
+              "id": "[Calculation_0147889990877191]",
+              "name": "Previous Year trx",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [tx_count] END)"
+            },
+            {
+              "id": "[Calculation_0147889991122952]",
+              "name": "Differences trx",
+              "formula": "([Calculation_0147889990430726]) - ([Calculation_0147889990877191])"
+            },
+            {
+              "id": "[Calculation_0147889991389193]",
+              "name": "Color difference in trx",
+              "formula": "IF [Calculation_0147889991122952] < 0 THEN \"negative\" ELSEIF \n[Calculation_0147889991122952] > 0 THEN \"positive\"\nELSE \"equal\" END"
+            },
+            {
+              "id": "[Calculation_0147889992347658]",
+              "name": "Percentage Difference In trx",
+              "formula": "([Calculation_0147889990430726] - [Calculation_0147889990877191]) / ([Calculation_0147889990877191])"
+            },
+            {
+              "id": "[Calculation_0730013218402304]",
+              "name": "Total Volume  ",
+              "formula": "SUM([total_volume])"
+            },
+            {
+              "id": "[Calculation_0784920136671232]",
+              "name": "X",
+              "formula": "1080"
+            },
+            {
+              "id": "[Calculation_0784920136794113]",
+              "name": "Y",
+              "formula": "1460"
+            },
+            {
+              "id": "[Current Year Profit (copy)_0922977976049666]",
+              "name": "Current Year Profit Volume",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)"
+            },
+            {
+              "id": "[Current Year Profit Volume (copy)_0922977985568772]",
+              "name": "Current Year Profit Avg",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)"
+            },
+            {
+              "id": "[Current Year Volume (copy)_0922977985863686]",
+              "name": "Current Year Avg",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)"
+            },
+            {
+              "id": "[Current Year trx (copy)_0922977972490240]",
+              "name": "Current Year Volume",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)"
+            },
+            {
+              "id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+              "name": "Percentage Difference In Avg",
+              "formula": "([Current Year Volume (copy)_0922977985863686] - [Previous Year Volume (copy)_0922977985945607]) / ([Previous Year Volume (copy)_0922977985945607])"
+            },
+            {
+              "id": "[Percentage Difference In trx (copy)_0922977976344579]",
+              "name": "Percentage Difference In Volume",
+              "formula": "([Current Year trx (copy)_0922977972490240] - [Previous Year trx (copy)_0922977975717889]) / ([Previous Year trx (copy)_0922977975717889])"
+            },
+            {
+              "id": "[Previous Year Volume (copy)_0922977985945607]",
+              "name": "Previous Year Avg",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [avg_amount] END)"
+            },
+            {
+              "id": "[Previous Year trx (copy)_0922977975717889]",
+              "name": "Previous Year Volume",
+              "formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)"
+            },
+            {
+              "id": "[Tx Year (copy) (date)]",
+              "name": "[Tx Year (copy) (date)]",
+              "formula": "MAKEDATE( [Tx Year (copy)_0208706969559049], 1, 1 )"
+            },
+            {
+              "id": "[Tx Year (copy)_0208706969559049]",
+              "name": "Tx Year (copy)",
+              "formula": "[tx_year]"
+            },
+            {
+              "id": "[Calculation_0147889985028097]",
+              "name": "Min(-1.0)",
+              "formula": "Min(-1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Avg",
+                "Trx",
+                "Volume"
+              ]
+            },
+            {
+              "id": "[Calculation_0922977987624971]",
+              "name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+              "formula": "WINDOW_MAX(([Current Year Volume (copy)_0922977985863686]))*1.5",
+              "scope": "worksheet",
+              "worksheets": [
+                "Avg category"
+              ]
+            },
+            {
+              "id": "[Calculation_0147889995083788]",
+              "name": "WINDOW_MAX(([Current Year trx]))*1.5",
+              "formula": "WINDOW_MAX(([Calculation_0147889990430726]))*1.5",
+              "scope": "worksheet",
+              "worksheets": [
+                "Volume category",
+                "trx category"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "federated.08zkm120gp8the146940x0pqduh2",
+          "name": "top_accounts",
+          "declared_column_count": 15,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_0613946879557633]",
+              "name": "Int Risk",
+              "formula": "IF [account_type] = \"CHECKING\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 0.5\nELSEIF [account_type] = \"SAVINGS\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN 8.5\nELSEIF [account_type] = \"INVESTMENT\" \nAND [risk_profile] != [Parameters].[Parameter 2]\nTHEN -1 + [Calculation_0613946881798146]\nEND"
+            },
+            {
+              "id": "[Calculation_0613946881798146]",
+              "name": "Risk | int",
+              "formula": "IF [account_type] = \"HIGH\"\nTHEN 1.5\nELSEIF [account_type] = \"LOW\"\nTHEN 4.5\nELSEIF [account_type] = \"MEDIUM\"\nTHEN 7.5\nEND"
+            },
+            {
+              "id": "[Calculation_0613946884128772]",
+              "name": "Risk | TF",
+              "formula": "[risk_profile] = [Parameters].[Parameter 2]"
+            },
+            {
+              "id": "[Calculation_0613946885046277]",
+              "name": "TRUE",
+              "formula": "TRUE"
+            },
+            {
+              "id": "[Calculation_0613946885099526]",
+              "name": "FALSE",
+              "formula": "FALSE"
+            }
+          ]
+        }
+      ],
+      "definition_file": "Portfolio.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 10,
+    "total_uncompressed_bytes": 1189758,
+    "max_compression_ratio": 21.90374331550802
+  }
+}

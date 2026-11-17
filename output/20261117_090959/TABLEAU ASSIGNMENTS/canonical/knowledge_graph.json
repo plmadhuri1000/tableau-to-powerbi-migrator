@@ -1,0 +1,3749 @@
+{
+  "schema_version": "1.3",
+  "graph_type": "tableau_migration_knowledge_graph",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "TABLEAU ASSIGNMENTS.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "canonical_schema_version": "1.4",
+  "statistics": {
+    "node_count": 97,
+    "edge_count": 333,
+    "node_types": {
+      "workbook": 1,
+      "datasource": 2,
+      "physical_object": 5,
+      "field": 38,
+      "calculation": 26,
+      "source_relationship": 3,
+      "parameter": 4,
+      "worksheet": 16,
+      "dashboard": 2
+    },
+    "relationships": {
+      "CONTAINS": 24,
+      "HAS_PHYSICAL_OBJECT": 5,
+      "HAS_FIELD": 38,
+      "HAS_BOUND_FIELD": 36,
+      "HAS_CALCULATION": 26,
+      "HAS_SOURCE_RELATIONSHIP": 3,
+      "FIRST_ENDPOINT": 3,
+      "SECOND_ENDPOINT": 3,
+      "FIRST_RELATIONSHIP_FIELD": 3,
+      "SECOND_RELATIONSHIP_FIELD": 3,
+      "REFERENCES_FIELD": 34,
+      "REFERENCES_PARAMETER": 7,
+      "DEPENDS_ON": 11,
+      "USES_PARAMETER": 14,
+      "USES": 112,
+      "CONTAINS_WORKSHEET": 11
+    }
+  },
+  "diagnostics": {
+    "formula_reference_occurrences": 66,
+    "resolved_formula_reference_count": 62,
+    "unresolved_formula_reference_count": 4,
+    "ambiguous_formula_reference_count": 0,
+    "self_reference_count": 0,
+    "unresolved_worksheet_dependency_count": 0,
+    "ambiguous_worksheet_dependency_count": 0,
+    "physical_bound_field_count": 36,
+    "unresolved_physical_field_binding_count": 2,
+    "source_relationship_count": 3,
+    "resolved_source_relationship_count": 3,
+    "unresolved_source_relationship_count": 0,
+    "unresolved_formula_references": [
+      {
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "calculation_id": "[Calculation_1044835178577412111]",
+        "calculation_name": "Calculation3",
+        "reference": "[Calculation_1044835178577096718]",
+        "formula": "(ZN([Calculation_1044835178577096718]) - LOOKUP(ZN([Calculation_1044835178577096718]), -1)) / ABS(LOOKUP(ZN([Calculation_1044835178577096718]), -1))"
+      },
+      {
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "calculation_id": "[Calculation_1521935263121551364]",
+        "calculation_name": "Customer Group",
+        "reference": "[Customer ID Set]",
+        "formula": "IF [Customer ID Set] THEN 'Top 50 Customers'\r\nELSE 'Other Customers'\r\nEND"
+      }
+    ],
+    "ambiguous_formula_references": [],
+    "self_references": [],
+    "unresolved_worksheet_dependencies": [],
+    "ambiguous_worksheet_dependencies": [],
+    "unresolved_physical_field_bindings": [
+      {
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+        "field_id": "[:Measure Names]",
+        "field_name": "[:Measure Names]",
+        "binding_status": "UNBOUND",
+        "source_object_id": null
+      },
+      {
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+        "field_id": "[Product Name (group)]",
+        "field_name": "Product Groups",
+        "binding_status": "UNBOUND",
+        "source_object_id": null
+      }
+    ],
+    "unresolved_source_relationships": [],
+    "quality_status": "WARN",
+    "warnings": [
+      "Some calculation references could not be resolved.",
+      "Some physical Tableau fields could not be bound to source objects."
+    ]
+  },
+  "nodes": [
+    {
+      "id": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "type": "workbook",
+      "name": "TABLEAU ASSIGNMENT 123"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "type": "datasource",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "name": "Orders (sample_-_superstore)"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "type": "physical_object",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "name": "Orders",
+      "relation_type": "table",
+      "relation_name": "Orders",
+      "physical_table": "[Orders$]",
+      "connection_id": "excel-direct.0abmu1e18lmadd128y03u18nqbie",
+      "column_count": 21,
+      "columns": [
+        {
+          "name": "Row ID",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "Order Date",
+          "datatype": "date",
+          "ordinal": "2"
+        },
+        {
+          "name": "Ship Date",
+          "datatype": "date",
+          "ordinal": "3"
+        },
+        {
+          "name": "Ship Mode",
+          "datatype": "string",
+          "ordinal": "4"
+        },
+        {
+          "name": "Customer ID",
+          "datatype": "string",
+          "ordinal": "5"
+        },
+        {
+          "name": "Customer Name",
+          "datatype": "string",
+          "ordinal": "6"
+        },
+        {
+          "name": "Segment",
+          "datatype": "string",
+          "ordinal": "7"
+        },
+        {
+          "name": "Country",
+          "datatype": "string",
+          "ordinal": "8"
+        },
+        {
+          "name": "City",
+          "datatype": "string",
+          "ordinal": "9"
+        },
+        {
+          "name": "State",
+          "datatype": "string",
+          "ordinal": "10"
+        },
+        {
+          "name": "Postal Code",
+          "datatype": "integer",
+          "ordinal": "11"
+        },
+        {
+          "name": "Region",
+          "datatype": "string",
+          "ordinal": "12"
+        },
+        {
+          "name": "Product ID",
+          "datatype": "string",
+          "ordinal": "13"
+        },
+        {
+          "name": "Category",
+          "datatype": "string",
+          "ordinal": "14"
+        },
+        {
+          "name": "Sub-Category",
+          "datatype": "string",
+          "ordinal": "15"
+        },
+        {
+          "name": "Product Name",
+          "datatype": "string",
+          "ordinal": "16"
+        },
+        {
+          "name": "Sales",
+          "datatype": "real",
+          "ordinal": "17"
+        },
+        {
+          "name": "Quantity",
+          "datatype": "integer",
+          "ordinal": "18"
+        },
+        {
+          "name": "Discount",
+          "datatype": "real",
+          "ordinal": "19"
+        },
+        {
+          "name": "Profit",
+          "datatype": "real",
+          "ordinal": "20"
+        }
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Returns_AF77A88E89214604856454716BD94E18",
+      "type": "physical_object",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "object_id": "Returns_AF77A88E89214604856454716BD94E18",
+      "name": "Returns",
+      "relation_type": "table",
+      "relation_name": "Returns",
+      "physical_table": "[Returns$]",
+      "connection_id": "excel-direct.0abmu1e18lmadd128y03u18nqbie",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "Returned",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "type": "datasource",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "name": "netflix_titles+ (netflix_titles) (2)"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "type": "physical_object",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "name": "netflix_titles_cast",
+      "relation_type": "table",
+      "relation_name": "netflix_titles_cast",
+      "physical_table": "[netflix_titles_cast$]",
+      "connection_id": "excel-direct.0uou5271fbvwww1b0ojuw04sexe1",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "cast",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "show_id",
+          "datatype": "integer",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "type": "physical_object",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "name": "netflix_titles_category",
+      "relation_type": "table",
+      "relation_name": "netflix_titles_category",
+      "physical_table": "[netflix_titles_category$]",
+      "connection_id": "excel-direct.0uou5271fbvwww1b0ojuw04sexe1",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "listed_in",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "show_id",
+          "datatype": "integer",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "type": "physical_object",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "name": "netflix_titles",
+      "relation_type": "table",
+      "relation_name": "netflix_titles",
+      "physical_table": "[netflix_titles$]",
+      "connection_id": "excel-direct.0uou5271fbvwww1b0ojuw04sexe1",
+      "column_count": 9,
+      "columns": [
+        {
+          "name": "duration_minutes",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "duration_seasons",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "type",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "title",
+          "datatype": "string",
+          "ordinal": "3"
+        },
+        {
+          "name": "date_added",
+          "datatype": "date",
+          "ordinal": "4"
+        },
+        {
+          "name": "release_year",
+          "datatype": "integer",
+          "ordinal": "5"
+        },
+        {
+          "name": "rating",
+          "datatype": "string",
+          "ordinal": "6"
+        },
+        {
+          "name": "description",
+          "datatype": "string",
+          "ordinal": "7"
+        },
+        {
+          "name": "show_id",
+          "datatype": "integer",
+          "ordinal": "8"
+        }
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Row ID]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Row ID]",
+      "name": "[Row ID]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Row ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Order ID]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Order ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Order Date]",
+      "name": "Order Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Order Date",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Date]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Ship Date]",
+      "name": "Ship Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Date",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Mode]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Ship Mode]",
+      "name": "Ship Mode",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Mode",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Customer ID]",
+      "name": "[Customer ID]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Customer ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer Name]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Customer Name]",
+      "name": "Customer Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Customer Name",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Segment]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Segment]",
+      "name": "[Segment]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Segment",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Country]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Country]",
+      "name": "[Country]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Country",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[City]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[City]",
+      "name": "[City]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "City",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[State]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[State]",
+      "name": "[State]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "State",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Postal Code]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Postal Code]",
+      "name": "[Postal Code]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Postal Code",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Region]",
+      "name": "Region",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Region",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product ID]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Product ID]",
+      "name": "Product ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Product ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Category]",
+      "name": "[Category]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Category",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Sub-Category]",
+      "name": "Sub-Category",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Sub-Category",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Product Name]",
+      "name": "[Product Name]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Product Name",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Sales]",
+      "name": "[Sales]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Sales",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Quantity]",
+      "name": "Quantity",
+      "datatype": "integer",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Quantity",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Discount]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Discount]",
+      "name": "Discount",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Discount",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Profit]",
+      "name": "[Profit]",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "source_object_name": "Orders",
+      "remote_name": "Profit",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Returned]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Returned]",
+      "name": "Returned",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Returns_AF77A88E89214604856454716BD94E18",
+      "source_object_name": "Returns",
+      "remote_name": "Returned",
+      "parent_name": "[Returns]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Order ID (Returns)]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Returns_AF77A88E89214604856454716BD94E18",
+      "source_object_name": "Returns",
+      "remote_name": "Order ID",
+      "parent_name": "[Returns]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[:Measure Names]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[:Measure Names]",
+      "name": "[:Measure Names]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178485805056]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178485805056]",
+      "name": "Profit Margin",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Profit])/SUM([Sales])"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178486972419]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178486972419]",
+      "name": "Metric Title",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Sales Parameter]\r\n  WHEN 'Sales' THEN 'Sales'\r\n  WHEN 'Profit' THEN 'Profit'\r\n  WHEN '# Orders' THEN 'Number of Orders'\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496471048]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178496471048]",
+      "name": "Calculation1",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Sales])/TOTAL(SUM([Sales]))"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496847882]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178496847882]",
+      "name": "Calculation2",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Sales]) / TOTAL(SUM([Sales]))"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178501206029]",
+      "name": " selected metric value",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Parameters].[Sales Parameter]='Sales' THEN SUM([Sales])\r\nELSEIF [Parameters].[Sales Parameter]='Profit' THEN SUM([Profit])\r\nELSEIF [Parameters].[Sales Parameter]='Quantity' THEN SUM([Quantity])\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577412111]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178577412111]",
+      "name": "Calculation3",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(ZN([Calculation_1044835178577096718]) - LOOKUP(ZN([Calculation_1044835178577096718]), -1)) / ABS(LOOKUP(ZN([Calculation_1044835178577096718]), -1))"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577846288]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178577846288]",
+      "name": "Calculation4",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "COUNTD([Order ID (Returns)])/COUNTD([Order ID])"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178584571921]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178584571921]",
+      "name": "metricas for ranking",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Parameters].[Sales Parameter]='Sales' THEN [Sales]\r\nELSEIF [Parameters].[Sales Parameter]='Profit' THEN [Profit]\r\nELSE 1 END"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178589204498]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178589204498]",
+      "name": " product sales total",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED [Product Name] : SUM([Sales]) }"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178590924819]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178590924819]",
+      "name": "product profit total",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED [Product Name] : SUM([Profit]) }"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591137812]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178591137812]",
+      "name": "product order total",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED [Product Name] : COUNTD([Order ID]) }"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178591309845]",
+      "name": "Product metric tools",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Parameters].[Sales Parameter] = 'Sales' THEN\r\n    [Calculation_1044835178589204498]\r\nELSEIF [Parameters].[Sales Parameter] = 'Profit' THEN\r\n    [Calculation_1044835178590924819]\r\nELSE\r\n    [Calculation_1044835178591137812]\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178607570972]",
+      "name": "Selected  Value",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Product Groups Parameter]\r\nWHEN \"Sales\" THEN [Sales]\r\nWHEN \"Profit\" THEN [Profit]\r\nWHEN \"Quantity\" THEN [Quantity]\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178669559841]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1044835178669559841]",
+      "name": "Dummy",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "1"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1423418957683609600]",
+      "name": "Select Metric CF",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[total previous year profit Parameter]\r\nWHEN \"Sales\" THEN SUM([Sales])\r\nWHEN \"Profit\" THEN SUM([Profit])\r\nWHEN \"Orders\" THEN COUNTD([Order ID])\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1521935263109967873]",
+      "name": "Order as per customer",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{FIXED[Customer ID]:COUNTD([Order ID])}"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263121551364]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_1521935263121551364]",
+      "name": "Customer Group",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Customer ID Set] THEN 'Top 50 Customers'\r\nELSE 'Other Customers'\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607251013632]",
+      "name": "Current year profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = {FIXED : MAX(YEAR([Order Date]))} THEN [Profit] END"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607251599361]",
+      "name": "previous year profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = {FIXED : MAX(YEAR([Order Date])) - 1} THEN [Profit] END"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607251935234]",
+      "name": "Total current year profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Calculation_3407817607251013632])"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607252365315]",
+      "name": "total previous year profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Calculation_3407817607251599361])"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607252615172]",
+      "name": "% growth",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Calculation_3407817607251935234] - [Calculation_3407817607252365315]) / [Calculation_3407817607252365315]"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_3407817607267926022]",
+      "name": "KPI Field",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF [Calculation_3407817607251935234] > [Calculation_3407817607252365315] THEN\r\n\"▲ +\" + STR(ROUND([Calculation_3407817607252615172]*100, 2)) + \"%\"\r\nELSE\r\n\"▼ -ve \" + STR(ROUND([Calculation_3407817607252615172]*100, 2)) + \"%\"\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_562105593061060608]",
+      "name": "View By",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Quantity Parameter]\r\nWHEN 'Region' THEN [Region]\r\nWHEN 'Category' THEN [Category]\r\nWHEN 'Sub-Category' THEN [Sub-Category]\r\nEND"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_814588649998356486]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Calculation_814588649998356486]",
+      "name": "Calculation5",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "COUNTD([Order ID (Returns)])/COUNTD([Order ID])"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order as per customer (bin)]",
+      "type": "calculation",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Order as per customer (bin)]",
+      "name": "Order as per customer (bin)",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[Calculation_1521935263109967873]"
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name (group)]",
+      "type": "field",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "field_id": "[Product Name (group)]",
+      "name": "Product Groups",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_minutes]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[duration_minutes]",
+      "name": "Duration Minutes",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "duration_minutes",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_seasons]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[duration_seasons]",
+      "name": "Duration Seasons",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "duration_seasons",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[type]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[type]",
+      "name": "Type",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "type",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[title]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[title]",
+      "name": "Title",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "title",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[date_added]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[date_added]",
+      "name": "Date Added",
+      "datatype": "date",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "date_added",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[release_year]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[release_year]",
+      "name": "Release Year",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "release_year",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[rating]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[rating]",
+      "name": "Rating",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "rating",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[description]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[description]",
+      "name": "Description",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "description",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[show_id]",
+      "name": "Show Id",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "source_object_name": "netflix_titles",
+      "remote_name": "show_id",
+      "parent_name": "[netflix_titles]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[cast]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[cast]",
+      "name": "Cast",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "source_object_name": "netflix_titles_cast",
+      "remote_name": "cast",
+      "parent_name": "[netflix_titles_cast]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!cast)]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[show_id (netflix!titles!cast)]",
+      "name": "Show Id (Netflix!Titles!Cast)",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "source_object_name": "netflix_titles_cast",
+      "remote_name": "show_id",
+      "parent_name": "[netflix_titles_cast]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[listed_in]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[listed_in]",
+      "name": "Listed In",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "source_object_name": "netflix_titles_category",
+      "remote_name": "listed_in",
+      "parent_name": "[netflix_titles_category]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!category)]",
+      "type": "field",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "field_id": "[show_id (netflix!titles!category)]",
+      "name": "Show Id (Netflix!Titles!Category)",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "source_object_name": "netflix_titles_category",
+      "remote_name": "show_id",
+      "parent_name": "[netflix_titles_category]",
+      "family": null
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "type": "source_relationship",
+      "source_id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "relationship_id": "relationship_1",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "first_object_name": "Orders",
+      "second_object_id": "Returns_AF77A88E89214604856454716BD94E18",
+      "second_object_name": "Returns",
+      "field_pairs": [
+        {
+          "left_expression": "[Order ID]",
+          "right_expression": "[Order ID (Returns)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Order ID]",
+          "right_expression": "[Order ID (Returns)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Order ID]",
+            "field_id": "[Order ID]",
+            "field_name": "Order ID",
+            "datatype": "string",
+            "source_object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+            "source_object_name": "Orders",
+            "physical_column": "Order ID"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Order ID (Returns)]",
+            "field_id": "[Order ID (Returns)]",
+            "field_name": "Order ID",
+            "datatype": "string",
+            "source_object_id": "Returns_AF77A88E89214604856454716BD94E18",
+            "source_object_name": "Returns",
+            "physical_column": "Order ID"
+          },
+          "first_object_field": {
+            "object_id": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+            "object_name": "Orders",
+            "field_id": "[Order ID]",
+            "field_name": "Order ID",
+            "physical_column": "Order ID",
+            "datatype": "string"
+          },
+          "second_object_field": {
+            "object_id": "Returns_AF77A88E89214604856454716BD94E18",
+            "object_name": "Returns",
+            "field_id": "[Order ID (Returns)]",
+            "field_name": "Order ID",
+            "physical_column": "Order ID",
+            "datatype": "string"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Order ID]",
+            "attributes": {
+              "op": "[Order ID]"
+            }
+          },
+          {
+            "operator": "[Order ID (Returns)]",
+            "attributes": {
+              "op": "[Order ID (Returns)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "type": "source_relationship",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "relationship_id": "relationship_1",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "first_object_name": "netflix_titles",
+      "second_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "second_object_name": "netflix_titles_cast",
+      "field_pairs": [
+        {
+          "left_expression": "[show_id]",
+          "right_expression": "[show_id (netflix!titles!cast)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[show_id]",
+          "right_expression": "[show_id (netflix!titles!cast)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[show_id]",
+            "field_id": "[show_id]",
+            "field_name": "Show Id",
+            "datatype": "integer",
+            "source_object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+            "source_object_name": "netflix_titles",
+            "physical_column": "show_id"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[show_id (netflix!titles!cast)]",
+            "field_id": "[show_id (netflix!titles!cast)]",
+            "field_name": "Show Id (Netflix!Titles!Cast)",
+            "datatype": "integer",
+            "source_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+            "source_object_name": "netflix_titles_cast",
+            "physical_column": "show_id"
+          },
+          "first_object_field": {
+            "object_id": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+            "object_name": "netflix_titles",
+            "field_id": "[show_id]",
+            "field_name": "Show Id",
+            "physical_column": "show_id",
+            "datatype": "integer"
+          },
+          "second_object_field": {
+            "object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+            "object_name": "netflix_titles_cast",
+            "field_id": "[show_id (netflix!titles!cast)]",
+            "field_name": "Show Id (Netflix!Titles!Cast)",
+            "physical_column": "show_id",
+            "datatype": "integer"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[show_id]",
+            "attributes": {
+              "op": "[show_id]"
+            }
+          },
+          {
+            "operator": "[show_id (netflix!titles!cast)]",
+            "attributes": {
+              "op": "[show_id (netflix!titles!cast)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "type": "source_relationship",
+      "source_id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+      "relationship_id": "relationship_2",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "first_object_name": "netflix_titles_cast",
+      "second_object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "second_object_name": "netflix_titles_category",
+      "field_pairs": [
+        {
+          "left_expression": "[show_id (netflix!titles!cast)]",
+          "right_expression": "[show_id (netflix!titles!category)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[show_id (netflix!titles!cast)]",
+          "right_expression": "[show_id (netflix!titles!category)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[show_id (netflix!titles!cast)]",
+            "field_id": "[show_id (netflix!titles!cast)]",
+            "field_name": "Show Id (Netflix!Titles!Cast)",
+            "datatype": "integer",
+            "source_object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+            "source_object_name": "netflix_titles_cast",
+            "physical_column": "show_id"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[show_id (netflix!titles!category)]",
+            "field_id": "[show_id (netflix!titles!category)]",
+            "field_name": "Show Id (Netflix!Titles!Category)",
+            "datatype": "integer",
+            "source_object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+            "source_object_name": "netflix_titles_category",
+            "physical_column": "show_id"
+          },
+          "first_object_field": {
+            "object_id": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+            "object_name": "netflix_titles_cast",
+            "field_id": "[show_id (netflix!titles!cast)]",
+            "field_name": "Show Id (Netflix!Titles!Cast)",
+            "physical_column": "show_id",
+            "datatype": "integer"
+          },
+          "second_object_field": {
+            "object_id": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+            "object_name": "netflix_titles_category",
+            "field_id": "[show_id (netflix!titles!category)]",
+            "field_name": "Show Id (Netflix!Titles!Category)",
+            "physical_column": "show_id",
+            "datatype": "integer"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[show_id (netflix!titles!cast)]",
+            "attributes": {
+              "op": "[show_id (netflix!titles!cast)]"
+            }
+          },
+          {
+            "operator": "[show_id (netflix!titles!category)]",
+            "attributes": {
+              "op": "[show_id (netflix!titles!category)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "type": "parameter",
+      "parameter_id": "[Product Groups Parameter]",
+      "name": "Metrics",
+      "datatype": "string",
+      "allowed_values": [
+        "Profit",
+        "Sales",
+        "Quantity"
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::parameter::[Quantity Parameter]",
+      "type": "parameter",
+      "parameter_id": "[Quantity Parameter]",
+      "name": "View By",
+      "datatype": "string",
+      "allowed_values": [
+        "Region",
+        "Category",
+        "Sub-Category"
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "type": "parameter",
+      "parameter_id": "[Sales Parameter]",
+      "name": "Metric",
+      "datatype": "string",
+      "allowed_values": [
+        "Sales",
+        "Profit",
+        "Orders"
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "type": "parameter",
+      "parameter_id": "[total previous year profit Parameter]",
+      "name": "Select Metrics",
+      "datatype": "string",
+      "allowed_values": [
+        "Sales",
+        "Profit",
+        "Orders"
+      ]
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "type": "worksheet",
+      "name": "AS...6(1)",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Calculation_562105593061060608:nk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[pcto:usr:Calculation_1423418957683609600:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "type": "worksheet",
+      "name": "AS...6(2)",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[avg:Discount:qk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[Product Name (group)]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "type": "worksheet",
+      "name": "AS..5(1)",
+      "rows": "([federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Category:nk] / [federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Sub-Category:nk])",
+      "columns": "([federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Region:nk] / [federated.10c2pzr06w0fcz171cqqb0eazgd8].[:Measure Names])",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(2)",
+      "type": "worksheet",
+      "name": "AS..5(2)",
+      "rows": "([federated.0x12mwq17rowi11c6fnz01c4flle].[none:cast:nk] / [federated.0x12mwq17rowi11c6fnz01c4flle].[none:title:nk])",
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "type": "worksheet",
+      "name": "AS..5(3)",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[ctd:Customer ID:qk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Order as per customer (bin):ok]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "type": "worksheet",
+      "name": "AS..5(4)",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Pie"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "type": "worksheet",
+      "name": "AS..5(5)",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Line"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "type": "worksheet",
+      "name": "AS..6(1)",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[sum:Profit:qk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Line"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "type": "worksheet",
+      "name": "Order By State",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[Latitude (generated)]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[Longitude (generated)]",
+      "mark_classes": [
+        "Multipolygon"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "type": "worksheet",
+      "name": "Order By Trend",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[usr:Calculation_1423418957683609600:qk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Line"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "type": "worksheet",
+      "name": "RRATE",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "type": "worksheet",
+      "name": "SBCat",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Category:nk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[usr:Calculation_1423418957683609600:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "type": "worksheet",
+      "name": "Sales kpi",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "type": "worksheet",
+      "name": "Sls By Segment",
+      "rows": "([federated.10c2pzr06w0fcz171cqqb0eazgd8].[sum:Calculation_1044835178669559841:qk] + [federated.10c2pzr06w0fcz171cqqb0eazgd8].[sum:Calculation_1044835178669559841:qk])",
+      "columns": null,
+      "mark_classes": [
+        "Pie",
+        "Pie",
+        "Pie"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "type": "worksheet",
+      "name": "TOP5",
+      "rows": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[none:Product Name:nk]",
+      "columns": "[federated.10c2pzr06w0fcz171cqqb0eazgd8].[usr:Calculation_1423418957683609600:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "type": "worksheet",
+      "name": "pmargin kpi",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::dashboard::AS..5(5)  ",
+      "type": "dashboard",
+      "name": "AS..5(5)  "
+    },
+    {
+      "id": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "type": "dashboard",
+      "name": "Dashboard "
+    }
+  ],
+  "edges": [
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Returns_AF77A88E89214604856454716BD94E18",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Row ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Row ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Row ID",
+        "tableau_field_id": "[Row ID]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order Date",
+        "tableau_field_id": "[Order Date]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Date",
+        "tableau_field_id": "[Ship Date]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Mode]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Ship Mode]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Mode",
+        "tableau_field_id": "[Ship Mode]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer ID",
+        "tableau_field_id": "[Customer ID]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer Name",
+        "tableau_field_id": "[Customer Name]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Segment]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Segment]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Segment",
+        "tableau_field_id": "[Segment]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Country]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Country]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Country",
+        "tableau_field_id": "[Country]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[City]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[City]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "City",
+        "tableau_field_id": "[City]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[State]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[State]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "State",
+        "tableau_field_id": "[State]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Postal Code]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Postal Code]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Postal Code",
+        "tableau_field_id": "[Postal Code]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Region",
+        "tableau_field_id": "[Region]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product ID",
+        "tableau_field_id": "[Product ID]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Category",
+        "tableau_field_id": "[Category]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sub-Category",
+        "tableau_field_id": "[Sub-Category]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product Name",
+        "tableau_field_id": "[Product Name]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sales",
+        "tableau_field_id": "[Sales]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Quantity",
+        "tableau_field_id": "[Quantity]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Discount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Discount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Discount",
+        "tableau_field_id": "[Discount]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Profit",
+        "tableau_field_id": "[Profit]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Returned]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Returns_AF77A88E89214604856454716BD94E18",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Returned]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Returned",
+        "tableau_field_id": "[Returned]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Returns_AF77A88E89214604856454716BD94E18",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[:Measure Names]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178485805056]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178486972419]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496471048]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496847882]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577412111]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577846288]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178584571921]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178589204498]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178590924819]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591137812]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178669559841]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263121551364]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_814588649998356486]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order as per customer (bin)]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name (group)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_minutes]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_minutes]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "duration_minutes",
+        "tableau_field_id": "[duration_minutes]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_seasons]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[duration_seasons]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "duration_seasons",
+        "tableau_field_id": "[duration_seasons]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[type]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[type]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "type",
+        "tableau_field_id": "[type]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[title]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[title]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "title",
+        "tableau_field_id": "[title]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[date_added]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[date_added]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "date_added",
+        "tableau_field_id": "[date_added]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[release_year]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[release_year]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "release_year",
+        "tableau_field_id": "[release_year]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[rating]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[rating]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "rating",
+        "tableau_field_id": "[rating]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[description]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[description]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "description",
+        "tableau_field_id": "[description]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "show_id",
+        "tableau_field_id": "[show_id]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[cast]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[cast]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "cast",
+        "tableau_field_id": "[cast]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!cast)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!cast)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "show_id",
+        "tableau_field_id": "[show_id (netflix!titles!cast)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[listed_in]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[listed_in]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "listed_in",
+        "tableau_field_id": "[listed_in]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!category)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!category)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "show_id",
+        "tableau_field_id": "[show_id (netflix!titles!category)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.10c2pzr06w0fcz171cqqb0eazgd8",
+      "to": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Orders_EEF7465BE85E47308960DFC3A0A7919F",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.10c2pzr06w0fcz171cqqb0eazgd8::Returns_AF77A88E89214604856454716BD94E18",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Order ID]",
+        "right_expression": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.10c2pzr06w0fcz171cqqb0eazgd8::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Order ID]",
+        "right_expression": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[show_id]",
+        "right_expression": "[show_id (netflix!titles!cast)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_1",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!cast)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[show_id]",
+        "right_expression": "[show_id (netflix!titles!cast)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::datasource::federated.0x12mwq17rowi11c6fnz01c4flle",
+      "to": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "to": "TABLEAU ASSIGNMENT 123::physical_object::federated.0x12mwq17rowi11c6fnz01c4flle::netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!cast)]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[show_id (netflix!titles!cast)]",
+        "right_expression": "[show_id (netflix!titles!category)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::source_relationship::federated.0x12mwq17rowi11c6fnz01c4flle::relationship_2",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[show_id (netflix!titles!category)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[show_id (netflix!titles!cast)]",
+        "right_expression": "[show_id (netflix!titles!category)]"
+      }
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Quantity Parameter]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178485805056]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178485805056]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178486972419]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Sales Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496471048]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178496847882]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Sales Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178501206029]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577846288]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID (Returns)]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178577846288]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178584571921]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Sales Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178584571921]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178584571921]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178589204498]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Product Name]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178589204498]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178590924819]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Product Name]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178590924819]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591137812]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Product Name]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591137812]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Sales Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178589204498]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1044835178589204498]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178590924819]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1044835178590924819]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591309845]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178591137812]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1044835178591137812]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Product Groups Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[total previous year profit Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Customer ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607251013632]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607251599361]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607251935234]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607252365315]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607251935234]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607252365315]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_3407817607252615172]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Quantity Parameter]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Quantity Parameter]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Region]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Category]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sub-Category]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_814588649998356486]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID (Returns)]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_814588649998356486]",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order as per customer (bin)]",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1521935263109967873]"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Quantity Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_562105593061060608]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name (group)]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(2)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[cast]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[listed_in]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(2)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.0x12mwq17rowi11c6fnz01c4flle::[title]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263109967873]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order as per customer (bin)]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(3)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1521935263121551364]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(4)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251013632]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251599361]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607251935234]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252365315]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607252615172]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_3407817607267926022]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Sales Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Country]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_814588649998356486]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID (Returns)]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178607570972]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178669559841]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[total previous year profit Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1423418957683609600]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Product Name]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::parameter::[Product Groups Parameter]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::calculation::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Calculation_1044835178485805056]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "to": "TABLEAU ASSIGNMENT 123::field::federated.10c2pzr06w0fcz171cqqb0eazgd8::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::dashboard::AS..5(5)  ",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::AS..5(5)  ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..5(5)",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::AS..5(5)  ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS..6(1)",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::workbook::TABLEAU ASSIGNMENT 123",
+      "to": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::AS...6(1)",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Order By State",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Order By Trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::RRATE",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::SBCat",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Sales kpi",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::Sls By Segment",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::TOP5",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "TABLEAU ASSIGNMENT 123::dashboard::Dashboard ",
+      "to": "TABLEAU ASSIGNMENT 123::worksheet::pmargin kpi",
+      "relationship": "CONTAINS_WORKSHEET"
+    }
+  ]
+}

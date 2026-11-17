@@ -1,0 +1,289 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "Portfolio": 10
+  },
+  "issues": [
+    {
+      "workbook": "Portfolio",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "source_reference": "",
+      "affected_worksheets": [
+        "Accounts Risk",
+        "Avg",
+        "Days Week",
+        "Merchant",
+        "Trx",
+        "Volume"
+      ],
+      "affected_count": 6
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "WINDOW_MAX(([Current Year trx]))*1.5",
+      "affected_worksheets": [
+        "Volume category",
+        "trx category"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "source_reference": "None",
+      "affected_worksheets": [
+        "Accounts Risk",
+        "Avg"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "CY Volume",
+      "affected_worksheets": [
+        "Merchant"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "WINDOW_MAX(([Current Year Avg]))*1.5",
+      "affected_worksheets": [
+        "Avg category"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Rows",
+      "affected_worksheets": [
+        "Channel TX"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "FILTER_NOT_PLANNED",
+      "source_reference": "F001",
+      "affected_worksheets": [
+        "Channel TX"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+      "source_reference": "",
+      "affected_worksheets": [
+        "Channel TX"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "Portfolio",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "affected_count": 6,
+      "affected_worksheets": [
+        "Accounts Risk",
+        "Avg",
+        "Days Week",
+        "Merchant",
+        "Trx",
+        "Volume"
+      ]
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "affected_count": 4,
+      "affected_worksheets": [
+        "Avg category",
+        "Merchant",
+        "Volume category",
+        "trx category"
+      ]
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "affected_count": 2,
+      "affected_worksheets": [
+        "Accounts Risk",
+        "Avg"
+      ]
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Channel TX"
+      ]
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "FILTER_NOT_PLANNED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Channel TX"
+      ]
+    },
+    {
+      "workbook": "Portfolio",
+      "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Channel TX"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Channel TX",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Rows"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        },
+        {
+          "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Accounts Risk",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        },
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Avg",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        },
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Merchant",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "CY Volume"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Avg category",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "WINDOW_MAX(([Current Year Avg]))*1.5"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Days Week",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Trx",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Volume",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "Volume category",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "WINDOW_MAX(([Current Year trx]))*1.5"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "Portfolio",
+      "source_worksheet_name": "trx category",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "WINDOW_MAX(([Current Year trx]))*1.5"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

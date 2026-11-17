@@ -1,0 +1,21 @@
+table Parameter_Bin_Size
+	lineageTag: c25339df-ec85-4f63-9d53-bac2e8cfa598
+
+	column Value
+		dataType: double
+		lineageTag: a7111175-a401-4ec8-822f-cf6386912cc2
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_Bin_Size_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", type number}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

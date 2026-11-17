@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "06ab8bd11167b0c21bf3",
+  "position": {
+    "x": 57.7536,
+    "y": 425.23141,
+    "z": 20,
+    "height": 186.95674000000002,
+    "width": 627.9296,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "monthly_trends.csv"
+                    }
+                  },
+                  "Property": "year_month__TableauMonthOfYear"
+                }
+              },
+              "queryRef": "monthly_trends.csv.year_month__TableauMonthOfYear",
+              "nativeQueryRef": "year_month__TableauMonthOfYear"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Current Year Volume"
+                }
+              },
+              "queryRef": "MigrationMeasures.Current Year Volume",
+              "nativeQueryRef": "Current Year Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Previous Year Volume"
+                }
+              },
+              "queryRef": "MigrationMeasures.Previous Year Volume",
+              "nativeQueryRef": "Previous Year Volume"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V011"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Volume Month"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

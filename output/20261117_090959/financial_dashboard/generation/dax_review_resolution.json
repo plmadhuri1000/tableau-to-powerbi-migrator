@@ -1,0 +1,324 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 17,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[Calculation_0147889985904645]",
+      "source_calculation_name": "Current Year Profit",
+      "target_name": "Current Year Profit",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889990430726]",
+      "source_calculation_name": "Current Year trx",
+      "target_name": "Current Year trx",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889990877191]",
+      "source_calculation_name": "Previous Year trx",
+      "target_name": "Previous Year trx",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Current Year Profit (copy)_0922977976049666]",
+      "source_calculation_name": "Current Year Profit Volume",
+      "target_name": "Current Year Profit Volume",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Current Year Profit Volume (copy)_0922977985568772]",
+      "source_calculation_name": "Current Year Profit Avg",
+      "target_name": "Current Year Profit Avg",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Current Year Volume (copy)_0922977985863686]",
+      "source_calculation_name": "Current Year Avg",
+      "target_name": "Current Year Avg",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+      "source_calculation_name": "Current Year Volume",
+      "target_name": "Current Year Volume",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Previous Year Volume (copy)_0922977985945607]",
+      "source_calculation_name": "Previous Year Avg",
+      "target_name": "Previous Year Avg",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Previous Year trx (copy)_0922977975717889]",
+      "source_calculation_name": "Previous Year Volume",
+      "target_name": "Previous Year Volume",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946884128772]",
+      "source_calculation_name": "Risk | TF",
+      "target_name": "Risk | TF",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946885046277]",
+      "source_calculation_name": "TRUE",
+      "target_name": "TRUE",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946885099526]",
+      "source_calculation_name": "FALSE",
+      "target_name": "FALSE",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889991122952]",
+      "source_calculation_name": "Differences trx",
+      "target_name": "Differences trx",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889992347658]",
+      "source_calculation_name": "Percentage Difference In trx",
+      "target_name": "Percentage Difference In trx",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+      "source_calculation_name": "Percentage Difference In Avg",
+      "target_name": "Percentage Difference In Avg",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Percentage Difference In trx (copy)_0922977976344579]",
+      "source_calculation_name": "Percentage Difference In Volume",
+      "target_name": "Percentage Difference In Volume",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889991389193]",
+      "source_calculation_name": "Color difference in trx",
+      "target_name": "Color difference in trx",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 18,
+  "period_comparison_candidates": [
+    {
+      "target_name": "Current Year Profit",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year trx",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year trx",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Profit Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Profit Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Profit",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year trx",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year trx",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Profit Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Profit Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Current Year Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year Avg",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    },
+    {
+      "target_name": "Previous Year Volume",
+      "method": "TABLEAU_PERIOD_COMPARISON_DAX"
+    }
+  ],
+  "blocked_dax_count": 7,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[Calculation_0922977995186188]",
+      "source_calculation_name": "Index",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0922977995317261]",
+      "source_calculation_name": "Tx Value",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0208706928971781]",
+      "source_calculation_name": "CY Volume",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0922977995493390]",
+      "source_calculation_name": "Rows",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_0922977995186188],[Calculation_0922977995317261]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0147889995083788]",
+      "source_calculation_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0922977987624971]",
+      "source_calculation_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_0613946879557633]",
+      "source_calculation_name": "Int Risk",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 66,
+  "artifact_dax_available_count": 31,
+  "artifact_dax_review_count": 1,
+  "artifact_dax_deferred_count": 6,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0922977995493390]",
+        "source_calculation_name": "Rows",
+        "target_name": "Rows",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0922977995186188]",
+        "source_calculation_name": "Index",
+        "target_name": "Index",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0922977995317261]",
+        "source_calculation_name": "Tx Value",
+        "target_name": "Tx Value",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0208706928971781]",
+        "source_calculation_name": "CY Volume",
+        "target_name": "CY Volume",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0147889995083788]",
+        "source_calculation_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+        "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0922977987624971]",
+        "source_calculation_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+        "target_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portfolio",
+        "source_calculation_id": "[Calculation_0613946879557633]",
+        "source_calculation_name": "Int Risk",
+        "target_name": "Int Risk",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 1,
+      "review_dax_unresolved": 6
+    }
+  }
+}

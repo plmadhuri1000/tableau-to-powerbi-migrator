@@ -1,0 +1,316 @@
+{
+  "artifact_type": "POWER_BI_PROJECT",
+  "generation_status": "GENERATED_WITH_REVIEW",
+  "workbook_name": "sales dashboard",
+  "source_manifest": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\source_manifest.json",
+  "pbip_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.pbip",
+  "report_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.Report",
+  "semantic_model_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.SemanticModel",
+  "summary": {
+    "semantic_tables_generated": 7,
+    "physical_columns_generated": 28,
+    "calculated_columns_generated": 1,
+    "measures_generated": 27,
+    "parameters_generated": 1,
+    "pages_generated": 4,
+    "visuals_generated": 33,
+    "planned_visuals": 12,
+    "worksheet_visuals_generated": 0,
+    "worksheet_visual_keys_generated": [],
+    "worksheet_visual_previews_generated": 3,
+    "worksheet_visual_preview_keys": [
+      "V002",
+      "V003",
+      "V012"
+    ],
+    "unfiltered_diagnostic_previews_generated": 0,
+    "worksheet_visuals_suppressed": 9,
+    "worksheet_visual_keys_suppressed": [
+      "V001",
+      "V004",
+      "V005",
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010",
+      "V011"
+    ],
+    "parameter_controls_generated": 2,
+    "static_zones_generated": 28,
+    "review_item_count": 33
+  },
+  "review_items": [
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "PY Sales per Customer",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "{[% Diff Sales per Customer]}",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "% Diff Sales per Customer",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: PY Sales per Customer"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "REVIEW - Min/Max Customers",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: CY Customers"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "REVIEW - Min/Max Orders",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: CY Orders"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "REVIEW - Min/Max Profit",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: CY Profit"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "REVIEW - Min/Max Quantity",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: CY Quantity"
+    },
+    {
+      "code": "RELATIONSHIP_SEMANTICS_REVIEW_RETAINED",
+      "source": "relationship_1",
+      "message": "Relationship topology was materialized from resolved source endpoints; explicit target cardinality/filter/active semantics remain review-gated."
+    },
+    {
+      "code": "RELATIONSHIP_NO_UNIQUE_SIDE",
+      "first_endpoint_profile": {
+        "column_found": true,
+        "rows": 9994,
+        "blank_rows": 0,
+        "distinct_nonblank": 630,
+        "duplicate_nonblank_rows": 9364,
+        "duplicate_nonblank_keys": 552
+      },
+      "second_endpoint_profile": {
+        "column_found": true,
+        "rows": 632,
+        "blank_rows": 1,
+        "distinct_nonblank": 630,
+        "duplicate_nonblank_rows": 1,
+        "duplicate_nonblank_keys": 1
+      },
+      "first_endpoint_duplicate_grain": {
+        "column_found": true,
+        "duplicate_keys": 552,
+        "conflicting_attribute_keys": 552,
+        "identical_attribute_duplicate_keys": 0,
+        "classification": "CONFLICTING_ATTRIBUTES",
+        "conflicting_key_samples": [
+          "10009",
+          "10011",
+          "10024",
+          "10035",
+          "10550"
+        ],
+        "non_key_column_count": 12
+      },
+      "second_endpoint_duplicate_grain": {
+        "column_found": true,
+        "duplicate_keys": 1,
+        "conflicting_attribute_keys": 1,
+        "identical_attribute_duplicate_keys": 0,
+        "classification": "CONFLICTING_ATTRIBUTES",
+        "conflicting_key_samples": [
+          "92024"
+        ],
+        "non_key_column_count": 4
+      },
+      "candidate_remedies": [
+        "Check whether duplicate dimension keys have identical attributes before considering deduplication.",
+        "Check null or blank relationship keys and source grain.",
+        "If many-to-many is genuinely required, explicitly review bridge/grain and filter direction.",
+        "If duplicate keys have conflicting attributes, do not deduplicate on that key; validate a composite business key or create a curated dimension.",
+        "A distinct-key bridge is only a candidate after visual grain and filter-path checks; never connect unrelated datasource groups."
+      ],
+      "source": "relationship_2",
+      "message": "Neither relationship endpoint has unique keys: Orders.Postal Code (9994 rows, 630 distinct); Location.Postal Code (632 rows, 631 distinct). No relationship was emitted. Verify business keys and aggregation grain; use a validated bridge/dimension model or an explicitly approved many-to-many design. Location.Postal Code has 1 row(s) with a blank key; these are often corrupt source rows, so repair or remove them in the source before re-running."
+    },
+    {
+      "code": "RELATIONSHIP_DISTINCT_KEY_BRIDGE_REVIEW",
+      "source": "relationship_3",
+      "bridge_table": "RelKey_66f969ab1da5",
+      "source_tables": [
+        "Orders",
+        "Products"
+      ],
+      "source_keys": [
+        "Product ID",
+        "Product ID"
+      ],
+      "key_count": 1862,
+      "matching_key_count": 1862,
+      "message": "Two single-direction links through a distinct-key lookup were generated without modifying source rows. Filter-direction and aggregate parity require Power BI review; source-side selections do not automatically cross-filter the other repeated-key table."
+    },
+    {
+      "code": "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+      "source": "KPI Customers",
+      "message": "Native PBIR preview uses available Tableau-encoded fields only; missing calculations, filters, and interactions still require developer review. Not a migrated worksheet."
+    },
+    {
+      "code": "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+      "source": "KPI Orders",
+      "message": "Native PBIR preview uses available Tableau-encoded fields only; missing calculations, filters, and interactions still require developer review. Not a migrated worksheet."
+    },
+    {
+      "code": "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT",
+      "source": "Weekly Trends",
+      "message": "Native PBIR preview uses available Tableau-encoded fields only; missing calculations, filters, and interactions still require developer review. Not a migrated worksheet."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Customer Dashboard",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Sales Dashboard",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Customer Distribution",
+      "visual_key": "V001",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Customer Distribution",
+      "visual_key": "V001",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "KPI Profit",
+      "visual_key": "V004",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "KPI Profit",
+      "visual_key": "V004",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "KPI Quantity",
+      "visual_key": "V005",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "KPI Quantity",
+      "visual_key": "V005",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "KPI Sales",
+      "visual_key": "V006",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "KPI Sales",
+      "visual_key": "V006",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "KPI Sales Per Customers",
+      "visual_key": "V007",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "KPI Sales Per Customers",
+      "visual_key": "V007",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Legend KPI",
+      "visual_key": "V008",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Legend KPI",
+      "visual_key": "V008",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Legend Subcategory",
+      "visual_key": "V009",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Legend Subcategory",
+      "visual_key": "V009",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=NO_RENDERABLE_VISUAL."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Subcategory Comparison",
+      "visual_key": "V010",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Subcategory Comparison",
+      "visual_key": "V010",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'FILTER_BINDING_UNRESOLVED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Top Customers",
+      "visual_key": "V011",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Top Customers",
+      "visual_key": "V011",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['AXIS_BINDING_UNRESOLVED', 'TABLEAU_SPECIAL_FIELD_USAGE', 'TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED']."
+    }
+  ],
+  "structural_validation": {
+    "status": "PASS",
+    "issue_count": 0,
+    "issues": [],
+    "visuals_inspected": 48
+  },
+  "worksheet_emission_audit": {
+    "source_worksheets": 12,
+    "native_worksheet_visuals": 0,
+    "review_previews": 3,
+    "suppressed_worksheets": 9,
+    "other_report_visuals": 30,
+    "physically_verified": true
+  },
+  "worksheet_emission_audit_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\worksheet_emission_audit.json",
+  "data_source_portability": {
+    "embedded_extract_tables": [
+      "Customers",
+      "Location",
+      "Orders",
+      "Products",
+      "RelKey_66f969ab1da5"
+    ],
+    "local_path_required_tables": [],
+    "inline_limit_bytes": 8388608
+  },
+  "power_bi_desktop_validation": "NOT_RUN",
+  "pbix_generated": false
+}

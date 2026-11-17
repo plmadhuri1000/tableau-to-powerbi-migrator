@@ -1,0 +1,115 @@
+table MigrationMeasures
+	lineageTag: eed6c24c-e9a4-431e-a1b8-ee6716a4a2f4
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: 47628e0b-5791-4b19-ad51-d5bcb36f184b
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Date | TF' = 'Migrated Data'[Order Date] <= SELECTEDVALUE('Parameter_Pretend_Today_Is'[Value], "#2020-05-18#")
+		lineageTag: d85ec36d-7bf1-4947-8af6-0c710b13604c
+
+	measure 'MIN(0.0)' = 0.0
+		lineageTag: 7ff3d5d3-0ffc-468b-bf71-529b8efb61a5
+
+	measure 'Profit Ratio' = DIVIDE(SUM('Migrated Data'[Profit]), SUM('Migrated Data'[Sales]))
+		formatString: 0%
+		lineageTag: 29e79078-9514-4937-8e3c-6e59e696564a
+
+	measure 'Sub-Category | TF' = 'Migrated Data'[Sub-Category] = SELECTEDVALUE('Parameter_Sub_Category_Parameter'[Value], "Appliances")
+		lineageTag: eee9b057-be1d-4a92-a4f9-609861aef996
+
+	measure 'MIN(.5)' = 0.5
+		lineageTag: 6744b02a-7f4e-4928-a35f-1b8e709e6640
+
+	measure 'MIN(0.0) (2)' = 0.0
+		lineageTag: 4fbce2c7-5b76-4a85-a758-4a0f5a4139d5
+
+	measure 'MIN(0.0) (3)' = 0.0
+		lineageTag: bee40cee-a83b-443d-9385-f886bd27e917
+
+	measure 'MIN(0.0) (4)' = 0.0
+		lineageTag: deeb8934-339e-4b35-9102-9ff140623956
+
+	measure 'MIN(-2.5)' = -2.5
+		lineageTag: 526c7213-feae-44f1-9300-411fffd95370
+
+	measure '1.5' = 1.5
+		lineageTag: 84729360-da75-4e5f-8d3d-0b50be21f08c
+
+	measure 'MIN(0.0) (5)' = 0.0
+		lineageTag: 0a269c22-27a2-4c5f-9d0b-580e51bab127
+
+	measure 'MIN(.015)' = 0.015
+		lineageTag: a47c4100-a2ce-440e-a458-ae58b23d8b8e
+
+	measure 'MIN(-1.0)' = -1.0
+		lineageTag: 62938a9c-2fc9-45ad-87a8-2a24d86a0f6b
+
+	measure 'Profit | LM > 0' = SUM('Migrated Data'[Profit | LM]) > 0
+		lineageTag: 99cb7cb2-1323-420b-acfe-d3022f76a102
+
+	measure 'Orders | % LMLY' = DIVIDE(DISTINCTCOUNT('Migrated Data'[Orders | LM]) - DISTINCTCOUNT('Migrated Data'[Orders | LY]), DISTINCTCOUNT('Migrated Data'[Orders | LY]))
+		lineageTag: 9a30c837-1f70-4fd6-9535-f76b0d8995f3
+
+	measure 'Profit | % LMLY' = DIVIDE(SUM('Migrated Data'[Profit | LM]) - SUM('Migrated Data'[Profit | LY]), SUM('Migrated Data'[Profit | LY]))
+		lineageTag: bd509f0c-adc1-47d9-b524-eda7a2937bd6
+
+	measure 'Profit | LM | +' = IF([Profit | LM > 0], 'Migrated Data'[Profit | LM])
+		lineageTag: 00e17bfe-0839-4c1e-9d36-5918c7dbf350
+
+	measure 'Profit | LM | -' = IF(NOT([Profit | LM > 0]), 'Migrated Data'[Profit | LM])
+		lineageTag: 53c46b5e-051a-4f4e-bae9-a3288eac3675
+
+	measure 'Orders | % LMLY | Down' = IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] <= 0, "▼")
+		lineageTag: dbe6a4bf-2aa3-4401-8d03-e132456f0e79
+
+	measure 'Orders | % LMLY | Up' = IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] > 0, "▲")
+		lineageTag: 17649471-1958-4bf2-b3db-0436c1aa9e27
+
+	measure 'Profit | % LMLY | +' = IF([Profit | % LMLY] > 0, [Profit | % LMLY], BLANK())
+		lineageTag: 6eebd155-e19e-4526-b084-2514d13564c6
+
+	measure 'Profit | % LMLY | -' = IF([Profit | % LMLY] < 0, [Profit | % LMLY], BLANK())
+		lineageTag: bf2fd778-e0f8-462d-9245-e8f3d979a120
+
+	measure 'Profit | % LMLY | =' = IF([Profit | % LMLY] = 0, [Profit | % LMLY], BLANK())
+		formatString: 0.0%
+		lineageTag: bff5ff7a-17fb-44c4-b16a-370183d0f941
+
+	measure 'Profit | % LMLY | Down' = IF([Profit | % LMLY] <= 0, "▼", BLANK())
+		lineageTag: 8e98fa7d-f4e4-494c-83c4-75c93059010b
+
+	measure 'Profit | % LMLY | Up' = IF([Profit | % LMLY] > 0, "▲", BLANK())
+		lineageTag: accca0b4-c100-4945-8825-f6cb1c54d7dd
+
+	measure 'Profit | Loc' = IF([Profit | % LMLY] > 0, 1, IF([Profit | % LMLY] < 0, -1, 0))
+		lineageTag: c722eeeb-4e21-4ae8-b93d-a251aa502346
+
+	measure '[Profit | % LMLY] > 0' = [Profit | % LMLY] > 0
+		lineageTag: 3fd004db-8b7f-42c8-90dd-18ef321c6c3b
+
+	measure 'REVIEW - Recent Full Month' =
+			VAR MaxDate = CALCULATE(MAX('Migrated Data'[Order Date]), ALL('Migrated Data'))
+			VAR StartOfMonth = DATE(YEAR(MaxDate), MONTH(MaxDate), 1)
+			RETURN AND('Migrated Data'[Order Date] >= EDATE(StartOfMonth, -1), 'Migrated Data'[Order Date] < StartOfMonth)
+		description: Review only. Suggested translation of the Tableau calculation 'Recent Full Month'. Not validated against Tableau; check values before using it.
+		lineageTag: b0aca5ea-ffb6-49df-8fe3-398cfc282247
+
+	measure 'REVIEW - Most Recent Full Month' =
+			VAR MaxDate = CALCULATE(MAX('Migrated Data'[Order Date]), ALL('Migrated Data'))
+			VAR StartOfMonth = DATE(YEAR(MaxDate), MONTH(MaxDate), 1)
+			RETURN AND('Migrated Data'[Order Date] >= EDATE(StartOfMonth, -1), 'Migrated Data'[Order Date] < StartOfMonth)
+		description: Review only. Suggested translation of the Tableau calculation 'Most Recent Full Month'. Not validated against Tableau; check values before using it.
+		lineageTag: 5d2f245d-a66d-42c3-89de-a3019681c9c8
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

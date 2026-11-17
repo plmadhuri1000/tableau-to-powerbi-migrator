@@ -1,0 +1,19 @@
+# Neutral light presentation theme for the migration dashboard.
+[theme]
+base = "light"
+primaryColor = "#176B83"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F8FB"
+textColor = "#172B3A"
+linkColor = "#176B83"
+borderColor = "#DCE4EB"
+showSidebarBorder = true
+font = "sans serif"
+chartCategoricalColors = ["#176B83", "#4E8FC6", "#16A085", "#D38B42", "#8066B5", "#CA6C81", "#72976C"]
+
+[theme.sidebar]
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EDF3F8"
+textColor = "#172B3A"
+primaryColor = "#176B83"
+borderColor = "#DCE4EB"

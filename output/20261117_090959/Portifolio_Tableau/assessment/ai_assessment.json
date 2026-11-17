@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "Portifolio_Tableau",
+      "summary": "Deterministic assessment: overall score 2.75, classification AMBER, recommendation \"Automation plus developer review\". The workbook has 1 datasource and 1 physical object (superstore.csv), 16 calculations, 20 worksheets, and 5 dashboards. Knowledge Graph quality is PASS; supplied physical field bindings and formula references are resolved. The score and classification are reported unchanged and are not evidence of migration validation.",
+      "migration_risks": [
+        "The four table calculations require validation of their partitioning, addressing, sort order, and totals behavior in Power BI; equivalent DAX can depend on visual filter context.",
+        "Profit Margin % is used by 9 worksheets across 4 dashboards, so a translation error could have broad downstream impact; its high impact does not establish that it is incorrect or non-migratable.",
+        "Preserve all Tableau dashboard and worksheet names exactly, including \"Sheet 12\" if present in source-facing content; no such worksheet appears in the supplied inventory."
+      ],
+      "calculation_risks": [
+        "YoY Sales Growth uses LOOKUP(SUM([Sales]), -1); the prior-row meaning and ordering context need review before translating to DAX. It is used by KPIs and Yearly Growth.",
+        "Running Total of Sales uses RUNNING_SUM and Cumulative % of Sales uses RUNNING_SUM and TOTAL; validate the intended partition, order, and denominator context. Cumulative % of Sales is used by KPIs and Pareto.",
+        "3-Month Moving Average uses WINDOW_AVG(SUM([Sales]), -2, 0); confirm date granularity, ordering, and behavior when periods are missing.",
+        "Profit Margin % has the broadest supplied impact (9 worksheets, 4 dashboards). Profit or Loss is also high impact (3 worksheets, 3 dashboards); validate their translations and downstream use.",
+        "The remaining calculations include distinct counts, conditional aggregation, date difference, and ratio logic. Confirm aggregation and filter-context semantics during translation; the graph reports no calculation dependency chains."
+      ],
+      "interaction_risks": [
+        "The deterministic assessment reports 3 filters and 20 dashboard worksheet components, but does not supply detailed dashboard actions or interaction behavior. Review and validate interactions rather than assuming them.",
+        "No parameters or parameter-driven calculation or worksheet links are reported."
+      ],
+      "visual_risks": [
+        "Profit by State has generated latitude and longitude fields and a Multipolygon mark, but its supplied row/column bindings do not show a Profit measure. Do not populate a missing measure based on the worksheet name; review the source binding and preserve the missing-measure evidence.",
+        "Pareto combines Bar and Line marks and uses Cumulative % of Sales; verify the combined visual, axes, and calculation behavior.",
+        "KPIs and Money at Stake use Measure Names with Automatic marks. Confirm the intended measures and visual layout from source evidence.",
+        "The inventory includes Automatic, Bar, Circle, Line, Multipolygon, and Square marks. Validate visual-specific formatting and behavior, especially the geographic visual."
+      ],
+      "data_model_risks": [
+        "The supplied topology has 1 physical object, superstore.csv, with 21 columns and 21 resolved physical field bindings; it reports no source relationships. Do not infer Power BI relationships or cardinality.",
+        "The canonical field_count is 37 while the Knowledge Graph reports 21 field nodes and 21 physically bound fields. Reconcile inventory coverage before migration; these counts do not establish that bindings are missing.",
+        "No unresolved physical field bindings or source relationships are reported. This does not establish target-model keys, relationship cardinality, or filter direction."
+      ],
+      "security_observation": "NOT_ASSESSED. Deterministic security metadata is unavailable; no security conclusion can be drawn.",
+      "automation_candidates": [
+        "Automate initial translation of straightforward field aggregations and row-level conditional calculations, including Avg Discount, Discount Band, Days to Ship, Revenue Lost to Discount, and Loss from Unprofitable Orders, subject to semantic and output validation.",
+        "Automate initial workbook, dashboard, worksheet, and resolved physical-field inventory while preserving source-facing names exactly.",
+        "Use the supplied resolved formula references and physical bindings as migration inputs; do not infer relationships where none are supplied."
+      ],
+      "developer_review_items": [
+        "Review YoY Sales Growth, Running Total of Sales, Cumulative % of Sales, and 3-Month Moving Average for their Tableau table-calculation context and validate equivalent DAX behavior.",
+        "Review Profit by State because its supplied bindings show generated latitude and longitude but no Profit measure.",
+        "Reconcile the canonical field_count of 37 with the 21 Knowledge Graph field nodes and physical bindings.",
+        "Validate high-impact calculations, particularly Profit Margin % and Profit or Loss, across every listed worksheet and dashboard.",
+        "Inspect worksheet filters and dashboard interactions; the supplied input does not describe action semantics or detailed filter behavior.",
+        "Confirm the intended KPI and Money at Stake measures and the Pareto combined visual from source evidence."
+      ],
+      "redesign_candidates": [
+        "Consider redesign only if review shows that Tableau table-calculation semantics or the geographic visual cannot be represented with the required behavior in Power BI; the supplied evidence alone does not establish that redesign is necessary."
+      ],
+      "recommended_next_actions": [
+        "Reconcile the field inventory and review the missing Profit measure evidence for Profit by State before building target visuals.",
+        "Translate and validate the four table calculations in their worksheet contexts, then verify high-impact calculations across their downstream worksheets and dashboards.",
+        "Preserve workbook, dashboard, and worksheet names exactly; validate visuals and interactions against Tableau source behavior.",
+        "Assess security separately when deterministic security metadata is available; do not treat this static assessment as migration validation."
+      ],
+      "confidence": 0.91
+    }
+  ]
+}

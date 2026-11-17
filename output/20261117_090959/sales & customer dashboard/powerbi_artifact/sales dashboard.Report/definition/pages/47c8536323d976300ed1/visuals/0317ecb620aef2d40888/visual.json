@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "0317ecb620aef2d40888",
+  "position": {
+    "x": 24.0,
+    "y": 348.0,
+    "z": 2,
+    "height": 300.0,
+    "width": 604.0,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Orders"
+                    }
+                  },
+                  "Property": "Order Date__TableauWeek"
+                }
+              },
+              "queryRef": "Orders.Order Date__TableauWeek",
+              "nativeQueryRef": "Order Date__TableauWeek"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Sum of CY Sales"
+                }
+              },
+              "queryRef": "MigrationMeasures.Sum of CY Sales",
+              "nativeQueryRef": "Sum of CY Sales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Sum of CY Profit"
+                }
+              },
+              "queryRef": "MigrationMeasures.Sum of CY Profit",
+              "nativeQueryRef": "Sum of CY Profit"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PREVIEW - REVIEW REQUIRED | Weekly Trends'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V012"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Weekly Trends"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "true"
+    }
+  ]
+}

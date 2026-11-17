@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Migrated Data", "Parameter_Top_Customers", "Parameter_Profit_Bin_Size", "Parameter_Pretend_Today_Is", "Parameter_Sub_Category_Parameter", "MigrationMeasures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Migrated Data'
+ref table Parameter_Top_Customers
+ref table Parameter_Profit_Bin_Size
+ref table Parameter_Pretend_Today_Is
+ref table Parameter_Sub_Category_Parameter
+ref table MigrationMeasures
+
+ref cultureInfo en-US

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "2e7d0c9b4be95ed53a1f",
+  "position": {
+    "x": 658.1247999999999,
+    "y": 480.87874999999997,
+    "z": 2003,
+    "height": 40.5175,
+    "width": 596.288,
+    "tabOrder": 2003
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Top 10 Customers by Profit",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "fontFamily": "Tableau Medium",
+                      "color": "#212121"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

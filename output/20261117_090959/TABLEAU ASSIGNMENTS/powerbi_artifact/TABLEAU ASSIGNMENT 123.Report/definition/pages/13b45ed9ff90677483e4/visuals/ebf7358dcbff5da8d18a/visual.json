@@ -1,0 +1,140 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "ebf7358dcbff5da8d18a",
+  "position": {
+    "x": 24.0,
+    "y": 348.0,
+    "z": 2,
+    "height": 300.0,
+    "width": 604.0,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "VisualGrain_75de8e6cb985"
+                    }
+                  },
+                  "Property": "netflix_titles_cast__cast"
+                }
+              },
+              "queryRef": "VisualGrain_75de8e6cb985.netflix_titles_cast__cast",
+              "nativeQueryRef": "netflix_titles_cast__cast",
+              "displayName": "Cast"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "VisualGrain_75de8e6cb985"
+                    }
+                  },
+                  "Property": "netflix_titles__title"
+                }
+              },
+              "queryRef": "VisualGrain_75de8e6cb985.netflix_titles__title",
+              "nativeQueryRef": "netflix_titles__title",
+              "displayName": "Title"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'AS..5(2)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d0daa8a9c6b324a47174",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "VisualGrain_75de8e6cb985"
+              }
+            },
+            "Property": "netflix_titles_category__listed_in"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "VisualGrain_75de8e6cb985",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "f"
+                          }
+                        },
+                        "Property": "netflix_titles_category__listed_in"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Sports Movies'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V004"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "AS..5(2)"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

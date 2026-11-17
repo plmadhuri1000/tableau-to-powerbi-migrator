@@ -1,0 +1,120 @@
+table MigrationMeasures
+	lineageTag: 5d7a007d-f93d-4a5d-904e-11a7a162a6cf
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: f467c0fb-5d26-4200-85d3-d6f97846b381
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'PY Profit' = SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Profit])
+		formatString: "$"#,##0,K;-"$"#,##0,K
+		lineageTag: 18cdfe4d-dc52-4ddc-a5b9-a0eff25721e2
+
+	measure 'PY Quantity' = SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Quantity])
+		lineageTag: c4b98b19-6d94-486f-a122-2660baa613e3
+
+	measure 'PY Sales' = SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Sales])
+		formatString: "$"#,##0,K;-"$"#,##0,K
+		lineageTag: 60b4c2f0-a5f4-4102-a9db-dd7c02a20614
+
+	measure 'CY Sales' = SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)), 'Orders'[Sales])
+		formatString: "$"0,K;-"$"0,K
+		lineageTag: dde72745-34e9-4156-a8de-7f101de7cee8
+
+	measure 'Current Year' = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)
+		formatString: 0;-0
+		lineageTag: 30d7fae8-25ea-4120-acaf-caf885ba37c1
+
+	measure 'Previous Year' = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1
+		formatString: 0;-0
+		lineageTag: 5e371fd0-c122-4582-8b71-a4f0022d1192
+
+	measure '% Diff Sales' = DIVIDE((CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))
+		formatString: 0.0%
+		lineageTag: 80fdd90f-ff2b-414f-a716-af910ba17057
+
+	measure 'Sum of CY Sales' = CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))
+		lineageTag: bf044b63-2a64-4bdc-b943-7c8b3efc29ef
+
+	measure 'CY Sales per Customer' = DIVIDE((CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))), (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))))
+		lineageTag: 86a9d6a6-c345-4cbd-8ce9-a5e7db232c22
+
+	measure '% Diff Customers' = DIVIDE((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))
+		formatString: 0.0%
+		lineageTag: 8c459615-f5d7-4dd4-a0b9-d342cbc39715
+
+	measure 'Distinct count of CY Customers' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))
+		lineageTag: e9541e08-0829-417d-8155-0105ddf836cc
+
+	measure '% Diff Orders' = DIVIDE(((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)))) + 0)) - ((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1)) + 0)), ((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1)) + 0)))
+		formatString: 0.0%
+		lineageTag: 757312d3-5c43-47a1-af95-6f5fe907845c
+
+	measure 'Distinct count of CY Orders' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))
+		lineageTag: c196162e-5b49-4243-9e6a-1aa04ba5c395
+
+	measure '% Diff Profit' = DIVIDE((CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))
+		formatString: 0.0%
+		lineageTag: fa91fc33-51c0-49a9-b7e6-c42c2af239ce
+
+	measure 'Sum of CY Profit' = CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))
+		lineageTag: 612706a8-dfc3-4c97-aedb-9d3cec678cf7
+
+	measure '% Diff Quantity' = DIVIDE((CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))
+		formatString: 0.0%
+		lineageTag: 4d850301-80a6-4e84-a76e-3aa8af99c463
+
+	measure '{[% Diff Quantity]}' = [% Diff Quantity]
+		lineageTag: 9a11fa2f-cf30-426f-82c2-0bd0ff843b85
+
+	measure 'REVIEW - PY Customers' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = (SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1)))
+		description: Review only. Suggested translation of the Tableau calculation 'PY Customers'. Not validated against Tableau; check values before using it.
+		lineageTag: 0510bb79-81a9-497e-8b7d-b66e6798e3bb
+
+	measure 'REVIEW - PY Orders' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = (SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1)))
+		description: Review only. Suggested translation of the Tableau calculation 'PY Orders'. Not validated against Tableau; check values before using it.
+		lineageTag: affab0cd-812a-4d9b-8225-df80992ff1b7
+
+	measure 'REVIEW - CY Customers' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)))
+		description: Review only. Suggested translation of the Tableau calculation 'CY Customers'. Not validated against Tableau; check values before using it.
+		lineageTag: 357c76ac-3cab-4e05-b154-89433af3bf0c
+
+	measure 'REVIEW - CY Orders' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)))
+		description: Review only. Suggested translation of the Tableau calculation 'CY Orders'. Not validated against Tableau; check values before using it.
+		lineageTag: ddc6b695-0608-422f-997f-36bd1eeff737
+
+	measure 'REVIEW - CY Profit' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)))
+		description: Review only. Suggested translation of the Tableau calculation 'CY Profit'. Not validated against Tableau; check values before using it.
+		lineageTag: 632418c4-4625-4cb2-a981-59edc7263df2
+
+	measure 'REVIEW - CY Quantity' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)))
+		description: Review only. Suggested translation of the Tableau calculation 'CY Quantity'. Not validated against Tableau; check values before using it.
+		lineageTag: ba52fad7-a3b1-44a3-ad36-c5c7faed30d8
+
+	measure 'REVIEW - Min/Max Sales' =
+			VAR __Value = [CY Sales]
+			VAR __Maximum = MAXX(ALLSELECTED('Orders'[Order Date__TableauMonthOfYear]), CALCULATE([CY Sales]))
+			VAR __Minimum = MINX(ALLSELECTED('Orders'[Order Date__TableauMonthOfYear]), CALCULATE([CY Sales]))
+			RETURN IF(__Value = __Maximum || __Value = __Minimum, __Value, BLANK())
+		description: Review only. Suggested translation of the Tableau calculation 'Min/Max Sales'. Not validated against Tableau; check values before using it.
+		lineageTag: 44be138c-cde2-4b3f-940b-39ada4d1178d
+
+	measure 'Tableau COUNTD 89aa9aea82' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))
+		lineageTag: fb7c98cc-367e-484c-aec0-6e69d155af35
+
+	measure 'Tableau COUNTD 624a62f435' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))
+		lineageTag: 035baa8d-b6f6-47eb-9993-00130f90f410
+
+	measure 'Tableau SUM 920fe1349d' = CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))
+		lineageTag: 85d247fd-c3eb-4a04-9305-1ce69ee1c702
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

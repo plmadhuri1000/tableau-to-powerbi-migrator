@@ -1,0 +1,342 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 0,
+    "review_dax_unresolved": 2,
+    "review_visuals_forced_for_artifact": 1,
+    "deferred_filters": 0,
+    "omitted_calculations": 1
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [],
+    "materialized_review_objects": [
+      "YoY Sales Growth",
+      "Cumulative % of Sales",
+      "3-Month Moving Average",
+      "Days to Ship",
+      "Discount Band"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "Discount vs Margin",
+        "calculation": "Profit or Loss",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "KPIs",
+        "calculation": "Running Total of Sales",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "Loss Rate by Discount Band",
+        "calculation": "Discount Band",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Profit by Sub-Category",
+        "calculation": "Profit or Loss",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Top Customers",
+        "calculation": "Profit or Loss",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "Avg Days to Ship",
+        "calculation": "Days to Ship"
+      },
+      {
+        "visual": "Category Profitability",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Customers by Segment",
+        "calculation": "Total Customers"
+      },
+      {
+        "visual": "Customers by Segment",
+        "calculation": "Avg Order Value"
+      },
+      {
+        "visual": "Discount by Category",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Discount vs Margin",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "KPIs",
+        "calculation": "Total Orders"
+      },
+      {
+        "visual": "KPIs",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "KPIs",
+        "calculation": "YoY Sales Growth"
+      },
+      {
+        "visual": "KPIs",
+        "calculation": "Cumulative % of Sales"
+      },
+      {
+        "visual": "Margin Trend",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Margin by Segment and Region",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Money at Stake",
+        "calculation": "Revenue Lost to Discount"
+      },
+      {
+        "visual": "Money at Stake",
+        "calculation": "Loss from Unprofitable Orders"
+      },
+      {
+        "visual": "Pareto",
+        "calculation": "Cumulative % of Sales"
+      },
+      {
+        "visual": "Region x Category",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Revenue per Customer by Region",
+        "calculation": "Total Customers"
+      },
+      {
+        "visual": "Revenue per Customer by Region",
+        "calculation": "Revenue per Customer"
+      },
+      {
+        "visual": "Sales Trend",
+        "calculation": "3-Month Moving Average"
+      },
+      {
+        "visual": "Segment Performance",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Ship Mode Performance",
+        "calculation": "Profit Margin %"
+      },
+      {
+        "visual": "Yearly Growth",
+        "calculation": "YoY Sales Growth"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "Margin Trend",
+        "field": "[Profit]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Margin Trend",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "Discount vs Margin",
+        "visual_type": "SCATTER_CHART"
+      },
+      {
+        "visual": "KPIs",
+        "visual_type": "TABLE"
+      },
+      {
+        "visual": "Loss Rate by Discount Band",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "Margin Trend",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Profit by Sub-Category",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "Top Customers",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "Discount vs Margin",
+        "workbook": "Portifolio_Tableau",
+        "removed": 1
+      },
+      {
+        "visual": "KPIs",
+        "workbook": "Portifolio_Tableau",
+        "removed": 1
+      },
+      {
+        "visual": "Loss Rate by Discount Band",
+        "workbook": "Portifolio_Tableau",
+        "removed": 1
+      },
+      {
+        "visual": "Profit by Sub-Category",
+        "workbook": "Portifolio_Tableau",
+        "removed": 1
+      },
+      {
+        "visual": "Top Customers",
+        "workbook": "Portifolio_Tableau",
+        "removed": 1
+      }
+    ],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "Margin Trend",
+        "workbook": "Portifolio_Tableau",
+        "removed": 2
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "Loss Rate by Discount Band",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Loss-Making Orders %"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "APPLIED",
+    "formats_applied": 10,
+    "data_categories_applied": 4,
+    "unmapped_formats": [],
+    "changes": [
+      {
+        "table": "MigrationMeasures",
+        "object": "Profit Margin %",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Avg Discount",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Avg Order Value",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\\$#,0"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Revenue per Customer",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\\$#,0"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Revenue Lost to Discount",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\\$#,0.00"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Loss from Unprofitable Orders",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\\$#,0.00"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Country",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "City",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "City"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "State",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "StateOrProvince"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Sales",
+        "kind": "column",
+        "property": "formatString",
+        "value": "\\$#,0.00"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Discount",
+        "kind": "column",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Profit",
+        "kind": "column",
+        "property": "formatString",
+        "value": "\\$#,0.00"
+      },
+      {
+        "table": "superstore.csv",
+        "object": "Days to Ship",
+        "kind": "column",
+        "property": "formatString",
+        "value": "#,##0.0;-#,##0.0"
+      }
+    ],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 2\nColumns      : 25\nCalculated cols: 2\nMeasures     : 10\nParameters   : 0\nPages        : 7\nVisuals      : 27\nReview items : 18\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Portifolio_Tableau\\powerbi_artifact\\Portifolio_Tableau.pbip"
+}

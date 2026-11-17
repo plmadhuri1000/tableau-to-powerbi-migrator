@@ -1,0 +1,2161 @@
+{
+  "schema_version": "1.4",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "HR Data.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "workbooks": [
+    {
+      "name": "HR Data",
+      "definition_file": "HR Data.twb",
+      "tableau_version": "18.1",
+      "source_build": "2025.1.0 (20251.25.0520.1641)",
+      "data_sources": [
+        {
+          "id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "name": "HR data (HR Data)",
+          "physical_objects": [
+            {
+              "id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+              "name": "HR data",
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "relation_type": "table",
+              "relation_name": "HR data",
+              "physical_table": "['HR data$']",
+              "connection_id": "excel-direct.11iup3r08wibfs111p08h1sx2cy7",
+              "columns": [
+                {
+                  "name": "Attrition",
+                  "datatype": "string",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "Business Travel",
+                  "datatype": "string",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "CF_age band",
+                  "datatype": "string",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "CF_attrition label",
+                  "datatype": "string",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "Department",
+                  "datatype": "string",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "Education Field",
+                  "datatype": "string",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "emp no",
+                  "datatype": "string",
+                  "ordinal": "6"
+                },
+                {
+                  "name": "Employee Number",
+                  "datatype": "integer",
+                  "ordinal": "7"
+                },
+                {
+                  "name": "Gender",
+                  "datatype": "string",
+                  "ordinal": "8"
+                },
+                {
+                  "name": "Job Role",
+                  "datatype": "string",
+                  "ordinal": "9"
+                },
+                {
+                  "name": "Marital Status",
+                  "datatype": "string",
+                  "ordinal": "10"
+                },
+                {
+                  "name": "Over Time",
+                  "datatype": "string",
+                  "ordinal": "11"
+                },
+                {
+                  "name": "Over18",
+                  "datatype": "string",
+                  "ordinal": "12"
+                },
+                {
+                  "name": "Training Times Last Year",
+                  "datatype": "integer",
+                  "ordinal": "13"
+                },
+                {
+                  "name": "Age",
+                  "datatype": "integer",
+                  "ordinal": "14"
+                },
+                {
+                  "name": "CF_current Employee",
+                  "datatype": "integer",
+                  "ordinal": "15"
+                },
+                {
+                  "name": "Daily Rate",
+                  "datatype": "integer",
+                  "ordinal": "16"
+                },
+                {
+                  "name": "Distance From Home",
+                  "datatype": "integer",
+                  "ordinal": "17"
+                },
+                {
+                  "name": "Education",
+                  "datatype": "string",
+                  "ordinal": "18"
+                },
+                {
+                  "name": "Employee Count",
+                  "datatype": "integer",
+                  "ordinal": "19"
+                },
+                {
+                  "name": "Environment Satisfaction",
+                  "datatype": "integer",
+                  "ordinal": "20"
+                },
+                {
+                  "name": "Hourly Rate",
+                  "datatype": "integer",
+                  "ordinal": "21"
+                },
+                {
+                  "name": "Job Involvement",
+                  "datatype": "integer",
+                  "ordinal": "22"
+                },
+                {
+                  "name": "Job Level",
+                  "datatype": "integer",
+                  "ordinal": "23"
+                },
+                {
+                  "name": "Job Satisfaction",
+                  "datatype": "integer",
+                  "ordinal": "24"
+                },
+                {
+                  "name": "Monthly Income",
+                  "datatype": "integer",
+                  "ordinal": "25"
+                },
+                {
+                  "name": "Monthly Rate",
+                  "datatype": "integer",
+                  "ordinal": "26"
+                },
+                {
+                  "name": "Num Companies Worked",
+                  "datatype": "integer",
+                  "ordinal": "27"
+                },
+                {
+                  "name": "Percent Salary Hike",
+                  "datatype": "integer",
+                  "ordinal": "28"
+                },
+                {
+                  "name": "Performance Rating",
+                  "datatype": "integer",
+                  "ordinal": "29"
+                },
+                {
+                  "name": "Relationship Satisfaction",
+                  "datatype": "integer",
+                  "ordinal": "30"
+                },
+                {
+                  "name": "Standard Hours",
+                  "datatype": "integer",
+                  "ordinal": "31"
+                },
+                {
+                  "name": "Stock Option Level",
+                  "datatype": "integer",
+                  "ordinal": "32"
+                },
+                {
+                  "name": "Total Working Years",
+                  "datatype": "integer",
+                  "ordinal": "33"
+                },
+                {
+                  "name": "Work Life Balance",
+                  "datatype": "integer",
+                  "ordinal": "34"
+                },
+                {
+                  "name": "Years At Company",
+                  "datatype": "integer",
+                  "ordinal": "35"
+                },
+                {
+                  "name": "Years In Current Role",
+                  "datatype": "integer",
+                  "ordinal": "36"
+                },
+                {
+                  "name": "Years Since Last Promotion",
+                  "datatype": "integer",
+                  "ordinal": "37"
+                },
+                {
+                  "name": "Years With Curr Manager",
+                  "datatype": "integer",
+                  "ordinal": "38"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        }
+      ],
+      "fields": [
+        {
+          "id": "[Attrition]",
+          "name": "Attrition",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Attrition",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Business Travel]",
+          "name": "Business Travel",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Business Travel",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[CF_age band]",
+          "name": "CF age band",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "CF_age band",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[CF_attrition label]",
+          "name": "CF attrition label",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "CF_attrition label",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Department]",
+          "name": "[Department]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Department",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Education Field]",
+          "name": "Education Field",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Education Field",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[emp no]",
+          "name": "Emp No",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "emp no",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Employee Number]",
+          "name": "[Employee Number]",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Employee Number",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Gender]",
+          "name": "[Gender]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Gender",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Job Role]",
+          "name": "Job Role",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Job Role",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Marital Status]",
+          "name": "Marital Status",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Marital Status",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Over Time]",
+          "name": "Over Time",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Over Time",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Over18]",
+          "name": "Over18",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Over18",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Training Times Last Year]",
+          "name": "Training Times Last Year",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Training Times Last Year",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Age]",
+          "name": "[Age]",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Age",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[CF_current Employee]",
+          "name": "CF current Employee",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "CF_current Employee",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Daily Rate]",
+          "name": "Daily Rate",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Daily Rate",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Distance From Home]",
+          "name": "Distance From Home",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Distance From Home",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Education]",
+          "name": "Education",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Education",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Employee Count]",
+          "name": "Employee Count",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Employee Count",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Environment Satisfaction]",
+          "name": "Environment Satisfaction",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Environment Satisfaction",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Hourly Rate]",
+          "name": "Hourly Rate",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Hourly Rate",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Job Involvement]",
+          "name": "Job Involvement",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Job Involvement",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Job Level]",
+          "name": "Job Level",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Job Level",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Job Satisfaction]",
+          "name": "[Job Satisfaction]",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Job Satisfaction",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Monthly Income]",
+          "name": "Monthly Income",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Monthly Income",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Monthly Rate]",
+          "name": "Monthly Rate",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Monthly Rate",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Num Companies Worked]",
+          "name": "Num Companies Worked",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Num Companies Worked",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Percent Salary Hike]",
+          "name": "Percent Salary Hike",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Percent Salary Hike",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Performance Rating]",
+          "name": "Performance Rating",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Performance Rating",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Relationship Satisfaction]",
+          "name": "Relationship Satisfaction",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Relationship Satisfaction",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Standard Hours]",
+          "name": "Standard Hours",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Standard Hours",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Stock Option Level]",
+          "name": "Stock Option Level",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Stock Option Level",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Total Working Years]",
+          "name": "Total Working Years",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Total Working Years",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Work Life Balance]",
+          "name": "Work Life Balance",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Work Life Balance",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Years At Company]",
+          "name": "Years At Company",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Years At Company",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Years In Current Role]",
+          "name": "Years In Current Role",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Years In Current Role",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Years Since Last Promotion]",
+          "name": "Years Since Last Promotion",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Years Since Last Promotion",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Years With Curr Manager]",
+          "name": "Years With Curr Manager",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "HR data_E58AD8800B1449C9B42B653ACAF59EC0",
+          "source_object_name": "HR data",
+          "remote_name": "Years With Curr Manager",
+          "parent_name": "[HR data]",
+          "family": null
+        },
+        {
+          "id": "[Age (bin)]",
+          "name": "Age (bin)",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_15903350600945857]",
+          "name": "Attrition  Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_15903350602285250]",
+          "name": "Attrition Rate",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_15903350602793155]",
+          "name": "Active Employees",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_15903350619779270]",
+          "name": "Attrition Count",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_1055545676771477]",
+          "name": "MIN(1)",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        }
+      ],
+      "calculations": [
+        {
+          "id": "[Age (bin)]",
+          "name": "Age (bin)",
+          "formula": "[Age]",
+          "datatype": "integer",
+          "role": "dimension",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "bin",
+          "bin_size": "3",
+          "bin_peg": "0",
+          "bin_decimals": "0"
+        },
+        {
+          "id": "[Calculation_15903350600945857]",
+          "name": "Attrition  Count",
+          "formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_15903350602285250]",
+          "name": "Attrition Rate",
+          "formula": "SUM([Calculation_15903350600945857])/SUM([Employee Count])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_15903350602793155]",
+          "name": "Active Employees",
+          "formula": "SUM([Employee Count])-SUM([Calculation_15903350600945857])",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_15903350619779270]",
+          "name": "Attrition Count",
+          "formula": "IF[Attrition]='Yes' THEN 1 ELSE 0 END",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_1055545676771477]",
+          "name": "MIN(1)",
+          "formula": "MIN(1)",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        }
+      ],
+      "parameters": [
+        {
+          "id": "[Parameter 1]",
+          "name": "Bin Size",
+          "datatype": "real",
+          "domain_type": "range",
+          "default_value": 3.0,
+          "allowed_values": [],
+          "range": {
+            "min": 2.0,
+            "max": 10.0,
+            "step": 1.0
+          }
+        }
+      ],
+      "worksheets": [
+        {
+          "name": "Attrition Rate by Gender For Different Age Group",
+          "rows": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_1055545676771477:qk])",
+          "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:CF_age band:nk]",
+          "mark_classes": [
+            "Pie",
+            "Pie",
+            "Pie"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[pcto:sum:Calculation_15903350619779270:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 2,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Attrition]",
+                "[CF_age band]",
+                "[Calculation_1055545676771477]",
+                "[Calculation_15903350600945857]",
+                "[Calculation_15903350619779270]",
+                "[Department]",
+                "[Education]",
+                "[Gender]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Attrition by Gender",
+          "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]",
+          "columns": "([federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk] + [federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk])",
+          "mark_classes": [
+            "Bar",
+            "Circle",
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 2,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Attrition]",
+                "[Calculation_15903350600945857]",
+                "[Department]",
+                "[Education]",
+                "[Gender]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Department Wise Attrition",
+          "rows": null,
+          "columns": null,
+          "mark_classes": [
+            "Pie"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Department:nk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[pcto:sum:Calculation_15903350600945857:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Attrition]",
+                "[Calculation_15903350600945857]",
+                "[Department]",
+                "[Education]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Education Field Wise Attrition",
+          "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Education Field:nk]",
+          "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350600945857:qk]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 2,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Attrition]",
+                "[Calculation_15903350600945857]",
+                "[Department]",
+                "[Education Field]",
+                "[Education]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Job Satisfaction Rating",
+          "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Role:nk]",
+          "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Job Satisfaction:ok]",
+          "mark_classes": [
+            "Square"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 2,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Department]",
+                "[Education]",
+                "[Employee Count]",
+                "[Job Role]",
+                "[Job Satisfaction]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "KPI",
+          "rows": null,
+          "columns": null,
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Education]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "No. Of Employee By Age Group",
+          "rows": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+          "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Age (bin):ok]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "Parameters",
+              "fields": [
+                "[Parameter 1]"
+              ]
+            },
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Department]",
+                "[Education]",
+                "[Employee Count]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "kpi",
+          "rows": null,
+          "columns": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Multiple Values]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "union",
+                  "level": null,
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602285250:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602793155:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[avg:Age:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[:Measure Names]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "union",
+                      "{http://www.tableausoftware.com/xml/user}op": "manual"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Calculation_15903350619779270:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602285250:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[usr:Calculation_15903350602793155:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.092vy9n0lnd62s1acef5t0npzg8q].[avg:Age:qk]\""
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Age (bin)]",
+                  "member": null,
+                  "action_filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Age (bin))]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Age (bin)]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_E0F7F43B210C4A17BF8F9FC69362C607]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "filter_class": "categorical",
+              "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "level-members",
+                  "level": "[Department]",
+                  "member": null,
+                  "action_filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[Action (Department)]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "level-members",
+                      "level": "[Department]",
+                      "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_CE3C8C6B0845433CA0906BE65528E34D]",
+                      "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+                      "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 3,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.092vy9n0lnd62s1acef5t0npzg8q",
+              "fields": [
+                "[Age (bin)]",
+                "[Age]",
+                "[Attrition]",
+                "[Calculation_15903350600945857]",
+                "[Calculation_15903350602285250]",
+                "[Calculation_15903350602793155]",
+                "[Calculation_15903350619779270]",
+                "[Department]",
+                "[Education]",
+                "[Employee Count]"
+              ]
+            }
+          ]
+        }
+      ],
+      "dashboards": [
+        {
+          "name": "Dashboard 1",
+          "worksheets": [
+            "Attrition Rate by Gender For Different Age Group",
+            "Attrition by Gender",
+            "Department Wise Attrition",
+            "Education Field Wise Attrition",
+            "Job Satisfaction Rating",
+            "No. Of Employee By Age Group",
+            "kpi"
+          ],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1580,
+            "min_height": 900,
+            "max_width": 1580,
+            "max_height": 900,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "900",
+                "maxwidth": "1580",
+                "minheight": "900",
+                "minwidth": "1580",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "12",
+              "worksheet_name": "kpi",
+              "normalized_worksheet_name": "kpi",
+              "x": 1392,
+              "y": 10889,
+              "width": 83481,
+              "height": 15222,
+              "show_title": false,
+              "raw_placement": {
+                "h": "15222",
+                "id": "12",
+                "name": "kpi",
+                "show-title": "false",
+                "w": "83481",
+                "x": "1392",
+                "y": "10889"
+              }
+            },
+            {
+              "id": "13",
+              "worksheet_name": "Attrition by Gender",
+              "normalized_worksheet_name": "Attrition by Gender",
+              "x": 86013,
+              "y": 11111,
+              "width": 12722,
+              "height": 14778,
+              "show_title": null,
+              "raw_placement": {
+                "h": "14778",
+                "id": "13",
+                "name": "Attrition by Gender",
+                "w": "12722",
+                "x": "86013",
+                "y": "11111"
+              }
+            },
+            {
+              "id": "17",
+              "worksheet_name": "Department Wise Attrition",
+              "normalized_worksheet_name": "Department Wise Attrition",
+              "x": 1456,
+              "y": 27667,
+              "width": 28101,
+              "height": 39778,
+              "show_title": null,
+              "raw_placement": {
+                "h": "39778",
+                "id": "17",
+                "name": "Department Wise Attrition",
+                "w": "28101",
+                "x": "1456",
+                "y": "27667"
+              }
+            },
+            {
+              "id": "18",
+              "worksheet_name": "Department Wise Attrition",
+              "normalized_worksheet_name": "Department Wise Attrition",
+              "x": 2025,
+              "y": 58222,
+              "width": 8861,
+              "height": 8889,
+              "show_title": null,
+              "raw_placement": {
+                "h": "8889",
+                "id": "18",
+                "name": "Department Wise Attrition",
+                "pane-specification-id": "0",
+                "param": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Department:nk]",
+                "type-v2": "color",
+                "w": "8861",
+                "x": "2025",
+                "y": "58222"
+              }
+            },
+            {
+              "id": "19",
+              "worksheet_name": "No. Of Employee By Age Group",
+              "normalized_worksheet_name": "No. Of Employee By Age Group",
+              "x": 30886,
+              "y": 27556,
+              "width": 33987,
+              "height": 39667,
+              "show_title": null,
+              "raw_placement": {
+                "h": "39667",
+                "id": "19",
+                "name": "No. Of Employee By Age Group",
+                "w": "33987",
+                "x": "30886",
+                "y": "27556"
+              }
+            },
+            {
+              "id": "21",
+              "worksheet_name": "No. Of Employee By Age Group",
+              "normalized_worksheet_name": "No. Of Employee By Age Group",
+              "x": 54873,
+              "y": 40222,
+              "width": 8861,
+              "height": 8889,
+              "show_title": null,
+              "raw_placement": {
+                "h": "8889",
+                "id": "21",
+                "name": "No. Of Employee By Age Group",
+                "pane-specification-id": "0",
+                "param": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[sum:Employee Count:qk]",
+                "type-v2": "color",
+                "w": "8861",
+                "x": "54873",
+                "y": "40222"
+              }
+            },
+            {
+              "id": "22",
+              "worksheet_name": "Job Satisfaction Rating",
+              "normalized_worksheet_name": "Job Satisfaction Rating",
+              "x": 66013,
+              "y": 27667,
+              "width": 32848,
+              "height": 39778,
+              "show_title": null,
+              "raw_placement": {
+                "h": "39778",
+                "id": "22",
+                "name": "Job Satisfaction Rating",
+                "w": "32848",
+                "x": "66013",
+                "y": "27667"
+              }
+            },
+            {
+              "id": "23",
+              "worksheet_name": "Education Field Wise Attrition",
+              "normalized_worksheet_name": "Education Field Wise Attrition",
+              "x": 1392,
+              "y": 69000,
+              "width": 27089,
+              "height": 28667,
+              "show_title": null,
+              "raw_placement": {
+                "h": "28667",
+                "id": "23",
+                "name": "Education Field Wise Attrition",
+                "w": "27089",
+                "x": "1392",
+                "y": "69000"
+              }
+            },
+            {
+              "id": "24",
+              "worksheet_name": "Attrition Rate by Gender For Different Age Group",
+              "normalized_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+              "x": 29241,
+              "y": 69222,
+              "width": 69494,
+              "height": 28333,
+              "show_title": null,
+              "raw_placement": {
+                "h": "28333",
+                "id": "24",
+                "name": "Attrition Rate by Gender For Different Age Group",
+                "w": "69494",
+                "x": "29241",
+                "y": "69222"
+              }
+            },
+            {
+              "id": "25",
+              "worksheet_name": "Attrition Rate by Gender For Different Age Group",
+              "normalized_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+              "x": 87975,
+              "y": 69667,
+              "width": 10570,
+              "height": 4000,
+              "show_title": null,
+              "raw_placement": {
+                "h": "4000",
+                "id": "25",
+                "name": "Attrition Rate by Gender For Different Age Group",
+                "pane-specification-id": "1",
+                "param": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Gender:nk]",
+                "type-v2": "color",
+                "w": "10570",
+                "x": "87975",
+                "y": "69667"
+              }
+            },
+            {
+              "id": "26",
+              "worksheet_name": "Department Wise Attrition",
+              "normalized_worksheet_name": "Department Wise Attrition",
+              "x": 62152,
+              "y": 2222,
+              "width": 10127,
+              "height": 8222,
+              "show_title": null,
+              "raw_placement": {
+                "h": "8222",
+                "id": "26",
+                "mode": "checkdropdown",
+                "name": "Department Wise Attrition",
+                "param": "[federated.092vy9n0lnd62s1acef5t0npzg8q].[none:Education:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "10127",
+                "x": "62152",
+                "y": "2222"
+              }
+            }
+          ],
+          "parameter_controls": [
+            {
+              "id": "20",
+              "source_parameter_id": "[Parameter 1]",
+              "mode": "slider",
+              "custom_title": null,
+              "title_text": null,
+              "x": 54430,
+              "y": 32778,
+              "width": 10127,
+              "height": 7556,
+              "fixed_size": null,
+              "raw_control": {
+                "h": "7556",
+                "hide-buttons": "true",
+                "id": "20",
+                "mode": "slider",
+                "param": "[Parameters].[Parameter 1]",
+                "type-v2": "paramctrl",
+                "w": "10127",
+                "x": "54430",
+                "y": "32778",
+                "_normalized_type": "paramctrl",
+                "_title_text": null
+              }
+            }
+          ],
+          "static_zones": [
+            {
+              "id": "3",
+              "zone_type": "bitmap",
+              "asset_path": "Image/HR background.pptx.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 506,
+              "y": 889,
+              "width": 98988,
+              "height": 98222,
+              "is_scaled": "1",
+              "raw_zone": {
+                "h": "98222",
+                "id": "3",
+                "is-scaled": "1",
+                "param": "Image/HR background.pptx.png",
+                "type-v2": "bitmap",
+                "w": "98988",
+                "x": "506",
+                "y": "889",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            },
+            {
+              "id": "14",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "HR ANALYTICS DASHBOARD",
+              "text_runs": [
+                {
+                  "text": "HR ANALYTICS DASHBOARD",
+                  "fontcolor": "#ffffff",
+                  "fontsize": null,
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 1646,
+              "y": 2556,
+              "width": 96329,
+              "height": 6667,
+              "is_scaled": null,
+              "raw_zone": {
+                "forceUpdate": "true",
+                "h": "6667",
+                "id": "14",
+                "type-v2": "text",
+                "w": "96329",
+                "x": "1646",
+                "y": "2556",
+                "_normalized_type": "text",
+                "_title_text": "HR ANALYTICS DASHBOARD",
+                "_text_runs": [
+                  {
+                    "text": "HR ANALYTICS DASHBOARD",
+                    "fontcolor": "#ffffff",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

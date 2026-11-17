@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Customers", "Location", "Orders", "Products", "Parameter_Select_Year", "MigrationMeasures", "RelKey_66f969ab1da5"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Customers
+ref table Location
+ref table Orders
+ref table Products
+ref table Parameter_Select_Year
+ref table MigrationMeasures
+ref table RelKey_66f969ab1da5
+
+ref cultureInfo en-US

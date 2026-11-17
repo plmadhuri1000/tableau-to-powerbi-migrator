@@ -1,0 +1,35 @@
+{
+  "plan_type": "POWER_BI_SECURITY_MIGRATION",
+  "generation_status": "ASSESSMENT_COMPLETE",
+  "workbook_name": "Portfolio",
+  "security_status": "NOT_ASSESSED",
+  "rls_generated": false,
+  "security_artifact_generated": false,
+  "assessment_method": "DETERMINISTIC_SECURITY_EVIDENCE_SCAN",
+  "rationale": "No explicit security evidence was found in the metadata currently captured by the POC. Absence of evidence is not treated as proof that the workbook has no security.",
+  "summary": {
+    "evidence_count": 0,
+    "high_confidence_evidence_count": 0,
+    "medium_confidence_evidence_count": 0,
+    "security_function_evidence_count": 0,
+    "explicit_user_filter_evidence_count": 0,
+    "source_filter_evidence_count": 0,
+    "security_field_candidate_count": 0
+  },
+  "evidence": [],
+  "recommended_developer_actions": [
+    {
+      "priority": "MEDIUM",
+      "action": "Power BI developer must confirm whether the source Tableau solution uses user filters, entitlement tables, server-side permissions, or external security rules not represented in the workbook metadata."
+    }
+  ],
+  "migration_rules": {
+    "security_not_inferred_from_field_names": true,
+    "source_filters_not_assumed_to_be_rls": true,
+    "rls_requires_explicit_security_evidence": true,
+    "human_security_review_required_before_deployment": true
+  },
+  "developer_review_required": true,
+  "developer_review_reason": "Security requires explicit validation before deployment, even when workbook metadata contains no detected security rules.",
+  "model_plan_available": true
+}

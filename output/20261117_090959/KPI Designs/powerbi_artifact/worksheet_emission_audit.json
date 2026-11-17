@@ -1,0 +1,1005 @@
+{
+  "source_worksheets": 57,
+  "native_worksheet_visuals": 5,
+  "review_previews": 0,
+  "suppressed_worksheets": 52,
+  "other_report_visuals": 15,
+  "worksheets": [
+    {
+      "visual_key": "V001",
+      "source_worksheet_name": "Customer Line Delta",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Rolling Month",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | Month | YoY",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | Month | YoY | Ref +",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | Month | YoY | Ref -",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V002",
+      "source_worksheet_name": "Customer Name Blue",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:most recent year",
+        "CALCULATION_NOT_MATERIALIZABLE:DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V003",
+      "source_worksheet_name": "Customer Name Blue Text",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V004",
+      "source_worksheet_name": "Customers AM Line",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+        "CALCULATION_NOT_MATERIALIZABLE:IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+        "CALCULATION_NOT_MATERIALIZABLE:Customer Name | AM | Lines",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V005",
+      "source_worksheet_name": "Customers Basic KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V006",
+      "source_worksheet_name": "Customers Color",
+      "planned_status": "REVIEW_REQUIRED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": null,
+      "reasons": [
+        "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:([Customers | LM])",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:([Customers | LY])",
+        "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None",
+        "VISUAL_REVIEW_GATE",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V007",
+      "source_worksheet_name": "Customers Delta KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Delta Delta",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:SIGN([Customers | LM | Delta Delta])",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | LM | Delta Delta",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_BINDING_KIND_NOT_SUPPORTED:F002",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V008",
+      "source_worksheet_name": "Customers Line % Change",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:R13 | TF",
+        "CALCULATION_NOT_MATERIALIZABLE:(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V009",
+      "source_worksheet_name": "Customers | AM KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM | Goal",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | LM | Hit Target?",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | % LMLY",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V010",
+      "source_worksheet_name": "John KPI Customers",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V011",
+      "source_worksheet_name": "John KPI Profit",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V012",
+      "source_worksheet_name": "John KPI Profit Margin",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V013",
+      "source_worksheet_name": "John KPI Sales",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V014",
+      "source_worksheet_name": "Labels",
+      "planned_status": "REVIEW_REQUIRED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": null,
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION",
+        "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None",
+        "VISUAL_REVIEW_GATE",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V015",
+      "source_worksheet_name": "Percent of Total",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | % Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % Target | Capped",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % Expected vs Capped",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % Expected",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | % Expected",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | % Expected vs Capped",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | % Target | Capped",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | % Expected",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % Expected vs Capped",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | % Expected",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | % Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % Target | Capped",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V016",
+      "source_worksheet_name": "Profit AM Line",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | AM | Lines",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V017",
+      "source_worksheet_name": "Profit Basic KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V018",
+      "source_worksheet_name": "Profit Blue",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:most recent year",
+        "CALCULATION_NOT_MATERIALIZABLE:DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V019",
+      "source_worksheet_name": "Profit Blue Text",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V020",
+      "source_worksheet_name": "Profit Color",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:([Profit | LM])",
+        "CALCULATION_NOT_MATERIALIZABLE:([Profit | LY])",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | Loc",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V021",
+      "source_worksheet_name": "Profit Delta KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Delta Delta",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:SIGN([Profit | LM | Delta Delta])",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM | Delta Delta",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_BINDING_KIND_NOT_SUPPORTED:F002",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V022",
+      "source_worksheet_name": "Profit Line % Change",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:R13 | TF",
+        "CALCULATION_NOT_MATERIALIZABLE:(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V023",
+      "source_worksheet_name": "Profit Line Delta",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Rolling Month",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | Month | YoY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | Month | YoY | Ref +",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | Month | YoY | Ref -",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V024",
+      "source_worksheet_name": "Profit Ratio AM Line",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | AM | Lines",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V025",
+      "source_worksheet_name": "Profit Ratio Basic KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V026",
+      "source_worksheet_name": "Profit Ratio Blue",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:most recent year",
+        "CALCULATION_NOT_MATERIALIZABLE:DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V027",
+      "source_worksheet_name": "Profit Ratio Blue Text",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V028",
+      "source_worksheet_name": "Profit Ratio Color",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_NOT_MATERIALIZABLE:([Profit Ratio | LM])",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:([Profit Ratio | LY])",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V029",
+      "source_worksheet_name": "Profit Ratio Delta KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Delta Delta",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:SIGN([Profit Ratio | LM | Delta Delta])",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | LM | Delta Delta",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_BINDING_KIND_NOT_SUPPORTED:F002",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V030",
+      "source_worksheet_name": "Profit Ratio Line % Change",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:R13 | TF",
+        "CALCULATION_NOT_MATERIALIZABLE:(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V031",
+      "source_worksheet_name": "Profit Ratio Line Delta",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Rolling Month",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | Month | YoY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | Month | YoY | Ref +",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | Month | YoY | Ref -",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V032",
+      "source_worksheet_name": "Profit Ratio | AM KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | LM | Goal",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM | Hit Target?",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V033",
+      "source_worksheet_name": "Profit | AM KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | LM | Goal",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | LM | Hit Target?",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V034",
+      "source_worksheet_name": "Sales AM Line",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "CALCULATION_NOT_MATERIALIZABLE:SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | AM | Lines",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V035",
+      "source_worksheet_name": "Sales Basic KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V036",
+      "source_worksheet_name": "Sales Blue",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "AREA_CHART",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:most recent year",
+        "CALCULATION_NOT_MATERIALIZABLE:DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V037",
+      "source_worksheet_name": "Sales Blue Text",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V038",
+      "source_worksheet_name": "Sales Color",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LY",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Arrow Up",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Arrow Down",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V039",
+      "source_worksheet_name": "Sales Delta KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Delta Delta",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_BINDING_KIND_NOT_SUPPORTED:F002",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V040",
+      "source_worksheet_name": "Sales Line % Change",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:R13 | TF",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "FILTER_NOT_PLANNED:F002"
+      ]
+    },
+    {
+      "visual_key": "V041",
+      "source_worksheet_name": "Sales Line Delta",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Rolling Month",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | Month | YoY",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | Month | YoY | Ref +",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Delta Delta",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | Month | YoY | Ref -",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V042",
+      "source_worksheet_name": "Sales | AM KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Goal",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Hit Target?",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Hit Target | +",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM | Hit Target | -",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V043",
+      "source_worksheet_name": "Sheet 123",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Full Months",
+        "CALCULATION_NOT_MATERIALIZABLE:LAST() < 11",
+        "FILTER_NOT_PLANNED:F001",
+        "FILTER_NOT_PLANNED:F002"
+      ]
+    },
+    {
+      "visual_key": "V044",
+      "source_worksheet_name": "Sheet 123 (2)",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Full Months",
+        "CALCULATION_NOT_MATERIALIZABLE:LAST() < 11",
+        "FILTER_NOT_PLANNED:F001",
+        "FILTER_NOT_PLANNED:F002"
+      ]
+    },
+    {
+      "visual_key": "V045",
+      "source_worksheet_name": "Sheet 123 (3)",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Full Months",
+        "CALCULATION_NOT_MATERIALIZABLE:LAST() < 11",
+        "FILTER_NOT_PLANNED:F001",
+        "FILTER_NOT_PLANNED:F002"
+      ]
+    },
+    {
+      "visual_key": "V046",
+      "source_worksheet_name": "Sheet 123 (4)",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Full Months",
+        "CALCULATION_NOT_MATERIALIZABLE:LAST() < 11",
+        "FILTER_NOT_PLANNED:F001",
+        "FILTER_NOT_PLANNED:F002"
+      ]
+    },
+    {
+      "visual_key": "V047",
+      "source_worksheet_name": "Toan | KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V048",
+      "source_worksheet_name": "Twilio | Detail",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Customers | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit Ratio | LY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LY",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V049",
+      "source_worksheet_name": "Twilio | KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V050",
+      "source_worksheet_name": "basic",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V051",
+      "source_worksheet_name": "basic (2)",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:[Profit | % LMLY] > 0",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:[Customers | % LMLY] > 0",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V052",
+      "source_worksheet_name": "blue kpis",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V053",
+      "source_worksheet_name": "gov",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V054",
+      "source_worksheet_name": "nytimes",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V055",
+      "source_worksheet_name": "original",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V056",
+      "source_worksheet_name": "pct to total",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "PARAMETER_BINDING_REVIEW_REQUIRED",
+        "UNCLASSIFIED_REVIEW_REASON:PARAMETER_BINDING_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | % Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | YTD",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | Target",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | YTD Actual",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | Target",
+        "CALCULATION_NOT_MATERIALIZABLE:Customers | % Target",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | YTD",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | Target",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_NOT_MATERIALIZABLE:Profit | % Target",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | YTD",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | Target",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V057",
+      "source_worksheet_name": "project",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Sales | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | % LMLY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Orders | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit Ratio | LM",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit | LM",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F001",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    }
+  ],
+  "physically_verified": true
+}

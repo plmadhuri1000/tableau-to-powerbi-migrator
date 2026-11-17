@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "41fab90c3474d0cc1b3c",
+  "position": {
+    "x": 982.4128000000001,
+    "y": 521.39625,
+    "z": 2007,
+    "height": 34.12,
+    "width": 105.60000000000001,
+    "tabOrder": 2007
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Profit",
+                    "textStyle": {
+                      "fontSize": "8pt",
+                      "fontFamily": "Tableau Medium"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

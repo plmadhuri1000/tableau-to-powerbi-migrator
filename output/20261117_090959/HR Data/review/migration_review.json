@@ -1,0 +1,104 @@
+{
+  "review_type": "AI_MIGRATION_REVIEW",
+  "generation_status": "COMPLETED",
+  "workbook_name": "HR Data",
+  "readiness": "READY_WITH_REVIEW",
+  "deterministic_assessment": {
+    "readiness": "READY_WITH_REVIEW",
+    "hard_blockers": [],
+    "review_items": [
+      "2 worksheet visual(s) remain semantically review-required.",
+      "Security requires Power BI developer validation before deployment."
+    ],
+    "facts": {
+      "artifact_validation_status": "PASS_WITH_REVIEW",
+      "artifact_validation_errors": 0,
+      "artifact_validation_blockers": 0,
+      "optimization_blockers": 0,
+      "security_status": "NOT_ASSESSED",
+      "review_required_visual_count": 2,
+      "unsupported_visual_count": 0
+    }
+  },
+  "ai_review": {
+    "readiness": "READY_WITH_REVIEW",
+    "executive_summary": "Artifact validation passed with review items and no deterministic deployment blockers. Two worksheet visuals need semantic verification, security is not assessed, and one calculation binding was removed during runtime sanitization.",
+    "migration_strengths": [
+      "Artifact validation reports zero errors and zero deployment blockers.",
+      "No unsupported visuals were counted by deterministic validation, and no unsupported DAX translations were reported.",
+      "Most listed worksheet visuals are planned, with their source worksheet names preserved in the evidence."
+    ],
+    "developer_review_priorities": [
+      {
+        "priority": "HIGH",
+        "category": "SECURITY",
+        "title": "Validate Power BI security",
+        "reason": "Security is NOT_ASSESSED; workbook metadata does not establish whether Tableau user filters, permissions, entitlement logic, or external security rules apply.",
+        "developer_action": "Confirm the source security model and implement and test the required Power BI RLS or other access controls before deployment.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "VISUAL",
+        "title": "Resolve review-required worksheet visuals",
+        "reason": "Attrition by Gender has unresolved axis and filter bindings. KPI has no confirmed target visual type. These implementations are not established as semantically equivalent to Tableau.",
+        "developer_action": "Inspect the source evidence and Power BI visuals; confirm bindings, filters, and behavior. For KPI, confirm the intended visual rather than assuming a target type.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "DAX",
+        "title": "Verify the removed MIN(1) calculation binding",
+        "reason": "The MIN(1) binding was removed from Attrition Rate by Gender For Different Age Group because it was not runtime-safe. The visual therefore lacks that source calculation binding, and its intended role is not established by this evidence.",
+        "developer_action": "Determine the calculation's intended Tableau behavior and validate an appropriate Power BI implementation and visual output; do not treat the sanitized visual as equivalent without verification.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VALIDATION",
+        "title": "Review suppressed worksheet coverage",
+        "reason": "Two of eight source worksheet visuals were suppressed; structural validity does not establish functional dashboard migration, and the evidence does not identify the suppressed worksheets.",
+        "developer_action": "Reconcile the source worksheet inventory against the Power BI report and confirm whether the suppressed visuals are required.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "MODEL",
+        "title": "Validate Bin Size parameter behavior",
+        "reason": "The generated parameter artifact does not prove complete Tableau interaction behavior.",
+        "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions for Bin Size.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VISUAL",
+        "title": "Review Dashboard 1 layout",
+        "reason": "Transformed Tableau placements do not guarantee pixel-perfect layout or responsive fidelity.",
+        "developer_action": "Inspect spacing, overlap, titles, alignment, responsive behavior, and readability in Power BI Desktop.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "LOW",
+        "category": "PERFORMANCE",
+        "title": "Review dense visual bindings",
+        "reason": "The evidence flags Attrition Rate by Gender For Different Age Group and kpi as visually dense, which may affect maintainability or query complexity.",
+        "developer_action": "Confirm each bound field is needed and simplify only if the intended source behavior is preserved.",
+        "deployment_blocker": false
+      }
+    ],
+    "deployment_recommendation": "The deterministic result is READY_WITH_REVIEW, not blocked. Complete the required security and visual verification, including the removed calculation binding, before treating the report as ready for release; no deployment blocker is reported by the supplied validation.",
+    "confidence": 0.99,
+    "ai_proposed_readiness": "READY_WITH_REVIEW",
+    "deterministic_readiness": "READY_WITH_REVIEW",
+    "deterministic_gate_applied": false,
+    "ai_status": "COMPLETED"
+  },
+  "ai_error": null,
+  "review_rules": {
+    "deterministic_validation_authoritative": true,
+    "ai_cannot_promote_blocked_to_ready": true,
+    "ai_cannot_remove_review_requirements": true,
+    "security_review_preserved": true,
+    "human_signoff_required_before_deployment": true
+  }
+}

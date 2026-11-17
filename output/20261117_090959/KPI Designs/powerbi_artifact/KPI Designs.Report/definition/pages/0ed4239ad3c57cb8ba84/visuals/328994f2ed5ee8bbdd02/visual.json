@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "328994f2ed5ee8bbdd02",
+  "position": {
+    "x": 1078.72,
+    "y": 185.5968,
+    "z": 7,
+    "height": 192.0048,
+    "width": 191.04,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Migrated Data"
+                    }
+                  },
+                  "Property": "[Order Date (Months)]"
+                }
+              },
+              "queryRef": "Migrated Data.[Order Date (Months)]",
+              "nativeQueryRef": "[Order Date (Months)]"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Migrated Data"
+                    }
+                  },
+                  "Property": "TableauCOUNTD_9e5ad82977b5"
+                }
+              },
+              "queryRef": "Migrated Data.TableauCOUNTD_9e5ad82977b5",
+              "nativeQueryRef": "TableauCOUNTD_9e5ad82977b5"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V046"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Sheet 123 (4)"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

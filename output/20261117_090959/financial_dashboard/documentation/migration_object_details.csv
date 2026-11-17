@@ -1,0 +1,51 @@
+﻿run_id,workbook,object_type,source_object,target_object,status,authorship,python_validation_or_promotion,review_required,details
+20261117_090959,financial_dashboard,calculation,Day,Day,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Index,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,financial_dashboard,calculation,Tx Value,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,financial_dashboard,calculation,Path (bin),Path (bin),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,[X Axis - Rank],[X Axis - Rank],Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,X Axis - Text,X Axis - Text,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,X Axis - Bar,X Axis - Bar,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,CY Volume,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,financial_dashboard,calculation,Min(0.0),Min(0.0),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Current Year Profit,Current Year Profit,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Current Year trx,Current Year trx,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Previous Year trx,Previous Year trx,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Total Volume,Total Volume,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,X,X,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Y,Y,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Current Year Profit Volume,Current Year Profit Volume,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Current Year Profit Avg,Current Year Profit Avg,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Current Year Avg,Current Year Avg,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Current Year Volume,Current Year Volume,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Previous Year Avg,Previous Year Avg,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Previous Year Volume,Previous Year Volume,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Tx Year (copy),Tx Year (copy),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Min(-1.0),Min(-1.0),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Risk | int,Risk | int,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Risk | TF,Risk | TF,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,TRUE,TRUE,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,FALSE,FALSE,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Rows,Rows,Converted - needs review,AI,deterministic validator; review still required,true,the model plan flagged it for review; unclear whether it belongs in the model as a measure or a column; it depends on a calculation that itself needs review
+20261117_090959,financial_dashboard,calculation,WINDOW_MAX(([Current Year trx]))*1.5,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,financial_dashboard,calculation,Differences trx,Differences trx,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Percentage Difference In trx,Percentage Difference In trx,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,WINDOW_MAX(([Current Year Avg]))*1.5,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,financial_dashboard,calculation,Percentage Difference In Avg,Percentage Difference In Avg,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,Percentage Difference In Volume,Percentage Difference In Volume,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,calculation,[Tx Year (copy) (date)],[Tx Year (copy) (date)],Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,financial_dashboard,calculation,Int Risk,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; not displayed on any worksheet
+20261117_090959,financial_dashboard,calculation,Color difference in trx,Color difference in trx,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,financial_dashboard,worksheet,Accounts Risk,None,Review-only preview,not generated,,true,
+20261117_090959,financial_dashboard,worksheet,Avg,None,Review-only preview,not generated,,true,
+20261117_090959,financial_dashboard,worksheet,Avg category,Clustered bar chart,Suppressed,not generated,,true,
+20261117_090959,financial_dashboard,worksheet,Background,None,Suppressed,not generated,,false,
+20261117_090959,financial_dashboard,worksheet,Channel TX,Table,Suppressed,not generated,,true,Rows (no safe DAX could be generated for it)
+20261117_090959,financial_dashboard,worksheet,Days Week,Line chart,Generated,unrecorded,,true,Day (a text calculation cannot be a chart value or colour in Power BI)
+20261117_090959,financial_dashboard,worksheet,Merchant,Table,Suppressed,not generated,,true,
+20261117_090959,financial_dashboard,worksheet,Table Accounts,Table,Suppressed,not generated,,false,
+20261117_090959,financial_dashboard,worksheet,Trx,Multi-row card,Generated,unrecorded,,true,
+20261117_090959,financial_dashboard,worksheet,Volume,Multi-row card,Generated,unrecorded,,true,
+20261117_090959,financial_dashboard,worksheet,Volume Month,Line chart,Generated,unrecorded,,false,
+20261117_090959,financial_dashboard,worksheet,Volume category,Clustered bar chart,Suppressed,not generated,,true,
+20261117_090959,financial_dashboard,worksheet,trx category,Clustered bar chart,Suppressed,not generated,,true,

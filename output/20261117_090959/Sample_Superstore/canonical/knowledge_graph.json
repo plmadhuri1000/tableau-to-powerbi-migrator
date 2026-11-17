@@ -1,0 +1,2977 @@
+{
+  "schema_version": "1.3",
+  "graph_type": "tableau_migration_knowledge_graph",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "Sample_Superstore.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "canonical_schema_version": "1.4",
+  "statistics": {
+    "node_count": 75,
+    "edge_count": 280,
+    "node_types": {
+      "workbook": 1,
+      "datasource": 1,
+      "physical_object": 3,
+      "field": 25,
+      "calculation": 28,
+      "source_relationship": 2,
+      "parameter": 2,
+      "worksheet": 12,
+      "dashboard": 1
+    },
+    "relationships": {
+      "CONTAINS": 16,
+      "HAS_PHYSICAL_OBJECT": 3,
+      "HAS_FIELD": 25,
+      "HAS_BOUND_FIELD": 25,
+      "HAS_CALCULATION": 28,
+      "HAS_SOURCE_RELATIONSHIP": 2,
+      "FIRST_ENDPOINT": 2,
+      "SECOND_ENDPOINT": 2,
+      "FIRST_RELATIONSHIP_FIELD": 2,
+      "SECOND_RELATIONSHIP_FIELD": 2,
+      "DEPENDS_ON": 23,
+      "REFERENCES_FIELD": 24,
+      "REFERENCES_PARAMETER": 5,
+      "USES_PARAMETER": 8,
+      "USES": 104,
+      "CONTAINS_WORKSHEET": 9
+    }
+  },
+  "diagnostics": {
+    "formula_reference_occurrences": 67,
+    "resolved_formula_reference_count": 67,
+    "unresolved_formula_reference_count": 0,
+    "ambiguous_formula_reference_count": 0,
+    "self_reference_count": 0,
+    "unresolved_worksheet_dependency_count": 0,
+    "ambiguous_worksheet_dependency_count": 0,
+    "physical_bound_field_count": 25,
+    "unresolved_physical_field_binding_count": 0,
+    "source_relationship_count": 2,
+    "resolved_source_relationship_count": 2,
+    "unresolved_source_relationship_count": 0,
+    "unresolved_formula_references": [],
+    "ambiguous_formula_references": [],
+    "self_references": [],
+    "unresolved_worksheet_dependencies": [],
+    "ambiguous_worksheet_dependencies": [],
+    "unresolved_physical_field_bindings": [],
+    "unresolved_source_relationships": [],
+    "quality_status": "PASS",
+    "warnings": []
+  },
+  "nodes": [
+    {
+      "id": "Sample_Superstore::workbook::Sample_Superstore",
+      "type": "workbook",
+      "name": "Sample_Superstore"
+    },
+    {
+      "id": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "type": "datasource",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "name": "Orders+ (Sample - Superstore)"
+    },
+    {
+      "id": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "type": "physical_object",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "name": "Orders",
+      "relation_type": "table",
+      "relation_name": "Orders",
+      "physical_table": "[Orders$]",
+      "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+      "column_count": 21,
+      "columns": [
+        {
+          "name": "Row ID",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "Order Date",
+          "datatype": "date",
+          "ordinal": "2"
+        },
+        {
+          "name": "Ship Date",
+          "datatype": "date",
+          "ordinal": "3"
+        },
+        {
+          "name": "Ship Mode",
+          "datatype": "string",
+          "ordinal": "4"
+        },
+        {
+          "name": "Customer ID",
+          "datatype": "string",
+          "ordinal": "5"
+        },
+        {
+          "name": "Customer Name",
+          "datatype": "string",
+          "ordinal": "6"
+        },
+        {
+          "name": "Segment",
+          "datatype": "string",
+          "ordinal": "7"
+        },
+        {
+          "name": "Country",
+          "datatype": "string",
+          "ordinal": "8"
+        },
+        {
+          "name": "City",
+          "datatype": "string",
+          "ordinal": "9"
+        },
+        {
+          "name": "State",
+          "datatype": "string",
+          "ordinal": "10"
+        },
+        {
+          "name": "Postal Code",
+          "datatype": "integer",
+          "ordinal": "11"
+        },
+        {
+          "name": "Region",
+          "datatype": "string",
+          "ordinal": "12"
+        },
+        {
+          "name": "Product ID",
+          "datatype": "string",
+          "ordinal": "13"
+        },
+        {
+          "name": "Category",
+          "datatype": "string",
+          "ordinal": "14"
+        },
+        {
+          "name": "Sub-Category",
+          "datatype": "string",
+          "ordinal": "15"
+        },
+        {
+          "name": "Product Name",
+          "datatype": "string",
+          "ordinal": "16"
+        },
+        {
+          "name": "Sales",
+          "datatype": "real",
+          "ordinal": "17"
+        },
+        {
+          "name": "Quantity",
+          "datatype": "integer",
+          "ordinal": "18"
+        },
+        {
+          "name": "Discount",
+          "datatype": "real",
+          "ordinal": "19"
+        },
+        {
+          "name": "Profit",
+          "datatype": "real",
+          "ordinal": "20"
+        }
+      ]
+    },
+    {
+      "id": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "type": "physical_object",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "name": "People",
+      "relation_type": "table",
+      "relation_name": "People",
+      "physical_table": "[People$]",
+      "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "Person",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "Region",
+          "datatype": "string",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "type": "physical_object",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "name": "Returns",
+      "relation_type": "table",
+      "relation_name": "Returns",
+      "physical_table": "[Returns$]",
+      "connection_id": "excel-direct.08lrei10jklslc109evyu1ns8vg8",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "Returned",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Row ID]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Row ID]",
+      "name": "[Row ID]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Row ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Order ID]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Order ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Order Date]",
+      "name": "Order Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Order Date",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Date]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Ship Date]",
+      "name": "Ship Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Date",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Mode]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Ship Mode]",
+      "name": "Ship Mode",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Mode",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer ID]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Customer ID]",
+      "name": "Customer ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Customer ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer Name]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Customer Name]",
+      "name": "Customer Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Customer Name",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Segment]",
+      "name": "[Segment]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Segment",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Country]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Country]",
+      "name": "[Country]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Country",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[City]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[City]",
+      "name": "[City]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "City",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[State]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[State]",
+      "name": "[State]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "State",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Postal Code]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Postal Code]",
+      "name": "[Postal Code]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Postal Code",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Region]",
+      "name": "Region",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Region",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product ID]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Product ID]",
+      "name": "Product ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Product ID",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Category]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Category]",
+      "name": "Category",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Category",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sub-Category]",
+      "name": "[Sub-Category]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Sub-Category",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product Name]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Product Name]",
+      "name": "Product Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Product Name",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales]",
+      "name": "Sales",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Sales",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Quantity]",
+      "name": "Quantity",
+      "datatype": "integer",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Quantity",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Discount]",
+      "name": "Discount",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Discount",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit]",
+      "name": "Profit",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "source_object_name": "Orders",
+      "remote_name": "Profit",
+      "parent_name": "[Orders]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Person]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Person]",
+      "name": "Person",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "source_object_name": "People",
+      "remote_name": "Person",
+      "parent_name": "[People]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region (People)]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Region (People)]",
+      "name": "Region",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "source_object_name": "People",
+      "remote_name": "Region",
+      "parent_name": "[People]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Returned]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Returned]",
+      "name": "Returned",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "source_object_name": "Returns",
+      "remote_name": "Returned",
+      "parent_name": "[Returns]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID (Returns)]",
+      "type": "field",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Order ID (Returns)]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "source_object_name": "Returns",
+      "remote_name": "Order ID",
+      "parent_name": "[Returns]",
+      "family": null
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Avg discount  (copy)_613052546083786763]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Avg discount  (copy)_613052546083786763]",
+      "name": "Avg discount CY",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "STR(ROUND(AVG([Profit CY  (copy)_204069404693295128])*100 , 1)) + \" %\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404656209920]",
+      "name": "Sales CY",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Sales]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404658851842]",
+      "name": "Sales % change",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Calculation_204069404656209920]) - SUM([Sales CY (copy)_204069404658286593])) / SUM([Sales CY (copy)_204069404658286593])"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404661219331]",
+      "name": "Last 12 months",
+      "datatype": "boolean",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "DATETRUNC('month',[Order Date])\r\n>=\r\nDATEADD('month',-11,{MAX(DATETRUNC('month',[Order Date]))})"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404690632724]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404690632724]",
+      "name": "sales",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "\"$ \" + STR(ROUND(SUM([Sales])/1000 ,2)) + \" k\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404691746837]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404691746837]",
+      "name": "profit",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "\"$ \" + STR(ROUND(SUM([Profit])/1000 , 2)) + \" k\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404692279319]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404692279319]",
+      "name": "profit CY",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "\"$ \" + STR(ROUND(SUM([Sales CY (copy)_204069404667527172])/1000 , 2)) + \" k\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404695203867]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_204069404695203867]",
+      "name": "Avg discount ",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "STR(ROUND(AVG([Discount])*100 , 1)) + \" %\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_613052546052227073]",
+      "name": "% change kpi",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Parameter 1]\r\nWHEN 'Profit' THEN [Sales % change (copy)_204069404667842566]\r\nWHEN 'Sales' THEN [Calculation_204069404658851842]\r\nWHEN 'Quantity' THEN [Sales % change (copy)_204069404670652425]\r\nELSE [Profit % change (copy)_204069404693823514]\r\nEND"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546079019017]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_613052546079019017]",
+      "name": "dis CY",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Profit CY  (copy)_204069404693295128]) / COUNT([Profit CY  (copy)_204069404693295128])"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_85005489413836800]",
+      "name": "kpi calculation",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ROUND(AVG([Discount]) * 100 , 2)\r\nWHEN 'Sales' THEN ROUND(SUM([Sales]) / 1000 , 1)\r\nWHEN 'Profit' THEN ROUND(SUM([Profit]) / 1000 , 1)\r\nELSE SUM([Quantity])\r\nEND"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_85005489419415555]",
+      "name": "kpi combine",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[kpi suffix (copy)_85005489419104258] + STR([Calculation_85005489413836800]) + [kpi calculation (copy)_85005489418260481]"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_85005489425653764]",
+      "name": "bottom_rank_asc",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "RANK([Calculation_85005489413836800],'asc')"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Calculation_85005489428291591]",
+      "name": "top_bottom_ranks ",
+      "datatype": "boolean",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[Calculation_85005489425653764] <= [Parameters].[Parameter 2] OR \r\n[top_bottom_rank (copy)_85005489426309125] <= [Parameters].[Parameter 2]"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit % change (copy)_204069404693823514]",
+      "name": "Discount % change ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Profit CY  (copy)_204069404693295128]) - SUM([Profit PY  (copy)_204069404693614617])) / SUM([Profit PY  (copy)_204069404693614617])"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit CY  (copy)_204069404670267399]",
+      "name": "Quantity CY ",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Quantity]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit CY  (copy)_204069404693295128]",
+      "name": "Discount CY ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : AVG(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Discount]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit PY  (copy)_204069404670500872]",
+      "name": "Quanity PY ",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Quantity]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Profit PY  (copy)_204069404693614617]",
+      "name": "Discount PY  ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : AVG(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Discount]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales % change (copy)_204069404667842566]",
+      "name": "Profit % change",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Sales CY (copy)_204069404667527172]) - SUM([Sales PY  (copy)_204069404667682821])) / SUM([Sales PY  (copy)_204069404667682821])"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales % change (copy)_204069404670652425]",
+      "name": "Quantity % change",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Profit CY  (copy)_204069404670267399]) - SUM([Profit PY  (copy)_204069404670500872])) / SUM([Profit PY  (copy)_204069404670500872])"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales CY (copy)_204069404658286593]",
+      "name": "Sales PY trial",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Sales]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales CY (copy)_204069404667527172]",
+      "name": "Profit CY ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))}\r\nTHEN [Profit]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404688375827]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales CY (copy)_204069404688375827]",
+      "name": "Sales CY ",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "\"$ \" + STR(ROUND(SUM([Calculation_204069404656209920] / 1000),2)) + \" k\""
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[Sales PY  (copy)_204069404667682821]",
+      "name": "Profit PY ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED : SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])-1)}\r\nTHEN [Profit]\r\nEND\r\n)}"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[kpi calculation (copy)_85005489418260481]",
+      "name": "kpi suffix",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ' %'\r\nWHEN 'Sales' THEN ' k'\r\nWHEN 'Profit' THEN ' k'\r\nELSE \"\"\r\nEND"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[kpi suffix (copy)_85005489419104258]",
+      "name": "kpi prefix",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "CASE [Parameters].[Parameter 1] \r\nWHEN 'Discount' THEN ''\r\nWHEN 'Sales' THEN '$'\r\nWHEN 'Profit' THEN '$'\r\nELSE \"\"\r\nEND"
+    },
+    {
+      "id": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "type": "calculation",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "field_id": "[top_bottom_rank (copy)_85005489426309125]",
+      "name": "top_rank_desc  ",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "RANK([Calculation_85005489413836800],'desc')"
+    },
+    {
+      "id": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "type": "source_relationship",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "relationship_id": "relationship_1",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "first_object_name": "Orders",
+      "second_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "second_object_name": "People",
+      "field_pairs": [
+        {
+          "left_expression": "[Region]",
+          "right_expression": "[Region (People)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Region]",
+          "right_expression": "[Region (People)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Region]",
+            "field_id": "[Region]",
+            "field_name": "Region",
+            "datatype": "string",
+            "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+            "source_object_name": "Orders",
+            "physical_column": "Region"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Region (People)]",
+            "field_id": "[Region (People)]",
+            "field_name": "Region",
+            "datatype": "string",
+            "source_object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+            "source_object_name": "People",
+            "physical_column": "Region"
+          },
+          "first_object_field": {
+            "object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+            "object_name": "Orders",
+            "field_id": "[Region]",
+            "field_name": "Region",
+            "physical_column": "Region",
+            "datatype": "string"
+          },
+          "second_object_field": {
+            "object_id": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+            "object_name": "People",
+            "field_id": "[Region (People)]",
+            "field_name": "Region",
+            "physical_column": "Region",
+            "datatype": "string"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Region]",
+            "attributes": {
+              "op": "[Region]"
+            }
+          },
+          {
+            "operator": "[Region (People)]",
+            "attributes": {
+              "op": "[Region (People)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "type": "source_relationship",
+      "source_id": "federated.1a58itr1hxeua0165jq7y09p692o",
+      "relationship_id": "relationship_2",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "first_object_name": "Orders",
+      "second_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "second_object_name": "Returns",
+      "field_pairs": [
+        {
+          "left_expression": "[Order ID]",
+          "right_expression": "[Order ID (Returns)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Order ID]",
+          "right_expression": "[Order ID (Returns)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Order ID]",
+            "field_id": "[Order ID]",
+            "field_name": "Order ID",
+            "datatype": "string",
+            "source_object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+            "source_object_name": "Orders",
+            "physical_column": "Order ID"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Order ID (Returns)]",
+            "field_id": "[Order ID (Returns)]",
+            "field_name": "Order ID",
+            "datatype": "string",
+            "source_object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+            "source_object_name": "Returns",
+            "physical_column": "Order ID"
+          },
+          "first_object_field": {
+            "object_id": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+            "object_name": "Orders",
+            "field_id": "[Order ID]",
+            "field_name": "Order ID",
+            "physical_column": "Order ID",
+            "datatype": "string"
+          },
+          "second_object_field": {
+            "object_id": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+            "object_name": "Returns",
+            "field_id": "[Order ID (Returns)]",
+            "field_name": "Order ID",
+            "physical_column": "Order ID",
+            "datatype": "string"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Order ID]",
+            "attributes": {
+              "op": "[Order ID]"
+            }
+          },
+          {
+            "operator": "[Order ID (Returns)]",
+            "attributes": {
+              "op": "[Order ID (Returns)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "Sample_Superstore::parameter::[Parameter 1]",
+      "type": "parameter",
+      "parameter_id": "[Parameter 1]",
+      "name": "kpi",
+      "datatype": "string",
+      "allowed_values": [
+        "Discount",
+        "Sales",
+        "Profit",
+        "Quantity"
+      ]
+    },
+    {
+      "id": "Sample_Superstore::parameter::[Parameter 2]",
+      "type": "parameter",
+      "parameter_id": "[Parameter 2]",
+      "name": "top_bottom_values",
+      "datatype": "integer",
+      "allowed_values": []
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Consumer",
+      "type": "worksheet",
+      "name": "Consumer",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Sub-Category:nk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[:Measure Names]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Corporate",
+      "type": "worksheet",
+      "name": "Corporate",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Sub-Category:nk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[:Measure Names]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::HomeOffice",
+      "type": "worksheet",
+      "name": "HomeOffice",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Sub-Category:nk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[:Measure Names]",
+      "mark_classes": [
+        "Bar"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Sales by States",
+      "type": "worksheet",
+      "name": "Sales by States",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[sum:Sales:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:State:nk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Sheet 10",
+      "type": "worksheet",
+      "name": "Sheet 10",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[yr:Order Date:ok]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Segment:nk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Sheet 12",
+      "type": "worksheet",
+      "name": "Sheet 12",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[yr:Order Date:ok]",
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "Sample_Superstore::worksheet::Sheet 6",
+      "type": "worksheet",
+      "name": "Sheet 6",
+      "rows": null,
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Segment:nk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Sample_Superstore::worksheet::discount trend",
+      "type": "worksheet",
+      "name": "discount trend",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[avg:Discount:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::profit trend ",
+      "type": "worksheet",
+      "name": "profit trend ",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[sum:Profit:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::quantity trend",
+      "type": "worksheet",
+      "name": "quantity trend",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[sum:Quantity:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::worksheet::sales by region",
+      "type": "worksheet",
+      "name": "sales by region",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[sum:Sales:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[none:Region:nk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "Sample_Superstore::worksheet::sales trend",
+      "type": "worksheet",
+      "name": "sales trend",
+      "rows": "[federated.1a58itr1hxeua0165jq7y09p692o].[sum:Sales:qk]",
+      "columns": "[federated.1a58itr1hxeua0165jq7y09p692o].[tmn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "type": "dashboard",
+      "name": "Sample SuperStore Dashboard"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Row ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Row ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Row ID",
+        "tableau_field_id": "[Row ID]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order Date",
+        "tableau_field_id": "[Order Date]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Date",
+        "tableau_field_id": "[Ship Date]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Mode]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Ship Mode]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Mode",
+        "tableau_field_id": "[Ship Mode]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer ID",
+        "tableau_field_id": "[Customer ID]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Customer Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer Name",
+        "tableau_field_id": "[Customer Name]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Segment",
+        "tableau_field_id": "[Segment]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Country]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Country]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Country",
+        "tableau_field_id": "[Country]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[City]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[City]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "City",
+        "tableau_field_id": "[City]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[State]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[State]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "State",
+        "tableau_field_id": "[State]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Postal Code]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Postal Code]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Postal Code",
+        "tableau_field_id": "[Postal Code]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Region",
+        "tableau_field_id": "[Region]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product ID",
+        "tableau_field_id": "[Product ID]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Category",
+        "tableau_field_id": "[Category]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sub-Category",
+        "tableau_field_id": "[Sub-Category]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Product Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product Name",
+        "tableau_field_id": "[Product Name]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sales",
+        "tableau_field_id": "[Sales]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Quantity",
+        "tableau_field_id": "[Quantity]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Discount",
+        "tableau_field_id": "[Discount]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Profit",
+        "tableau_field_id": "[Profit]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Person]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Person]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Person",
+        "tableau_field_id": "[Person]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region (People)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region (People)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Region",
+        "tableau_field_id": "[Region (People)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Returned]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Returned]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Returned",
+        "tableau_field_id": "[Returned]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID (Returns)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID (Returns)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Avg discount  (copy)_613052546083786763]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404690632724]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404691746837]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404692279319]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404695203867]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546079019017]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404688375827]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::People_62EA7E85AF8A4985A567F01694A8D7EC",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Region]",
+        "right_expression": "[Region (People)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_1",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region (People)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Region]",
+        "right_expression": "[Region (People)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::datasource::federated.1a58itr1hxeua0165jq7y09p692o",
+      "to": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "to": "Sample_Superstore::physical_object::federated.1a58itr1hxeua0165jq7y09p692o::Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Order ID]",
+        "right_expression": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::source_relationship::federated.1a58itr1hxeua0165jq7y09p692o::relationship_2",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order ID (Returns)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Order ID]",
+        "right_expression": "[Order ID (Returns)]"
+      }
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::parameter::[Parameter 2]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Avg discount  (copy)_613052546083786763]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit CY  (copy)_204069404693295128]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_204069404656209920]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales CY (copy)_204069404658286593]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404690632724]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404691746837]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404692279319]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales CY (copy)_204069404667527172]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404695203867]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales % change (copy)_204069404667842566]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_204069404658851842]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales % change (copy)_204069404670652425]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546052227073]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit % change (copy)_204069404693823514]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_613052546079019017]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit CY  (copy)_204069404693295128]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[kpi suffix (copy)_85005489419104258]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_85005489413836800]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[kpi calculation (copy)_85005489418260481]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_85005489413836800]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_85005489425653764]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "to": "Sample_Superstore::parameter::[Parameter 2]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 2]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[top_bottom_rank (copy)_85005489426309125]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit CY  (copy)_204069404693295128]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit PY  (copy)_204069404693614617]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Discount]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales CY (copy)_204069404667527172]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Sales PY  (copy)_204069404667682821]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit CY  (copy)_204069404670267399]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Profit PY  (copy)_204069404670500872]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404688375827]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_204069404656209920]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_85005489413836800]"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Consumer",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::parameter::[Parameter 2]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Consumer",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Corporate",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::parameter::[Parameter 2]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Corporate",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::HomeOffice",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::parameter::[Parameter 2]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489425653764]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489428291591]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::HomeOffice",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[top_bottom_rank (copy)_85005489426309125]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Sales by States",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sales by States",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sales by States",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Sheet 10",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 10",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Sheet 12",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 12",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 12",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::Sheet 6",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489413836800]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_85005489419415555]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Segment]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi calculation (copy)_85005489418260481]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::Sheet 6",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[kpi suffix (copy)_85005489419104258]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::discount trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Avg discount  (copy)_613052546083786763]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404695203867]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Discount]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit % change (copy)_204069404693823514]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404693295128]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404693614617]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::discount trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::profit trend ",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404691746837]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404692279319]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404667842566]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404667527172]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales PY  (copy)_204069404667682821]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::profit trend ",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::quantity trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit CY  (copy)_204069404670267399]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Profit PY  (copy)_204069404670500872]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales % change (copy)_204069404670652425]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::quantity trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::sales by region",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales by region",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales by region",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::worksheet::sales trend",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404656209920]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404658851842]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404661219331]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Calculation_204069404690632724]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404658286593]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::calculation::federated.1a58itr1hxeua0165jq7y09p692o::[Sales CY (copy)_204069404688375827]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::worksheet::sales trend",
+      "to": "Sample_Superstore::field::federated.1a58itr1hxeua0165jq7y09p692o::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "Sample_Superstore::workbook::Sample_Superstore",
+      "to": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::Consumer",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::Corporate",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::HomeOffice",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::Sheet 10",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::Sheet 6",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::discount trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::profit trend ",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::quantity trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "Sample_Superstore::dashboard::Sample SuperStore Dashboard",
+      "to": "Sample_Superstore::worksheet::sales trend",
+      "relationship": "CONTAINS_WORKSHEET"
+    }
+  ]
+}

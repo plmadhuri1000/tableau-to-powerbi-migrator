@@ -1,0 +1,1005 @@
+{
+  "validation_type": "NUMERICAL_PARITY_VALIDATION",
+  "schema_version": "1.0",
+  "generation_status": "COMPLETED",
+  "summary": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 4,
+    "data_table_matches": 4,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 0,
+    "calculation_checks": 21,
+    "calculation_matches": 0,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 21,
+    "verdicts": {
+      "CONFIRMED": 0,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 21,
+      "NOT_APPLICABLE": 0
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 21,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  },
+  "data_materialization_checks": [
+    {
+      "target_table": "Customers",
+      "mapped_column_count": 2,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Customers.csv_49CE200F159E4EADBA858975486E0A5B.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.SemanticModel\\Data\\Customers__0cc65145.csv",
+      "source_row_count": 793,
+      "target_row_count": 793,
+      "column_checks": [
+        {
+          "column": "Customer ID",
+          "source_signature": {
+            "row_count": 793,
+            "nonblank_count": 793,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 793,
+            "nonblank_count": 793,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Customer Name",
+          "source_signature": {
+            "row_count": 793,
+            "nonblank_count": 793,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 793,
+            "nonblank_count": 793,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "Location",
+      "mapped_column_count": 5,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Location.csv_B004AA3603FD4F1DA35F26BD93CA5711.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.SemanticModel\\Data\\Location__638dbd80.csv",
+      "source_row_count": 632,
+      "target_row_count": 632,
+      "column_checks": [
+        {
+          "column": "City",
+          "source_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 531,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 531,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Country/Region",
+          "source_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 1,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Postal Code",
+          "source_signature": {
+            "row_count": 632,
+            "nonblank_count": 631,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 35502636.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "target_signature": {
+            "row_count": 632,
+            "nonblank_count": 631,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 35502636.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Region",
+          "source_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "State",
+          "source_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 49,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 632,
+            "nonblank_count": 632,
+            "distinct_count": 49,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "Orders",
+      "mapped_column_count": 13,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.SemanticModel\\Data\\Orders__fb6191c1.csv",
+      "source_row_count": 9994,
+      "target_row_count": 9994,
+      "column_checks": [
+        {
+          "column": "Customer ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 793,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Discount",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 1561.09,
+            "min": 0.0,
+            "max": 0.8
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 12,
+            "numeric": true,
+            "sum": 1561.09,
+            "min": 0.0,
+            "max": 0.8
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Order Date",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1236,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1236,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Order ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5009,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5009,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Postal Code",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 551979784.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 630,
+            "numeric": true,
+            "sum": 551979784.0,
+            "min": 1040.0,
+            "max": 99301.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Product ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Profit",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 7287,
+            "numeric": true,
+            "sum": 286397.0217,
+            "min": -6599.978,
+            "max": 8399.976
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 7287,
+            "numeric": true,
+            "sum": 286397.0217,
+            "min": -6599.978,
+            "max": 8399.976
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Quantity",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 14,
+            "numeric": true,
+            "sum": 37873.0,
+            "min": 1.0,
+            "max": 14.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 14,
+            "numeric": true,
+            "sum": 37873.0,
+            "min": 1.0,
+            "max": 14.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Row ID",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 9994,
+            "numeric": true,
+            "sum": 49945015.0,
+            "min": 1.0,
+            "max": 9994.0
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 9994,
+            "numeric": true,
+            "sum": 49945015.0,
+            "min": 1.0,
+            "max": 9994.0
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Sales",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5825,
+            "numeric": true,
+            "sum": 2297200.8603,
+            "min": 0.444,
+            "max": 22638.48
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 5825,
+            "numeric": true,
+            "sum": 2297200.8603,
+            "min": 0.444,
+            "max": 22638.48
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Segment",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Ship Date",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1334,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 1334,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Ship Mode",
+          "source_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 9994,
+            "nonblank_count": 9994,
+            "distinct_count": 4,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    },
+    {
+      "target_table": "Products",
+      "mapped_column_count": 4,
+      "status": "MATCH",
+      "issues": [],
+      "source_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Products.csv_027981E28B6845B5AE439356B34FCDF3.csv",
+      "target_csv": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.SemanticModel\\Data\\Products__fa0f604c.csv",
+      "source_row_count": 1894,
+      "target_row_count": 1894,
+      "column_checks": [
+        {
+          "column": "Category",
+          "source_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 3,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Product ID",
+          "source_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 1862,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Product Name",
+          "source_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 1849,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 1849,
+            "numeric": false
+          },
+          "status": "MATCH"
+        },
+        {
+          "column": "Sub-Category",
+          "source_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 17,
+            "numeric": false
+          },
+          "target_signature": {
+            "row_count": 1894,
+            "nonblank_count": 1894,
+            "distinct_count": 17,
+            "numeric": false
+          },
+          "status": "MATCH"
+        }
+      ]
+    }
+  ],
+  "calculation_checks": [
+    {
+      "source_calculation_id": "[CY Profit (copy)_972777526772686849]",
+      "source_calculation_name": "PY Profit",
+      "target_name": "PY Profit",
+      "source_formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Profit]\r\nEND",
+      "artifact_dax_expression": "SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Profit])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 81795.1743,
+        "reason": null
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION"
+    },
+    {
+      "source_calculation_id": "[CY Quantity (copy)_972777526802776071]",
+      "source_calculation_name": "PY Quantity",
+      "target_name": "PY Quantity",
+      "source_formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Quantity]\r\nEND",
+      "artifact_dax_expression": "SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Quantity])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 9837.0,
+        "reason": null
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION"
+    },
+    {
+      "source_calculation_id": "[CY Sales (copy)_1007398948515676161]",
+      "source_calculation_name": "PY Sales ",
+      "target_name": "PY Sales",
+      "source_formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Sales]\r\nEND",
+      "artifact_dax_expression": "SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1), 'Orders'[Sales])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 609205.598,
+        "reason": null
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948514668544]",
+      "source_calculation_name": "CY Sales",
+      "target_name": "CY Sales",
+      "source_formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Sales]\r\nEND",
+      "artifact_dax_expression": "SUMX(FILTER('Orders', YEAR('Orders'[Order Date]) = SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)), 'Orders'[Sales])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 733215.2552,
+        "reason": null
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948516696066]",
+      "source_calculation_name": "Order Date (Year)",
+      "target_name": "Order Date (Year)",
+      "source_formula": "YEAR([Order Date])",
+      "artifact_dax_expression": "YEAR('Orders'[Order Date])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948541779975]",
+      "source_calculation_name": "Current Year",
+      "target_name": "Current Year",
+      "source_formula": "[Parameters].[Parameter 1]",
+      "artifact_dax_expression": "SELECTEDVALUE('Parameter_Select_Year'[Value], 2023)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Current Year (copy)_1007398948541964296]",
+      "source_calculation_name": "Previous Year ",
+      "target_name": "Previous Year",
+      "source_formula": "[Parameters].[Parameter 1]-1",
+      "artifact_dax_expression": "SELECTEDVALUE('Parameter_Select_Year'[Value], 2023) - 1",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[CY Sales per Customer (copy)_721420373195313155]",
+      "source_calculation_name": "PY Sales per Customer",
+      "target_name": "PY Sales per Customer",
+      "source_formula": "SUM([CY Sales (copy)_1007398948515676161]) / COUNTD([CY Customers (copy)_721420373194637313])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948519219203]",
+      "source_calculation_name": "% Diff Sales",
+      "target_name": "% Diff Sales",
+      "source_formula": "(SUM([Calculation_1007398948514668544]) - SUM([CY Sales (copy)_1007398948515676161]))/SUM([CY Sales (copy)_1007398948515676161])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_1007398948596215817]",
+      "source_calculation_name": "{SUM([CY Sales])}",
+      "target_name": "{SUM([CY Sales])}",
+      "source_formula": "{SUM([Calculation_1007398948514668544])}",
+      "artifact_dax_expression": "CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373194977282]",
+      "source_calculation_name": "CY Sales per Customer",
+      "target_name": "CY Sales per Customer",
+      "source_formula": "SUM([Calculation_1007398948514668544])  / COUNTD([Calculation_721420373194264576])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))), (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373205065735]",
+      "source_calculation_name": "% Diff Customers",
+      "target_name": "% Diff Customers",
+      "source_formula": "(COUNTD([Calculation_721420373194264576]) - COUNTD([CY Customers (copy)_721420373194637313])) / COUNTD([CY Customers (copy)_721420373194637313])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373206761480]",
+      "source_calculation_name": "{COUNTD([CY Customers])}",
+      "target_name": "{COUNTD([CY Customers])}",
+      "source_formula": "{COUNTD([Calculation_721420373194264576])}",
+      "artifact_dax_expression": "CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Customer ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[% Diff Sales (copy)_721420373243650064]",
+      "source_calculation_name": "% Diff Orders",
+      "target_name": "% Diff Orders",
+      "source_formula": "(COUNTD([Calculation_721420373198422021]) - COUNTD([CY Orders (copy)_721420373200605190]))/COUNTD([CY Orders (copy)_721420373200605190])",
+      "artifact_dax_expression": "DIVIDE(((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)))) + 0)) - ((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1)) + 0)), ((CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1)) + 0)))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373244915729]",
+      "source_calculation_name": "{COUNTD([CY Orders])}",
+      "target_name": "{COUNTD([CY Orders])}",
+      "source_formula": "{COUNTD([Calculation_721420373198422021])}",
+      "artifact_dax_expression": "CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[% Diff Sales (copy)_972777526774366210]",
+      "source_calculation_name": "% Diff Profit",
+      "target_name": "% Diff Profit",
+      "source_formula": "(SUM([Calculation_972777526772211712]) - SUM([CY Profit (copy)_972777526772686849]))\r\n/ \r\nSUM([CY Profit (copy)_972777526772686849])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526781763588]",
+      "source_calculation_name": "{SUM([CY Profit])}",
+      "target_name": "{SUM([CY Profit])}",
+      "source_formula": "{SUM([Calculation_972777526772211712])}",
+      "artifact_dax_expression": "CALCULATE(SUM('Orders'[Profit]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[% Diff Profit (copy)_972777526803165192]",
+      "source_calculation_name": "% Diff Quantity",
+      "target_name": "% Diff Quantity",
+      "source_formula": "(SUM([Calculation_972777526802472966]) - SUM([CY Quantity (copy)_972777526802776071]))\r\n/ \r\nSUM([CY Quantity (copy)_972777526802776071])",
+      "artifact_dax_expression": "DIVIDE((CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023))))) - (CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))), (CALCULATE(SUM('Orders'[Quantity]), FILTER('Orders', YEAR('Orders'[Order Date]) = IF(HASONEVALUE('Parameter_Select_Year'[Value]), SELECTEDVALUE('Parameter_Select_Year'[Value]), IF(ISFILTERED('Parameter_Select_Year'[Value]), BLANK(), 2023)) - 1))))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373235511308]",
+      "source_calculation_name": "% Diff Sales per Customer",
+      "target_name": "% Diff Sales per Customer",
+      "source_formula": "([Calculation_721420373194977282] - [CY Sales per Customer (copy)_721420373195313155]) / [CY Sales per Customer (copy)_721420373195313155]",
+      "artifact_dax_expression": "DIVIDE([CY Sales per Customer] - [PY Sales per Customer], [PY Sales per Customer])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_972777526806630410]",
+      "source_calculation_name": "{[% Diff Quantity]}",
+      "target_name": "{[% Diff Quantity]}",
+      "source_formula": "{[% Diff Profit (copy)_972777526803165192]}",
+      "artifact_dax_expression": "[% Diff Quantity]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_721420373236867086]",
+      "source_calculation_name": "{[% Diff Sales per Customer]}",
+      "target_name": "{[% Diff Sales per Customer]}",
+      "source_formula": "{[Calculation_721420373235511308]}",
+      "artifact_dax_expression": "[% Diff Sales per Customer]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    }
+  ],
+  "power_bi_runtime_validation": {
+    "status": "NOT_RUN",
+    "runtime_checked": false,
+    "reason": "No Power BI runtime value snapshot was supplied. Static parity does not execute the Power BI formula engine.",
+    "checks": []
+  },
+  "rules": {
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-06,
+    "rounding_tolerance": 0.01,
+    "static_emulation_is_not_power_bi_runtime_execution": true,
+    "context_sensitive_tableau_semantics_remain_review_required": true
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\TABLEAU ASSIGNMENTS.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/TableauTemp/#TableauTemp_1so87lc0insi2i1fjwop30jo07sh.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\raw_hyper\\cd86765bde__#TableauTemp_1so87lc0insi2i1fjwop30jo07sh.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Orders_EEF7465BE85E47308960DFC3A0A7919F",
+          "hyper_table_reference": "\"Extract\".\"Orders_EEF7465BE85E47308960DFC3A0A7919F\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\tables\\01__Extract__Orders_EEF7465BE85E47308960DFC3A0A7919F.csv",
+          "row_count": 9994,
+          "column_count": 21,
+          "columns": [
+            {
+              "name": "Row ID",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Mode",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Segment",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Country",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "City",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "State",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Postal Code",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Region",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sub-Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sales",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Quantity",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Discount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Profit",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "Returns_AF77A88E89214604856454716BD94E18",
+          "hyper_table_reference": "\"Extract\".\"Returns_AF77A88E89214604856454716BD94E18\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\tables\\01__Extract__Returns_AF77A88E89214604856454716BD94E18.csv",
+          "row_count": 296,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "Returned",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archive_member": "Data/TableauTemp/#TableauTemp_19lievs1faeho818sbvjn0ln7lou.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\raw_hyper\\4681ede5d4__#TableauTemp_19lievs1faeho818sbvjn0ln7lou.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "netflix!titles_4DA24A69F21F47EDB1154F5915F9B019",
+          "hyper_table_reference": "\"Extract\".\"netflix!titles_4DA24A69F21F47EDB1154F5915F9B019\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\tables\\02__Extract__netflix!titles_4DA24A69F21F47EDB1154F5915F9B019.csv",
+          "row_count": 6236,
+          "column_count": 9,
+          "columns": [
+            {
+              "name": "duration_minutes",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "duration_seasons",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "type",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "title",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "date_added",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "release_year",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "rating",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "description",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "show_id",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54",
+          "hyper_table_reference": "\"Extract\".\"netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\tables\\02__Extract__netflix!titles!cast_6EEDDFC003C84335BCB209BE30354A54.csv",
+          "row_count": 44311,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "cast",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "show_id",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7",
+          "hyper_table_reference": "\"Extract\".\"netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\materialized_source\\tables\\02__Extract__netflix!titles!category_BFE24D7EA40B4B069BCE1C67E8F0FEC7.csv",
+          "row_count": 13670,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "listed_in",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "show_id",
+              "hyper_type": "BIG_INT"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 2,
+    "table_count": 5,
+    "total_row_count": 74507,
+    "total_column_count": 36
+  },
+  "review_items": []
+}

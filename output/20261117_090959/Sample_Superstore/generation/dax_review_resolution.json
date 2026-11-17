@@ -1,0 +1,466 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 6,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[Calculation_204069404690632724]",
+      "source_calculation_name": "sales",
+      "target_name": "sales",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_204069404691746837]",
+      "source_calculation_name": "profit",
+      "target_name": "profit",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_204069404695203867]",
+      "source_calculation_name": "Avg discount ",
+      "target_name": "Avg discount",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_85005489413836800]",
+      "source_calculation_name": "kpi calculation",
+      "target_name": "kpi calculation",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[kpi calculation (copy)_85005489418260481]",
+      "source_calculation_name": "kpi suffix",
+      "target_name": "kpi suffix",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[kpi suffix (copy)_85005489419104258]",
+      "source_calculation_name": "kpi prefix",
+      "target_name": "kpi prefix",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 2,
+  "contextual_candidates": [
+    {
+      "source_calculation_id": "[Calculation_85005489425653764]",
+      "source_calculation_name": "bottom_rank_asc",
+      "target_name": "bottom_rank_asc",
+      "axis_reference": "'Orders'[Sub-Category]",
+      "dax_expression": "RANKX(ALLSELECTED('Orders'[Sub-Category]), [kpi calculation], , ASC, Skip)",
+      "referenced_visuals": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice"
+      ]
+    },
+    {
+      "source_calculation_id": "[top_bottom_rank (copy)_85005489426309125]",
+      "source_calculation_name": "top_rank_desc  ",
+      "target_name": "top_rank_desc",
+      "axis_reference": "'Orders'[Sub-Category]",
+      "dax_expression": "RANKX(ALLSELECTED('Orders'[Sub-Category]), [kpi calculation], , DESC, Skip)",
+      "referenced_visuals": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice"
+      ]
+    }
+  ],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 0,
+  "period_comparison_candidates": [],
+  "blocked_dax_count": 22,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[Calculation_204069404656209920]",
+      "source_calculation_name": "Sales CY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_204069404661219331]",
+      "source_calculation_name": "Last 12 months",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit CY  (copy)_204069404670267399]",
+      "source_calculation_name": "Quantity CY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit CY  (copy)_204069404693295128]",
+      "source_calculation_name": "Discount CY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit PY  (copy)_204069404670500872]",
+      "source_calculation_name": "Quanity PY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit PY  (copy)_204069404693614617]",
+      "source_calculation_name": "Discount PY  ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales CY (copy)_204069404658286593]",
+      "source_calculation_name": "Sales PY trial",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales CY (copy)_204069404667527172]",
+      "source_calculation_name": "Profit CY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales PY  (copy)_204069404667682821]",
+      "source_calculation_name": "Profit PY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales CY (copy)_204069404688375827]",
+      "source_calculation_name": "Sales CY ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_204069404656209920]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_85005489425653764]",
+      "source_calculation_name": "bottom_rank_asc",
+      "blockers": [
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[top_bottom_rank (copy)_85005489426309125]",
+      "source_calculation_name": "top_rank_desc  ",
+      "blockers": [
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Avg discount  (copy)_613052546083786763]",
+      "source_calculation_name": "Avg discount CY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit CY  (copy)_204069404693295128]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_613052546079019017]",
+      "source_calculation_name": "dis CY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit CY  (copy)_204069404693295128]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales % change (copy)_204069404670652425]",
+      "source_calculation_name": "Quantity % change",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit CY  (copy)_204069404670267399],[Profit PY  (copy)_204069404670500872]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit % change (copy)_204069404693823514]",
+      "source_calculation_name": "Discount % change ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit CY  (copy)_204069404693295128],[Profit PY  (copy)_204069404693614617]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_204069404658851842]",
+      "source_calculation_name": "Sales % change",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_204069404656209920],[Sales CY (copy)_204069404658286593]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_204069404692279319]",
+      "source_calculation_name": "profit CY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales CY (copy)_204069404667527172]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales % change (copy)_204069404667842566]",
+      "source_calculation_name": "Profit % change",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales CY (copy)_204069404667527172],[Sales PY  (copy)_204069404667682821]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_85005489419415555]",
+      "source_calculation_name": "kpi combine",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_85005489428291591]",
+      "source_calculation_name": "top_bottom_ranks ",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_85005489425653764],[top_bottom_rank (copy)_85005489426309125]",
+        "UNSAFE_SEMANTIC_REASON:TARGET_OBJECT_TYPE_REVIEW_REQUIRED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_613052546052227073]",
+      "source_calculation_name": "% change kpi",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_204069404658851842],[Profit % change (copy)_204069404693823514],[Sales % change (copy)_204069404667842566],[Sales % change (copy)_204069404670652425]"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 64,
+  "artifact_dax_available_count": 28,
+  "artifact_dax_review_count": 22,
+  "artifact_dax_deferred_count": 0,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_204069404656209920]",
+        "source_calculation_name": "Sales CY",
+        "target_name": "Sales CY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_204069404661219331]",
+        "source_calculation_name": "Last 12 months",
+        "target_name": "Last 12 months",
+        "method": "LAST_12_MONTHS_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Profit CY  (copy)_204069404670267399]",
+        "source_calculation_name": "Quantity CY ",
+        "target_name": "Quantity CY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Profit CY  (copy)_204069404693295128]",
+        "source_calculation_name": "Discount CY ",
+        "target_name": "Discount CY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Profit PY  (copy)_204069404670500872]",
+        "source_calculation_name": "Quanity PY ",
+        "target_name": "Quanity PY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Profit PY  (copy)_204069404693614617]",
+        "source_calculation_name": "Discount PY  ",
+        "target_name": "Discount PY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales CY (copy)_204069404658286593]",
+        "source_calculation_name": "Sales PY trial",
+        "target_name": "Sales PY trial",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales CY (copy)_204069404667527172]",
+        "source_calculation_name": "Profit CY ",
+        "target_name": "Profit CY (2)",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales PY  (copy)_204069404667682821]",
+        "source_calculation_name": "Profit PY ",
+        "target_name": "Profit PY",
+        "method": "FIXED_LOD_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales CY (copy)_204069404688375827]",
+        "source_calculation_name": "Sales CY ",
+        "target_name": "Sales CY (2)",
+        "method": "DEPENDENCY_DISPLAY_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_85005489425653764]",
+        "source_calculation_name": "bottom_rank_asc",
+        "target_name": "bottom_rank_asc",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[top_bottom_rank (copy)_85005489426309125]",
+        "source_calculation_name": "top_rank_desc  ",
+        "target_name": "top_rank_desc",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Avg discount  (copy)_613052546083786763]",
+        "source_calculation_name": "Avg discount CY",
+        "target_name": "Avg discount CY",
+        "method": "DEPENDENCY_DISPLAY_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_613052546079019017]",
+        "source_calculation_name": "dis CY",
+        "target_name": "dis CY",
+        "method": "DEPENDENCY_AVERAGE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales % change (copy)_204069404670652425]",
+        "source_calculation_name": "Quantity % change",
+        "target_name": "Quantity % change",
+        "method": "PERCENT_CHANGE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Profit % change (copy)_204069404693823514]",
+        "source_calculation_name": "Discount % change ",
+        "target_name": "Discount % change",
+        "method": "PERCENT_CHANGE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_204069404658851842]",
+        "source_calculation_name": "Sales % change",
+        "target_name": "Sales % change",
+        "method": "PERCENT_CHANGE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_204069404692279319]",
+        "source_calculation_name": "profit CY",
+        "target_name": "profit CY",
+        "method": "DEPENDENCY_DISPLAY_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Sales % change (copy)_204069404667842566]",
+        "source_calculation_name": "Profit % change",
+        "target_name": "Profit % change",
+        "method": "PERCENT_CHANGE_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_85005489419415555]",
+        "source_calculation_name": "kpi combine",
+        "target_name": "kpi combine",
+        "method": "STRING_CONCAT_REVIEW_TRANSLATION",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_85005489428291591]",
+        "source_calculation_name": "top_bottom_ranks ",
+        "target_name": "top_bottom_ranks",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "Sample_Superstore",
+        "source_calculation_id": "[Calculation_613052546052227073]",
+        "source_calculation_name": "% change kpi",
+        "target_name": "% change kpi",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 22,
+      "review_dax_unresolved": 0
+    }
+  }
+}

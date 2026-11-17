@@ -1,0 +1,460 @@
+{
+  "documentation_type": "TABLEAU_TO_POWER_BI_MIGRATION_DOCUMENTATION",
+  "generation_status": "COMPLETED",
+  "workbook_name": "sales dashboard",
+  "readiness": "READY_WITH_REVIEW",
+  "ai_status": "COMPLETED",
+  "ai_error": null,
+  "review_item_count": 8,
+  "deployment_blocker_count": 1,
+  "deployment_gate": {
+    "status": "BLOCKED",
+    "blocker_count": 1,
+    "must_review_count": 3,
+    "checklist_count": 4,
+    "signed_off_count": 0,
+    "blocker_issue_ids": [
+      "RELATIONSHIP_NOT_MIGRATED"
+    ],
+    "must_review_issue_ids": [
+      "DAX_SEMANTIC_REVIEW",
+      "VISUAL_SEMANTIC_REVIEW",
+      "SOURCE_WORKSHEET_COVERAGE_REVIEW"
+    ],
+    "checklist_issue_ids": [
+      "MODEL_RELATIONSHIP_REVIEW",
+      "SECURITY_REVIEW_REQUIRED",
+      "DASHBOARD_LAYOUT_REVIEW",
+      "LEGEND_HELPER_SHEETS"
+    ],
+    "signed_off_issue_ids": [],
+    "definition": "BLOCKER = demonstrably wrong or high-risk, fix or sign off. MUST_REVIEW = Tableau semantics not proven equivalent, validate or sign off. CHECKLIST = confirmations that never gate. Sign-offs (review/review_signoff.json) keep an item visible but stop it gating."
+  },
+  "documents": {
+    "migration_documentation": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\documentation\\migration_documentation.md",
+    "powerbi_developer_review": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\documentation\\powerbi_developer_review.md",
+    "numerical_parity_report": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\documentation\\numerical_parity_report.md"
+  },
+  "facts": {
+    "workbook_name": "sales dashboard",
+    "readiness": "READY_WITH_REVIEW",
+    "model": {
+      "table_count": 4,
+      "field_count": 24,
+      "relationship_count": 3,
+      "parameter_count": 1,
+      "table_statuses": {
+        "PLANNED": 4
+      },
+      "relationship_statuses": {
+        "REVIEW_REQUIRED": 3
+      },
+      "parameter_statuses": {
+        "PLANNED": 1
+      }
+    },
+    "dax": {
+      "calculation_count": 44,
+      "translation_statuses": {
+        "REVIEW_REQUIRED": 23,
+        "GENERATED": 21
+      }
+    },
+    "visuals": {
+      "worksheet_count": 12,
+      "dashboard_count": 2,
+      "visual_statuses": {
+        "REVIEW_REQUIRED": 10,
+        "PLANNED": 2
+      }
+    },
+    "artifact": {
+      "pbip_present": true,
+      "pbip_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.pbip",
+      "page_count": 4,
+      "visual_count": 48,
+      "semantic_table_count": 7,
+      "measure_count": 27,
+      "relationship_count": 3,
+      "worksheet_generated": 0,
+      "worksheet_preview": 3,
+      "worksheet_suppressed": 9
+    },
+    "validation": {
+      "status": "PASS_WITH_REVIEW",
+      "error_count": 0,
+      "warning_count": 3,
+      "deployment_blocker_count": 0,
+      "issues": [
+        {
+          "code": "SOURCE_WORKSHEETS_SUPPRESSED",
+          "severity": "WARNING",
+          "category": "FUNCTIONAL_COVERAGE",
+          "message": "9 of 12 source worksheet visuals were suppressed. Structural validity does not establish functional dashboard migration.",
+          "object_name": null,
+          "deployment_blocker": false
+        },
+        {
+          "code": "VISUAL_DEVELOPER_REVIEW_REQUIRED",
+          "severity": "WARNING",
+          "category": "REVIEW",
+          "message": "10 worksheet visuals remain semantically review-required in the source migration plan.",
+          "object_name": null,
+          "deployment_blocker": false
+        },
+        {
+          "code": "SECURITY_REVIEW_REQUIRED",
+          "severity": "WARNING",
+          "category": "SECURITY",
+          "message": "Security requires Power BI developer review before deployment.",
+          "object_name": null,
+          "deployment_blocker": false
+        }
+      ]
+    },
+    "security": {
+      "status": "NOT_ASSESSED",
+      "evidence_count": 0,
+      "high_confidence_evidence_count": 0,
+      "rls_generated": false
+    },
+    "optimization": {
+      "status": "COMPLETED_WITH_RECOMMENDATIONS",
+      "recommendation_count": 9,
+      "high_priority_count": 4,
+      "medium_priority_count": 4,
+      "low_priority_count": 1,
+      "deployment_blocker_count": 0
+    },
+    "runtime_review": {
+      "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+      "dax_rewrites": 0,
+      "dax_deferred": 0,
+      "visual_bindings_removed": 0
+    },
+    "review": {
+      "confidence": 0.98,
+      "review_item_count": 9
+    }
+  },
+  "review_items": [
+    {
+      "priority": "HIGH",
+      "category": "DAX",
+      "title": "Review unresolved DAX translations",
+      "reason": "Some Tableau calculations remain review-gated and require semantic validation.",
+      "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior.",
+      "deployment_blocker": false,
+      "affected_objects": [
+        "CY Customers",
+        "CY Orders",
+        "CY Profit",
+        "CY Quantity",
+        "INDEX()",
+        "KPI CY Less PY",
+        "KPI Profit Avg",
+        "KPI Sales Avg",
+        "Min/Max Customers",
+        "Min/Max Orders",
+        "Min/Max Profit",
+        "Min/Max Quantity",
+        "Min/Max Sales",
+        "Min/Max Sales per Customers",
+        "Nr. of Orders per Customers",
+        "PY Customers",
+        "PY Orders",
+        "{SUM([Quantity])}",
+        "{[% Diff Customers]}",
+        "{[% Diff Orders]}",
+        "{[% Diff Profit]}",
+        "{[% Diff Sales]}",
+        "{[CY Sales per Customer]}"
+      ],
+      "source": "AI Review Agent, Optimization Analyzer",
+      "issue_id": "DAX_SEMANTIC_REVIEW",
+      "sources": [
+        "AI Review Agent",
+        "Optimization Analyzer"
+      ],
+      "evidence": [
+        {
+          "source": "Optimization Analyzer",
+          "reason": "Some Tableau calculations remain review-gated and require semantic validation.",
+          "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "23 calculations remain review-required, including LOD-style calculations, INDEX(), KPI calculations, and customer/order/profit/sales difference calculations. Static generation does not establish semantic or numerical parity.",
+          "developer_action": "Reconcile each review-required calculation with its Tableau definition and results, paying particular attention to LOD, table calculation, ranking, parameter, and filter-context behavior before relying on dependent visuals."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "The migrated parameter artifact does not prove complete Tableau interaction behavior for \" Select Year\". Several measures derive year logic directly from the fact-table date column; a date dimension is suggested but must not change source semantics.",
+          "developer_action": "Test parameter defaults, allowed values, selection behavior, dependent measures, and visual reactions. Evaluate a dedicated date dimension and time-intelligence design only after confirming equivalent Tableau behavior."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "Iterator functions may increase query cost when repeatedly used across large tables, but no performance bottleneck is established by the supplied evidence.",
+          "developer_action": "Use Performance Analyzer and DAX query diagnostics to measure the listed prior-year, current-year, and difference calculations before considering rewrites."
+        }
+      ],
+      "raw_deployment_blocker": false,
+      "tier": "MUST_REVIEW",
+      "signed_off": false
+    },
+    {
+      "priority": "HIGH",
+      "category": "FUNCTIONAL_COVERAGE",
+      "title": "SOURCE_WORKSHEETS_SUPPRESSED",
+      "reason": "9 of 12 source worksheet visuals were suppressed. Structural validity does not establish functional dashboard migration.",
+      "developer_action": "Resolve or explicitly validate this item before production deployment.",
+      "deployment_blocker": false,
+      "affected_objects": [
+        "Customer Distribution",
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers",
+        "Subcategory Comparison",
+        "Top Customers",
+        "Weekly Trends"
+      ],
+      "source": "AI Review Agent, Artifact Validator, Optimization Analyzer",
+      "issue_id": "VISUAL_SEMANTIC_REVIEW",
+      "sources": [
+        "AI Review Agent",
+        "Artifact Validator",
+        "Optimization Analyzer"
+      ],
+      "evidence": [
+        {
+          "source": "AI Review Agent",
+          "reason": "9 of 12 source worksheet visuals were suppressed. Structural validity and the 48-visual artifact count do not establish that the Tableau worksheets migrated as functioning data visuals.",
+          "developer_action": "Reconcile all 12 source worksheet visuals with the Power BI report, identify the suppressed visuals, and verify that each required worksheet is represented by a functioning data visual."
+        },
+        {
+          "source": "Optimization Analyzer",
+          "reason": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+          "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "10 visuals remain review-required. Axis bindings are unresolved on Customer Distribution, KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, Subcategory Comparison, Top Customers, and Weekly Trends. Filter bindings are unresolved on KPI Profit, KPI Quantity, KPI Sales, and Subcategory Comparison; special Tableau filter or field semantics also need review on KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, Top Customers, and Customer Distribution. Runtime sanitization removed field bindings from KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, and Weekly Trends.",
+          "developer_action": "Inspect each named worksheet's intended axes, measures, filters, special Tableau semantics, and resulting Power BI bindings; compare values, totals, ranking, sorting, labels, and filter behavior against Tableau. Do not treat removed bindings or a structurally valid visual as proof of equivalent behavior."
+        },
+        {
+          "source": "Artifact Validator",
+          "reason": "9 of 12 source worksheet visuals were suppressed. Structural validity does not establish functional dashboard migration.",
+          "developer_action": "Resolve or explicitly validate this item before production deployment."
+        },
+        {
+          "source": "Artifact Validator",
+          "reason": "10 worksheet visuals remain semantically review-required in the source migration plan.",
+          "developer_action": "Resolve or explicitly validate this item before production deployment."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "Customer Distribution, KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, Subcategory Comparison, Top Customers, and Weekly Trends are flagged as visually dense; this is a maintainability and query-complexity recommendation, not a confirmed defect.",
+          "developer_action": "Confirm each bound field is necessary and simplify only where the intended Tableau behavior is preserved."
+        }
+      ],
+      "raw_deployment_blocker": false,
+      "tier": "MUST_REVIEW",
+      "signed_off": false
+    },
+    {
+      "priority": "HIGH",
+      "category": "MODEL",
+      "title": "Validate Power BI relationship semantics",
+      "reason": "Source topology was migrated, but target cardinality, filter direction, active state, or key-role semantics remain review-gated.",
+      "developer_action": "Validate one-side uniqueness, cardinality, cross-filter direction, and active state against Tableau behavior and business expectations.",
+      "deployment_blocker": false,
+      "affected_objects": [
+        "relationship_1",
+        "relationship_2",
+        "relationship_3"
+      ],
+      "source": "AI Review Agent, Optimization Analyzer",
+      "issue_id": "MODEL_RELATIONSHIP_REVIEW",
+      "sources": [
+        "AI Review Agent",
+        "Optimization Analyzer"
+      ],
+      "evidence": [
+        {
+          "source": "Optimization Analyzer",
+          "reason": "Source topology was migrated, but target cardinality, filter direction, active state, or key-role semantics remain review-gated.",
+          "developer_action": "Validate one-side uniqueness, cardinality, cross-filter direction, and active state against Tableau behavior and business expectations."
+        },
+        {
+          "source": "AI Review Agent",
+          "reason": "The source topology was migrated, but cardinality, filter direction, active state, and key-role semantics for relationship_1, relationship_2, and relationship_3 remain review-gated.",
+          "developer_action": "Verify one-side uniqueness, cardinality, cross-filter direction, and active state against source behavior and business expectations."
+        }
+      ],
+      "raw_deployment_blocker": false,
+      "tier": "CHECKLIST",
+      "signed_off": false
+    },
+    {
+      "priority": "HIGH",
+      "category": "SECURITY",
+      "title": "Complete Power BI security review",
+      "reason": "Security cannot be considered complete from the available Tableau workbook metadata.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and whether Power BI RLS is required before deployment.",
+      "deployment_blocker": false,
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "source": "AI Review Agent, Artifact Validator, Optimization Analyzer, Security Assessment",
+      "issue_id": "SECURITY_REVIEW_REQUIRED",
+      "sources": [
+        "AI Review Agent",
+        "Artifact Validator",
+        "Optimization Analyzer",
+        "Security Assessment"
+      ],
+      "evidence": [
+        {
+          "source": "AI Review Agent",
+          "reason": "Security status is NOT_ASSESSED, with no security evidence. Workbook metadata alone cannot establish whether Tableau user filters, permissions, or entitlement rules need Power BI equivalents.",
+          "developer_action": "Confirm source user filters, permissions, entitlement logic, and external security rules, then validate required Power BI RLS before deployment."
+        },
+        {
+          "source": "Optimization Analyzer",
+          "reason": "Security cannot be considered complete from workbook metadata alone.",
+          "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment."
+        },
+        {
+          "source": "Security Assessment",
+          "reason": "Security cannot be considered complete from the available Tableau workbook metadata.",
+          "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and whether Power BI RLS is required before deployment."
+        },
+        {
+          "source": "Artifact Validator",
+          "reason": "Security requires Power BI developer review before deployment.",
+          "developer_action": "Resolve or explicitly validate this item before production deployment."
+        }
+      ],
+      "raw_deployment_blocker": false,
+      "tier": "CHECKLIST",
+      "signed_off": false
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "VISUAL",
+      "title": "Review dashboard layout fidelity",
+      "reason": "The Customer Dashboard and Sales Dashboard layouts were transformed from Tableau placements; pixel-perfect fidelity and responsive readability are not established.",
+      "developer_action": "Review spacing, overlap, titles, alignment, responsive behavior, and page readability in Power BI Desktop.",
+      "deployment_blocker": false,
+      "affected_objects": [],
+      "source": "AI Review Agent",
+      "issue_id": "DASHBOARD_LAYOUT_REVIEW",
+      "sources": [
+        "AI Review Agent"
+      ],
+      "evidence": [
+        {
+          "source": "AI Review Agent",
+          "reason": "The Customer Dashboard and Sales Dashboard layouts were transformed from Tableau placements; pixel-perfect fidelity and responsive readability are not established.",
+          "developer_action": "Review spacing, overlap, titles, alignment, responsive behavior, and page readability in Power BI Desktop."
+        }
+      ],
+      "raw_deployment_blocker": false,
+      "tier": "CHECKLIST",
+      "signed_off": false
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "FUNCTIONAL_COVERAGE",
+      "title": "Some Tableau worksheets were not converted",
+      "reason": "9 of 12 source worksheet visuals were suppressed. Structural validity does not establish functional dashboard migration.",
+      "developer_action": "Inspect withheld worksheets and verify migrated dashboards before deployment.",
+      "deployment_blocker": false,
+      "affected_objects": [],
+      "source": "Artifact Validator",
+      "issue_id": "SOURCE_WORKSHEET_COVERAGE_REVIEW",
+      "raw_deployment_blocker": false,
+      "tier": "MUST_REVIEW",
+      "signed_off": false
+    },
+    {
+      "priority": "LOW",
+      "category": "VISUAL",
+      "title": "Legend or helper sheets were not migrated as visuals",
+      "reason": "Legend KPI, Legend Subcategory contain only a text label and no numbers or shelves, so they were not created as Power BI visuals. Tableau uses such sheets as legends or labels.",
+      "developer_action": "Confirm the information is shown elsewhere (for example in the visual titles or a legend). If it is needed, add a card or text box with the same label.",
+      "deployment_blocker": false,
+      "affected_objects": [
+        "Legend KPI",
+        "Legend Subcategory"
+      ],
+      "source": "Visual Fidelity Check",
+      "issue_id": "LEGEND_HELPER_SHEETS",
+      "raw_deployment_blocker": false,
+      "tier": "CHECKLIST",
+      "signed_off": false
+    },
+    {
+      "priority": "HIGH",
+      "category": "MODEL",
+      "title": "Tableau relationships were not migrated",
+      "reason": "1 Tableau relationship(s) are missing from the Power BI model, so visuals that combine fields from the unrelated tables return wrong or repeated values or show \"can't determine relationships\". Details: relationship_2: Neither relationship endpoint has unique keys: Orders.Postal Code (9994 rows, 630 distinct); Location.Postal Code (632 rows, 631 distinct). No relationship was emitted. Verify business keys and aggregation grain; use a validated bridge/dimension model or an explicitly approved many-to-many design. Location.Postal Code has 1 row(s) with a blank key; these are often corrupt source rows, so repair or remove them in the source before re-running.",
+      "developer_action": "Inspect each endpoint's duplicate-key and blank-key profiles in artifact_manifest.json. Where duplicates have conflicting attributes, validate the business grain or a composite key; do not drop conflicting rows. Where duplicate attributes are identical, verify that deduplication preserves the intended dimension grain before using it. For truly many-to-many semantics, design and validate a bridge and its filter paths. Re-run relationship and visual validation before relying on charts that combine these tables.",
+      "deployment_blocker": true,
+      "affected_objects": [
+        "relationship_2"
+      ],
+      "source": "Artifact Generation",
+      "issue_id": "RELATIONSHIP_NOT_MIGRATED",
+      "raw_deployment_blocker": true,
+      "tier": "BLOCKER",
+      "signed_off": false
+    }
+  ],
+  "narrative": {
+    "executive_summary": "The sales dashboard migration is READY_WITH_REVIEW. A PBIP artifact was generated and validation passed with review, but worksheet coverage, semantic translations, relationships, and security require Power BI developer review.",
+    "migration_scope_summary": "The source scope includes 4 planned tables, 24 fields, 3 relationships requiring review, 1 planned parameter, 44 calculations, 12 worksheets, and 2 dashboards. The migration plan marks 21 calculations as generated and 23 as review-required; worksheet statuses include 2 planned and 10 review-required.",
+    "artifact_summary": "A PBIP artifact is present with 4 pages, 48 visuals, 7 semantic tables, 27 measures, and 3 relationships. Of the 12 source worksheet visuals, 0 were generated, 3 are previews, and 9 were suppressed. Artifact presence and structural validity do not establish functional worksheet migration.",
+    "validation_summary": "Validation status is PASS_WITH_REVIEW, with 0 errors, 3 warnings, and 0 deployment blockers. Warnings identify 9 suppressed worksheet visuals, 10 worksheet visuals requiring semantic review, and required security review.",
+    "security_summary": "Security status is NOT_ASSESSED, with 0 evidence items and no high-confidence evidence. RLS was not generated. A Power BI developer must review security before deployment.",
+    "optimization_summary": "Optimization is COMPLETED_WITH_RECOMMENDATIONS. There are 9 recommendations: 4 high priority, 4 medium priority, and 1 low priority. None are deployment blockers.",
+    "developer_review_summary": "Power BI developer validation is required for the 23 review-required calculations, 3 relationships, 10 review-required worksheet visuals, and security. Review the 3 worksheet previews as appropriate; the 9 suppressed worksheet visuals are not generated functioning data visuals. The review reports 9 review items with 0.98 confidence.",
+    "deployment_summary": "Readiness is READY_WITH_REVIEW, not production-ready. Validation reports 0 deployment blockers, but security review and unresolved semantic and visual review items remain. Confirm these items in Power BI before deployment."
+  },
+  "documentation_rules": {
+    "deterministic_facts_authoritative": true,
+    "ai_used_for_narrative_only": true,
+    "review_items_not_removed_by_ai": true,
+    "security_review_preserved": true,
+    "readiness_not_changed_by_documentation": true
+  },
+  "numerical_parity": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 4,
+    "data_table_matches": 4,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 0,
+    "calculation_checks": 21,
+    "calculation_matches": 0,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 21,
+    "verdicts": {
+      "CONFIRMED": 0,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 21,
+      "NOT_APPLICABLE": 0
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 21,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  }
+}

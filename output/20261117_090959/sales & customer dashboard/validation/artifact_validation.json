@@ -1,0 +1,98 @@
+{
+  "validation_type": "POWER_BI_ARTIFACT_VALIDATION",
+  "validation_status": "PASS_WITH_REVIEW",
+  "validation_method": "DETERMINISTIC_ARTIFACT_AND_PLAN_VALIDATION",
+  "rationale": "The generated PBIP passed deterministic structural validation but still contains items requiring Power BI developer review.",
+  "runtime_desktop_validation": {
+    "automatically_verified": false,
+    "note": "This validator checks the generated PBIP source artifacts. Power BI Desktop open/refresh/render testing remains a separate runtime validation gate."
+  },
+  "summary": {
+    "issue_count": 3,
+    "error_count": 0,
+    "warning_count": 3,
+    "info_count": 0,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "FUNCTIONAL_COVERAGE": 1,
+      "REVIEW": 1,
+      "SECURITY": 1
+    },
+    "page_count": 4,
+    "visual_count": 48,
+    "semantic_table_count": 7,
+    "measure_count": 27,
+    "relationship_count": 3
+  },
+  "coverage": {
+    "planned_table_count": 4,
+    "generated_table_count": 7,
+    "missing_table_count": 0,
+    "expected_visual_count": 12,
+    "expected_renderable_visual_count": 0,
+    "generated_visual_count": 0,
+    "generated_report_visual_count": 48,
+    "suppressed_visual_count": 9,
+    "parameter_control_count": 2,
+    "review_required_visual_count": 10,
+    "expected_dashboard_page_count": 2,
+    "generated_page_count": 4,
+    "missing_dashboard_page_count": 0,
+    "missing_dashboard_pages": [],
+    "expected_static_zone_count": 28,
+    "generated_static_zone_count": 28
+  },
+  "source_validation": {
+    "manifest_available": true,
+    "generation_status": "MATERIALIZED",
+    "hyper_file_count": 1,
+    "table_count": 4,
+    "row_count": 13313,
+    "column_count": 24
+  },
+  "review_output_validation": {
+    "outputs": {
+      "security_plan": true,
+      "optimization_report": true,
+      "runtime_review": true
+    },
+    "optimization_blocker_count": 0
+  },
+  "issues": [
+    {
+      "code": "SOURCE_WORKSHEETS_SUPPRESSED",
+      "severity": "WARNING",
+      "category": "FUNCTIONAL_COVERAGE",
+      "message": "9 of 12 source worksheet visuals were suppressed. Structural validity does not establish functional dashboard migration.",
+      "object_name": null,
+      "deployment_blocker": false
+    },
+    {
+      "code": "VISUAL_DEVELOPER_REVIEW_REQUIRED",
+      "severity": "WARNING",
+      "category": "REVIEW",
+      "message": "10 worksheet visuals remain semantically review-required in the source migration plan.",
+      "object_name": null,
+      "deployment_blocker": false
+    },
+    {
+      "code": "SECURITY_REVIEW_REQUIRED",
+      "severity": "WARNING",
+      "category": "SECURITY",
+      "message": "Security requires Power BI developer review before deployment.",
+      "object_name": null,
+      "deployment_blocker": false
+    }
+  ],
+  "validation_rules": {
+    "pbip_structure_checked": true,
+    "report_semantic_reference_checked": true,
+    "page_and_visual_json_checked": true,
+    "tmdl_tables_checked": true,
+    "relationship_endpoints_checked": true,
+    "plan_coverage_checked": true,
+    "source_manifest_checked": true,
+    "review_outputs_checked": true,
+    "business_semantic_equivalence_not_assumed": true
+  }
+}

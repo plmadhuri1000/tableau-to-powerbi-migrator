@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "HR Data",
+      "summary": "The deterministic assessment reports an overall score of 2.0, classification GREEN, and recommendation Highly automatable. The Knowledge Graph is AVAILABLE with quality status PASS. The workbook has 1 datasource, 1 physical object, 8 worksheets, and 1 dashboard. This is a static assessment, not evidence of successful migration or runtime validation.",
+      "migration_risks": [
+        "The workbook contains 13 worksheet filters and a parameter-linked worksheet; verify their behavior and resulting totals in Power BI.",
+        "The dashboard contains 7 worksheets, while the workbook has 8. The supplied dashboard list includes \"kpi\" but not \"KPI\"; preserve these distinct worksheet names and verify their intended placement."
+      ],
+      "calculation_risks": [
+        "\"Attrition Rate\" and \"Active Employees\" each depend on \"Attrition  Count\" and are used by \"kpi\"; translation errors could affect both downstream measures.",
+        "\"Attrition  Count\" is used by 5 worksheets and \"Attrition Count\" by 2. They are separate calculations in the supplied evidence despite similar names and formulas; do not merge them without review.",
+        "\"Age (bin)\" is listed as used by 7 worksheets and \"Dashboard 1\". Its formula is [Age], while \"Bin Size\" is linked to \"No. Of Employee By Age Group\"; verify the intended bin behavior and parameter interaction.",
+        "The supplied assessment reports no LOD or table calculations, no calculation cycles, and a maximum dependency depth of 1. No parameter-to-calculation link is reported."
+      ],
+      "interaction_risks": [
+        "\"Bin Size\" is linked to \"No. Of Employee By Age Group\"; verify that the target interaction preserves the source parameter behavior. Allowed values are not supplied.",
+        "The workbook has 13 worksheet filters. Filter definitions and dashboard interaction behavior are not detailed in the input, so validate them against the source."
+      ],
+      "visual_risks": [
+        "\"Department Wise Attrition\" and \"KPI\" have null rows and columns in the supplied worksheet evidence. Do not infer missing visual bindings; review their source encodings before migration.",
+        "\"Attrition Rate by Gender For Different Age Group\" lists repeated Pie marks and repeated row expressions; verify its intended visual configuration.",
+        "The assessment reports five mark classes across 8 worksheets. Validate each source visual, especially worksheets with null shelf evidence, as a functioning Power BI data visual rather than relying on page, text, or image presence."
+      ],
+      "data_model_risks": [
+        "The topology reports 1 physical object, \"HR data\", backed by physical table \"['HR data$']\", with 39 of 39 physical field bindings resolved.",
+        "No source relationships are reported. Do not create target relationships based on assumptions; the supplied evidence does not establish a need for any.",
+        "The workbook field count is 45, while the topology reports 39 physical fields. Confirm the intended field coverage during migration without inferring missing bindings."
+      ],
+      "security_observation": "NOT_ASSESSED: deterministic security metadata is unavailable.",
+      "automation_candidates": [
+        "The single physical object and fully resolved physical field bindings are candidates for automated source import and field mapping, subject to validation.",
+        "The deterministic assessment reports no LOD or table calculations, no dependency cycles, and shallow calculation dependencies; these findings support prioritizing straightforward calculations for automated translation and testing."
+      ],
+      "developer_review_items": [
+        "Review the null row and column evidence for \"Department Wise Attrition\" and \"KPI\"; preserve missing binding evidence rather than assigning substitute fields or measures.",
+        "Verify the distinct \"KPI\" and \"kpi\" worksheets and their dashboard placement; preserve both names exactly.",
+        "Validate the \"Bin Size\" behavior for \"No. Of Employee By Age Group\"; the allowed values and calculation parameter links are not supplied.",
+        "Review the intended distinction between \"Attrition  Count\" and \"Attrition Count\" before translating or consolidating either calculation.",
+        "Verify the reported difference between 45 workbook fields and 39 physical fields against the intended migration scope."
+      ],
+      "redesign_candidates": [],
+      "recommended_next_actions": [
+        "Preserve all source worksheet and dashboard names exactly, including capitalization and spacing.",
+        "Translate and test the calculation dependency chain, retaining the two separately identified attrition-count calculations unless source review establishes otherwise.",
+        "Validate the age-bin and parameter interaction, all worksheet filters, and dashboard worksheet placement against Tableau behavior.",
+        "Review null shelf evidence and confirm each migrated worksheet is a functioning data visual with its required source bindings.",
+        "Assess security separately when deterministic security metadata becomes available; do not treat this assessment as a migration validation."
+      ],
+      "confidence": 0.94
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "a58fc423d8a29ff43b25",
+  "position": {
+    "x": 395.34080000000006,
+    "y": 200.88324000000003,
+    "z": 3,
+    "height": 289.17243,
+    "width": 435.0336,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HR data"
+                    }
+                  },
+                  "Property": "Age (bin)"
+                }
+              },
+              "queryRef": "HR data.Age (bin)",
+              "nativeQueryRef": "Age (bin)"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "HR data"
+                        }
+                      },
+                      "Property": "Employee Count"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(HR data.Employee Count)",
+              "nativeQueryRef": "Sum of Employee Count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'No. Of Employee By Age Group'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": []
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V007"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "No. Of Employee By Age Group"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

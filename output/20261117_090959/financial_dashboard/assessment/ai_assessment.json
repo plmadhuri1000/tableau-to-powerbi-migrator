@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "Portfolio",
+      "summary": "The deterministic assessment reports an overall score of 3.75, classification RED, and recommendation \"Manual redesign recommended\"; these are preserved as supplied. The Knowledge Graph is AVAILABLE with quality status PASS. It reports 5 datasources and 5 physical objects, which does not establish a Power BI target table count. Static evidence does not establish migration validation or runtime parity.",
+      "migration_risks": [
+        "The RED classification and calculation, data model, visual, and interaction scores indicate substantial migration effort; retain the supplied score and classification.",
+        "The workbook contains 13 worksheets, while the dashboard lists 12. Preserve all supplied worksheet and dashboard names exactly, including \"trx category\" and \"Dashboard 2\".",
+        "The physical object for channel_performance.csv is described as a join but has no physical_table or connection_id value. Review its source representation before designing the target model."
+      ],
+      "calculation_risks": [
+        "The LOD calculation \"CY Volume\" uses FIXED [merchant_category]; reproduce and validate its level-of-detail behavior in Power BI.",
+        "\"Index\", \"Tx Value\", and the WINDOW_MAX calculations are table calculations whose results can depend on Tableau addressing and partitioning. Confirm the intended calculation context before translating to DAX.",
+        "Parameter-driven calculations use \"Current Year\" and \"Risk Parameter\". Preserve their supplied allowed values and validate equivalent user controls and calculation behavior.",
+        "Calculation dependencies include chains such as \"Rows\" depending on \"Index\" and \"Tx Value\", and \"Int Risk\" depending on \"Risk | int\". Preserve and test these dependencies rather than translating calculations in isolation.",
+        "The Knowledge Graph identifies high-impact calculations used across multiple worksheets, including \"Current Year trx\", \"Current Year Volume\", \"Current Year Avg\", and WINDOW_MAX calculations. A translation error could affect multiple dashboard visuals, but high impact alone does not imply the calculation is incorrect.",
+        "Percentage-difference calculations divide by previous-year values. Validate behavior for zero or null denominators against the source workbook."
+      ],
+      "interaction_risks": [
+        "The dashboard contains 12 worksheet components, and the workbook has 2 parameters, 6 worksheet filters, and parameter links to 7 worksheets. Validate parameter and filter behavior in the assembled report.",
+        "Do not infer dashboard interactions, filter propagation, or Power BI cross-filter behavior from worksheet membership or Tableau source endpoint ordering."
+      ],
+      "visual_risks": [
+        "Seven mark classes are present: Automatic, Bar, Circle, GanttBar, Line, Shape, and Text. Validate visual semantics and formatting, especially for Shape and GanttBar marks.",
+        "The \"Avg\", \"Trx\", and \"Volume\" worksheets use multiple mark classes. Confirm that each remains a functioning data visual with its required bindings; a page, text box, or image is not equivalent."
+      ],
+      "data_model_risks": [
+        "The supplied topology reports 5 physical objects and 0 source relationships. Do not invent relationships or infer Power BI cardinality, filter direction, active state, keys, or star-schema roles.",
+        "The source relationship count is zero, not an unresolved relationship count. Review whether additional source relationship evidence is needed for the intended target model.",
+        "The Knowledge Graph reports 37 physical field bindings and 0 unresolved physical field bindings; formula-reference diagnostics report 68 resolved and 0 unresolved references. These results do not establish target-model correctness."
+      ],
+      "security_observation": "NOT_ASSESSED. Deterministic security metadata is unavailable; no security conclusion can be drawn.",
+      "automation_candidates": [
+        "Consider automating initial translation of straightforward aggregations and conditional calculations only after confirming their field bindings and Tableau aggregation context.",
+        "Use the deterministic Knowledge Graph dependencies and parameter links to support traceability and translation sequencing; they are evidence, not proof of equivalent Power BI behavior."
+      ],
+      "developer_review_items": [
+        "Review the channel_performance.csv physical object, whose physical_table and connection_id are null despite its relation_type being join.",
+        "Confirm the intended target data model using source evidence; the supplied input contains no source relationships.",
+        "Validate table-calculation addressing and partitioning, FIXED LOD behavior, parameter controls, and percentage calculations at zero or null denominators.",
+        "Verify all worksheet dependencies and preserve every Tableau-facing dashboard and worksheet name exactly."
+      ],
+      "redesign_candidates": [
+        "Assess whether the multi-source model and calculation patterns require target-model redesign, guided by verified source requirements rather than assumed relationships.",
+        "Evaluate replacements for Tableau-specific table-calculation and LOD behavior where a direct DAX translation cannot preserve the required semantics."
+      ],
+      "recommended_next_actions": [
+        "Inspect the Tableau workbook and source definitions for the channel_performance.csv join representation and any intended relationships not present in the supplied topology.",
+        "Map and validate calculation dependencies, LOD and table-calculation context, and parameter behavior before building dependent visuals.",
+        "Recreate the dashboard with preserved source-facing names, then test visual bindings, filters, parameter interactions, and results against Tableau using representative data.",
+        "Keep security unassessed until deterministic security metadata is available; do not claim migration success or numerical parity before validation."
+      ],
+      "confidence": 0.96
+    }
+  ]
+}

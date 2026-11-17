@@ -1,0 +1,54 @@
+table MigrationMeasures
+	lineageTag: 1521b80b-e069-4f63-b20e-b3d7cf74e8cb
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: 70d4de4b-c142-41bc-97e1-9ca01f435787
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Total Orders' = DISTINCTCOUNTNOBLANK('superstore.csv'[Order ID])
+		lineageTag: 14ab9bcb-99df-4a33-9e48-26a8a0e23ce7
+
+	measure 'Profit Margin %' = DIVIDE(SUM('superstore.csv'[Profit]), SUM('superstore.csv'[Sales]))
+		formatString: 0.0%
+		lineageTag: 5dc3254f-2bf2-407d-bbfb-44ced871e3c1
+
+	measure 'Profit or Loss' = IF(SUM('superstore.csv'[Profit]) < 0, "Loss", "Profit")
+		lineageTag: 01321281-0961-4cac-9544-fde837c3aa86
+
+	measure 'Avg Discount' = AVERAGE('superstore.csv'[Discount])
+		formatString: 0.0%
+		lineageTag: df2d8fc5-f74d-481f-b055-adc90af16175
+
+	measure 'Total Customers' = DISTINCTCOUNT('superstore.csv'[Customer ID])
+		lineageTag: a947774d-62bd-4bf7-9cb3-e00e909531d6
+
+	measure 'Avg Order Value' = DIVIDE(SUM('superstore.csv'[Sales]), DISTINCTCOUNT('superstore.csv'[Order ID]))
+		formatString: \$#,0
+		lineageTag: fc92bbc7-4f34-43be-85a7-64aebcbe2341
+
+	measure 'Revenue per Customer' = DIVIDE(SUM('superstore.csv'[Sales]), DISTINCTCOUNT('superstore.csv'[Customer ID]))
+		formatString: \$#,0
+		lineageTag: f1e915a6-9ef9-4eef-9fb6-7f712894c09b
+
+	measure 'Revenue Lost to Discount' = SUMX('superstore.csv', 'superstore.csv'[Sales] * 'superstore.csv'[Discount])
+		formatString: \$#,0.00
+		lineageTag: f102c1b7-7f23-4575-b670-aab50acb8a0b
+
+	measure 'Loss from Unprofitable Orders' = SUMX('superstore.csv', IF('superstore.csv'[Profit] < 0, 'superstore.csv'[Profit], BLANK()))
+		formatString: \$#,0.00
+		lineageTag: 1649bb46-c1f5-43fd-a97f-564c8e7727d0
+
+	measure '__Reference 80% V011' = 0.8
+		lineageTag: 3695ee8b-7319-448f-ab1d-af537988ed1f
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

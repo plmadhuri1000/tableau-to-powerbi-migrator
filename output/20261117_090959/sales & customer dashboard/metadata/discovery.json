@@ -1,0 +1,326 @@
+{
+  "input_file": "sales & customer dashboard.twbx",
+  "packaged_files": [
+    "Data/TableauTemp/TEMP_053vhmh00al34w1da5rds0k9fy3c.hyper",
+    "Image/Icon - Logo.png",
+    "Image/Icon - Filter Shown.png",
+    "Image/Icon - Filter Hidden.png",
+    "Image/Icon - Sales Dashboard.png",
+    "Image/Icon - Customer Dashboard (active).png",
+    "Image/Icon - Sales Dashboard(active).png",
+    "Image/Icon - Customer Dashboard.png",
+    "sales dashboard.twb"
+  ],
+  "hyper_files": [
+    "Data/TableauTemp/TEMP_053vhmh00al34w1da5rds0k9fy3c.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Customer Distribution",
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers",
+        "Legend KPI",
+        "Legend Subcategory",
+        "Subcategory Comparison ",
+        "Top Customers",
+        "Weekly Trends"
+      ],
+      "dashboards": [
+        "Customer Dashboard",
+        "Sales Dashboard"
+      ],
+      "data_sources": [
+        {
+          "id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+          "name": "Sales DataSource",
+          "declared_column_count": 44,
+          "calculated_fields": [
+            {
+              "id": "[% Diff Profit (copy)_972777526803165192]",
+              "name": "% Diff Quantity",
+              "formula": "(SUM([Calculation_972777526802472966]) - SUM([CY Quantity (copy)_972777526802776071]))\r\n/ \r\nSUM([CY Quantity (copy)_972777526802776071])"
+            },
+            {
+              "id": "[% Diff Sales (copy)_721420373243650064]",
+              "name": "% Diff Orders",
+              "formula": "(COUNTD([Calculation_721420373198422021]) - COUNTD([CY Orders (copy)_721420373200605190]))/COUNTD([CY Orders (copy)_721420373200605190])"
+            },
+            {
+              "id": "[% Diff Sales (copy)_972777526774366210]",
+              "name": "% Diff Profit",
+              "formula": "(SUM([Calculation_972777526772211712]) - SUM([CY Profit (copy)_972777526772686849]))\r\n/ \r\nSUM([CY Profit (copy)_972777526772686849])"
+            },
+            {
+              "id": "[CY Customers (copy)_721420373194637313]",
+              "name": "PY Customers ",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Customer ID]\r\nEND"
+            },
+            {
+              "id": "[CY Orders (copy)_721420373200605190]",
+              "name": "PY Orders ",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Order ID]\r\nEND"
+            },
+            {
+              "id": "[CY Profit (copy)_972777526772686849]",
+              "name": "PY Profit",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Profit]\r\nEND"
+            },
+            {
+              "id": "[CY Quantity (copy)_972777526802776071]",
+              "name": "PY Quantity",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Quantity]\r\nEND"
+            },
+            {
+              "id": "[CY Sales (copy)_1007398948515676161]",
+              "name": "PY Sales ",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Sales]\r\nEND"
+            },
+            {
+              "id": "[CY Sales per Customer (copy)_721420373195313155]",
+              "name": "PY Sales per Customer",
+              "formula": "SUM([CY Sales (copy)_1007398948515676161]) / COUNTD([CY Customers (copy)_721420373194637313])"
+            },
+            {
+              "id": "[Calculation_1007398948514668544]",
+              "name": "CY Sales",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Sales]\r\nEND"
+            },
+            {
+              "id": "[Calculation_1007398948516696066]",
+              "name": "Order Date (Year)",
+              "formula": "YEAR([Order Date])"
+            },
+            {
+              "id": "[Calculation_1007398948519219203]",
+              "name": "% Diff Sales",
+              "formula": "(SUM([Calculation_1007398948514668544]) - SUM([CY Sales (copy)_1007398948515676161]))/SUM([CY Sales (copy)_1007398948515676161])"
+            },
+            {
+              "id": "[Calculation_1007398948535025668]",
+              "name": "Min/Max Sales",
+              "formula": "IF  SUM([Calculation_1007398948514668544]) = WINDOW_MAX(SUM([Calculation_1007398948514668544]))\r\nTHEN SUM([Calculation_1007398948514668544])\r\nELSEIF  SUM([Calculation_1007398948514668544]) = WINDOW_MIN(SUM([Calculation_1007398948514668544]))\r\nTHEN SUM([Calculation_1007398948514668544])\r\nEND"
+            },
+            {
+              "id": "[Calculation_1007398948541779975]",
+              "name": "Current Year",
+              "formula": "[Parameters].[Parameter 1]"
+            },
+            {
+              "id": "[Calculation_650770153684594688]",
+              "name": "KPI CY Less PY",
+              "formula": "IF SUM([Calculation_1007398948514668544]) < SUM([CY Sales (copy)_1007398948515676161]) THEN  ' ⬤ '\r\nELSE ''\r\nEND"
+            },
+            {
+              "id": "[Calculation_650770153708335105]",
+              "name": "KPI Sales Avg",
+              "formula": "IF SUM([Calculation_1007398948514668544]) > WINDOW_AVG(SUM([Calculation_1007398948514668544])) THEN 'Above'\r\nELSE 'Below'\r\nEND"
+            },
+            {
+              "id": "[Calculation_721420373194264576]",
+              "name": "CY Customers",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Customer ID]\r\nEND"
+            },
+            {
+              "id": "[Calculation_721420373194977282]",
+              "name": "CY Sales per Customer",
+              "formula": "SUM([Calculation_1007398948514668544])  / COUNTD([Calculation_721420373194264576])"
+            },
+            {
+              "id": "[Calculation_721420373198422021]",
+              "name": "CY Orders",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Order ID]\r\nEND"
+            },
+            {
+              "id": "[Calculation_721420373205065735]",
+              "name": "% Diff Customers",
+              "formula": "(COUNTD([Calculation_721420373194264576]) - COUNTD([CY Customers (copy)_721420373194637313])) / COUNTD([CY Customers (copy)_721420373194637313])"
+            },
+            {
+              "id": "[Calculation_721420373208702987]",
+              "name": "Min/Max Orders",
+              "formula": "IF COUNTD([Calculation_721420373198422021]) = WINDOW_MAX(COUNTD([Calculation_721420373198422021]))\r\nTHEN COUNTD([Calculation_721420373198422021])\r\nELSEIF COUNTD([Calculation_721420373198422021]) = WINDOW_MIN(COUNTD([Calculation_721420373198422021]))\r\nTHEN COUNTD([Calculation_721420373198422021])\r\nEND"
+            },
+            {
+              "id": "[Calculation_721420373235511308]",
+              "name": "% Diff Sales per Customer",
+              "formula": "([Calculation_721420373194977282] - [CY Sales per Customer (copy)_721420373195313155]) / [CY Sales per Customer (copy)_721420373195313155]"
+            },
+            {
+              "id": "[Calculation_721420373254098963]",
+              "name": "Nr. of Orders per Customers",
+              "formula": "{ FIXED [Calculation_721420373194264576]:COUNTD([Calculation_721420373198422021]) }"
+            },
+            {
+              "id": "[Calculation_972777526772211712]",
+              "name": "CY Profit",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Profit]\r\nEND"
+            },
+            {
+              "id": "[Calculation_972777526802472966]",
+              "name": "CY Quantity",
+              "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Quantity]\r\nEND"
+            },
+            {
+              "id": "[Calculation_972777526815907852]",
+              "name": "Min/Max Quantity",
+              "formula": "IF SUM([Calculation_972777526802472966]) = WINDOW_MAX(SUM([Calculation_972777526802472966])) THEN\r\n    SUM([Calculation_972777526802472966])\r\nELSEIF SUM([Calculation_972777526802472966]) = WINDOW_MIN(SUM([Calculation_972777526802472966])) THEN\r\n    SUM([Calculation_972777526802472966])\r\nEND"
+            },
+            {
+              "id": "[Current Year (copy)_1007398948541964296]",
+              "name": "Previous Year ",
+              "formula": "[Parameters].[Parameter 1]-1"
+            },
+            {
+              "id": "[KPI Sales Avg (copy)_650770153709445122]",
+              "name": "KPI Profit Avg ",
+              "formula": "IF SUM([Calculation_972777526772211712]) > WINDOW_AVG(SUM([Calculation_972777526772211712])) THEN 'Above'\r\nELSE 'Below'\r\nEND"
+            },
+            {
+              "id": "[Min/Max Customers (copy)_721420373237055503]",
+              "name": "Min/Max Sales per Customers",
+              "formula": "IF ([Calculation_721420373194977282]) = WINDOW_MAX([Calculation_721420373194977282])\r\nTHEN ([Calculation_721420373194977282])\r\nELSEIF ([Calculation_721420373194977282]) = WINDOW_MIN([Calculation_721420373194977282])\r\nTHEN ([Calculation_721420373194977282])\r\nEND"
+            },
+            {
+              "id": "[Min/Max Orders (copy)_721420373273571353]",
+              "name": "Min/Max Customers",
+              "formula": "IF COUNTD([Calculation_721420373194264576]) = WINDOW_MAX(COUNTD([Calculation_721420373194264576]))\r\nTHEN COUNTD([Calculation_721420373194264576])\r\nELSEIF COUNTD([Calculation_721420373194264576]) = WINDOW_MIN(COUNTD([Calculation_721420373194264576]))\r\nTHEN COUNTD([Calculation_721420373194264576])\r\nEND"
+            },
+            {
+              "id": "[Min/Max Sales (copy)_972777526779850755]",
+              "name": "Min/Max Profit",
+              "formula": "IF  SUM([Calculation_972777526772211712]) = WINDOW_MAX(SUM([Calculation_972777526772211712]))\r\nTHEN SUM([Calculation_972777526772211712])\r\nELSEIF  SUM([Calculation_972777526772211712]) = WINDOW_MIN(SUM([Calculation_972777526772211712]))\r\nTHEN SUM([Calculation_972777526772211712])\r\nEND"
+            },
+            {
+              "id": "[Calculation_721420373206761480]",
+              "name": "{COUNTD([CY Customers])}",
+              "formula": "{COUNTD([Calculation_721420373194264576])}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Customers"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373207134218]",
+              "name": "{[% Diff Customers]}",
+              "formula": "{[Calculation_721420373205065735]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Customers"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373244915729]",
+              "name": "{COUNTD([CY Orders])}",
+              "formula": "{COUNTD([Calculation_721420373198422021])}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Orders"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373244952594]",
+              "name": "{[% Diff Orders]}",
+              "formula": "{[% Diff Sales (copy)_721420373243650064]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Orders"
+              ]
+            },
+            {
+              "id": "[Calculation_972777526781763588]",
+              "name": "{SUM([CY Profit])}",
+              "formula": "{SUM([Calculation_972777526772211712])}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Profit"
+              ]
+            },
+            {
+              "id": "[Calculation_972777526781886469]",
+              "name": "{[% Diff Profit]}",
+              "formula": "{[% Diff Sales (copy)_972777526774366210]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Profit"
+              ]
+            },
+            {
+              "id": "[Calculation_972777526806581257]",
+              "name": "{SUM([Quantity])}",
+              "formula": "{SUM([Quantity])}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Quantity"
+              ]
+            },
+            {
+              "id": "[Calculation_972777526806630410]",
+              "name": "{[% Diff Quantity]}",
+              "formula": "{[% Diff Profit (copy)_972777526803165192]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Quantity"
+              ]
+            },
+            {
+              "id": "[Calculation_1007398948596215817]",
+              "name": "{SUM([CY Sales])}",
+              "formula": "{SUM([Calculation_1007398948514668544])}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Sales"
+              ]
+            },
+            {
+              "id": "[Calculation_1007398948596293642]",
+              "name": "{[% Diff Sales]}",
+              "formula": "{[Calculation_1007398948519219203]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Sales"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373236813837]",
+              "name": "{[CY Sales per Customer]}",
+              "formula": "{[Calculation_721420373194977282]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Sales Per Customers"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373236867086]",
+              "name": "{[% Diff Sales per Customer]}",
+              "formula": "{[Calculation_721420373235511308]}",
+              "scope": "worksheet",
+              "worksheets": [
+                "KPI Sales Per Customers"
+              ]
+            },
+            {
+              "id": "[Calculation_721420373258252310]",
+              "name": "INDEX()",
+              "formula": "INDEX()",
+              "scope": "worksheet",
+              "worksheets": [
+                "Top Customers"
+              ]
+            }
+          ]
+        }
+      ],
+      "definition_file": "sales dashboard.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 9,
+    "total_uncompressed_bytes": 1502468,
+    "max_compression_ratio": 9.986172020899343
+  }
+}

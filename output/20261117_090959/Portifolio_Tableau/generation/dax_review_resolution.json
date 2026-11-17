@@ -1,0 +1,165 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 7,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[Calculation_1081400412794880]",
+      "source_calculation_name": "Total Orders",
+      "target_name": "Total Orders",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679665155]",
+      "source_calculation_name": "YoY Sales Growth",
+      "target_name": "YoY Sales Growth",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679775749]",
+      "source_calculation_name": "Cumulative % of Sales",
+      "target_name": "Cumulative % of Sales",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679841286]",
+      "source_calculation_name": "3-Month Moving Average",
+      "target_name": "3-Month Moving Average",
+      "method": "DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000102]",
+      "source_calculation_name": "Total Customers",
+      "target_name": "Total Customers",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000103]",
+      "source_calculation_name": "Avg Order Value",
+      "target_name": "Avg Order Value",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000104]",
+      "source_calculation_name": "Revenue per Customer",
+      "target_name": "Revenue per Customer",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 3,
+  "contextual_table_calc_candidates": [
+    {
+      "source_calculation_id": "[Calculation_2233413679665155]",
+      "source_calculation_name": "YoY Sales Growth",
+      "target_name": "YoY Sales Growth",
+      "method": "TABLEAU_LOOKUP_PREVIOUS_PERIOD_REVIEW_DAX",
+      "axis_reference": "'superstore.csv'[Order Date__TableauYear]",
+      "dax_expression": "VAR __CurrentPeriod = MAX('superstore.csv'[Order Date__TableauYear])\nVAR __PreviousPeriod = MAXX(FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauYear]), 'superstore.csv'[Order Date__TableauYear] < __CurrentPeriod), 'superstore.csv'[Order Date__TableauYear])\nVAR __CurrentValue = SUM('superstore.csv'[Sales])\nVAR __PreviousValue = CALCULATE(SUM('superstore.csv'[Sales]), FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauYear]), 'superstore.csv'[Order Date__TableauYear] = __PreviousPeriod))\nRETURN DIVIDE(__CurrentValue - __PreviousValue, __PreviousValue)",
+      "referenced_visuals": [
+        "Yearly Growth"
+      ],
+      "semantic_equivalence_proven": true,
+      "proof": [
+        "EXACT_LOOKUP_MINUS_ONE_PATTERN",
+        "SINGLE_PROVEN_TIME_ADDRESSING_AXIS",
+        "PREVIOUS_VISIBLE_PERIOD_VIA_ALLSELECTED",
+        "NO_SOURCE_COMPUTED_SORT_OVERRIDE",
+        "NO_EXTRA_PARTITION_DIMENSION"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679775749]",
+      "source_calculation_name": "Cumulative % of Sales",
+      "target_name": "Cumulative % of Sales",
+      "method": "TABLEAU_RUNNING_SUM_TOTAL_REVIEW_DAX",
+      "axis_reference": "'superstore.csv'[Sub-Category]",
+      "dax_expression": "VAR __CurrentValue = SUM('superstore.csv'[Sales])\nVAR __Running = SUMX(FILTER(ALLSELECTED('superstore.csv'[Sub-Category]), CALCULATE(SUM('superstore.csv'[Sales])) >= __CurrentValue), CALCULATE(SUM('superstore.csv'[Sales])))\nVAR __Total = CALCULATE(SUM('superstore.csv'[Sales]), ALLSELECTED('superstore.csv'[Sub-Category]))\nRETURN DIVIDE(__Running, __Total)",
+      "referenced_visuals": [
+        "Pareto"
+      ],
+      "semantic_equivalence_proven": true,
+      "proof": [
+        "EXACT_RUNNING_SUM_DIV_TOTAL_PATTERN",
+        "SINGLE_PROVEN_ADDRESSING_AXIS",
+        "EXPLICIT_DESC_MEASURE_SORT",
+        "NO_WORKSHEET_DATA_FILTERS",
+        "NO_EXTRA_PARTITION_DIMENSION",
+        "MATERIALIZED_AGGREGATE_VALUES_HAVE_NO_SORT_TIES"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_2233413679841286]",
+      "source_calculation_name": "3-Month Moving Average",
+      "target_name": "3-Month Moving Average",
+      "method": "TABLEAU_WINDOW_AVG_PERIOD_REVIEW_DAX",
+      "axis_reference": "'superstore.csv'[Order Date__TableauMonth]",
+      "dax_expression": "VAR __CurrentPeriod = MAX('superstore.csv'[Order Date__TableauMonth])\nVAR __Window = TOPN(3, FILTER(ALLSELECTED('superstore.csv'[Order Date__TableauMonth]), 'superstore.csv'[Order Date__TableauMonth] <= __CurrentPeriod), 'superstore.csv'[Order Date__TableauMonth], DESC)\nRETURN AVERAGEX(__Window, CALCULATE(SUM('superstore.csv'[Sales])))",
+      "referenced_visuals": [
+        "Sales Trend"
+      ],
+      "semantic_equivalence_proven": true,
+      "proof": [
+        "ALL_USAGES_SAME_GRAIN_AND_NO_COMPUTED_SORT",
+        "EXACT_WINDOW_AVG_TRAILING_PATTERN",
+        "SINGLE_PROVEN_TIME_ADDRESSING_AXIS",
+        "VISIBLE_PERIOD_WINDOW_VIA_ALLSELECTED_TOPN",
+        "NO_SOURCE_COMPUTED_SORT_OVERRIDE",
+        "NO_EXTRA_PARTITION_DIMENSION"
+      ]
+    }
+  ],
+  "period_comparison_candidate_count": 0,
+  "period_comparison_candidates": [],
+  "blocked_dax_count": 2,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[Calculation_2233413679734788]",
+      "source_calculation_name": "Running Total of Sales",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_900000000000202]",
+      "source_calculation_name": "Loss-Making Orders %",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 44,
+  "artifact_dax_available_count": 14,
+  "artifact_dax_review_count": 0,
+  "artifact_dax_deferred_count": 2,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "Portifolio_Tableau",
+        "source_calculation_id": "[Calculation_2233413679734788]",
+        "source_calculation_name": "Running Total of Sales",
+        "target_name": "Running Total of Sales",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "Portifolio_Tableau",
+        "source_calculation_id": "[Calculation_900000000000202]",
+        "source_calculation_name": "Loss-Making Orders %",
+        "target_name": "Loss-Making Orders %",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 0,
+      "review_dax_unresolved": 2
+    }
+  }
+}

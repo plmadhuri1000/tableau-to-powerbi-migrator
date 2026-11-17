@@ -1,0 +1,11 @@
+relationship a8a768b3-809a-4bea-842b-3f10e24ba7fd
+	fromColumn: Orders.'Customer ID'
+	toColumn: Customers.'Customer ID'
+
+relationship 0d0c03ef-56c2-4ae9-abff-8aef4635f37e
+	fromColumn: Orders.'Product ID'
+	toColumn: RelKey_66f969ab1da5.RelationshipKey
+
+relationship db6cdbf3-e746-4151-8b34-e7bf4325cbdd
+	fromColumn: Products.'Product ID'
+	toColumn: RelKey_66f969ab1da5.RelationshipKey

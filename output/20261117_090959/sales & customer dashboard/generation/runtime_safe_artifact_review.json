@@ -1,0 +1,525 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 0,
+    "review_dax_unresolved": 23,
+    "review_visuals_forced_for_artifact": 10,
+    "deferred_filters": 12,
+    "omitted_calculations": 35
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [],
+    "materialized_review_objects": [
+      "PY Profit",
+      "PY Quantity",
+      "PY Sales",
+      "CY Sales",
+      "Order Date (Year)",
+      "Current Year",
+      "Previous Year",
+      "PY Sales per Customer",
+      "% Diff Sales",
+      "{SUM([CY Sales])}",
+      "CY Sales per Customer",
+      "% Diff Customers",
+      "{COUNTD([CY Customers])}",
+      "{COUNTD([CY Orders])}",
+      "{SUM([CY Profit])}",
+      "{[% Diff Quantity]}",
+      "{[% Diff Sales per Customer]}"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": [
+      {
+        "target_name": "% Diff Orders",
+        "rule": "TABLEAU_COUNT_RETURNS_ZERO_NOT_BLANK",
+        "calculate_calls_wrapped": 3
+      }
+    ]
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [],
+    "calculation_bindings_kept": [
+      {
+        "visual": "KPI Customers",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Customers",
+        "calculation": "% Diff Customers"
+      },
+      {
+        "visual": "KPI Customers",
+        "calculation": "{COUNTD([CY Customers])}"
+      },
+      {
+        "visual": "KPI Customers",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "KPI Orders",
+        "calculation": "% Diff Orders"
+      },
+      {
+        "visual": "KPI Orders",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Orders",
+        "calculation": "{COUNTD([CY Orders])}"
+      },
+      {
+        "visual": "KPI Orders",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "KPI Profit",
+        "calculation": "% Diff Profit"
+      },
+      {
+        "visual": "KPI Profit",
+        "calculation": "PY Profit"
+      },
+      {
+        "visual": "KPI Profit",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Profit",
+        "calculation": "{SUM([CY Profit])}"
+      },
+      {
+        "visual": "KPI Profit",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "KPI Quantity",
+        "calculation": "% Diff Quantity"
+      },
+      {
+        "visual": "KPI Quantity",
+        "calculation": "PY Quantity"
+      },
+      {
+        "visual": "KPI Quantity",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Quantity",
+        "calculation": "{[% Diff Quantity]}"
+      },
+      {
+        "visual": "KPI Quantity",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "PY Sales"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "CY Sales"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "% Diff Sales"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "{SUM([CY Sales])}"
+      },
+      {
+        "visual": "KPI Sales",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "PY Sales"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "PY Sales per Customer"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "CY Sales"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "CY Sales per Customer"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "% Diff Sales per Customer"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "{[% Diff Sales per Customer]}"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "Legend KPI",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "Legend KPI",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "Legend Subcategory",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "Legend Subcategory",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "Subcategory Comparison",
+        "calculation": "PY Sales"
+      },
+      {
+        "visual": "Subcategory Comparison",
+        "calculation": "CY Sales"
+      },
+      {
+        "visual": "Subcategory Comparison",
+        "calculation": "% Diff Sales"
+      },
+      {
+        "visual": "Subcategory Comparison",
+        "calculation": "Current Year"
+      },
+      {
+        "visual": "Subcategory Comparison",
+        "calculation": "Previous Year"
+      },
+      {
+        "visual": "Top Customers",
+        "calculation": "CY Sales"
+      },
+      {
+        "visual": "Weekly Trends",
+        "calculation": "CY Sales"
+      },
+      {
+        "visual": "Weekly Trends",
+        "calculation": "Current Year"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "KPI Profit",
+        "field": "Profit",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "KPI Quantity",
+        "field": "Quantity",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "KPI Sales",
+        "field": "Quantity",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "KPI Sales",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Weekly Trends",
+        "field": "Profit",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Weekly Trends",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "KPI Profit",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "KPI Quantity",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "KPI Sales",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "Weekly Trends",
+        "visual_type": "LINE_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "KPI Profit",
+        "workbook": "sales dashboard",
+        "removed": 1
+      },
+      {
+        "visual": "KPI Quantity",
+        "workbook": "sales dashboard",
+        "removed": 1
+      },
+      {
+        "visual": "KPI Sales",
+        "workbook": "sales dashboard",
+        "removed": 2
+      },
+      {
+        "visual": "KPI Sales Per Customers",
+        "workbook": "sales dashboard",
+        "removed": 1
+      },
+      {
+        "visual": "Weekly Trends",
+        "workbook": "sales dashboard",
+        "removed": 2
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [
+    "Legend KPI",
+    "Legend Subcategory"
+  ],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "Customer Distribution",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Nr. of Orders per Customers"
+      ]
+    },
+    {
+      "visual": "KPI Customers",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Min/Max Customers",
+        "Min/Max Orders",
+        "PY Customers",
+        "{[% Diff Customers]}"
+      ]
+    },
+    {
+      "visual": "KPI Orders",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Min/Max Orders",
+        "PY Orders",
+        "{[% Diff Orders]}"
+      ]
+    },
+    {
+      "visual": "KPI Profit",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Min/Max Profit",
+        "{[% Diff Profit]}"
+      ]
+    },
+    {
+      "visual": "KPI Quantity",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "CY Quantity",
+        "Min/Max Quantity",
+        "{SUM([Quantity])}"
+      ]
+    },
+    {
+      "visual": "KPI Sales",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Min/Max Quantity",
+        "Min/Max Sales",
+        "{[% Diff Sales]}"
+      ]
+    },
+    {
+      "visual": "KPI Sales Per Customers",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Min/Max Sales per Customers",
+        "{[CY Sales per Customer]}"
+      ]
+    },
+    {
+      "visual": "Subcategory Comparison",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "KPI CY Less PY"
+      ]
+    },
+    {
+      "visual": "Top Customers",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "INDEX()"
+      ]
+    },
+    {
+      "visual": "Weekly Trends",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "KPI Profit Avg",
+        "KPI Sales Avg"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 2,
+  "model_enrichment": {
+    "status": "APPLIED",
+    "formats_applied": 10,
+    "data_categories_applied": 6,
+    "unmapped_formats": [],
+    "changes": [
+      {
+        "table": "Location",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      },
+      {
+        "table": "Location",
+        "object": "City",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "City"
+      },
+      {
+        "table": "Location",
+        "object": "State",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "StateOrProvince"
+      },
+      {
+        "table": "Location",
+        "object": "Region",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "Location",
+        "object": "Country/Region",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "PY Profit",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\"$\"#,##0,K;-\"$\"#,##0,K"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "PY Sales",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\"$\"#,##0,K;-\"$\"#,##0,K"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "CY Sales",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "\"$\"0,K;-\"$\"0,K"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Current Year",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0;-0"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "Previous Year",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0;-0"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "% Diff Sales",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "% Diff Customers",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "% Diff Orders",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "% Diff Profit",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "MigrationMeasures",
+        "object": "% Diff Quantity",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "Orders",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      }
+    ],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 7\nColumns      : 28\nCalculated cols: 1\nMeasures     : 27\nParameters   : 1\nPages        : 4\nVisuals      : 33\nReview items : 33\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\powerbi_artifact\\sales dashboard.pbip"
+}

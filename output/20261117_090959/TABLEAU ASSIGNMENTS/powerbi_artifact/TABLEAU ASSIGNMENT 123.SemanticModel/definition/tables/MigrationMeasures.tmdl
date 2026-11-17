@@ -1,0 +1,64 @@
+table MigrationMeasures
+	lineageTag: cb9ce112-eb9d-42c2-ba38-41b82fcbe7c1
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: a4ae826b-159c-4e21-889e-098dc48fa37a
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Profit Margin' = DIVIDE(SUM('Orders'[Profit]), SUM('Orders'[Sales]))
+		lineageTag: b7e3ffbc-d109-4b9f-9c62-7aaf56513e0d
+
+	measure 'Metric Title' = SWITCH(SELECTEDVALUE('Parameter_Metric'[Value], "Orders"), "Sales", "Sales", "Profit", "Profit", "# Orders", "Number of Orders")
+		lineageTag: 6022e702-157a-40f3-b292-669e6fc3a912
+
+	measure 'selected metric value' = SWITCH(SELECTEDVALUE('Parameter_Metric'[Value], "Orders"), "Sales", SUM('Orders'[Sales]), "Profit", SUM('Orders'[Profit]), "Quantity", SUM('Orders'[Quantity]))
+		lineageTag: cab6a5b1-e5a3-40d9-8993-3971418cb139
+
+	measure Calculation4 = DIVIDE(DISTINCTCOUNTNOBLANK('Returns'[Order ID]), DISTINCTCOUNTNOBLANK('Orders'[Order ID]))
+		lineageTag: 01f61e1a-2ece-4421-8f22-c250678b0a41
+
+	measure Dummy = 1
+		lineageTag: 89802b45-68a2-43ed-8b46-debcb5a5e8d3
+
+	measure 'Select Metric CF' = SWITCH(SELECTEDVALUE('Parameter_Select_Metrics'[Value], "Sales"), "Sales", SUM('Orders'[Sales]), "Profit", SUM('Orders'[Profit]), "Orders", DISTINCTCOUNTNOBLANK('Orders'[Order ID]))
+		lineageTag: d0513c3c-dd6a-4d53-aa46-2460ffdc8acd
+
+	measure 'View By' =
+			SWITCH(
+			    SELECTEDVALUE('Parameter_View_By'[Value], "Sub-Category"),
+			    "Region", 'Orders'[Region],
+			    "Category", 'Orders'[Category],
+			    "Sub-Category", 'Orders'[Sub-Category],
+			    BLANK()
+			)
+		lineageTag: 8669c0cd-baf0-49d6-b7f5-7061b8e4246a
+
+	measure Calculation5 = DIVIDE(DISTINCTCOUNTNOBLANK('Returns'[Order ID]), DISTINCTCOUNTNOBLANK('Orders'[Order ID]))
+		lineageTag: 97977792-d51d-43ba-98e9-d3c8006c2e3f
+
+	measure 'REVIEW - product order total' = CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), ALLEXCEPT('Orders', 'Orders'[Product Name]))
+		description: Review only. Suggested translation of the Tableau calculation 'product order total'. Not validated against Tableau; check values before using it.
+		lineageTag: 2e7426ee-176a-4830-bcb4-063bcbce2893
+
+	measure 'Tableau SUM dbe206fd82' =
+			VAR __LatestYear = MAXX(ALL('Orders'), YEAR('Orders'[Order Date]))
+			RETURN CALCULATE(SUM('Orders'[Profit]), KEEPFILTERS(FILTER(ALL('Orders'[Order Date]), YEAR('Orders'[Order Date]) = __LatestYear)))
+		lineageTag: 401830e9-d363-4a05-82ee-38baa32a62dc
+
+	measure 'Tableau Total Share V001' = DIVIDE([Select Metric CF], CALCULATE([Select Metric CF], ALLSELECTED(Orders)))
+		lineageTag: a5a77947-367d-47de-abf4-a5ff7a017a32
+
+	measure '__Tableau TopN 2d84836556a3' = VAR __rank = RANKX(ALLSELECTED('Orders'[Product Name]), [Select Metric CF], , DESC, SKIP) RETURN IF(__rank <= 5, 1, 0)
+		lineageTag: e9c541ec-dc49-45a3-b95e-63fed88e15d6
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

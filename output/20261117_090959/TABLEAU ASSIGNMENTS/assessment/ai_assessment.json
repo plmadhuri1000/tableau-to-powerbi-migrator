@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "TABLEAU ASSIGNMENT 123",
+      "summary": "The deterministic assessment reports an overall score of 3.75, classification RED, and recommendation \"Manual redesign recommended\"; these are the official quantitative results. Evidence includes 2 datasource containers, 5 physical source objects, 3 resolved source relationships, 26 calculations, 16 worksheets, and 2 dashboards. The graph quality status is WARN. This is a static assessment, not evidence that migration has been validated.",
+      "migration_risks": [
+        "The graph reports 4 unresolved formula-reference occurrences and 2 unresolved physical field bindings. Their intended mappings are not established by the supplied evidence and require review.",
+        "The workbook spans two datasource containers and five physical objects: netflix_titles, netflix_titles_cast, netflix_titles_category, Orders, and Returns. Do not equate datasource count with target table count.",
+        "All 3 supplied source relationships are resolved, each with one field pair; the evidence reports no composite relationships. This does not establish Power BI cardinality, filter direction, or relationship state.",
+        "The 64-field count and WARN graph quality warrant reconciliation of canonical fields, physical bindings, and formula references before migration."
+      ],
+      "calculation_risks": [
+        "LOD calculations, including fixed-level aggregations and year-based expressions, require explicit DAX evaluation-context and filter-behavior review.",
+        "Calculation1, Calculation2, and Calculation3 use TOTAL or LOOKUP table-calculation behavior. Their partitioning, addressing, sort order, and handling of missing or zero prior values must be established before translation.",
+        "Parameter-driven calculations depend on four parameters and may require redesign of parameter controls and measure or dimension selection in Power BI. The \"Metric Title\" formula includes \"# Orders\", while the supplied allowed values for its referenced Metric parameter list \"Orders\"; review this discrepancy rather than assuming equivalence.",
+        "The dependency graph contains 11 calculation dependencies, with maximum depth 3. Validate each dependent calculation in sequence; a translation issue could propagate through chains such as year-profit calculations, % growth, and KPI Field.",
+        "\"Select Metric CF\" is identified as high impact: it is used by 7 worksheets on the \"Dashboard \". Its translation merits broad downstream validation but is not thereby incorrect or non-migratable.",
+        "The \"Customer Group\" formula references \"Customer ID Set\", whose definition or resolution is not supplied; confirm its source semantics before translating.",
+        "The supplied graph reports 4 unresolved formula-reference occurrences; identify the affected expressions before treating any calculation translation as complete."
+      ],
+      "interaction_risks": [
+        "Four parameters, 6 worksheet filters, 14 worksheet-to-parameter uses, and 11 dashboard worksheet components indicate interaction behavior that requires explicit mapping and testing.",
+        "Parameter use varies across worksheets and calculations; preserve the supplied parameter values and usage evidence, and do not assume one Power BI control reproduces all Tableau behavior."
+      ],
+      "visual_risks": [
+        "The workbook contains Automatic, Line, Multipolygon, and Pie mark classes. Confirm the intended visual behavior and data bindings for each rather than treating mark-class presence as proof of equivalent Power BI visuals.",
+        "Several worksheets have null row and column evidence, including \"AS..5(4)\", \"AS..5(5)\", \"RRATE\", \"Sales kpi\", and \"pmargin kpi\". Do not populate missing bindings with unrelated measures; investigate the source evidence.",
+        "The \"Order By State\" worksheet uses generated latitude and longitude fields and a Multipolygon mark class; verify the required geographic fields and map behavior during implementation.",
+        "Preserve worksheet and dashboard names exactly, including \"AS...6(1)\", \"AS..5(5)  \", and \"Dashboard \"."
+      ],
+      "data_model_risks": [
+        "The three supplied source relationships are: netflix_titles to netflix_titles_cast on show_id; netflix_titles_cast to netflix_titles_category on show_id; and Orders to Returns on Order ID. These are source endpoint and field-pair facts only, not Power BI cardinality or filter-direction evidence.",
+        "Two physical field bindings remain unresolved. Do not repair them based on display names, suffixes, or similar-looking columns.",
+        "The two datasource containers collectively contain five physical source objects. Reconcile object-level bindings and intended target modeling rather than assuming one target table per datasource.",
+        "The source topology has three resolved relationships and zero unresolved source relationships, but target relationship semantics still require independent design review."
+      ],
+      "security_observation": "Security is NOT_ASSESSED because deterministic security metadata is unavailable. No security configuration or migration outcome can be inferred.",
+      "automation_candidates": [
+        "Simple arithmetic calculations such as \"Profit Margin\" may be translation candidates after confirming field bindings, aggregation behavior, and division-by-zero handling.",
+        "The constant calculation \"Dummy\" may be straightforward to represent, subject to confirming its actual worksheet use and intended behavior.",
+        "Automate inventory and dependency tracking for the supplied worksheets, dashboards, calculations, parameters, and resolved source field pairs; retain unresolved items as review blockers."
+      ],
+      "developer_review_items": [
+        "Resolve the 2 unresolved physical field bindings and 4 unresolved formula-reference occurrences using authoritative source evidence.",
+        "Verify the \"Metric Title\" parameter-value discrepancy (\"# Orders\" in the formula versus \"Orders\" in the supplied allowed values).",
+        "Confirm the definition and intended behavior of \"Customer ID Set\" and inspect all calculations affected by unresolved formula references.",
+        "Specify and test DAX semantics for LODs, TOTAL/LOOKUP table calculations, parameter-driven logic, and the calculation dependency chains.",
+        "Confirm worksheet bindings for entries with null rows and columns and preserve missing-binding evidence until resolved.",
+        "Design Power BI relationships from validated target-schema evidence; the supplied Tableau endpoint ordering does not establish cardinality, cross-filter direction, or active state.",
+        "Reconcile all dashboard worksheet memberships and interaction behavior while preserving the exact supplied names."
+      ],
+      "redesign_candidates": [
+        "Assess a Power BI-specific approach for parameter-driven measure and dimension selection across the affected worksheets, preserving each parameter's supplied allowed values and behavior.",
+        "Assess model-aware DAX and visual redesign for LOD and table-calculation behavior where Tableau evaluation context does not map directly; determine equivalence through explicit requirements, not assumptions.",
+        "Plan a broader workbook redesign in line with the deterministic recommendation, prioritizing the multi-object data model, unresolved bindings, and dashboard interaction requirements."
+      ],
+      "recommended_next_actions": [
+        "Resolve and document the physical-binding and formula-reference gaps before finalizing target mappings.",
+        "Create a calculation migration and dependency plan, starting with high-impact \"Select Metric CF\" and the year-profit-to-KPI chain.",
+        "Define target relationships only from validated Power BI model evidence; do not derive cardinality or filter direction from Tableau endpoint order.",
+        "Reconcile parameter values and interaction requirements with workbook owners, including the \"# Orders\" versus \"Orders\" discrepancy.",
+        "Validate worksheet data bindings, visual behavior, and dashboard interactions against the Tableau source; do not treat static structure or completed assessment as proof of parity or runtime success.",
+        "Obtain deterministic security metadata or explicitly retain security as unassessed."
+      ],
+      "confidence": 0.96
+    }
+  ]
+}

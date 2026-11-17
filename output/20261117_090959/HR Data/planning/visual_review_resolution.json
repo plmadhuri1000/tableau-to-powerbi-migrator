@@ -1,0 +1,87 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "HR Data",
+      "review_visuals_evaluated": 8,
+      "promoted_to_planned": 6,
+      "remaining_review_required": 2,
+      "visuals": [
+        {
+          "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+          "target_visual_type": "PIE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Attrition by Gender",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+          ]
+        },
+        {
+          "source_worksheet_name": "Department Wise Attrition",
+          "target_visual_type": "PIE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Education Field Wise Attrition",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Job Satisfaction Rating",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "KPI",
+          "target_visual_type": null,
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None"
+          ]
+        },
+        {
+          "source_worksheet_name": "No. Of Employee By Age Group",
+          "target_visual_type": "CLUSTERED_COLUMN_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "kpi",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 8,
+    "promoted_to_planned": 6,
+    "remaining_review_required": 2
+  }
+}

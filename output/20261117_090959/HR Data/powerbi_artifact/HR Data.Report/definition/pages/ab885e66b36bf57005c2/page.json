@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ab885e66b36bf57005c2",
+  "displayName": "Dashboard 1",
+  "displayOption": "FitToPage",
+  "height": 729,
+  "width": 1280
+}

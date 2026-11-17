@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "sales dashboard",
+      "summary": "Deterministic assessment: score 3.25, classification AMBER, recommendation \"Automation plus developer review.\" The Knowledge Graph is AVAILABLE with quality PASS; 1 datasource contains 4 physical objects and 3 resolved source relationships. Calculation, interaction, and visual complexity merit review. This static assessment does not establish migration validation or runtime parity.",
+      "migration_risks": [
+        "There are 44 calculations, 39 calculation dependencies, and a maximum dependency depth of 3; changes to foundational calculations may affect downstream worksheets.",
+        "The deterministic assessment reports 68 fields, while 24 physical field bindings are represented in the topology evidence. Preserve the supplied bindings and investigate any additional source-field mapping needs rather than assuming they are covered.",
+        "Security metadata is unavailable, so security requirements and their implementation remain unassessed."
+      ],
+      "calculation_risks": [
+        "The FIXED LOD calculation \"Nr. of Orders per Customers\" needs review for equivalent DAX filter-context behavior.",
+        "Nine table calculations are reported. WINDOW_MAX, WINDOW_MIN, WINDOW_AVG, and INDEX() can depend on partitioning, addressing, and sort order; validate their behavior in each worksheet rather than translating them as context-free expressions.",
+        "The parameter \" Select Year\" drives 12 calculations and is referenced by all 12 worksheets. Preserve its allowed values (2020, 2021, 2022, 2023) and validate current/previous-year logic and parameter behavior.",
+        "Calculation dependencies include multi-step current/previous-year measures and percentage comparisons. Validate aggregation, distinct-count, and division behavior across the dependent calculations before relying on downstream results.",
+        "High-impact calculations include \"Current Year\" (10 worksheets, 2 dashboards), \"Previous Year \" (9 worksheets, 2 dashboards), \"CY Sales\" (5 worksheets, 2 dashboards), and \"CY Profit\" (4 worksheets, 2 dashboards). Their reach increases the impact of translation errors, but does not indicate that they are incorrect or non-migratable."
+      ],
+      "interaction_risks": [
+        "The assessment reports 14 worksheet filters, 12 worksheet-to-parameter uses, and 13 dashboard worksheet components. Validate filter and parameter behavior in both dashboards.",
+        "The supplied evidence does not detail filter actions or cross-worksheet interaction behavior; do not assume those interactions from dashboard composition alone."
+      ],
+      "visual_risks": [
+        "Preserve the exact worksheet names, including trailing spaces in \"Subcategory Comparison \" and \"KPI Sales Per Customers\".",
+        "Several KPI worksheets use multiple mark classes, including Line and Circle. Validate the combined visual behavior and the WINDOW-based calculations that support them.",
+        "\"Legend KPI\" and \"Legend Subcategory\" have null rows and columns in the supplied worksheet evidence. Confirm their intended legend/support behavior; do not treat a page, text box, or image as proof of a functioning migrated data visual.",
+        "\"Customer Distribution\" and \"Top Customers\" use INDEX() or a FIXED LOD-dependent field; validate ordering, partitioning, and visual results."
+      ],
+      "data_model_risks": [
+        "The single Tableau datasource contains four physical objects: Customers, Location, Orders, and Products. Do not equate the datasource count with the target table count.",
+        "Three source-defined relationships are physically resolved, each with one field pair: Orders–Customers on Customer ID, Orders–Location on Postal Code, and Orders–Products on Product ID. These are source-topology facts only; they do not establish Power BI cardinality, filter direction, active state, keys, or star-schema roles.",
+        "No composite relationships or unresolved physical bindings or source relationships are reported. Retain the supplied field mappings and relationship evidence without adding inferred relationships."
+      ],
+      "security_observation": "NOT_ASSESSED: deterministic security metadata is unavailable. Do not infer or claim row-level security or other security configuration.",
+      "automation_candidates": [
+        "The simple YEAR([Order Date]) expression in \"Order Date (Year)\" is a candidate for straightforward translation, subject to confirming date type and intended use.",
+        "The \"Current Year\" and \"Previous Year \" parameter-derived values and basic conditional year filters are candidates for assisted translation, with parameter behavior and downstream results validated before acceptance."
+      ],
+      "developer_review_items": [
+        "Review DAX/filter-context equivalents for the FIXED LOD and all table calculations, including WINDOW_MAX, WINDOW_MIN, WINDOW_AVG, and INDEX(), in their worksheet contexts.",
+        "Trace the parameter-driven calculation chains and validate distinct counts, aggregation levels, and percentage calculations across current- and previous-year measures.",
+        "Validate each of the three resolved source relationships against target requirements; do not derive target cardinality or filter direction from Tableau endpoint ordering.",
+        "Confirm the intended behavior of the legend worksheets and the multi-mark KPI visuals, preserving every supplied worksheet and dashboard name exactly.",
+        "Determine security requirements after security metadata becomes available."
+      ],
+      "redesign_candidates": [],
+      "recommended_next_actions": [
+        "Translate calculations in dependency order, prioritizing shared high-impact calculations, and record validation results for affected worksheets and dashboards.",
+        "Recreate the four physical source objects and verify the three supplied relationship field pairs; establish any target relationship semantics only from separately validated requirements.",
+        "Test parameter selections, filters, table-calculation partitioning and ordering, LOD behavior, and visual interactions against Tableau reference results.",
+        "Keep security status unassessed until deterministic security evidence is supplied; do not declare migration success or numerical parity based on this static assessment."
+      ],
+      "confidence": 0.94
+    }
+  ]
+}

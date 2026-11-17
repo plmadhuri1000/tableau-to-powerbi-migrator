@@ -1,0 +1,40 @@
+table MigrationMeasures
+	lineageTag: 5fefb19a-5dc8-4ed2-a920-80fc3399ff59
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: ac59f69e-728d-490a-9ef8-d0c5ad10cf04
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure sales = "$ " & FORMAT(ROUND(SUM('Orders'[Sales]) / 1000, 2), "General Number") & " k"
+		lineageTag: d3c0f223-8b01-4a8c-abe0-439a88092d5b
+
+	measure profit = "$ " & FORMAT(ROUND(SUM('Orders'[Profit]) / 1000, 2), "General Number") & " k"
+		lineageTag: 1795b660-f027-4b8e-9e13-0f4fcb5f000a
+
+	measure 'Avg discount' = FORMAT(ROUND(AVERAGE('Orders'[Discount]) * 100, 1), "General Number") & " %"
+		lineageTag: cf3f457e-05b9-4af1-b28d-2a1b00d7d67c
+
+	measure 'kpi calculation' = SWITCH(SELECTEDVALUE('Parameter_kpi'[Value], "Sales"), "Discount", ROUND(AVERAGE('Orders'[Discount]) * 100, 2), "Sales", ROUND(SUM('Orders'[Sales]) / 1000, 1), "Profit", ROUND(SUM('Orders'[Profit]) / 1000, 1), SUM('Orders'[Quantity]))
+		formatString: 0.0%
+		lineageTag: 38a5b431-ce49-47d7-8aaf-874ddc2bfe49
+
+	measure 'kpi suffix' = SWITCH(SELECTEDVALUE('Parameter_kpi'[Value], "Sales"), "Discount", " %", "Sales", " k", "Profit", " k", "")
+		lineageTag: dce1f05a-743a-4a05-9455-5ff31497a25d
+
+	measure 'kpi prefix' = SWITCH(SELECTEDVALUE('Parameter_kpi'[Value], "Sales"), "Discount", "", "Sales", "$", "Profit", "$", "")
+		lineageTag: f8b23583-e3ec-43e5-a2c9-59434b8acbf5
+
+	measure 'kpi combine' = [kpi prefix] & FORMAT([kpi calculation], "General Number") & [kpi suffix]
+		lineageTag: 14c0de93-d0ac-4895-96f1-b76754da6920
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

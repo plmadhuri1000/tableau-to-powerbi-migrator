@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "ab030863079008a564d9",
+  "position": {
+    "x": 6.4,
+    "y": 1015.42122,
+    "z": 2000,
+    "height": 27.93406,
+    "width": 1267.2,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "10 of 49 states lose money. Orders discounted above 30% lose money 83% of the time - break-even sits at roughly 20%.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#5c6270"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

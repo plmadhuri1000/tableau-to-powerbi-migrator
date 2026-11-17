@@ -1,0 +1,143 @@
+{
+  "input_file": "Portifolio_Tableau.twbx",
+  "packaged_files": [
+    "Portifolio_Tableau.twb",
+    "Data/TableauTemp/#TableauTemp_0k49any0az6tb619iusp210sedoo.hyper",
+    "Image/tab_cabecalho_2_commercial_analysis.png",
+    "Image/tab_cabecalho_3_customers.png",
+    "Image/tab_cabecalho_1_executive_summary.png",
+    "Image/tab_home.png",
+    "Image/tab_cabecalho_4_price_discount.png"
+  ],
+  "hyper_files": [
+    "Data/TableauTemp/#TableauTemp_0k49any0az6tb619iusp210sedoo.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Avg Days to Ship",
+        "Category Profitability",
+        "Customers by Segment",
+        "Discount by Category",
+        "Discount vs Margin",
+        "KPIs",
+        "Loss Rate by Discount Band",
+        "Margin Trend",
+        "Margin by Segment and Region",
+        "Money at Stake",
+        "Pareto",
+        "Profit by State",
+        "Profit by Sub-Category",
+        "Region x Category",
+        "Revenue per Customer by Region",
+        "Sales Trend",
+        "Segment Performance",
+        "Ship Mode Performance",
+        "Top Customers",
+        "Yearly Growth"
+      ],
+      "dashboards": [
+        "Commercial Analysis",
+        "Customers",
+        "Executive Summary",
+        "Home",
+        "Price & Discount"
+      ],
+      "data_sources": [
+        {
+          "id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "name": "superstore",
+          "declared_column_count": 24,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_1081400412794880]",
+              "name": "Total Orders",
+              "formula": "COUNTD([Order ID])"
+            },
+            {
+              "id": "[Calculation_2233413679443968]",
+              "name": "Profit Margin %",
+              "formula": "SUM([Profit]) / SUM([Sales])"
+            },
+            {
+              "id": "[Calculation_2233413679505409]",
+              "name": "Profit or Loss",
+              "formula": "IF SUM([Profit]) < 0 THEN \"Loss\" ELSE \"Profit\" END"
+            },
+            {
+              "id": "[Calculation_2233413679591426]",
+              "name": "Avg Discount",
+              "formula": "AVG([Discount])"
+            },
+            {
+              "id": "[Calculation_2233413679665155]",
+              "name": "YoY Sales Growth",
+              "formula": "(SUM([Sales]) - LOOKUP(SUM([Sales]), -1)) / LOOKUP(SUM([Sales]), -1)"
+            },
+            {
+              "id": "[Calculation_2233413679734788]",
+              "name": "Running Total of Sales",
+              "formula": "RUNNING_SUM(SUM([Sales]))"
+            },
+            {
+              "id": "[Calculation_2233413679775749]",
+              "name": "Cumulative % of Sales",
+              "formula": "RUNNING_SUM(SUM([Sales])) / TOTAL(SUM([Sales]))"
+            },
+            {
+              "id": "[Calculation_2233413679841286]",
+              "name": "3-Month Moving Average",
+              "formula": "WINDOW_AVG(SUM([Sales]), -2, 0)"
+            },
+            {
+              "id": "[Calculation_900000000000101]",
+              "name": "Days to Ship",
+              "formula": "DATEDIFF('day', [Order Date], [Ship Date])"
+            },
+            {
+              "id": "[Calculation_900000000000102]",
+              "name": "Total Customers",
+              "formula": "COUNTD([Customer ID])"
+            },
+            {
+              "id": "[Calculation_900000000000103]",
+              "name": "Avg Order Value",
+              "formula": "SUM([Sales]) / COUNTD([Order ID])"
+            },
+            {
+              "id": "[Calculation_900000000000104]",
+              "name": "Revenue per Customer",
+              "formula": "SUM([Sales]) / COUNTD([Customer ID])"
+            },
+            {
+              "id": "[Calculation_900000000000201]",
+              "name": "Discount Band",
+              "formula": "IF [Discount] = 0 THEN \"1. No discount\" ELSEIF [Discount] <= 0.1 THEN \"2. Up to 10%\" ELSEIF [Discount] <= 0.2 THEN \"3. 11-20%\" ELSEIF [Discount] <= 0.3 THEN \"4. 21-30%\" ELSE \"5. Over 30%\" END"
+            },
+            {
+              "id": "[Calculation_900000000000202]",
+              "name": "Loss-Making Orders %",
+              "formula": "COUNTD(IF [Profit] < 0 THEN [Order ID] END) / COUNTD([Order ID])"
+            },
+            {
+              "id": "[Calculation_900000000000203]",
+              "name": "Revenue Lost to Discount",
+              "formula": "SUM([Sales] * [Discount])"
+            },
+            {
+              "id": "[Calculation_900000000000204]",
+              "name": "Loss from Unprofitable Orders",
+              "formula": "SUM(IF [Profit] < 0 THEN [Profit] END)"
+            }
+          ]
+        }
+      ],
+      "definition_file": "Portifolio_Tableau.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 7,
+    "total_uncompressed_bytes": 2068881,
+    "max_compression_ratio": 2.5307173966409873
+  }
+}

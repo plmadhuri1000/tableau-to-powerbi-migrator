@@ -1,0 +1,29 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Orders", "Returns", "netflix_titles_cast", "netflix_titles_category", "netflix_titles", "Parameter_Metrics", "Parameter_View_By", "Parameter_Metric", "Parameter_Select_Metrics", "MigrationMeasures", "RelKey_6360c56d0de1", "VisualGrain_75de8e6cb985"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Orders
+ref table Returns
+ref table netflix_titles_cast
+ref table netflix_titles_category
+ref table netflix_titles
+ref table Parameter_Metrics
+ref table Parameter_View_By
+ref table Parameter_Metric
+ref table Parameter_Select_Metrics
+ref table MigrationMeasures
+ref table RelKey_6360c56d0de1
+ref table VisualGrain_75de8e6cb985
+
+ref cultureInfo en-US

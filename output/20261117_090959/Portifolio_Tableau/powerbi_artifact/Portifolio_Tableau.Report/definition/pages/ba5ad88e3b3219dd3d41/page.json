@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ba5ad88e3b3219dd3d41",
+  "displayName": "Standalone Planned Visuals",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

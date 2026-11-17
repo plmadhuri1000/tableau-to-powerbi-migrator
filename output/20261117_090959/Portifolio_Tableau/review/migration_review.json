@@ -1,0 +1,104 @@
+{
+  "review_type": "AI_MIGRATION_REVIEW",
+  "generation_status": "COMPLETED",
+  "workbook_name": "Portifolio_Tableau",
+  "readiness": "READY_WITH_REVIEW",
+  "deterministic_assessment": {
+    "readiness": "READY_WITH_REVIEW",
+    "hard_blockers": [],
+    "review_items": [
+      "1 worksheet visual(s) remain semantically review-required.",
+      "Security requires Power BI developer validation before deployment."
+    ],
+    "facts": {
+      "artifact_validation_status": "PASS_WITH_REVIEW",
+      "artifact_validation_errors": 0,
+      "artifact_validation_blockers": 0,
+      "optimization_blockers": 0,
+      "security_status": "NOT_ASSESSED",
+      "review_required_visual_count": 1,
+      "unsupported_visual_count": 0
+    }
+  },
+  "ai_review": {
+    "readiness": "READY_WITH_REVIEW",
+    "executive_summary": "The artifact passes structural validation with no errors or deployment blockers, but deployment should wait for developer review of security, unresolved calculations, and visual bindings. Three of 20 source worksheet visuals were suppressed, and structural validity does not establish functional migration.",
+    "migration_strengths": [
+      "Artifact validation passed with review: zero errors and zero deployment blockers.",
+      "Deterministic readiness reports no hard blockers, and optimization reports no deployment blockers.",
+      "Unsupported visual count is zero."
+    ],
+    "developer_review_priorities": [
+      {
+        "priority": "HIGH",
+        "category": "SECURITY",
+        "title": "Assess Power BI security",
+        "reason": "Security is NOT_ASSESSED, with no security evidence. Tableau user filters, permissions, entitlement logic, or external rules may not be represented in workbook metadata.",
+        "developer_action": "Verify source security requirements and implement and test the required Power BI RLS or other access controls before deployment.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "VISUAL",
+        "title": "Validate Loss Rate by Discount Band",
+        "reason": "This visual is REVIEW_REQUIRED due to AXIS_CALCULATION_REVIEW_REQUIRED; its Discount Band calculation binding was removed because it is a string, so the intended axis semantics are unverified.",
+        "developer_action": "Verify the intended discount-band axis and loss-rate values against Tableau, and restore an appropriate binding only when supported by the source semantics.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "DAX",
+        "title": "Resolve review-required calculations and removed KPI binding",
+        "reason": "Running Total of Sales and Loss-Making Orders % remain review-required; the Running Total of Sales binding was removed from KPIs because its DAX was not runtime-safe.",
+        "developer_action": "Validate both calculations against Tableau behavior, including filter context, and determine whether the KPI should include Running Total of Sales before deployment.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "VALIDATION",
+        "title": "Investigate suppressed source worksheet visuals",
+        "reason": "Three of 20 source worksheet visuals were suppressed; the supplied evidence does not identify which worksheets were suppressed.",
+        "developer_action": "Identify the suppressed worksheets from migration records and verify whether their functionality is required in the Power BI report.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VISUAL",
+        "title": "Review visuals with removed calculation or field bindings",
+        "reason": "Profit or Loss was removed from Discount vs Margin, Profit by Sub-Category, and Top Customers because it is string-valued. Profit and Sales fields were also removed from Margin Trend's line-chart category.",
+        "developer_action": "Compare these visuals' intended roles, axes, and labels against Tableau and confirm the remaining bindings preserve the intended behavior.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "PERFORMANCE",
+        "title": "Measure iterator-heavy DAX performance",
+        "reason": "Several measures use iterator patterns that may increase query cost on large tables; no performance blocker is reported.",
+        "developer_action": "Use Performance Analyzer and DAX query diagnostics to confirm whether these patterns are bottlenecks before optimizing.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VISUAL",
+        "title": "Review dashboard layout fidelity",
+        "reason": "Transformed Tableau placements do not guarantee pixel-perfect layout or responsive behavior.",
+        "developer_action": "Inspect spacing, overlap, alignment, titles, and readability on Commercial Analysis, Customers, Executive Summary, Home, and Price & Discount.",
+        "deployment_blocker": false
+      }
+    ],
+    "deployment_recommendation": "Do not treat structural validation as proof of functional or semantic parity. Complete the security, calculation, visual-binding, and suppressed-worksheet reviews before deployment; deterministic evidence reports no deployment blockers.",
+    "confidence": 0.98,
+    "ai_proposed_readiness": "READY_WITH_REVIEW",
+    "deterministic_readiness": "READY_WITH_REVIEW",
+    "deterministic_gate_applied": false,
+    "ai_status": "COMPLETED"
+  },
+  "ai_error": null,
+  "review_rules": {
+    "deterministic_validation_authoritative": true,
+    "ai_cannot_promote_blocked_to_ready": true,
+    "ai_cannot_remove_review_requirements": true,
+    "security_review_preserved": true,
+    "human_signoff_required_before_deployment": true
+  }
+}

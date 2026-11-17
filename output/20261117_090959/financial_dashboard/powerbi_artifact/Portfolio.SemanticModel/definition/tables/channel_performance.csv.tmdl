@@ -1,0 +1,95 @@
+table 'channel_performance.csv'
+	lineageTag: 4e2b8354-b12b-4481-8fea-6421db2a7898
+
+	column channel
+		dataType: string
+		lineageTag: 4c9bad0e-2fc4-4d99-b086-0742a6d37916
+		summarizeBy: none
+		sourceColumn: "channel"
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_label
+		dataType: string
+		lineageTag: 70a82b59-bc88-4e42-827f-fb4a9f144af1
+		summarizeBy: none
+		sourceColumn: "channel_label"
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_type
+		dataType: string
+		lineageTag: eefa5e29-3e9f-4e13-be4d-64a76c338b10
+		summarizeBy: none
+		sourceColumn: "account_type"
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_count
+		dataType: int64
+		lineageTag: d6f9c14f-8ed7-4976-9f2f-be6e91680297
+		summarizeBy: sum
+		sourceColumn: "tx_count"
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_volume
+		dataType: double
+		lineageTag: 04bc2f2c-c842-4e91-9127-a36450443b5a
+		summarizeBy: sum
+		sourceColumn: "total_volume"
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_amount
+		dataType: double
+		lineageTag: 67a80d32-a671-4005-9dfc-5b3fb72bec14
+		summarizeBy: sum
+		sourceColumn: "avg_amount"
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_of_total
+		dataType: double
+		lineageTag: 1db8ce25-1995-4657-b79e-1e01e3e57f34
+		summarizeBy: sum
+		sourceColumn: "pct_of_total"
+
+		annotation SummarizationSetBy = Automatic
+
+	column path
+		dataType: int64
+		lineageTag: 9cc01b98-e6b3-48cf-a0c5-01f68669d9f3
+		summarizeBy: sum
+		sourceColumn: "path"
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Path (bin)' = INT(DIVIDE('channel_performance.csv'[path] - 0, 1)) * 1 + 0
+		dataType: int64
+		lineageTag: 3aad8622-5854-4bc5-b49a-8793eb62255d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'channel_performance.csv_Partition' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "H4sIAAAAAAAC/61U0W7TQBB8R+If8gGr0+3t7d3eYykRRNCkaqL20TKR20akThXcCr6NBz6JX2DPqcEUNZCaKJHl5GZmszOe71+/La/Luq7W8HAt1uUHvSuXy81d3RTNl9sKms9FewfNpinXxf1mfXdTQXl/VZQ37fe3y6bYXBbtz3BbNtcvXxwtTiB/jt+Oj99Npm+AyAoCe8/soiEBDN4EBGssgT0UQGz11UOdjV9PFhApn3OEUbzBDIlGQoYgHHb6scBkej6eL07G0wUghxDBBbYR0WRYMpj+EPlHxGOh+dG5/vs5OE7BgyfLMZGJQUFsxGeQg0PPdyKz6fvJdAyzer2qq9Grsv64qq9+rRy9BMtKZXUlEk1CZRFDrCzYqg4j+MsYO1fISRTggNEFa6IDjNYI/wzK88H75Xt+RSvJazI0ceTFaAwxouHWsQDDGfYP0jmKurpI4KwVDark7GeS1lOEgfBuhNPZHE43q7oZbS5H83Jd9cxEjjEBpuRQEhtHSuCMjZ3+s7F7xHc2OvYiGmbi5IOR1NqYE/gQ/ucBn5btOcc+BQcpkA3JGZ+XpuO3DAyDwE/Ld5YlRFIMJ4mOeecYG08ZLzAA2klfTM7GcLHaVqPFtqw/XVbbft9iciAUKDjxGHNaHWOK0Tgtlm71Qyn2jdLVMuqjI96mYGPoSKIlExK0z9JA+J4Rfi9tjRIlrW4i77RNlMcJo/GZ3ySB/8GxZ5hetXOAoN4mfWeWXLHekRYskNbKU5McQNCN8QNqibN7EggAAA==",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"channel", "channel_label", "account_type", "tx_count", "total_volume", "avg_amount", "pct_of_total", "path"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"channel", type text}, {"channel_label", type text}, {"account_type", type text}, {"tx_count", Int64.Type}, {"total_volume", type number}, {"avg_amount", type number}, {"pct_of_total", type number}, {"path", Int64.Type}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

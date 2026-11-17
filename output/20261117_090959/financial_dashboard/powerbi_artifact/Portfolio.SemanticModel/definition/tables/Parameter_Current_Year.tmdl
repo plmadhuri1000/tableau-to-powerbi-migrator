@@ -1,0 +1,21 @@
+table Parameter_Current_Year
+	lineageTag: aad196ec-86c2-47ee-9e23-ff47ef6e51d6
+
+	column Value
+		dataType: int64
+		lineageTag: 651775fa-57a0-493f-9d37-737edc9ed9b5
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_Current_Year_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{2022}, {2023}, {2024}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", Int64.Type}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

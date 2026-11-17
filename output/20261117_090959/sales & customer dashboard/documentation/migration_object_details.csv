@@ -1,0 +1,57 @@
+﻿run_id,workbook,object_type,source_object,target_object,status,authorship,python_validation_or_promotion,review_required,details
+20261117_090959,sales & customer dashboard,calculation,PY Customers,,Not converted,not converted,-,false,no safe DAX could be generated
+20261117_090959,sales & customer dashboard,calculation,PY Orders,,Not converted,not converted,-,false,no safe DAX could be generated
+20261117_090959,sales & customer dashboard,calculation,PY Profit,PY Profit,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,PY Quantity,PY Quantity,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,PY Sales,PY Sales,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,CY Sales,CY Sales,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Order Date (Year),Order Date (Year),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,sales & customer dashboard,calculation,Current Year,Current Year,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,CY Customers,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof
+20261117_090959,sales & customer dashboard,calculation,CY Orders,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof
+20261117_090959,sales & customer dashboard,calculation,CY Profit,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof
+20261117_090959,sales & customer dashboard,calculation,CY Quantity,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof
+20261117_090959,sales & customer dashboard,calculation,Previous Year,Previous Year,Converted - trusted,AI,DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,{SUM([Quantity])},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,INDEX(),,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,sales & customer dashboard,calculation,PY Sales per Customer,PY Sales per Customer,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,% Diff Sales,% Diff Sales,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Min/Max Sales,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,sales & customer dashboard,calculation,KPI CY Less PY,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,KPI Sales Avg,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,sales & customer dashboard,calculation,{SUM([CY Sales])},{SUM([CY Sales])},Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,CY Sales per Customer,CY Sales per Customer,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,% Diff Customers,% Diff Customers,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Min/Max Customers,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook; depends on another calculation that is not converted"
+20261117_090959,sales & customer dashboard,calculation,{COUNTD([CY Customers])},{COUNTD([CY Customers])},Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,% Diff Orders,% Diff Orders,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Min/Max Orders,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook; depends on another calculation that is not converted"
+20261117_090959,sales & customer dashboard,calculation,Nr. of Orders per Customers,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; depends on another calculation that is not converted"
+20261117_090959,sales & customer dashboard,calculation,{COUNTD([CY Orders])},{COUNTD([CY Orders])},Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,% Diff Profit,% Diff Profit,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,KPI Profit Avg,,Not converted,not converted,-,false,no safe DAX could be generated
+20261117_090959,sales & customer dashboard,calculation,Min/Max Profit,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook; depends on another calculation that is not converted"
+20261117_090959,sales & customer dashboard,calculation,{SUM([CY Profit])},{SUM([CY Profit])},Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,% Diff Quantity,% Diff Quantity,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Min/Max Quantity,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; window suggestion requires semantic proof; its result depends on the view layout, which cannot be proven from the workbook; depends on another calculation that is not converted"
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Sales]},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,% Diff Sales per Customer,% Diff Sales per Customer,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,Min/Max Sales per Customers,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook"
+20261117_090959,sales & customer dashboard,calculation,{[CY Sales per Customer]},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Customers]},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Orders]},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Profit]},,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Quantity]},{[% Diff Quantity]},Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,calculation,{[% Diff Sales per Customer]},{[% Diff Sales per Customer]},Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,sales & customer dashboard,worksheet,Customer Distribution,Table,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Customers,Line chart,Review-only preview,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Orders,Line chart,Review-only preview,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Profit,Line chart,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Quantity,Line chart,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Sales,Line chart,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,KPI Sales Per Customers,Line chart,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,Legend KPI,Multi-row card,Suppressed,not generated,,false,
+20261117_090959,sales & customer dashboard,worksheet,Legend Subcategory,Multi-row card,Suppressed,not generated,,false,
+20261117_090959,sales & customer dashboard,worksheet,Subcategory Comparison,Clustered bar chart,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,Top Customers,Table,Suppressed,not generated,,true,
+20261117_090959,sales & customer dashboard,worksheet,Weekly Trends,Line chart,Review-only preview,not generated,,true,

@@ -1,0 +1,96 @@
+{
+  "source_worksheets": 8,
+  "native_worksheet_visuals": 6,
+  "review_previews": 0,
+  "suppressed_worksheets": 2,
+  "other_report_visuals": 3,
+  "worksheets": [
+    {
+      "visual_key": "V001",
+      "source_worksheet_name": "Attrition Rate by Gender For Different Age Group",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "PIE_CHART",
+      "reasons": [
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V002",
+      "source_worksheet_name": "Attrition by Gender",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_BINDING_UNRESOLVED",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION"
+      ]
+    },
+    {
+      "visual_key": "V003",
+      "source_worksheet_name": "Department Wise Attrition",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "PIE_CHART",
+      "reasons": [
+        "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED"
+      ]
+    },
+    {
+      "visual_key": "V004",
+      "source_worksheet_name": "Education Field Wise Attrition",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED"
+      ]
+    },
+    {
+      "visual_key": "V005",
+      "source_worksheet_name": "Job Satisfaction Rating",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "MATRIX",
+      "reasons": [
+        "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED"
+      ]
+    },
+    {
+      "visual_key": "V006",
+      "source_worksheet_name": "KPI",
+      "planned_status": "REVIEW_REQUIRED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": null,
+      "reasons": [
+        "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION",
+        "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None",
+        "VISUAL_REVIEW_GATE",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V007",
+      "source_worksheet_name": "No. Of Employee By Age Group",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "reasons": [
+        "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED"
+      ]
+    },
+    {
+      "visual_key": "V008",
+      "source_worksheet_name": "kpi",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "TABLEAU_DASHBOARD_ACTION_NOT_RECREATED"
+      ]
+    }
+  ],
+  "physically_verified": true
+}

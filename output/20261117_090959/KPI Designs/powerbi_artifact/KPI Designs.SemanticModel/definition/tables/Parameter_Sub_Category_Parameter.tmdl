@@ -1,0 +1,21 @@
+table Parameter_Sub_Category_Parameter
+	lineageTag: 893ccf56-426d-4352-8592-db97b2bdc78c
+
+	column Value
+		dataType: string
+		lineageTag: aec004fd-52e3-4a78-8c37-0ce2a120b3e5
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_Sub_Category_Parameter_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{"Accessories"}, {"Appliances"}, {"Art"}, {"Binders"}, {"Bookcases"}, {"Chairs"}, {"Copiers"}, {"Envelopes"}, {"Fasteners"}, {"Furnishings"}, {"Labels"}, {"Machines"}, {"Paper"}, {"Phones"}, {"Storage"}, {"Supplies"}, {"Tables"}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

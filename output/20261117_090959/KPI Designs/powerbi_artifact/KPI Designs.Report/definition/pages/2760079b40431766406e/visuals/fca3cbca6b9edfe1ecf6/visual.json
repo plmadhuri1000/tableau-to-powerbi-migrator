@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "fca3cbca6b9edfe1ecf6",
+  "position": {
+    "x": 24.0,
+    "y": 916.0,
+    "z": 7,
+    "height": 196.0,
+    "width": 1232.0,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Most Recent Full Month  -  REVIEW_ONLY_DATE_WINDOW_FLAG"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Axis: unknown"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOT converted into the model. Check values against Tableau before adopting this DAX."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Check: Flags rows in the last 1 complete month(s) of 'Migrated Data'[Order Date], using the latest date in the data. Confirm the window and that the Tableau calculation uses the same month definition."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "VAR MaxDate = CALCULATE(MAX('Migrated Data'[Order Date]), ALL('Migrated Data'))"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "VAR StartOfMonth = DATE(YEAR(MaxDate), MONTH(MaxDate), 1)"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "RETURN AND('Migrated Data'[Order Date] >= EDATE(StartOfMonth, -1), 'Migrated Data'[Order Date] < StartOfMonth)"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

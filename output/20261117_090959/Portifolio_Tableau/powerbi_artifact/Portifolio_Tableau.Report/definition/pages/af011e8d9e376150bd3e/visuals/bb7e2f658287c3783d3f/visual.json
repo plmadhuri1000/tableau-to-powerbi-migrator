@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "bb7e2f658287c3783d3f",
+  "position": {
+    "x": 770.56,
+    "y": 139.68097,
+    "z": 4,
+    "height": 118.20226000000001,
+    "width": 503.04,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Revenue Lost to Discount"
+                }
+              },
+              "queryRef": "MigrationMeasures.Revenue Lost to Discount",
+              "nativeQueryRef": "Revenue Lost to Discount"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Loss from Unprofitable Orders"
+                }
+              },
+              "queryRef": "MigrationMeasures.Loss from Unprofitable Orders",
+              "nativeQueryRef": "Loss from Unprofitable Orders"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": []
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V010"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Money at Stake"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "8d7ed2c4674dd0265df7",
+  "position": {
+    "x": 18.6368,
+    "y": 201.69243000000003,
+    "z": 2,
+    "height": 289.98162,
+    "width": 359.6928,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HR data"
+                    }
+                  },
+                  "Property": "Department"
+                }
+              },
+              "queryRef": "HR data.Department",
+              "nativeQueryRef": "Department"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "HR data"
+                        }
+                      },
+                      "Property": "Attrition Count"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(HR data.Attrition Count)",
+              "nativeQueryRef": "Sum of Attrition Count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Department Wise Attrition'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": []
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V003"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Department Wise Attrition"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

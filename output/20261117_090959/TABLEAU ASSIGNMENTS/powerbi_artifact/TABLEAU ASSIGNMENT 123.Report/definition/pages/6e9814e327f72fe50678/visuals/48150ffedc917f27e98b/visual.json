@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "48150ffedc917f27e98b",
+  "position": {
+    "x": 24.0,
+    "y": 256.0,
+    "z": 2,
+    "height": 156.0,
+    "width": 1232.0,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "product order total  -  FIXED_COUNTD_SAME_TABLE_REVIEW_ONLY"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Axis: unknown"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOT converted into the model. Check values against Tableau before adopting this DAX."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Check: ALLEXCEPT is a diagnostic candidate, not verified Tableau FIXED semantics: Tableau context/data-source/extract filters, dimension filters, relationship propagation, partition grain, and blank members must be compared. Do not materialize this candidate as a verified measure."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), ALLEXCEPT('Orders', 'Orders'[Product Name]))"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "72f7d161b670f3254b1e",
+  "position": {
+    "x": 1084.6976,
+    "y": 923.7795600000001,
+    "z": 2014,
+    "height": 20.77718,
+    "width": 166.9504,
+    "tabOrder": 2014
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Designed By: Ludin Castillo",
+                    "textStyle": {
+                      "fontFamily": "Bradley Hand",
+                      "color": "#005064"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

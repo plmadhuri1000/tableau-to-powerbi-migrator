@@ -1,0 +1,152 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "TABLEAU ASSIGNMENT 123",
+      "review_visuals_evaluated": 14,
+      "promoted_to_planned": 6,
+      "remaining_review_required": 8,
+      "visuals": [
+        {
+          "source_worksheet_name": "AS...6(1)",
+          "target_visual_type": null,
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:View By",
+            "TARGET_VISUAL_TYPE_NOT_SUPPORTED:None"
+          ]
+        },
+        {
+          "source_worksheet_name": "AS...6(2)",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "UNCLASSIFIED_REVIEW_REASON:AXIS_TARGET_BINDING_MISSING",
+            "FIELD_BINDING_NOT_PLANNED:Product Groups"
+          ]
+        },
+        {
+          "source_worksheet_name": "AS..5(1)",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "EXISTING_HARD_REVIEW_REASON:TABLEAU_SPECIAL_FILTER_MEMBER_UNRESOLVED"
+          ]
+        },
+        {
+          "source_worksheet_name": "AS..5(2)",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "AS..5(3)",
+          "target_visual_type": "CLUSTERED_COLUMN_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Order as per customer",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Order as per customer (bin)",
+            "FILTER_NOT_PLANNED:F001"
+          ]
+        },
+        {
+          "source_worksheet_name": "AS..5(4)",
+          "target_visual_type": "PIE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Customer Group"
+          ]
+        },
+        {
+          "source_worksheet_name": "AS..5(5)",
+          "target_visual_type": "MULTI_ROW_CARD",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Current year profit",
+            "CALCULATION_NOT_MATERIALIZABLE:KPI Field"
+          ]
+        },
+        {
+          "source_worksheet_name": "Order By State",
+          "target_visual_type": "FILLED_MAP",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Order By Trend",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "RRATE",
+          "target_visual_type": "KPI",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "SBCat",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_NOT_MATERIALIZABLE:Selected  Value"
+          ]
+        },
+        {
+          "source_worksheet_name": "Sales kpi",
+          "target_visual_type": "KPI",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "FILTER_NOT_PLANNED:F001"
+          ]
+        },
+        {
+          "source_worksheet_name": "Sls By Segment",
+          "target_visual_type": "PIE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "TOP5",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 14,
+    "promoted_to_planned": 6,
+    "remaining_review_required": 8
+  }
+}

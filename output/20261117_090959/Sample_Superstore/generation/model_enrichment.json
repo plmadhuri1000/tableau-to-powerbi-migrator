@@ -1,0 +1,47 @@
+{
+  "status": "APPLIED",
+  "formats_applied": 1,
+  "data_categories_applied": 4,
+  "unmapped_formats": [],
+  "changes": [
+    {
+      "table": "MigrationMeasures",
+      "object": "kpi calculation",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "Orders",
+      "object": "Country",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "Country"
+    },
+    {
+      "table": "Orders",
+      "object": "City",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "City"
+    },
+    {
+      "table": "Orders",
+      "object": "State",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "StateOrProvince"
+    },
+    {
+      "table": "Orders",
+      "object": "Postal Code",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "PostalCode"
+    }
+  ],
+  "assumptions": [
+    "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+    "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+  ]
+}

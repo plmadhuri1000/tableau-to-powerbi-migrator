@@ -1,0 +1,71 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "HR Data": 2
+  },
+  "issues": [
+    {
+      "workbook": "HR Data",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "source_reference": "",
+      "affected_worksheets": [
+        "Attrition by Gender"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "HR Data",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "source_reference": "None",
+      "affected_worksheets": [
+        "KPI"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "HR Data",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Attrition by Gender"
+      ]
+    },
+    {
+      "workbook": "HR Data",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "KPI"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "HR Data",
+      "source_worksheet_name": "Attrition by Gender",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "HR Data",
+      "source_worksheet_name": "KPI",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

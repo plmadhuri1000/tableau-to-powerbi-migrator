@@ -1,0 +1,37 @@
+﻿run_id,workbook,object_type,source_object,target_object,status,authorship,python_validation_or_promotion,review_required,details
+20261117_090959,Portifolio_Tableau,calculation,Total Orders,Total Orders,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Profit Margin %,Profit Margin %,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,Profit or Loss,Profit or Loss,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,Avg Discount,Avg Discount,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,YoY Sales Growth,YoY Sales Growth,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Running Total of Sales,,Not converted,not converted,-,false,"no candidate DAX was produced; the candidate DAX failed validation; its result depends on the view layout, which cannot be proven from the workbook; not displayed on any worksheet"
+20261117_090959,Portifolio_Tableau,calculation,Cumulative % of Sales,Cumulative % of Sales,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,3-Month Moving Average,3-Month Moving Average,Converted - trusted,AI,DETERMINISTIC_PROVEN_TABLEAU_TABLE_CALC,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Days to Ship,Days to Ship,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,Total Customers,Total Customers,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Avg Order Value,Avg Order Value,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Revenue per Customer,Revenue per Customer,Converted - trusted,AI,DETERMINISTIC_VALIDATED_CANDIDATE,false,promoted by deterministic proof of its Tableau semantics
+20261117_090959,Portifolio_Tableau,calculation,Discount Band,Discount Band,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,Loss-Making Orders %,,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,Portifolio_Tableau,calculation,Revenue Lost to Discount,Revenue Lost to Discount,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,calculation,Loss from Unprofitable Orders,Loss from Unprofitable Orders,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,Portifolio_Tableau,worksheet,Avg Days to Ship,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Category Profitability,Matrix,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Customers by Segment,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Discount by Category,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Discount vs Margin,Scatter chart,Generated,unrecorded,,false,Profit or Loss (a text calculation cannot be a chart value or colour in Power BI)
+20261117_090959,Portifolio_Tableau,worksheet,KPIs,Table,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Loss Rate by Discount Band,Clustered bar chart,Suppressed,not generated,,true,Discount Band (a text calculation cannot be a chart value or colour in Power BI)
+20261117_090959,Portifolio_Tableau,worksheet,Margin Trend,Line chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Margin by Segment and Region,Matrix,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Money at Stake,Table,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Pareto,Line + clustered column (combo),Suppressed,not generated,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Profit by State,Filled map,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Profit by Sub-Category,Clustered bar chart,Generated,unrecorded,,false,Profit or Loss (a text calculation cannot be a chart value or colour in Power BI)
+20261117_090959,Portifolio_Tableau,worksheet,Region x Category,Matrix,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Revenue per Customer by Region,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Sales Trend,Line + clustered column (combo),Suppressed,not generated,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Segment Performance,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Ship Mode Performance,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,Portifolio_Tableau,worksheet,Top Customers,Clustered bar chart,Generated,unrecorded,,false,Profit or Loss (a text calculation cannot be a chart value or colour in Power BI)
+20261117_090959,Portifolio_Tableau,worksheet,Yearly Growth,Clustered column chart,Generated,unrecorded,,false,

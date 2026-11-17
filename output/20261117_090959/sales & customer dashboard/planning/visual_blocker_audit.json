@@ -1,0 +1,499 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "sales dashboard": 10
+  },
+  "issues": [
+    {
+      "workbook": "sales dashboard",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "source_reference": "",
+      "affected_worksheets": [
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers"
+      ],
+      "affected_count": 6
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Orders",
+      "affected_worksheets": [
+        "KPI Customers",
+        "KPI Orders"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Quantity",
+      "affected_worksheets": [
+        "KPI Quantity",
+        "KPI Sales"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "CY Orders",
+      "affected_worksheets": [
+        "Top Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "CY Profit",
+      "affected_worksheets": [
+        "Top Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "CY Quantity",
+      "affected_worksheets": [
+        "KPI Quantity"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "INDEX()",
+      "affected_worksheets": [
+        "Top Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "KPI CY Less PY",
+      "affected_worksheets": [
+        "Subcategory Comparison"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "KPI Profit Avg ",
+      "affected_worksheets": [
+        "Weekly Trends"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "KPI Sales Avg",
+      "affected_worksheets": [
+        "Weekly Trends"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Customers",
+      "affected_worksheets": [
+        "KPI Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Profit",
+      "affected_worksheets": [
+        "KPI Profit"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Sales",
+      "affected_worksheets": [
+        "KPI Sales"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Min/Max Sales per Customers",
+      "affected_worksheets": [
+        "KPI Sales Per Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Nr. of Orders per Customers",
+      "affected_worksheets": [
+        "Customer Distribution"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "PY Customers ",
+      "affected_worksheets": [
+        "KPI Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "PY Orders ",
+      "affected_worksheets": [
+        "KPI Orders"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{SUM([Quantity])}",
+      "affected_worksheets": [
+        "KPI Quantity"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{[% Diff Customers]}",
+      "affected_worksheets": [
+        "KPI Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{[% Diff Orders]}",
+      "affected_worksheets": [
+        "KPI Orders"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{[% Diff Profit]}",
+      "affected_worksheets": [
+        "KPI Profit"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{[% Diff Sales]}",
+      "affected_worksheets": [
+        "KPI Sales"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "{[CY Sales per Customer]}",
+      "affected_worksheets": [
+        "KPI Sales Per Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+      "source_reference": "",
+      "affected_worksheets": [
+        "Top Customers"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "TABLEAU_WEEK_GRAIN_NOT_MATERIALIZED",
+      "source_reference": "Order Date",
+      "affected_worksheets": [
+        "Weekly Trends"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "sales dashboard",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "affected_count": 10,
+      "affected_worksheets": [
+        "Customer Distribution",
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers",
+        "Subcategory Comparison",
+        "Top Customers",
+        "Weekly Trends"
+      ]
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+      "affected_count": 6,
+      "affected_worksheets": [
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers"
+      ]
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Top Customers"
+      ]
+    },
+    {
+      "workbook": "sales dashboard",
+      "code": "TABLEAU_WEEK_GRAIN_NOT_MATERIALIZED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Weekly Trends"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Customers",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Customers"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Orders"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "PY Customers "
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{[% Diff Customers]}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 5
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Orders",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Orders"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "PY Orders "
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{[% Diff Orders]}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Quantity",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "CY Quantity"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Quantity"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{SUM([Quantity])}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Sales",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Quantity"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Sales"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{[% Diff Sales]}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "Top Customers",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "CY Orders"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "CY Profit"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "INDEX()"
+        },
+        {
+          "code": "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Profit",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Profit"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{[% Diff Profit]}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "KPI Sales Per Customers",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Min/Max Sales per Customers"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "{[CY Sales per Customer]}"
+        },
+        {
+          "code": "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+          "source_reference": ""
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "Weekly Trends",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "KPI Profit Avg "
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "KPI Sales Avg"
+        },
+        {
+          "code": "TABLEAU_WEEK_GRAIN_NOT_MATERIALIZED",
+          "source_reference": "Order Date"
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "Customer Distribution",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Nr. of Orders per Customers"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "sales dashboard",
+      "source_worksheet_name": "Subcategory Comparison",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "KPI CY Less PY"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

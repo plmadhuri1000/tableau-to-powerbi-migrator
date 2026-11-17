@@ -1,0 +1,426 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "Sample_Superstore": 8
+  },
+  "issues": [
+    {
+      "workbook": "Sample_Superstore",
+      "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "F002",
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice",
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ],
+      "affected_count": 7
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Last 12 months",
+      "affected_worksheets": [
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales % change",
+      "affected_worksheets": [
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales CY",
+      "affected_worksheets": [
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales PY trial",
+      "affected_worksheets": [
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "kpi combine",
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice",
+        "Sheet 6"
+      ],
+      "affected_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "bottom_rank_asc",
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice"
+      ],
+      "affected_count": 3
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "top_bottom_ranks ",
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice"
+      ],
+      "affected_count": 3
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Avg discount CY",
+      "affected_worksheets": [
+        "discount trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Discount % change ",
+      "affected_worksheets": [
+        "discount trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Profit % change",
+      "affected_worksheets": [
+        "profit trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Quantity % change",
+      "affected_worksheets": [
+        "quantity trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Quantity CY ",
+      "affected_worksheets": [
+        "quantity trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Sales CY ",
+      "affected_worksheets": [
+        "sales trend"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "profit CY",
+      "affected_worksheets": [
+        "profit trend"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "Sample_Superstore",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 8,
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice",
+        "Sheet 6",
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ]
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 7,
+      "affected_worksheets": [
+        "Consumer",
+        "Corporate",
+        "HomeOffice",
+        "discount trend",
+        "profit trend",
+        "quantity trend",
+        "sales trend"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "discount trend",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Avg discount CY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Discount % change "
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Last 12 months"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales CY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales PY trial"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 7
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "profit trend",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Last 12 months"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Profit % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales CY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales PY trial"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "profit CY"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 7
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "quantity trend",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Last 12 months"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Quantity % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Quantity CY "
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales CY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales PY trial"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 7
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "sales trend",
+      "target_visual_type": "LINE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Last 12 months"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales % change"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales CY"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales CY "
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Sales PY trial"
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 6
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "Consumer",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "bottom_rank_asc"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "kpi combine"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "top_bottom_ranks "
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "Corporate",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "bottom_rank_asc"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "kpi combine"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "top_bottom_ranks "
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "HomeOffice",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "bottom_rank_asc"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "kpi combine"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "top_bottom_ranks "
+        },
+        {
+          "code": "FILTER_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "F002"
+        }
+      ],
+      "blocker_count": 4
+    },
+    {
+      "workbook": "Sample_Superstore",
+      "source_worksheet_name": "Sheet 6",
+      "target_visual_type": "TABLE",
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "kpi combine"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

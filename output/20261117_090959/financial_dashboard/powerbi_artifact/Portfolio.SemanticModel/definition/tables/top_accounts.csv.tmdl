@@ -1,0 +1,106 @@
+table 'top_accounts.csv'
+	lineageTag: 3e34b1bf-72a6-4cd7-8d00-edeed6e37d62
+
+	column account_id
+		dataType: int64
+		lineageTag: 23eac4a0-98b2-40e8-abd0-edf5460e1218
+		summarizeBy: none
+		sourceColumn: "account_id"
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_type
+		dataType: string
+		lineageTag: 960e0f65-fab6-42ce-9049-a615ac430681
+		summarizeBy: none
+		sourceColumn: "account_type"
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_profile
+		dataType: string
+		lineageTag: c85739e3-2212-454f-b4b5-2a0dc1b3607d
+		summarizeBy: none
+		sourceColumn: "risk_profile"
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_count
+		dataType: int64
+		lineageTag: 3d8fcee4-66c0-4868-8f19-1276713f949f
+		summarizeBy: sum
+		sourceColumn: "tx_count"
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_volume
+		dataType: double
+		lineageTag: a75928ec-962c-40f2-90a2-3688f1fdc877
+		summarizeBy: sum
+		sourceColumn: "total_volume"
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_amount
+		dataType: double
+		lineageTag: 585e47ba-69fe-4511-a031-f93ff99a42d0
+		summarizeBy: sum
+		sourceColumn: "avg_amount"
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_single_tx
+		dataType: double
+		lineageTag: c9063012-3987-4be9-aef5-001f8038c83d
+		summarizeBy: sum
+		sourceColumn: "max_single_tx"
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_count
+		dataType: int64
+		lineageTag: ad9bc2c3-119d-42b2-b419-3556171f4771
+		summarizeBy: sum
+		sourceColumn: "fraud_count"
+
+		annotation SummarizationSetBy = Automatic
+
+	column rank
+		dataType: int64
+		lineageTag: dfc136bf-5c38-44bc-a9c1-70eb5821f1f9
+		summarizeBy: sum
+		sourceColumn: "rank"
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Risk | int' = SWITCH(TRUE(), 'top_accounts.csv'[account_type] = "HIGH", 1.5, 'top_accounts.csv'[account_type] = "LOW", 4.5, 'top_accounts.csv'[account_type] = "MEDIUM", 7.5)
+		dataType: double
+		lineageTag: 23419baf-69d8-4b26-a920-273f280f3223
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	measure TableauCOUNTD_fa8f906f7c9f = DISTINCTCOUNTNOBLANK('top_accounts.csv'[account_id])
+		lineageTag: 3a92cc67-8c72-45e8-979b-b66b84ddc5cc
+
+	partition 'top_accounts.csv_Partition' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "H4sIAAAAAAAC/2WUy24UMRBF9yPNn1iW6+nyEkGURJCwCI/laAQhisgDhQkK38aCT+IXuNWBJN2ZVat7jq9ddcp/fv3efvp0fXu125x/Lv8fdz+/nZab8+9fN99urr+cX5yW3d1m+lR217vtxebH9cXt5WnZ/jjbbC+n95fbu83386uzi9PN7q58udnefv5H3Gyvvq5X1q28PNh7+frweL8cHO4flEFahFvrOnqVKGKNRsVLatOvtmKF1ivVsSDDpEgjdgmQDFIoKvkTshder4RGOXnxAdxJefP2YwmXwqN3MrIa4DSje9Fgb1QHoCLrFePTQ+DEWXJNRqjX3sE11SoAh5mMig16UeTJElQsGa7Re69GRSRYMvlxo1psvaJBC7DzBLIxSoJdcUYPRSJQ7BkFKL5e+fBH8Gjv1eH7o4IIsCzULCobdiuNqzNYd9LaCaF9vQosN6uO+sS1FloD/RDxqDHAdW1SDVsqAa71BafgyJn1vhvgcNrkcG6vomWUkQYsuqGtcB99hFD1LI60kQvM+t/Wq46CHR5/2Dt5d7R3/O7hmKg/cLemUhtUEiXKB8R6bxW9hhDwJ6Qt22kgkWrR0H1hM6rmWR8bqA/DHoI+pDLfMDrIvRvWp8oO0LlVDvgT+dSRVwgCGdr+ZMP36qF63ZuNZnVYis9WlZ4cVgrBIVZ7xsoAy6ZBkzzCet8hnJTEK6O8haCR0VhqlDVi9ghohFRqitSYlxgeGdPDUe9HzDXJ1nIwNEkMSaUFCYv6s0yBRjliHc6MHHHtGE6ak/AIQ7sob0Y2jgjJMwm5joprQwdaNKpFlihFajYHBf30gO65evaFIHy32ZQxRAqcfJ6YYB8Dg1sHlifcCDkyaUJE9ZxrhkKCcywGGyu6WXfMZ0aSOkyfZsWJq0hGwiHGgM4ie0uwYYzRQtxiClV5fucxFMr/zRMJU+0qwyCBR1oL5QZyxoghebsgEQKpPBfIfWKDu1ZUWdp0reRum3fJuwFmQ6C/X27crA4GAAA=",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"account_id", "account_type", "risk_profile", "tx_count", "total_volume", "avg_amount", "max_single_tx", "fraud_count", "rank"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"account_id", Int64.Type}, {"account_type", type text}, {"risk_profile", type text}, {"tx_count", Int64.Type}, {"total_volume", type number}, {"avg_amount", type number}, {"max_single_tx", type number}, {"fraud_count", Int64.Type}, {"rank", Int64.Type}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

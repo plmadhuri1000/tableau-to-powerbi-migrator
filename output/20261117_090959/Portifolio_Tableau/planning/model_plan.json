@@ -1,0 +1,1125 @@
+{
+  "schema_version": "1.4",
+  "plan_type": "power_bi_semantic_model_plan",
+  "architecture": "hybrid_deterministic_physical_topology_plus_batched_ai",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment+ai_assessment",
+  "generation_status": "PLANNING_ONLY",
+  "table_mapping_method": "DETERMINISTIC_PHYSICAL_OBJECT_MAPPING",
+  "field_mapping_method": "DETERMINISTIC_PHYSICAL_BINDING",
+  "relationship_mapping_method": "DETERMINISTIC_SOURCE_TOPOLOGY",
+  "calculation_modeling_method": "BATCHED_AI_REASONING_WITH_DETERMINISTIC_DEPENDENCIES",
+  "calculation_batch_size": 10,
+  "strict_calculation_coverage": true,
+  "strict_relationship_coverage": true,
+  "relationships_planned": true,
+  "relationships_generated": false,
+  "relationship_target_semantics_inferred": false,
+  "dax_generated": false,
+  "pbip_generated": false,
+  "workbooks": [
+    {
+      "workbook_name": "Portifolio_Tableau",
+      "model_strategy": {
+        "approach": "Preserve the supplied physical-table mapping; use automation with developer review.",
+        "summary": "Plan around the single supplied physical table, superstore.csv. Preserve the deterministic AMBER classification and complexity score of 2.75; do not infer relationships or redesign the model from the available evidence.",
+        "rationale": "The input maps one physical object to one target table and reports no source relationships. Calculation semantics, including table calculations, need review before migration."
+      },
+      "tables": [
+        {
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_data_source_name": "superstore",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_table": "[superstore#csv]",
+          "relation_type": "table",
+          "connection_id": "textscan.1nejz651tokgsf19x7r5g02isjek",
+          "target_table": "superstore.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        }
+      ],
+      "field_mappings": [
+        {
+          "source_field_id": "[Row ID]",
+          "source_field_name": "Row ID",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Row ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Row ID",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Order ID]",
+          "source_field_name": "Order ID",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Order ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Order ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Order Date]",
+          "source_field_name": "Order Date",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Order Date",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Order Date",
+          "target_object_type": "COLUMN",
+          "datatype": "date",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Ship Date]",
+          "source_field_name": "Ship Date",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Ship Date",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Ship Date",
+          "target_object_type": "COLUMN",
+          "datatype": "date",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Ship Mode]",
+          "source_field_name": "Ship Mode",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Ship Mode",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Ship Mode",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Customer ID]",
+          "source_field_name": "Customer ID",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Customer ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Customer ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Customer Name]",
+          "source_field_name": "Customer Name",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Customer Name",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Customer Name",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Segment]",
+          "source_field_name": "Segment",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Segment",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Segment",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Country]",
+          "source_field_name": "[Country]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Country",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Country",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[City]",
+          "source_field_name": "[City]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "City",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "City",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[State]",
+          "source_field_name": "[State]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "State",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "State",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Postal Code]",
+          "source_field_name": "[Postal Code]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Postal Code",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Postal Code",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Region]",
+          "source_field_name": "Region",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Region",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Region",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Product ID]",
+          "source_field_name": "Product ID",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Product ID",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Product ID",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Category]",
+          "source_field_name": "Category",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Category",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Category",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Sub-Category]",
+          "source_field_name": "Sub-Category",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Sub-Category",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Sub-Category",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Product Name]",
+          "source_field_name": "Product Name",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Product Name",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Product Name",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Sales]",
+          "source_field_name": "[Sales]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Sales",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Sales",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Quantity]",
+          "source_field_name": "Quantity",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Quantity",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Quantity",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": null,
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Discount]",
+          "source_field_name": "[Discount]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Discount",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Discount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[Profit]",
+          "source_field_name": "[Profit]",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "source_physical_column": "Profit",
+          "physical_binding_status": "BOUND",
+          "target_table": "superstore.csv",
+          "target_field_name": "Profit",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        }
+      ],
+      "relationships": [],
+      "relationship_assessment": {
+        "status": "NOT_APPLICABLE",
+        "rationale": "No source relationships were supplied, so there are no relationships to assess or target relationship semantics to infer."
+      },
+      "calculation_mappings": [
+        {
+          "source_calculation_id": "[Calculation_1081400412794880]",
+          "source_calculation_name": "Total Orders",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Total Orders",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Order ID]",
+              "name": "Order ID",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Order ID"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Distinct order count is an aggregation over the supplied table."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679443968]",
+          "source_calculation_name": "Profit Margin %",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Profit Margin %",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Profit]",
+              "name": "[Profit]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Profit"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Ratio of aggregated profit to sales is context-dependent."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679505409]",
+          "source_calculation_name": "Profit or Loss",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Profit or Loss",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Profit]",
+              "name": "[Profit]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Profit"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The result depends on aggregated profit in the current filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679591426]",
+          "source_calculation_name": "Avg Discount",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Avg Discount",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Discount]",
+              "name": "[Discount]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Average discount is an aggregation over the supplied table."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679665155]",
+          "source_calculation_name": "YoY Sales Growth",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "YoY Sales Growth",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "LOOKUP requires validated prior-row ordering and partition context."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679734788]",
+          "source_calculation_name": "Running Total of Sales",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Running Total of Sales",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "RUNNING_SUM requires validated ordering and partition context."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679775749]",
+          "source_calculation_name": "Cumulative % of Sales",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Cumulative % of Sales",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "RUNNING_SUM and TOTAL require validated ordering, partition, and denominator context."
+        },
+        {
+          "source_calculation_id": "[Calculation_2233413679841286]",
+          "source_calculation_name": "3-Month Moving Average",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "3-Month Moving Average",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "WINDOW_AVG requires validated date granularity, ordering, and missing-period behavior."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000101]",
+          "source_calculation_name": "Days to Ship",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "superstore.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Days to Ship",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Order Date]",
+              "name": "Order Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Order Date"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Ship Date]",
+              "name": "Ship Date",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Ship Date"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Date difference uses two row-level fields from the same supplied table."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000102]",
+          "source_calculation_name": "Total Customers",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Total Customers",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Customer ID]",
+              "name": "Customer ID",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Customer ID"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Distinct customer count is an aggregation over the supplied table."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000103]",
+          "source_calculation_name": "Avg Order Value",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Avg Order Value",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Order ID]",
+              "name": "Order ID",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Order ID"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Aggregated sales divided by a distinct order count is context-dependent and belongs in a measure."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000104]",
+          "source_calculation_name": "Revenue per Customer",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Revenue per Customer",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Customer ID]",
+              "name": "Customer ID",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Customer ID"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Aggregated sales divided by a distinct customer count is context-dependent and belongs in a measure."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000201]",
+          "source_calculation_name": "Discount Band",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "superstore.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Discount Band",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Discount]",
+              "name": "[Discount]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The discount-band result is determined row by row from the Discount field."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000202]",
+          "source_calculation_name": "Loss-Making Orders %",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Loss-Making Orders %",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Profit]",
+              "name": "[Profit]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Profit"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Order ID]",
+              "name": "Order ID",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Order ID"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The conditional distinct-order ratio depends on aggregation and filter context."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000203]",
+          "source_calculation_name": "Revenue Lost to Discount",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Revenue Lost to Discount",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Sales]",
+              "name": "[Sales]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Sales"
+            },
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Discount]",
+              "name": "[Discount]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Discount"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula sums a row-level sales-discount product, so its result depends on aggregation context."
+        },
+        {
+          "source_calculation_id": "[Calculation_900000000000204]",
+          "source_calculation_name": "Loss from Unprofitable Orders",
+          "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "target_table": "superstore.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Loss from Unprofitable Orders",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "id": "[Profit]",
+              "name": "[Profit]",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "source_object_name": "superstore.csv",
+              "physical_column": "Profit"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The conditional profit total depends on aggregation and filter context."
+        }
+      ],
+      "parameter_mappings": [],
+      "assumptions": [
+        "The supplied mapping of superstore.csv to target table superstore.csv is authoritative.",
+        "No Tableau parameters were supplied."
+      ],
+      "developer_review_items": [
+        "Reconcile the canonical field_count of 37 with the 21 physical field bindings before migration.",
+        "Review the Tableau table-calculation context for YoY Sales Growth, Running Total of Sales, Cumulative % of Sales, and 3-Month Moving Average before translation.",
+        "Review Profit by State because supplied bindings show generated latitude and longitude but no Profit measure.",
+        "Validate high-impact calculations, particularly Profit Margin % and Profit or Loss, against their worksheet and dashboard usage.",
+        "Inspect worksheet filters, dashboard interactions, KPI and Money at Stake measures, and the Pareto combined visual against source evidence."
+      ],
+      "unsupported_or_uncertain_items": [
+        "The input does not establish target-model keys, relationships, cardinality, filter direction, or active relationship state.",
+        "The intended ordering, partitioning, and filter-context semantics of the supplied table calculations are not established by this model-planning input."
+      ],
+      "recommended_next_actions": [
+        "Reconcile the field inventory and review calculation semantics with the workbook source before implementing the semantic model.",
+        "Use source evidence to assess any target relationships; do not add relationships based only on the single-table topology."
+      ],
+      "confidence": 0.97
+    }
+  ]
+}

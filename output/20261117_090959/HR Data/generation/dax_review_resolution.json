@@ -1,0 +1,44 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 0,
+  "promoted_dax": [],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 0,
+  "period_comparison_candidates": [],
+  "blocked_dax_count": 1,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[Calculation_1055545676771477]",
+      "source_calculation_name": "MIN(1)",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 25,
+  "artifact_dax_available_count": 5,
+  "artifact_dax_review_count": 0,
+  "artifact_dax_deferred_count": 1,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "HR Data",
+        "source_calculation_id": "[Calculation_1055545676771477]",
+        "source_calculation_name": "MIN(1)",
+        "target_name": "MIN(1)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 0,
+      "review_dax_unresolved": 1
+    }
+  }
+}

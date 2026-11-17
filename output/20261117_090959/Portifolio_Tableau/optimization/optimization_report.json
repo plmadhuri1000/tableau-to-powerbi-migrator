@@ -1,0 +1,174 @@
+{
+  "analysis_type": "POWER_BI_OPTIMIZATION_ANALYSIS",
+  "generation_status": "COMPLETED",
+  "workbook_name": "Portifolio_Tableau",
+  "optimization_status": "COMPLETED_WITH_RECOMMENDATIONS",
+  "analysis_method": "DETERMINISTIC_BEST_PRACTICE_AND_MIGRATION_REVIEW",
+  "automatic_changes_applied": false,
+  "rationale": "Optimization analysis completed with high-priority recommendations.",
+  "summary": {
+    "recommendation_count": 6,
+    "high_priority_count": 3,
+    "medium_priority_count": 2,
+    "low_priority_count": 1,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "DAX": 1,
+      "SECURITY": 1,
+      "VISUAL": 3,
+      "PERFORMANCE": 1
+    }
+  },
+  "model_analysis": {
+    "table_count": 1,
+    "field_count": 21,
+    "relationship_count": 0,
+    "parameter_count": 0,
+    "wide_table_count": 0,
+    "relationship_review_count": 0,
+    "parameter_review_count": 0
+  },
+  "dax_analysis": {
+    "calculation_count": 16,
+    "generated_count": 14,
+    "review_required_count": 2,
+    "used_review_required_count": 1,
+    "unused_review_required_count": 1,
+    "review_generated_count": 0,
+    "text_measure_count": 0,
+    "iterator_measure_count": 5,
+    "broad_filter_measure_count": 0,
+    "raw_division_measure_count": 0,
+    "year_scan_measure_count": 0,
+    "iterator_pattern_counts": {
+      "MAXX": 1,
+      "FILTER": 3,
+      "SUMX": 3,
+      "AVERAGEX": 1
+    },
+    "broad_filter_table_counts": {}
+  },
+  "visual_analysis": {
+    "visual_count": 20,
+    "dashboard_count": 5,
+    "review_visual_count": 1,
+    "unsupported_visual_count": 0,
+    "filtered_visual_count": 3,
+    "high_binding_visual_count": 1,
+    "visual_type_counts": {
+      "CLUSTERED_BAR_CHART": 9,
+      "MATRIX": 3,
+      "SCATTER_CHART": 1,
+      "TABLE": 2,
+      "LINE_CHART": 1,
+      "LINE_AND_CLUSTERED_COLUMN_CHART": 2,
+      "FILLED_MAP": 1,
+      "CLUSTERED_COLUMN_CHART": 1
+    }
+  },
+  "security_analysis": {
+    "security_status": "NOT_ASSESSED",
+    "evidence_count": 0,
+    "rls_generated": false
+  },
+  "artifact_analysis": {
+    "deferred_filter_count": 0,
+    "omitted_calculation_count": 0,
+    "runtime_binding_removal_count": 5
+  },
+  "recommendations": [
+    {
+      "code": "DAX_REVIEW_ITEMS_REMAIN",
+      "category": "DAX",
+      "priority": "HIGH",
+      "title": "Review unresolved DAX translations",
+      "rationale": "Some Tableau calculations remain review-gated and require semantic validation.",
+      "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior.",
+      "affected_objects": [
+        "Loss-Making Orders %"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "SECURITY_DEVELOPER_REVIEW",
+      "category": "SECURITY",
+      "priority": "HIGH",
+      "title": "Complete Power BI security review",
+      "rationale": "Security cannot be considered complete from workbook metadata alone.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment.",
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "VISUAL_SEMANTIC_REVIEW",
+      "category": "VISUAL",
+      "priority": "HIGH",
+      "title": "Validate review-required visuals",
+      "rationale": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+      "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau.",
+      "affected_objects": [
+        "Loss Rate by Discount Band"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "ITERATOR_DAX_REVIEW",
+      "category": "PERFORMANCE",
+      "priority": "MEDIUM",
+      "title": "Review iterator-heavy DAX",
+      "rationale": "Iterator functions such as SUMX, AVERAGEX, MAXX, and FILTER can be appropriate, but repeated use across large tables can increase query cost.",
+      "developer_action": "Use Performance Analyzer and DAX query diagnostics to confirm whether iterator patterns are material performance bottlenecks before rewriting them.",
+      "affected_objects": [
+        "YoY Sales Growth",
+        "Cumulative % of Sales",
+        "3-Month Moving Average",
+        "Revenue Lost to Discount",
+        "Loss from Unprofitable Orders"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DASHBOARD_LAYOUT_REVIEW",
+      "category": "VISUAL",
+      "priority": "MEDIUM",
+      "title": "Review dashboard layout fidelity",
+      "rationale": "Tableau placements were used as source evidence and transformed into Power BI coordinates, but pixel-perfect layout equivalence is not guaranteed.",
+      "developer_action": "Review spacing, overlap, titles, responsive behavior, alignment, and page readability in Power BI Desktop.",
+      "affected_objects": [
+        "Commercial Analysis",
+        "Customers",
+        "Executive Summary",
+        "Home",
+        "Price & Discount"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "HIGH_BINDING_VISUAL_REVIEW",
+      "category": "VISUAL",
+      "priority": "LOW",
+      "title": "Review visually dense report objects",
+      "rationale": "Visuals with many bound fields or calculations can become harder to maintain and may increase query complexity.",
+      "developer_action": "Confirm every bound field is needed and simplify only where the intended Tableau behavior is preserved.",
+      "affected_objects": [
+        "KPIs"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    }
+  ],
+  "optimization_rules": {
+    "business_logic_not_modified": true,
+    "review_required_semantics_not_auto_optimized": true,
+    "performance_recommendations_require_measurement": true,
+    "column_removal_requires_usage_confirmation": true,
+    "relationship_changes_require_semantic_validation": true
+  }
+}

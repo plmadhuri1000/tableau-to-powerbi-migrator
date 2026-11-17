@@ -1,0 +1,124 @@
+{
+  "status": "APPLIED",
+  "formats_applied": 10,
+  "data_categories_applied": 6,
+  "unmapped_formats": [],
+  "changes": [
+    {
+      "table": "Location",
+      "object": "Postal Code",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "PostalCode"
+    },
+    {
+      "table": "Location",
+      "object": "City",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "City"
+    },
+    {
+      "table": "Location",
+      "object": "State",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "StateOrProvince"
+    },
+    {
+      "table": "Location",
+      "object": "Region",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "Country"
+    },
+    {
+      "table": "Location",
+      "object": "Country/Region",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "Country"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "PY Profit",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\"$\"#,##0,K;-\"$\"#,##0,K"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "PY Sales",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\"$\"#,##0,K;-\"$\"#,##0,K"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "CY Sales",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "\"$\"0,K;-\"$\"0,K"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Current Year",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0;-0"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "Previous Year",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0;-0"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "% Diff Sales",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "% Diff Customers",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "% Diff Orders",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "% Diff Profit",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "MigrationMeasures",
+      "object": "% Diff Quantity",
+      "kind": "measure",
+      "property": "formatString",
+      "value": "0.0%"
+    },
+    {
+      "table": "Orders",
+      "object": "Postal Code",
+      "kind": "column",
+      "property": "dataCategory",
+      "value": "PostalCode"
+    }
+  ],
+  "assumptions": [
+    "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+    "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "1425d415b185a14ef31c",
+  "position": {
+    "x": 844.9664,
+    "y": 201.69243000000003,
+    "z": 4,
+    "height": 289.98162,
+    "width": 420.45439999999996,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HR data"
+                    }
+                  },
+                  "Property": "Job Role"
+                }
+              },
+              "queryRef": "HR data.Job Role",
+              "nativeQueryRef": "Job Role"
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HR data"
+                    }
+                  },
+                  "Property": "Job Satisfaction"
+                }
+              },
+              "queryRef": "HR data.Job Satisfaction",
+              "nativeQueryRef": "Job Satisfaction"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "HR data"
+                        }
+                      },
+                      "Property": "Employee Count"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(HR data.Employee Count)",
+              "nativeQueryRef": "Sum of Employee Count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Job Satisfaction Rating'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": []
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V005"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Job Satisfaction Rating"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

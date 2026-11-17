@@ -1,0 +1,139 @@
+{
+  "resolution_type": "DETERMINISTIC_VISUAL_REVIEW_RESOLUTION",
+  "generation_status": "COMPLETED",
+  "workbooks": [
+    {
+      "workbook_name": "Sample_Superstore",
+      "review_visuals_evaluated": 9,
+      "promoted_to_planned": 1,
+      "remaining_review_required": 8,
+      "visuals": [
+        {
+          "source_worksheet_name": "Consumer",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "Corporate",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "HomeOffice",
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "Sheet 10",
+          "target_visual_type": "MATRIX",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "PROMOTED_TO_PLANNED",
+          "blockers": []
+        },
+        {
+          "source_worksheet_name": "Sheet 6",
+          "target_visual_type": "TABLE",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine"
+          ]
+        },
+        {
+          "source_worksheet_name": "discount trend",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Avg discount CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Discount % change ",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "profit trend",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:profit CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "quantity trend",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Quantity CY ",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Quantity % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        },
+        {
+          "source_worksheet_name": "sales trend",
+          "target_visual_type": "LINE_CHART",
+          "original_status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "resolution_status": "REVIEW_REQUIRED",
+          "blockers": [
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+            "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY ",
+            "FILTER_SEMANTIC_REVIEW_REQUIRED:F002"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "review_visuals_evaluated": 9,
+    "promoted_to_planned": 1,
+    "remaining_review_required": 8
+  }
+}

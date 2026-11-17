@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.3",
+  "validation_type": "metadata_to_canonical_reconciliation",
+  "canonical_schema_version": "1.4",
+  "overall_status": "PASS",
+  "summary": {
+    "metadata_workbook_count": 1,
+    "canonical_workbook_count": 1,
+    "validated_workbook_count": 1,
+    "passed_workbook_count": 1,
+    "failed_workbook_count": 0,
+    "missing_workbooks": [],
+    "extra_workbooks": [],
+    "topology_issue_count": 0
+  },
+  "workbooks": [
+    {
+      "workbook_name": "Portfolio",
+      "status": "PASS",
+      "categories": {
+        "data_sources": {
+          "metadata_count": 5,
+          "canonical_count": 5,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "physical_objects": {
+          "metadata_count": 5,
+          "canonical_count": 5,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "relationships": {
+          "metadata_count": 0,
+          "canonical_count": 0,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "fields": {
+          "metadata_count": 74,
+          "canonical_count": 74,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "calculations": {
+          "metadata_count": 37,
+          "canonical_count": 37,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "parameters": {
+          "metadata_count": 2,
+          "canonical_count": 2,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "worksheets": {
+          "metadata_count": 13,
+          "canonical_count": 13,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        },
+        "dashboards": {
+          "metadata_count": 1,
+          "canonical_count": 1,
+          "missing_in_canonical": [],
+          "extra_in_canonical": []
+        }
+      },
+      "attribute_mismatch_count": 0,
+      "missing_object_count": 0,
+      "extra_object_count": 0,
+      "topology_issue_count": 0,
+      "mismatches": [],
+      "topology_issues": []
+    }
+  ]
+}

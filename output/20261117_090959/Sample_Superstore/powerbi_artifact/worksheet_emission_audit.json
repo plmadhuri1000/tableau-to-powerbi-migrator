@@ -1,0 +1,192 @@
+{
+  "source_worksheets": 12,
+  "native_worksheet_visuals": 5,
+  "review_previews": 0,
+  "suppressed_worksheets": 7,
+  "other_report_visuals": 2,
+  "worksheets": [
+    {
+      "visual_key": "V001",
+      "source_worksheet_name": "Consumer",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FIELD_USAGE",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V002",
+      "source_worksheet_name": "Corporate",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FIELD_USAGE",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V003",
+      "source_worksheet_name": "HomeOffice",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FIELD_USAGE",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:bottom_rank_asc",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:top_bottom_ranks ",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V004",
+      "source_worksheet_name": "Sales by States",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "reasons": []
+    },
+    {
+      "visual_key": "V005",
+      "source_worksheet_name": "Sheet 10",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "MATRIX",
+      "reasons": [
+        "AUXILIARY_OVERLAY_REVIEW_GATE"
+      ]
+    },
+    {
+      "visual_key": "V006",
+      "source_worksheet_name": "Sheet 12",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "TABLE",
+      "reasons": []
+    },
+    {
+      "visual_key": "V007",
+      "source_worksheet_name": "Sheet 6",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:kpi combine",
+        "AUXILIARY_OVERLAY_REVIEW_GATE"
+      ]
+    },
+    {
+      "visual_key": "V008",
+      "source_worksheet_name": "discount trend",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Avg discount CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Discount % change ",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V009",
+      "source_worksheet_name": "profit trend",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:profit CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Profit % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V010",
+      "source_worksheet_name": "quantity trend",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Quantity CY ",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Quantity % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V011",
+      "source_worksheet_name": "sales by region",
+      "planned_status": "PLANNED",
+      "actual_status": "NATIVE",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "reasons": []
+    },
+    {
+      "visual_key": "V012",
+      "source_worksheet_name": "sales trend",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales % change",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Last 12 months",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales PY trial",
+        "CALCULATION_SEMANTIC_REVIEW_REQUIRED:Sales CY ",
+        "FILTER_SEMANTIC_REVIEW_REQUIRED:F002",
+        "VISUAL_BINDING_NOT_MATERIALIZED",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    }
+  ],
+  "physically_verified": true
+}

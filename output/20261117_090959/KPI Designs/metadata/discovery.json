@@ -1,0 +1,1936 @@
+{
+  "input_file": "KPI Designs.twbx",
+  "packaged_files": [
+    "Data/tableau-temp/TEMP_00va74o1qglszu17rfuve0mq9mlj.hyper",
+    "Image/Mini.png",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/3396568314/.bin",
+    "TwbxExternalCache/TwbxLQTimestampsCacheV3/3396568314/.key",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/3695418978/.bin",
+    "TwbxExternalCache/TwbxLQResultsCacheV3/3695418978/.key",
+    "KPI Designs.twb"
+  ],
+  "hyper_files": [
+    "Data/tableau-temp/TEMP_00va74o1qglszu17rfuve0mq9mlj.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "Customer Line Delta",
+        "Customer Name Blue",
+        "Customer Name Blue Text",
+        "Customers AM Line",
+        "Customers Basic KPI",
+        "Customers Color",
+        "Customers Delta KPI",
+        "Customers Line % Change",
+        "Customers | AM KPI",
+        "John KPI Customers",
+        "John KPI Profit",
+        "John KPI Profit Margin",
+        "John KPI Sales",
+        "Labels",
+        "Percent of Total",
+        "Profit AM Line",
+        "Profit Basic KPI",
+        "Profit Blue",
+        "Profit Blue Text",
+        "Profit Color",
+        "Profit Delta KPI",
+        "Profit Line % Change",
+        "Profit Line Delta",
+        "Profit Ratio AM Line",
+        "Profit Ratio Basic KPI",
+        "Profit Ratio Blue",
+        "Profit Ratio Blue Text",
+        "Profit Ratio Color",
+        "Profit Ratio Delta KPI ",
+        "Profit Ratio Line % Change",
+        "Profit Ratio Line Delta",
+        "Profit Ratio | AM KPI",
+        "Profit | AM KPI",
+        "Sales AM Line",
+        "Sales Basic KPI",
+        "Sales Blue",
+        "Sales Blue Text",
+        "Sales Color",
+        "Sales Delta KPI",
+        "Sales Line % Change",
+        "Sales Line Delta",
+        "Sales | AM KPI",
+        "Sheet 123",
+        "Sheet 123 (2)",
+        "Sheet 123 (3)",
+        "Sheet 123 (4)",
+        "Toan | KPI",
+        "Twilio | Detail",
+        "Twilio | KPI",
+        "basic",
+        "basic (2)",
+        "blue kpis",
+        "gov",
+        "nytimes",
+        "original",
+        "pct to total",
+        "project"
+      ],
+      "dashboards": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "KPI Design",
+        "Story 1"
+      ],
+      "data_sources": [
+        {
+          "id": "Sample - Superstore",
+          "name": "Sample - Superstore",
+          "declared_column_count": 209,
+          "calculated_fields": [
+            {
+              "id": "[12 months (copy)_5708664401763201045]",
+              "name": "Current vs. Prior",
+              "formula": "INDEX() < 12"
+            },
+            {
+              "id": "[Bars  (copy)_149603969495539721]",
+              "name": "Labels",
+              "formula": "CASE [Region]\nWHEN \"South\" THEN {FIXED [Sub-Category] : SUM([Sales])}\nEND"
+            },
+            {
+              "id": "[Calculation1]",
+              "name": "Sales | Running",
+              "formula": "RUNNING_SUM(SUM([Sales]))"
+            },
+            {
+              "id": "[Calculation_149603969486077952]",
+              "name": "01. Bars",
+              "formula": "CASE [Region]\nWHEN \"South\" THEN 0\nWHEN \"West\" THEN {FIXED [Sub-Category] : SUM([Sales])}\nWHEN \"East\" THEN 0\nWHEN \"Central\" THEN {MAX({FIXED [Sub-Category] : SUM([Sales])})}\nEND"
+            },
+            {
+              "id": "[Calculation_149603969487507459]",
+              "name": "02. Background",
+              "formula": "IF [Region] = \"South\" OR [Region] = \"West\"\nTHEN [Category]\nELSE \"None\"\nEND"
+            },
+            {
+              "id": "[Calculation_149603969488035845]",
+              "name": "03. Label",
+              "formula": "CASE [Region]\nWHEN \"South\" THEN {FIXED [Sub-Category] : SUM([Sales])}\nEND"
+            },
+            {
+              "id": "[Calculation_149603969492451334]",
+              "name": "Bars",
+              "formula": "CASE [Region]\nWHEN \"South\" THEN 0\nWHEN \"East\" THEN {FIXED [Sub-Category] : SUM([Sales])}\nWHEN \"West\" THEN 0\nWHEN \"Central\" THEN {MAX({FIXED [Sub-Category] : SUM([Sales])})}\nEND"
+            },
+            {
+              "id": "[Calculation_149603969494130695]",
+              "name": "Bars ",
+              "formula": "CASE [Region]\nWHEN \"South\" THEN 0\nWHEN \"East\" THEN {FIXED [Sub-Category] : SUM([Sales])}\nWHEN \"West\" THEN 0\nWHEN \"Central\" THEN {MAX({FIXED [Sub-Category] : SUM([Sales])})}\nEND"
+            },
+            {
+              "id": "[Calculation_149603969495052296]",
+              "name": "color",
+              "formula": "IF [Region] = 'South'\nOR [Region] = \"East\"\nTHEN [Category]\nELSE \"Background\"\nEND"
+            },
+            {
+              "id": "[Calculation_149603971971100685]",
+              "name": "buffer",
+              "formula": "BUFFER(MAKEPOINT(AVG([Discount]), [Calculation_5571209093911105]), 1, \"km\")"
+            },
+            {
+              "id": "[Calculation_149603971971411982]",
+              "name": "point",
+              "formula": "MAKEPOINT(AVG([Discount]), [Calculation_5571209093911105])"
+            },
+            {
+              "id": "[Calculation_149603971972755474]",
+              "name": "Date | TF",
+              "formula": "[Order Date] <= [Parameters].[Parameter 3]"
+            },
+            {
+              "id": "[Calculation_149603971973058579]",
+              "name": "Recent Full Month",
+              "formula": "[Order Date] >= DATEADD(\"month\", -1, DATETRUNC(\"month\", {MAX([Order Date])}))\nAND \n[Order Date] < DATETRUNC(\"month\", {MAX([Order Date])})"
+            },
+            {
+              "id": "[Calculation_149603971973562388]",
+              "name": "Sales | LM",
+              "formula": "IF [Calculation_149603971973058579]\nTHEN [Sales]\nEND"
+            },
+            {
+              "id": "[Calculation_149603971973980182]",
+              "name": "Sales | LY",
+              "formula": "IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Sales]\nEND"
+            },
+            {
+              "id": "[Calculation_149603971974103063]",
+              "name": "Sales | % LMLY",
+              "formula": "(SUM([Calculation_149603971973562388]) - SUM([Calculation_149603971973980182]))/SUM([Calculation_149603971973980182])"
+            },
+            {
+              "id": "[Calculation_149603971985416228]",
+              "name": "Profit Ratio | % LMLY",
+              "formula": "([Sales | LM (copy 4)_149603971983134753] - [Sales | LY (copy 4)_149603971983134754])/[Sales | LY (copy 4)_149603971983134754]"
+            },
+            {
+              "id": "[Calculation_149603971986042917]",
+              "name": "Sales | % LMLY | Up",
+              "formula": "IF [Calculation_149603971974103063] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Calculation_149603972006707249]",
+              "name": "Most Recent Full Month",
+              "formula": "[Order Date] >= DATEADD(\"month\", -1, DATETRUNC(\"month\", {MAX([Order Date])}))\nAND\n[Order Date] < DATETRUNC(\"month\", {MAX([Order Date])})"
+            },
+            {
+              "id": "[Calculation_149603972008431670]",
+              "name": "Sales | RM",
+              "formula": "SUM(\n    IF [Calculation_149603972006707249]\n    THEN [Sales]\n    END\n)"
+            },
+            {
+              "id": "[Calculation_149603972008702007]",
+              "name": "Sales | STLY",
+              "formula": "SUM(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN [Sales]\n    END\n)"
+            },
+            {
+              "id": "[Calculation_149603972008857656]",
+              "name": "Sales | % Change",
+              "formula": "([Calculation_149603972008431670] - [Calculation_149603972008702007])/[Calculation_149603972008702007]"
+            },
+            {
+              "id": "[Calculation_149603972009545785]",
+              "name": "Sales | % Change | Up",
+              "formula": "IF [Calculation_149603972008857656] > 0\nTHEN \"↑\"\nEND"
+            },
+            {
+              "id": "[Calculation_24347621828538370]",
+              "name": "Sales | Loc",
+              "formula": "IF [Calculation_149603971974103063] > 0\nTHEN 1\nELSEIF [Calculation_149603971974103063] < 0\nTHEN -1\nELSE 0\nEND"
+            },
+            {
+              "id": "[Calculation_24347621829029892]",
+              "name": "MIN(0.0)",
+              "formula": "MIN(0.0)"
+            },
+            {
+              "id": "[Calculation_24347622069006363]",
+              "name": "\"Sales\"",
+              "formula": "\"Sales\""
+            },
+            {
+              "id": "[Calculation_3034229909229633536]",
+              "name": "most recent year",
+              "formula": "[Order Date] < DATETRUNC(\"month\", {MAX([Order Date])})\nAND\n[Order Date] >= DATEADD('year', -1, DATETRUNC(\"month\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Calculation_3034229909547552774]",
+              "name": "Rolling Month",
+              "formula": "FLOAT(DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DATEPART(\"month\", DATETRUNC('month', [Order Date])))})"
+            },
+            {
+              "id": "[Calculation_3034229909548064776]",
+              "name": "Sales | Month | MRY",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date]))} = YEAR([Order Date])\n        THEN [Sales]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Calculation_3034229909549035530]",
+              "name": "Sales | Month | YoY",
+              "formula": "([Calculation_3034229909548064776] - [Sales | Month | MRY (copy)_3034229909548924937]) / [Sales | Month | MRY (copy)_3034229909548924937]"
+            },
+            {
+              "id": "[Calculation_3034229909549494283]",
+              "name": "Sales | Month | YoY | Ref +",
+              "formula": "{MAX([Calculation_3034229909549035530])}"
+            },
+            {
+              "id": "[Calculation_3034229909587345444]",
+              "name": "Sales | LM | Delta Delta",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Calculation_3034229909549035530] END"
+            },
+            {
+              "id": "[Calculation_3034229909841956943]",
+              "name": "Sales | LM | Goal",
+              "formula": "[Calculation_149603971973980182] * [Parameters].[Parameter 4]"
+            },
+            {
+              "id": "[Calculation_3034229909842333778]",
+              "name": "Sales | LM | Hit Target?",
+              "formula": "SUM([Calculation_149603971973562388]) > SUM([Calculation_3034229909841956943])"
+            },
+            {
+              "id": "[Calculation_3034229909843132501]",
+              "name": "Sales | LM | Hit Target | +",
+              "formula": "IF [Calculation_3034229909842333778] THEN SUM([Calculation_149603971973562388]) END"
+            },
+            {
+              "id": "[Calculation_3034229909843193943]",
+              "name": "Sales | LM | Hit Target | -",
+              "formula": "IF NOT [Calculation_3034229909842333778] THEN SUM([Calculation_149603971973562388]) END"
+            },
+            {
+              "id": "[Calculation_3034229909873660019]",
+              "name": "Sales | AM | Lines",
+              "formula": "{SUM(\n    IF [Calculation_149603972006707249]\n    THEN [Sales] \n    END\n)} > \n{SUM(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN [Sales] \n    \n    END)}"
+            },
+            {
+              "id": "[Calculation_3034229909940154507]",
+              "name": "Sales | % Target",
+              "formula": "SUM(\n    IF [Calculation_5708664402162053182]\n    THEN [Sales]\n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Sales] * [Parameters].[Parameter 4]\n    END\n)"
+            },
+            {
+              "id": "[Calculation_3034229909947469964]",
+              "name": "Sales | % Target | Capped",
+              "formula": "IF [Calculation_3034229909940154507] < 1\nTHEN [Calculation_3034229909940154507] \nELSE 1\nEND"
+            },
+            {
+              "id": "[Calculation_3034229909951357073]",
+              "name": "Sales | % Expected vs Capped",
+              "formula": "[Sales | % Target (copy)_3034229909949128847] < [Calculation_3034229909947469964]"
+            },
+            {
+              "id": "[Calculation_3034229909975716005]",
+              "name": "Profit Ratio | % Target",
+              "formula": "[Sales | % Target (copy)_3034229909953630356]/[Calculation_3034229909940154507]"
+            },
+            {
+              "id": "[Calculation_3034229909977444518]",
+              "name": "Profit Ratio | % Expected",
+              "formula": "[Sales | % Expected (copy)_3034229909953630359]  /  [Sales | % Target (copy)_3034229909949128847]"
+            },
+            {
+              "id": "[Calculation_3034229910296727726]",
+              "name": "Profit Ratio | YTD",
+              "formula": "[Profit | % Target (copy)_3034229910295949485]/[Sales | % Target (copy)_3034229910295949483]"
+            },
+            {
+              "id": "[Calculation_3034229910298378418]",
+              "name": "Profit Ratio | Target",
+              "formula": "[Profit | % Target (copy)_3034229910297772209] / [Sales | % Target (copy)_3034229910297772207]"
+            },
+            {
+              "id": "[Calculation_3034229911725973718]",
+              "name": "R13 | TF",
+              "formula": "[Order Date] < DATETRUNC(\"month\", {MAX([Order Date])})\nAND\n[Order Date] >= DATEADD(\"month\", -13, DATETRUNC(\"month\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Calculation_3034229911925715164]",
+              "name": "Order Date | Max Year | TF",
+              "formula": "YEAR([Order Date]) = {MAX(YEAR([Order Date]))}"
+            },
+            {
+              "id": "[Calculation_3034229911926096093]",
+              "name": "Order Date | Same Year",
+              "formula": "MAKEDATE({MAX(YEAR([Order Date]))}, MONTH([Order Date]), DAY([Order Date]))"
+            },
+            {
+              "id": "[Calculation_3034229911932149986]",
+              "name": "Sales | Running | Delta %",
+              "formula": "(ZN(LOOKUP([Calculation1],0)) - ZN(LOOKUP([Calculation1],-1))) / ZN(LOOKUP([Calculation1],-1))"
+            },
+            {
+              "id": "[Calculation_33073340874137602]",
+              "name": "Total Percentage",
+              "formula": "(\n  IIF([Calculation_149603971974103063] > 0, 1, 0) +\n  IIF([Sales | % LMLY (copy)_149603971982536730] > 0, 1, 0) +\n  IIF([Calculation_5708664401735073801] > 0, 1, 0)\n)/3"
+            },
+            {
+              "id": "[Calculation_33073340874698755]",
+              "name": "Alert Dot",
+              "formula": "IF [Calculation_33073340874137602]<1\nTHEN '●'\nELSE ''\nEND"
+            },
+            {
+              "id": "[Calculation_5571209093911105]",
+              "name": "Profit Ratio",
+              "formula": "SUM([Profit])/SUM([Sales])"
+            },
+            {
+              "id": "[Calculation_5708664401466372103]",
+              "name": "Quantity | LM",
+              "formula": "IF [Calculation_149603972006707249]\nTHEN [Quantity]\nEND"
+            },
+            {
+              "id": "[Calculation_5708664401735073801]",
+              "name": "Quantity | % LMLY",
+              "formula": "(SUM([Calculation_5708664401466372103]) - SUM([Quantity | LM (copy)_5708664401734963208]))\n/\nSUM([Quantity | LM (copy)_5708664401734963208])"
+            },
+            {
+              "id": "[Calculation_5708664401744482319]",
+              "name": "Full Months",
+              "formula": "[Order Date] <= DATETRUNC(\"month\", {MAX([Order Date])} + 1) -1"
+            },
+            {
+              "id": "[Calculation_5708664401747226640]",
+              "name": "Last 13",
+              "formula": "LAST() <= 12"
+            },
+            {
+              "id": "[Calculation_5708664401761165329]",
+              "name": "Last 24",
+              "formula": "LAST() < 24"
+            },
+            {
+              "id": "[Calculation_5708664401761370131]",
+              "name": "12 months",
+              "formula": "INDEX() % 12"
+            },
+            {
+              "id": "[Calculation_5708664401764810783]",
+              "name": "Order Date Norm",
+              "formula": "IF [Order Date (Months)] < DATEADD(\"year\", -1, DATETRUNC(\"month\", {MAX([Order Date])} + 1) - 1)\nTHEN DATEADD(\"year\", 1, [Order Date (Months)])\nELSE [Order Date (Months)]\nEND"
+            },
+            {
+              "id": "[Calculation_5708664401805078580]",
+              "name": "last two years",
+              "formula": "DATETRUNC(\"month\", [Order Date]) >= DATEADD(\"year\", -1, DATETRUNC(\"year\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Calculation_5708664401811013688]",
+              "name": "LAST() < 12",
+              "formula": "LAST() < 12"
+            },
+            {
+              "id": "[Calculation_5708664402162053182]",
+              "name": "this year full months",
+              "formula": "[Order Date] < DATETRUNC(\"month\", {MAX([Order Date])})\nAND\n[Order Date] >= DATETRUNC(\"year\", {MAX([Order Date])})"
+            },
+            {
+              "id": "[Calculation_5708664402162184255]",
+              "name": "last year full months",
+              "formula": "[Order Date] < DATEADD('year', -1, DATETRUNC(\"month\", {MAX([Order Date])}))\nAND\n[Order Date] >= DATEADD('year', -1, DATETRUNC(\"year\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Calculation_6643513161142292486]",
+              "name": "Sales | Hit Goal | Circle",
+              "formula": "IF SUM([Calculation_149603971973562388]) < ([Calculation_149603972008702007] * [Parameters].[Parameter 4])\nTHEN \"●\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161151594503]",
+              "name": "Sales | LM | Arrow Up",
+              "formula": "IF SUM([Calculation_149603971973562388]) > [Calculation_149603972008702007]\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161317425168]",
+              "name": "Profit | LM > 0",
+              "formula": "SUM([Sales | LM (copy)_149603971982536728]) > 0"
+            },
+            {
+              "id": "[Calculation_6643513161317765137]",
+              "name": "Profit | LM | +",
+              "formula": "IF [Calculation_6643513161317425168]\nTHEN SUM([Sales | LM (copy)_149603971982536728])\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161343266845]",
+              "name": "Sales | Top Bottom Point",
+              "formula": "IF ZN(LOOKUP(SUM([Sales]),0)) = WINDOW_MAX(ZN(LOOKUP(SUM([Sales]),0))) OR ZN(LOOKUP(SUM([Sales]),0)) = WINDOW_MIN(ZN(LOOKUP(SUM([Sales]),0))) THEN ZN(LOOKUP(SUM([Sales]),0)) END"
+            },
+            {
+              "id": "[Calculation_6643513161343336478]",
+              "name": "Sales | Top Bottom Color",
+              "formula": "IF ZN(LOOKUP(SUM([Sales]),0)) = WINDOW_MAX(ZN(LOOKUP(SUM([Sales]),0))) \nTHEN \"Top\"\nELSEIF ZN(LOOKUP(SUM([Sales]),0)) = WINDOW_MIN(ZN(LOOKUP(SUM([Sales]),0))) \nTHEN \"Bottom\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161350787117]",
+              "name": "MAX(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+              "formula": "MAX(ZN(LOOKUP([Calculation_5571209093911105],0))*1.2, ZN(LOOKUP([Calculation_5571209093911105],0)) + .1)"
+            },
+            {
+              "id": "[Calculation_6643513161350844463]",
+              "name": "MIN(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+              "formula": "MIN(ZN(LOOKUP([Calculation_5571209093911105],0))*1.2, ZN(LOOKUP([Calculation_5571209093911105],0)) - .2)"
+            },
+            {
+              "id": "[Calculation_6643513161512648765]",
+              "name": "TRUE",
+              "formula": "TRUE"
+            },
+            {
+              "id": "[Calculation_6643513161512661055]",
+              "name": "FALSE",
+              "formula": "FALSE"
+            },
+            {
+              "id": "[Calculation_6643513161516437570]",
+              "name": "Sub-Category | TF",
+              "formula": "[Sub-Category] = [Parameters].[Sub-Category Parameter]"
+            },
+            {
+              "id": "[Calculation_6643513161520726093]",
+              "name": "INDEX() | Sales | LM",
+              "formula": "INDEX()"
+            },
+            {
+              "id": "[Calculation_6643513161520963664]",
+              "name": "\"B\"",
+              "formula": "\"B\""
+            },
+            {
+              "id": "[Calculation_6643513161521594450]",
+              "name": "INDEX() | Sales | STLY",
+              "formula": "INDEX()"
+            },
+            {
+              "id": "[Calculation_6643513161521803348]",
+              "name": "INDEX() | Sales | Rank Change",
+              "formula": "[Calculation_6643513161521594450] - [Calculation_6643513161520726093]"
+            },
+            {
+              "id": "[Calculation_6643513161521999957]",
+              "name": "INDEX() | Sales | Rank Change | Arrow Up",
+              "formula": "IF [Calculation_6643513161521803348] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161693556824]",
+              "name": "Sales | Goal | Dots",
+              "formula": "IF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4])\nTHEN \"●●●\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .8)\nTHEN \"●●\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .7)\nTHEN \"●\"\nELSE \"\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161703932006]",
+              "name": "Index Filter >= 3",
+              "formula": "STR(INDEX())"
+            },
+            {
+              "id": "[Calculation_6643513161728577655]",
+              "name": "Profit Ratio | Top/Bottom 3 Color",
+              "formula": "IF INDEX() <= 3\nTHEN \"Top\"\nELSEIF LAST() <=2\nTHEN \"Bottom\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161751912591]",
+              "name": "{MAX(DATEADD(\"month\", 5, DATETRUNC('month', [Order Date (Mont...",
+              "formula": "{MAX(DATEADD(\"month\", 5, DATETRUNC('month', [Order Date (Months)])))}"
+            },
+            {
+              "id": "[Calculation_6643513161755848853]",
+              "name": "Sales | % Target | 2.0",
+              "formula": "SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date]))} THEN [Sales] END)\n/\n(SUM(IF YEAR([Order Date]) = {MAX(YEAR([Order Date])) - 1} THEN [Sales] END) * [Parameters].[Parameter 4])"
+            },
+            {
+              "id": "[Calculation_6643513161758150808]",
+              "name": "Sales % Target | 3",
+              "formula": "IF Region = \"South\" OR [Region] = \"West\"\nTHEN 0\nELSEIF [Region] = \"East\"\nTHEN {FIXED [Sub-Category] : IF [Calculation_3034229909940154507] > 1 THEN 1 ELSE [Calculation_3034229909940154507] END}\nELSEIF Region = \"Central\"\nTHEN 1\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161829433497]",
+              "name": "Sales | % of Year",
+              "formula": "SUM(\n    IF [Calculation_3034229911926096093] <= {MAX([Order Date])}\n    AND YEAR([Order Date]) != {MAX(YEAR([Order Date]))}\n    THEN [Sales]\n    END\n)\n/SUM(\n    IF YEAR([Order Date]) != {MAX(YEAR([Order Date]))}\n    THEN [Sales]\n    END\n)"
+            },
+            {
+              "id": "[Calculation_6643513161832013985]",
+              "name": "Sales | Pace Color",
+              "formula": "IF MIN([Region]) = \"West\" OR MIN([Region]) = \"Central\"\nTHEN \"BG\"\nELSEIF MIN({FIXED [Sub-Category] : IF [Calculation_3034229909940154507] > 1 THEN 1 ELSE [Calculation_3034229909940154507] END}) > MIN({FIXED [Sub-Category] : [Calculation_6643513161829433497]})\nTHEN \"On Pace\"\nELSE \"Behind\"\nEND"
+            },
+            {
+              "id": "[Calculation_6643513161850691776]",
+              "name": "Sales | LM | Bold",
+              "formula": "IF (IF [Calculation_3034229909940154507] > 1 THEN 1 ELSE [Calculation_3034229909940154507] END) > [Calculation_6643513161829433497]\nTHEN SUM([Calculation_149603971973562388])\nEND"
+            },
+            {
+              "id": "[Calculation_669769743148417032]",
+              "name": "Sales | % LMLY | +",
+              "formula": "IF [Calculation_149603971974103063] > 0\nTHEN [Calculation_149603971974103063]\nEND"
+            },
+            {
+              "id": "[Calculation_669769743165718555]",
+              "name": "LAST() < 11",
+              "formula": "LAST() < 11"
+            },
+            {
+              "id": "[Customers | % Target (copy)_3034229910295949484]",
+              "name": "Customers | YTD Actual",
+              "formula": "COUNTD(\n    IF [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3])\n    AND [Calculation_3034229909229633536]\n    THEN [Customer Name]\n    END\n)"
+            },
+            {
+              "id": "[Customers | % Target (copy)_3034229910297772208]",
+              "name": "Customers | Target",
+              "formula": "(COUNTD(\n    IF [Calculation_149603971972755474]\n    AND YEAR([Order Date]) = {MAX(YEAR([Order Date]))-1}\n    THEN [Customer Name]\n    END\n) * [Parameters].[Parameter 4])"
+            },
+            {
+              "id": "[INDEX() | Sales | Rank Change | Arrow Up (copy)_6643513161522229334]",
+              "name": "INDEX() | Sales | Rank Change | Arrow Down",
+              "formula": "IF [Calculation_6643513161521803348] < 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Most Recent Full Month (copy)_149603972007493683]",
+              "name": "Most Recent Full Month - LY",
+              "formula": "[Order Date] >= DATEADD(\"month\", -13, DATETRUNC(\"month\", {MAX([Order Date])}))\nAND\n[Order Date] < DATEADD(\"month\", -12, DATETRUNC(\"month\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Number of Records]",
+              "name": "[Number of Records]",
+              "formula": "1"
+            },
+            {
+              "id": "[Order Date (Months)]",
+              "name": "[Order Date (Months)]",
+              "formula": "DATE(DATETRUNC('month', [Order Date]))"
+            },
+            {
+              "id": "[Product Name (group)]",
+              "name": "Manufacturer",
+              "formula": null
+            },
+            {
+              "id": "[Profit (bin)]",
+              "name": "Profit (bin)",
+              "formula": "[Profit]"
+            },
+            {
+              "id": "[Profit | % Expected (copy)_3034229909959590047]",
+              "name": "Customers | % Expected",
+              "formula": "SUM(\n    IF [Calculation_5708664402162184255]\n    THEN [Quantity] \n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Quantity]\n    END\n)"
+            },
+            {
+              "id": "[Profit | % Expected vs Capped (copy)_3034229909959590048]",
+              "name": "Customers | % Expected vs Capped",
+              "formula": "[Profit | % Expected (copy)_3034229909959590047] < [Profit | % Target | Capped (copy)_3034229909959590050]"
+            },
+            {
+              "id": "[Profit | % LMLY | + (copy)_669769743154176016]",
+              "name": "Profit Ratio | % LMLY | +",
+              "formula": "IF [Calculation_149603971985416228] > 0\nTHEN [Calculation_149603971985416228]\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | - (copy)_669769743154176017]",
+              "name": "Profit Ratio | % LMLY | -",
+              "formula": "IF [Calculation_149603971985416228] < 0\nTHEN [Calculation_149603971985416228]\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | = (copy)_669769743154176018]",
+              "name": "Profit Ratio | % LMLY | =",
+              "formula": "IF [Calculation_149603971985416228] = 0\nTHEN [Calculation_149603971985416228]\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | Down (copy)_149603971987124265]",
+              "name": "Profit Ratio | % LMLY | Down",
+              "formula": "IF [Calculation_149603971985416228] <= 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | Down (copy)_149603971990478893]",
+              "name": "Orders | % LMLY | Down",
+              "formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] <= 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | Up (copy)_149603971987124266]",
+              "name": "Profit Ratio | % LMLY | Up",
+              "formula": "IF [Calculation_149603971985416228] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Profit | % LMLY | Up (copy)_149603971990478894]",
+              "name": "Orders | % LMLY | Up",
+              "formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Profit | % Target (copy)_3034229909959590049]",
+              "name": "Customers | % Target",
+              "formula": "SUM(\n    IF [Calculation_5708664402162053182]\n    THEN [Quantity]\n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Quantity] * [Parameters].[Parameter 4]\n    END\n)"
+            },
+            {
+              "id": "[Profit | % Target (copy)_3034229910295949485]",
+              "name": "Profit | YTD",
+              "formula": "SUM(\n    IF [Calculation_3034229911926096093] <= {MAX([Order Date])}\n    AND [Calculation_3034229909229633536]\n    THEN [Profit]\n    END\n)"
+            },
+            {
+              "id": "[Profit | % Target (copy)_3034229910297772209]",
+              "name": "Profit | Target",
+              "formula": "SUM(\n    IF [Calculation_149603971972755474]\n    AND YEAR([Order Date]) = {MAX(YEAR([Order Date]))-1}\n    THEN Profit * [Parameters].[Parameter 4]\n    END\n)"
+            },
+            {
+              "id": "[Profit | % Target | Capped (copy)_3034229909959590050]",
+              "name": "Customers | % Target | Capped",
+              "formula": "IF [Profit | % Target (copy)_3034229909959590049] < 1\nTHEN [Profit | % Target (copy)_3034229909959590049] \nELSE 1\nEND"
+            },
+            {
+              "id": "[Profit | AM | Lines (copy)_3034229909902102649]",
+              "name": "Profit Ratio | AM | Lines",
+              "formula": "{SUM(\n    IF [Calculation_149603972006707249]\n    THEN [Profit] \n    END\n)/\nSUM(\n    IF [Calculation_149603972006707249]\n    THEN Sales \n    END\n)} > \n{SUM(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN [Profit] \n    \n    END\n)/SUM(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN Sales \n    \n    END\n)}"
+            },
+            {
+              "id": "[Profit | LM > 0 (copy)_6643513161318285331]",
+              "name": "Profit Ratio | LM > 0",
+              "formula": "[Sales | LM (copy 4)_149603971983134753] > 0"
+            },
+            {
+              "id": "[Profit | LM | + (copy)_6643513161317941266]",
+              "name": "Profit | LM | -",
+              "formula": "IF NOT [Calculation_6643513161317425168]\nTHEN SUM([Sales | LM (copy)_149603971982536728])\nEND"
+            },
+            {
+              "id": "[Profit | LM | + (copy)_6643513161318285332]",
+              "name": "Profit Ratio | LM | +",
+              "formula": "IF [Profit | LM > 0 (copy)_6643513161318285331]\nTHEN [Sales | LM (copy 4)_149603971983134753]\nEND"
+            },
+            {
+              "id": "[Profit | LM | - (copy)_6643513161318285333]",
+              "name": "Profit Ratio | LM | -",
+              "formula": "IF NOT [Profit | LM > 0 (copy)_6643513161318285331]\nTHEN [Sales | LM (copy 4)_149603971983134753]\nEND"
+            },
+            {
+              "id": "[Profit | LM | Delta Delta (copy)_3034229909604274227]",
+              "name": "Profit Ratio | LM | Delta Delta",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909552156696] END"
+            },
+            {
+              "id": "[Profit | LM | Delta Delta (copy)_3034229909604855863]",
+              "name": "Customers | LM | Delta Delta",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909566914590] END"
+            },
+            {
+              "id": "[Profit | LM | Goal (copy)_3034229909850624096]",
+              "name": "Profit Ratio | LM | Goal",
+              "formula": "SUM([Sales | LY (copy)_149603971982536729] * [Parameters].[Parameter 4])/SUM([Calculation_149603971973980182] * [Parameters].[Parameter 4])"
+            },
+            {
+              "id": "[Profit | LM | Goal (copy)_3034229909860823139]",
+              "name": "Customers | LM | Goal",
+              "formula": "[Sales | LY (copy 3)_149603971982786591] * [Parameters].[Parameter 4]"
+            },
+            {
+              "id": "[Profit | LM | Hit Target | + (copy)_3034229909850554461]",
+              "name": "Profit Ratio | LM | Hit Target | +",
+              "formula": "IF [Profit | LM | Hit Target? (copy)_3034229909850554463] THEN [Sales | LM (copy 4)_149603971983134753] END"
+            },
+            {
+              "id": "[Profit | LM | Hit Target | + (copy)_3034229909860958308]",
+              "name": "Customers | LM | Hit Target | +",
+              "formula": "IF [Profit | LM | Hit Target? (copy)_3034229909860958310] THEN ([Sales | LM (copy 3)_149603971982786590]) END"
+            },
+            {
+              "id": "[Profit | LM | Hit Target | - (copy)_3034229909850554462]",
+              "name": "Profit Ratio | LM | Hit Target | -",
+              "formula": "IF NOT [Profit | LM | Hit Target? (copy)_3034229909850554463] THEN [Sales | LM (copy 4)_149603971983134753] END"
+            },
+            {
+              "id": "[Profit | LM | Hit Target | - (copy)_3034229909860958309]",
+              "name": "Customers | LM | Hit Target | -",
+              "formula": "IF NOT [Profit | LM | Hit Target? (copy)_3034229909860958310] THEN ([Sales | LM (copy 3)_149603971982786590]) END"
+            },
+            {
+              "id": "[Profit | LM | Hit Target? (copy)_3034229909850554463]",
+              "name": "Profit Ratio | LM | Hit Target?",
+              "formula": "([Sales | LM (copy 4)_149603971983134753]) > ([Profit | LM | Goal (copy)_3034229909850624096])"
+            },
+            {
+              "id": "[Profit | LM | Hit Target? (copy)_3034229909860958310]",
+              "name": "Customers | LM | Hit Target?",
+              "formula": "([Sales | LM (copy 3)_149603971982786590]) > ([Profit | LM | Goal (copy)_3034229909860823139])"
+            },
+            {
+              "id": "[Profit | Loc (copy)_24347621833248785]",
+              "name": "Profit Ratio | Loc",
+              "formula": "IF [Calculation_149603971985416228] > 0\nTHEN 1\nELSEIF [Calculation_149603971985416228] < 0\nTHEN -1\nELSE 0\nEND"
+            },
+            {
+              "id": "[Profit | Loc (copy)_24347621835255829]",
+              "name": "Customers | Loc",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN 1\nELSEIF [Sales | % LMLY (copy 3)_149603971982786592] < 0\nTHEN -1\nELSE 0\nEND"
+            },
+            {
+              "id": "[Profit | Month | MRY (copy)_3034229909552242715]",
+              "name": "Profit Ratio | Month | MRY",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date]))} = YEAR([Order Date])\n        THEN [Profit]\n        END\n    )/\n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date]))} = YEAR([Order Date])\n        THEN [Sales]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Profit | Month | MRY (copy)_3034229909567062049]",
+              "name": "Customers | Month | MRY",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    COUNTD(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date]))} = YEAR([Order Date])\n        THEN [Customer Name]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Profit | Month | MRY - 1 (copy)_3034229909552242716]",
+              "name": "Profit Ratio | Month | MRY - 1",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date])) - 1} = YEAR([Order Date])\n        THEN [Profit]\n        END\n    )/\n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date])) - 1} = YEAR([Order Date])\n        THEN [Sales]\n        END\n    )   \n}"
+            },
+            {
+              "id": "[Profit | Month | MRY - 1 (copy)_3034229909567062050]",
+              "name": "Customers | Month | MRY - 1",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    COUNTD(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date])) - 1} = YEAR([Order Date])\n        THEN [Customer Name]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Profit | Month | YoY (copy)_3034229909552156696]",
+              "name": "Profit Ratio | Month | YoY",
+              "formula": "([Profit | Month | MRY (copy)_3034229909552242715] - [Profit | Month | MRY - 1 (copy)_3034229909552242716]) / [Profit | Month | MRY - 1 (copy)_3034229909552242716]"
+            },
+            {
+              "id": "[Profit | Month | YoY (copy)_3034229909566914590]",
+              "name": "Customers | Month | YoY",
+              "formula": "([Profit | Month | MRY (copy)_3034229909567062049] - [Profit | Month | MRY - 1 (copy)_3034229909567062050]) / [Profit | Month | MRY - 1 (copy)_3034229909567062050]"
+            },
+            {
+              "id": "[Profit | Month | YoY | Ref + (copy)_3034229909552156697]",
+              "name": "Profit Ratio | Month | YoY | Ref +",
+              "formula": "{MAX([Profit | Month | YoY (copy)_3034229909552156696])}"
+            },
+            {
+              "id": "[Profit | Month | YoY | Ref + (copy)_3034229909566914591]",
+              "name": "Customers | Month | YoY | Ref +",
+              "formula": "{MAX([Profit | Month | YoY (copy)_3034229909566914590])}"
+            },
+            {
+              "id": "[Profit | Month | YoY | Ref - (copy)_3034229909552156698]",
+              "name": "Profit Ratio | Month | YoY | Ref -",
+              "formula": "-{MAX([Profit | Month | YoY (copy)_3034229909552156696])}"
+            },
+            {
+              "id": "[Profit | Month | YoY | Ref - (copy)_3034229909566914592]",
+              "name": "Customers | Month | YoY | Ref -",
+              "formula": "-{MAX([Profit | Month | YoY (copy)_3034229909566914590])}"
+            },
+            {
+              "id": "[Quantity | LM (copy)_5708664401734963208]",
+              "name": "Quantity | LMLY",
+              "formula": "IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Quantity]\nEND"
+            },
+            {
+              "id": "[Recent Full Month (copy)_149603971973804053]",
+              "name": "Last Year Full Month",
+              "formula": "[Order Date] >= DATEADD(\"month\", -13, DATETRUNC(\"month\", {MAX([Order Date])}))\nAND \n[Order Date] < DATEADD(\"month\", -12, DATETRUNC(\"month\", {MAX([Order Date])}))"
+            },
+            {
+              "id": "[Sales | % Change | Up (copy)_149603972009779258]",
+              "name": "Sales | % Change | Down",
+              "formula": "IF [Calculation_149603972008857656] < 0\nTHEN \"↓\"\nEND"
+            },
+            {
+              "id": "[Sales | % Expected (copy)_3034229909953630359]",
+              "name": "Profit | % Expected",
+              "formula": "SUM(\n    IF [Calculation_5708664402162184255]\n    THEN [Profit] \n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Profit]\n    END\n)"
+            },
+            {
+              "id": "[Sales | % Expected vs Capped (copy)_3034229909953630358]",
+              "name": "Profit | % Expected vs Capped",
+              "formula": "[Sales | % Expected (copy)_3034229909953630359] < [Sales | % Target | Capped (copy)_3034229909953630357]"
+            },
+            {
+              "id": "[Sales | % LMLY (copy 2)_149603971982647325]",
+              "name": "Orders | % LMLY",
+              "formula": "(COUNTD([Sales | LM (copy 2)_149603971982647323]) - COUNTD([Sales | LY (copy 2)_149603971982647324]))/COUNTD([Sales | LY (copy 2)_149603971982647324])"
+            },
+            {
+              "id": "[Sales | % LMLY (copy 3)_149603971982786592]",
+              "name": "Customers | % LMLY",
+              "formula": "([Sales | LM (copy 3)_149603971982786590] - [Sales | LY (copy 3)_149603971982786591])/[Sales | LY (copy 3)_149603971982786591]"
+            },
+            {
+              "id": "[Sales | % LMLY (copy)_149603971982536730]",
+              "name": "Profit | % LMLY",
+              "formula": "(SUM([Sales | LM (copy)_149603971982536728]) - SUM([Sales | LY (copy)_149603971982536729]))/SUM([Sales | LY (copy)_149603971982536729])"
+            },
+            {
+              "id": "[Sales | % LMLY | + (copy)_669769743148613641]",
+              "name": "Sales | % LMLY | -",
+              "formula": "IF [Calculation_149603971974103063] < 0\nTHEN [Calculation_149603971974103063]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | + (copy)_669769743151890445]",
+              "name": "Profit | % LMLY | +",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | + (copy)_669769743155896343]",
+              "name": "Customers | % LMLY | +",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | - (copy)_669769743148720138]",
+              "name": "Sales | % LMLY | =",
+              "formula": "IF [Calculation_149603971974103063] = 0\nTHEN [Calculation_149603971974103063]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | - (copy)_669769743151890446]",
+              "name": "Profit | % LMLY | -",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | - (copy)_669769743155896344]",
+              "name": "Customers | % LMLY | -",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] < 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | = (copy)_669769743151890447]",
+              "name": "Profit | % LMLY | =",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] = 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | = (copy)_669769743155896345]",
+              "name": "Customers | % LMLY | =",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] = 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | Down (copy)_149603971986604072]",
+              "name": "Profit | % LMLY | Down",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] <= 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | Down (copy)_149603971987460140]",
+              "name": "Customers | % LMLY | Down",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] <= 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | Up (copy)_149603971986604071]",
+              "name": "Profit | % LMLY | Up",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Sales | % LMLY | Up (copy)_149603971987460139]",
+              "name": "Customers | % LMLY | Up",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Sales | % Target (copy)_3034229909949128847]",
+              "name": "Sales | % Expected",
+              "formula": "SUM(\n    IF [Calculation_5708664402162184255]\n    THEN [Sales] \n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Sales]\n    END\n)"
+            },
+            {
+              "id": "[Sales | % Target (copy)_3034229909953630356]",
+              "name": "Profit | % Target",
+              "formula": "SUM(\n    IF [Calculation_5708664402162053182]\n    THEN [Profit]\n    END\n)/\nSUM(\n    IF YEAR([Order Date]) = YEAR({MAX([Order Date])})\n    THEN [Profit] * [Parameters].[Parameter 4]\n    END\n)"
+            },
+            {
+              "id": "[Sales | % Target (copy)_3034229910295949483]",
+              "name": "Sales | YTD",
+              "formula": "SUM(\n    IF [Calculation_3034229911926096093] <= {MAX([Order Date])}\n    AND [Calculation_3034229909229633536]\n    THEN [Sales]\n    END\n)"
+            },
+            {
+              "id": "[Sales | % Target (copy)_3034229910297772207]",
+              "name": "Sales | Target",
+              "formula": "SUM(\n    IF [Calculation_149603971972755474]\n    AND YEAR([Order Date]) = {MAX(YEAR([Order Date]))-1}\n    THEN [Sales] * [Parameters].[Parameter 4]\n    END\n)"
+            },
+            {
+              "id": "[Sales | % Target | Capped (copy)_3034229909953630357]",
+              "name": "Profit | % Target | Capped",
+              "formula": "IF [Sales | % Target (copy)_3034229909953630356] < 1\nTHEN [Sales | % Target (copy)_3034229909953630356] \nELSE 1\nEND"
+            },
+            {
+              "id": "[Sales | %LMLY | Up (copy)_149603971986407462]",
+              "name": "Sales | % LMLY | Down",
+              "formula": "IF [Calculation_149603971974103063] <= 0\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Sales | AM | Lines (copy)_3034229909901475958]",
+              "name": "Profit | AM | Lines",
+              "formula": "{SUM(\n    IF [Calculation_149603972006707249]\n    THEN [Profit] \n    END\n)} > \n{SUM(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN [Profit] \n    \n    END)}"
+            },
+            {
+              "id": "[Sales | AM | Lines (copy)_3034229909902405754]",
+              "name": "Customer Name | AM | Lines",
+              "formula": "{COUNTD(\n    IF [Calculation_149603972006707249]\n    THEN [Customer Name] \n    END\n)} > \n{COUNTD(\n    IF [Most Recent Full Month (copy)_149603972007493683]\n    THEN [Customer Name] \n    \n    END)}"
+            },
+            {
+              "id": "[Sales | Goal | Dots (copy)_6643513161699364955]",
+              "name": "Sales | Goal | Dots Empty",
+              "formula": "IF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4])\nTHEN \"\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .8)\nTHEN \"○\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .7)\nTHEN \"○○\"\nELSE \"○○○\"\nEND"
+            },
+            {
+              "id": "[Sales | Goal | Dots (copy)_6643513161700139100]",
+              "name": "Sales | Goal | stars",
+              "formula": "IF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4])\nTHEN \"★★★\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .8)\nTHEN \"★★\"\nELSEIF SUM([Calculation_149603971973562388]) > ([Calculation_149603972008702007] * [Parameters].[Parameter 4] * .7)\nTHEN \"★\"\nELSE \"\"\nEND"
+            },
+            {
+              "id": "[Sales | LM (copy 2)_149603971982647323]",
+              "name": "Orders | LM",
+              "formula": "IF [Calculation_149603971973058579]\nTHEN [Order ID]\nEND"
+            },
+            {
+              "id": "[Sales | LM (copy 3)_149603971982786590]",
+              "name": "Customers | LM",
+              "formula": "COUNTD(IF [Calculation_149603971973058579]\nTHEN [Customer Name]\nEND)"
+            },
+            {
+              "id": "[Sales | LM (copy 4)_149603971983134753]",
+              "name": "Profit Ratio | LM",
+              "formula": "SUM(IF [Calculation_149603971973058579]\nTHEN [Profit]\nEND)\n/\nSUM(IF [Calculation_149603971973058579]\nTHEN [Sales]\nEND)"
+            },
+            {
+              "id": "[Sales | LM (copy)_149603971982536728]",
+              "name": "Profit | LM",
+              "formula": "IF [Calculation_149603971973058579]\nTHEN [Profit]\nEND"
+            },
+            {
+              "id": "[Sales | LM | Arrow Down (copy)_5708664401735217163]",
+              "name": "Quantity | LM | Arrow Down",
+              "formula": "IF SUM([Calculation_5708664401466372103]) < SUM([Quantity | LM (copy)_5708664401734963208])\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Sales | LM | Arrow Up (copy)_5708664401735217162]",
+              "name": "Quantity | LM | Arrow Up",
+              "formula": "IF SUM([Calculation_5708664401466372103]) > SUM([Quantity | LM (copy)_5708664401734963208])\nTHEN \"▲\"\nEND"
+            },
+            {
+              "id": "[Sales | LM | Arrow Up (copy)_6643513161152462856]",
+              "name": "Sales | LM | Arrow Down",
+              "formula": "IF SUM([Calculation_149603971973562388]) < [Calculation_149603972008702007]\nTHEN \"▼\"\nEND"
+            },
+            {
+              "id": "[Sales | LM | Bold (copy)_6643513161851027649]",
+              "name": "Sales | LM | Normal",
+              "formula": "IF (IF [Calculation_3034229909940154507] > 1 THEN 1 ELSE [Calculation_3034229909940154507] END) < [Calculation_6643513161829433497]\nTHEN SUM([Calculation_149603971973562388])\nEND"
+            },
+            {
+              "id": "[Sales | LM | Delta Delta (copy)_3034229909603635249]",
+              "name": "Profit | LM | Delta Delta",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Sales | Month | YoY (copy)_3034229909551362069] END"
+            },
+            {
+              "id": "[Sales | LM | Goal (copy)_3034229909848522840]",
+              "name": "Profit | LM | Goal",
+              "formula": "[Sales | LY (copy)_149603971982536729] * [Parameters].[Parameter 4]"
+            },
+            {
+              "id": "[Sales | LM | Hit Target | + (copy)_3034229909848666202]",
+              "name": "Profit | LM | Hit Target | +",
+              "formula": "IF [Sales | LM | Hit Target? (copy)_3034229909848666201] THEN SUM([Sales | LM (copy)_149603971982536728]) END"
+            },
+            {
+              "id": "[Sales | LM | Hit Target | - (copy)_3034229909848666203]",
+              "name": "Profit | LM | Hit Target | -",
+              "formula": "IF NOT [Sales | LM | Hit Target? (copy)_3034229909848666201] THEN SUM([Sales | LM (copy)_149603971982536728]) END"
+            },
+            {
+              "id": "[Sales | LM | Hit Target? (copy)_3034229909848666201]",
+              "name": "Profit | LM | Hit Target?",
+              "formula": "SUM([Sales | LM (copy)_149603971982536728]) > SUM([Sales | LM | Goal (copy)_3034229909848522840])"
+            },
+            {
+              "id": "[Sales | LY (copy 2)_149603971982647324]",
+              "name": "Orders | LY",
+              "formula": "IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Order ID]\nEND"
+            },
+            {
+              "id": "[Sales | LY (copy 3)_149603971982786591]",
+              "name": "Customers | LY",
+              "formula": "COUNTD(IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Customer Name]\nEND)"
+            },
+            {
+              "id": "[Sales | LY (copy 4)_149603971983134754]",
+              "name": "Profit Ratio | LY",
+              "formula": "SUM(IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Profit]\nEND)\n/\nSUM(IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Sales]\nEND)"
+            },
+            {
+              "id": "[Sales | LY (copy)_149603971982536729]",
+              "name": "Profit | LY",
+              "formula": "IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Profit]\nEND"
+            },
+            {
+              "id": "[Sales | Loc (copy)_24347621832110089]",
+              "name": "Profit | Loc",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN 1\nELSEIF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN -1\nELSE 0\nEND"
+            },
+            {
+              "id": "[Sales | Month | MRY (copy)_3034229909548924937]",
+              "name": "Sales | Month | MRY - 1",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date])) - 1} = YEAR([Order Date])\n        THEN [Sales]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Sales | Month | MRY (copy)_3034229909551071249]",
+              "name": "Profit | Month | MRY",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date]))} = YEAR([Order Date])\n        THEN [Profit]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Sales | Month | MRY - 1 (copy)_3034229909551071250]",
+              "name": "Profit | Month | MRY - 1",
+              "formula": "{FIXED DATEPART(\"month\", [Order Date]) : \n    SUM(\n        IF {FIXED DATEPART(\"month\", [Order Date]) : MAX(YEAR([Order Date])) - 1} = YEAR([Order Date])\n        THEN [Profit]\n        END\n    )\n}"
+            },
+            {
+              "id": "[Sales | Month | YoY (copy)_3034229909551362069]",
+              "name": "Profit | Month | YoY",
+              "formula": "([Sales | Month | MRY (copy)_3034229909551071249] - [Sales | Month | MRY - 1 (copy)_3034229909551071250]) / [Sales | Month | MRY - 1 (copy)_3034229909551071250]"
+            },
+            {
+              "id": "[Sales | Month | YoY | Ref + (copy)_3034229909549781004]",
+              "name": "Sales | Month | YoY | Ref -",
+              "formula": "-{MAX([Calculation_3034229909549035530])}"
+            },
+            {
+              "id": "[Sales | Month | YoY | Ref + (copy)_3034229909551271955]",
+              "name": "Profit | Month | YoY | Ref +",
+              "formula": "{MAX([Sales | Month | YoY (copy)_3034229909551362069])}"
+            },
+            {
+              "id": "[Sales | Month | YoY | Ref - (copy)_3034229909551271956]",
+              "name": "Profit | Month | YoY | Ref -",
+              "formula": "-{MAX([Sales | Month | YoY (copy)_3034229909551362069])}"
+            },
+            {
+              "id": "[Calculation_3034229909587062819]",
+              "name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909566914590] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customer Line Delta"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909232799748]",
+              "name": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+              "formula": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DATEPART(\"month\", DATETRUNC('month', [Order Date])))}",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customer Name Blue",
+                "Profit Blue",
+                "Profit Ratio Blue",
+                "Sales Blue"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909903626369]",
+              "name": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+              "formula": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THEN [Customer Name] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909905608837]",
+              "name": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+              "formula": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Customer Name] END) > 0 THEN COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Customer Name] END) END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909932925065]",
+              "name": "FLOAT(DATEPART('month', [Order Date]))",
+              "formula": "FLOAT(DATEPART('month', [Order Date]))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621830479878]",
+              "name": "\"Sales\"",
+              "formula": "\"Sales\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Color",
+                "Profit Color",
+                "Profit Ratio Color",
+                "Sales Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621834887186]",
+              "name": "\"Customers\"",
+              "formula": "\"Customers\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621834924051]",
+              "name": "([Customers | LM])",
+              "formula": "([Sales | LM (copy 3)_149603971982786590])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621834965012]",
+              "name": "([Customers | LY])",
+              "formula": "([Sales | LY (copy 3)_149603971982786591])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Color"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909591572518]",
+              "name": "SIGN([Sales | LM | Delta Delta])",
+              "formula": "SIGN([Calculation_3034229909587345444])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI",
+                "Profit Delta KPI",
+                "Profit Ratio Delta KPI ",
+                "Sales Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909592969262]",
+              "name": "MIN(.5)",
+              "formula": "MIN(.5)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI",
+                "Profit Delta KPI",
+                "Profit Ratio Delta KPI ",
+                "Sales Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909593219120]",
+              "name": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ...",
+              "formula": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI",
+                "Profit Delta KPI",
+                "Profit Ratio Delta KPI ",
+                "Sales Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909604814902]",
+              "name": "SIGN([Customers | LM | Delta Delta])",
+              "formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604855863])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909605224505]",
+              "name": "SIGN([Customers | LM | Delta Delta])",
+              "formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604855863])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909617508421]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911734911195]",
+              "name": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+              "formula": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Name])), FIRST())) / ABS(LOOKUP(ZN(COUNTD([Customer Name])), FIRST()))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers Line % Change"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909841092683]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Customers | AM KPI",
+                "Profit Ratio | AM KPI",
+                "Profit | AM KPI",
+                "Sales | AM KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743145648129]",
+              "name": "MIN(0.0)",
+              "formula": "MIN(0.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Customers",
+                "John KPI Profit",
+                "John KPI Profit Margin",
+                "John KPI Sales",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743145996292]",
+              "name": "MIN(0.0)",
+              "formula": "MIN(0.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Customers",
+                "John KPI Profit",
+                "John KPI Profit Margin",
+                "John KPI Sales",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743155834902]",
+              "name": "\"Customers\"",
+              "formula": "\"Customers\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Customers",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743151849484]",
+              "name": "\"Profit\"",
+              "formula": "\"Profit\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Profit",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743154573332]",
+              "name": "\"Profit Margin\"",
+              "formula": "\"Profit Margin\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Profit Margin",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_669769743146795015]",
+              "name": "\"Sales\"",
+              "formula": "\"Sales\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "John KPI Sales",
+                "Toan | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910304968884]",
+              "name": "MIN(0.0)",
+              "formula": "MIN(0.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910305083574]",
+              "name": "\"Monthly Revenue\"",
+              "formula": "\"Monthly Revenue\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910305169592]",
+              "name": "\"Monthly Profit\"",
+              "formula": "\"Monthly Profit\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910305276090]",
+              "name": "\"Monthly Profit (%)\"",
+              "formula": "\"Monthly Profit (%)\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910305386684]",
+              "name": "\"Monthly Customers\"",
+              "formula": "\"Monthly Customers\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910306746558]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Labels"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909957558425]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Percent of Total"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909957894298]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Percent of Total"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909958873246]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Percent of Total"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910200299689]",
+              "name": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+              "formula": "[Calculation_3034229909975716005] > [Calculation_3034229909977444518]",
+              "scope": "worksheet",
+              "worksheets": [
+                "Percent of Total"
+              ]
+            },
+            {
+              "id": "[Calculation_5708664402174439489]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Percent of Total"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909901385844]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THEN [Profit] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909901418613]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Profit] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909932740743]",
+              "name": "FLOAT(DATEPART('month', [Order Date]))",
+              "formula": "FLOAT(DATEPART('month', [Order Date]))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621832994830]",
+              "name": "\"Profit\"",
+              "formula": "\"Profit\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621833027599]",
+              "name": "([Profit | LM])",
+              "formula": "([Sales | LM (copy)_149603971982536728])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621833056272]",
+              "name": "([Profit | LY])",
+              "formula": "([Sales | LY (copy)_149603971982536729])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Color"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909603848242]",
+              "name": "SIGN([Profit | LM | Delta Delta])",
+              "formula": "SIGN([Sales | LM | Delta Delta (copy)_3034229909603635249])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909617307713]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911733506264]",
+              "name": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+              "formula": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / ABS(LOOKUP(ZN(SUM(Profit)), FIRST()))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Line % Change"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909551996951]",
+              "name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Sales | Month | YoY (copy)_3034229909551362069] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Line Delta"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909901799543]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THEN [Profit] END)/SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THEN [Sales] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909901844600]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Profit] END)/SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Sales] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909932855432]",
+              "name": "FLOAT(DATEPART('month', [Order Date]))",
+              "formula": "FLOAT(DATEPART('month', [Order Date]))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621832609802]",
+              "name": "([Profit Ratio | LM])",
+              "formula": "([Sales | LM (copy 4)_149603971983134753])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621832642571]",
+              "name": "([Profit Ratio | LY])",
+              "formula": "([Sales | LY (copy 4)_149603971983134754])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Color"
+              ]
+            },
+            {
+              "id": "[Calculation_24347621832781837]",
+              "name": "\"Margin (%)\"",
+              "formula": "\"Margin (%)\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Color"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909604380724]",
+              "name": "SIGN([Profit Ratio | LM | Delta Delta])",
+              "formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604274227])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Delta KPI "
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909617422403]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Delta KPI "
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911734059225]",
+              "name": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+              "formula": "(ZN([Calculation_5571209093911105]) - LOOKUP(ZN([Calculation_5571209093911105]), FIRST())) / ABS(LOOKUP(ZN([Calculation_5571209093911105]), FIRST()))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Line % Change"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909565677597]",
+              "name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+              "formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909552156696] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Profit Ratio Line Delta"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909871583339]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THEN [Sales] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Sales AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909872210031]",
+              "name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+              "formula": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Order Date] < DATETRUNC(\"month\", [Parameters].[Parameter 3]) THEN [Sales] END)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Sales AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909932650630]",
+              "name": "FLOAT(DATEPART('month', [Order Date]))",
+              "formula": "FLOAT(DATEPART('month', [Order Date]))",
+              "scope": "worksheet",
+              "worksheets": [
+                "Sales AM Line"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909606346811]",
+              "name": "SIGN([Sales | LM | Delta Delta])",
+              "formula": "SIGN([Calculation_3034229909587345444])",
+              "scope": "worksheet",
+              "worksheets": [
+                "Sales Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229909616029759]",
+              "name": "MIN(1.0)",
+              "formula": "MIN(1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Sales Delta KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622071935020]",
+              "name": "MIN(-2.5)",
+              "formula": "MIN(-2.5)",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622072270893]",
+              "name": "1.5",
+              "formula": "1.5",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622073385007]",
+              "name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+              "formula": "IF [Calculation_149603971974103063] > 0\nTHEN [Calculation_149603971974103063]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622073438257]",
+              "name": "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+              "formula": "IF [Calculation_149603971974103063] < 0\nTHEN [Calculation_149603971974103063]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622073487411]",
+              "name": "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+              "formula": "IF [Calculation_149603971974103063] = 0\nTHEN [Calculation_149603971974103063]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622085136440]",
+              "name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622085255226]",
+              "name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622085279804]",
+              "name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] = 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622086742078]",
+              "name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+              "formula": "IF [Calculation_149603971985416228] > 0 THEN [Calculation_149603971985416228] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622086787136]",
+              "name": "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+              "formula": "IF [Calculation_149603971985416228] < 0 THEN [Calculation_149603971985416228] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622086832194]",
+              "name": "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+              "formula": "IF [Calculation_149603971985416228] = 0 THEN [Calculation_149603971985416228] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622088523846]",
+              "name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622088548424]",
+              "name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] < 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622088573002]",
+              "name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] = 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | Detail"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622069039133]",
+              "name": "\"Profit\"",
+              "formula": "\"Profit\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622069084191]",
+              "name": "\"Profit Margin\"",
+              "formula": "\"Profit Margin\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622069116961]",
+              "name": "\"Customers\"",
+              "formula": "\"Customers\"",
+              "scope": "worksheet",
+              "worksheets": [
+                "Twilio | KPI"
+              ]
+            },
+            {
+              "id": "[Calculation_149603971972284432]",
+              "name": "MIN(0.0)",
+              "formula": "MIN(0.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic",
+                "basic (2)",
+                "blue kpis",
+                "gov",
+                "nytimes",
+                "original",
+                "pct to total",
+                "project"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622109323344]",
+              "name": "[Sales | % LMLY] > 0",
+              "formula": "[Calculation_149603971974103063] > 0",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic (2)"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622109376594]",
+              "name": "[Profit | % LMLY] > 0",
+              "formula": "[Sales | % LMLY (copy)_149603971982536730] > 0",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic (2)"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622109425748]",
+              "name": "[Profit Ratio | % LMLY] > 0",
+              "formula": "[Calculation_149603971985416228] > 0",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic (2)"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622109462614]",
+              "name": "[Customers | % LMLY] > 0",
+              "formula": "[Sales | % LMLY (copy 3)_149603971982786592] > 0",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic (2)"
+              ]
+            },
+            {
+              "id": "[Calculation_24347622110482519]",
+              "name": "MIN(.015)",
+              "formula": "MIN(.015)",
+              "scope": "worksheet",
+              "worksheets": [
+                "basic (2)"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911020335297]",
+              "name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+              "formula": "IF [Calculation_149603971974103063] > 0 THEN [Calculation_149603971974103063] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911020441796]",
+              "name": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+              "formula": "IF [Calculation_149603971974103063] <= 0 THEN [Calculation_149603971974103063] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911025393862]",
+              "name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0 THEN [Sales | % LMLY (copy)_149603971982536730] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911025451208]",
+              "name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy)_149603971982536730] <= 0 THEN [Sales | % LMLY (copy)_149603971982536730] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911025905865]",
+              "name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+              "formula": "IF [Calculation_149603971985416228] > 0 THEN [Calculation_149603971985416228] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911026217163]",
+              "name": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+              "formula": "IF [Calculation_149603971985416228] <= 0 THEN [Calculation_149603971985416228] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911026704588]",
+              "name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] > 0 THEN [Sales | % LMLY (copy 2)_149603971982647325] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229911026749646]",
+              "name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+              "formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] <= 0 THEN [Sales | % LMLY (copy 2)_149603971982647325] END",
+              "scope": "worksheet",
+              "worksheets": [
+                "gov",
+                "nytimes"
+              ]
+            },
+            {
+              "id": "[Calculation_3034229910306910400]",
+              "name": "MIN(-1.0)",
+              "formula": "MIN(-1.0)",
+              "scope": "worksheet",
+              "worksheets": [
+                "pct to total"
+              ]
+            }
+          ]
+        }
+      ],
+      "definition_file": "KPI Designs.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 7,
+    "total_uncompressed_bytes": 7064451,
+    "max_compression_ratio": 7.874755381604697
+  }
+}

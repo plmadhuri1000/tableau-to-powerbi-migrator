@@ -1,0 +1,147 @@
+{
+  "analysis_type": "POWER_BI_OPTIMIZATION_ANALYSIS",
+  "generation_status": "COMPLETED",
+  "workbook_name": "HR Data",
+  "optimization_status": "COMPLETED_WITH_RECOMMENDATIONS",
+  "analysis_method": "DETERMINISTIC_BEST_PRACTICE_AND_MIGRATION_REVIEW",
+  "automatic_changes_applied": false,
+  "rationale": "Optimization analysis completed with high-priority recommendations.",
+  "summary": {
+    "recommendation_count": 5,
+    "high_priority_count": 2,
+    "medium_priority_count": 2,
+    "low_priority_count": 1,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "SECURITY": 1,
+      "VISUAL": 3,
+      "MODEL": 1
+    }
+  },
+  "model_analysis": {
+    "table_count": 1,
+    "field_count": 39,
+    "relationship_count": 0,
+    "parameter_count": 1,
+    "wide_table_count": 0,
+    "relationship_review_count": 0,
+    "parameter_review_count": 1
+  },
+  "dax_analysis": {
+    "calculation_count": 6,
+    "generated_count": 5,
+    "review_required_count": 1,
+    "used_review_required_count": 0,
+    "unused_review_required_count": 1,
+    "review_generated_count": 0,
+    "text_measure_count": 0,
+    "iterator_measure_count": 0,
+    "broad_filter_measure_count": 0,
+    "raw_division_measure_count": 0,
+    "year_scan_measure_count": 0,
+    "iterator_pattern_counts": {},
+    "broad_filter_table_counts": {}
+  },
+  "visual_analysis": {
+    "visual_count": 8,
+    "dashboard_count": 1,
+    "review_visual_count": 2,
+    "unsupported_visual_count": 0,
+    "filtered_visual_count": 7,
+    "high_binding_visual_count": 2,
+    "visual_type_counts": {
+      "PIE_CHART": 2,
+      "CLUSTERED_BAR_CHART": 2,
+      "MATRIX": 1,
+      "UNKNOWN": 1,
+      "CLUSTERED_COLUMN_CHART": 1,
+      "TABLE": 1
+    }
+  },
+  "security_analysis": {
+    "security_status": "NOT_ASSESSED",
+    "evidence_count": 2,
+    "rls_generated": false
+  },
+  "artifact_analysis": {
+    "deferred_filter_count": 0,
+    "omitted_calculation_count": 0,
+    "runtime_binding_removal_count": 1
+  },
+  "recommendations": [
+    {
+      "code": "SECURITY_DEVELOPER_REVIEW",
+      "category": "SECURITY",
+      "priority": "HIGH",
+      "title": "Complete Power BI security review",
+      "rationale": "Security cannot be considered complete from workbook metadata alone.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment.",
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "VISUAL_SEMANTIC_REVIEW",
+      "category": "VISUAL",
+      "priority": "HIGH",
+      "title": "Validate review-required visuals",
+      "rationale": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+      "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau.",
+      "affected_objects": [
+        "Attrition by Gender",
+        "KPI"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "PARAMETER_BEHAVIOR_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Validate migrated parameter behavior",
+      "rationale": "A Power BI parameter artifact can be generated even when the complete Tableau interaction behavior still requires review.",
+      "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions.",
+      "affected_objects": [
+        "Bin Size"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DASHBOARD_LAYOUT_REVIEW",
+      "category": "VISUAL",
+      "priority": "MEDIUM",
+      "title": "Review dashboard layout fidelity",
+      "rationale": "Tableau placements were used as source evidence and transformed into Power BI coordinates, but pixel-perfect layout equivalence is not guaranteed.",
+      "developer_action": "Review spacing, overlap, titles, responsive behavior, alignment, and page readability in Power BI Desktop.",
+      "affected_objects": [
+        "Dashboard 1"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "HIGH_BINDING_VISUAL_REVIEW",
+      "category": "VISUAL",
+      "priority": "LOW",
+      "title": "Review visually dense report objects",
+      "rationale": "Visuals with many bound fields or calculations can become harder to maintain and may increase query complexity.",
+      "developer_action": "Confirm every bound field is needed and simplify only where the intended Tableau behavior is preserved.",
+      "affected_objects": [
+        "Attrition Rate by Gender For Different Age Group",
+        "kpi"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    }
+  ],
+  "optimization_rules": {
+    "business_logic_not_modified": true,
+    "review_required_semantics_not_auto_optimized": true,
+    "performance_recommendations_require_measurement": true,
+    "column_removal_requires_usage_confirmation": true,
+    "relationship_changes_require_semantic_validation": true
+  }
+}

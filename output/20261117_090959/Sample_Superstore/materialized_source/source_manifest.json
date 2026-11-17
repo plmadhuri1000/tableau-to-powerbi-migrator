@@ -1,0 +1,151 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\Sample_Superstore.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/tableau/Orders+ (Sample - Superstore).hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\materialized_source\\raw_hyper\\84fc05b154__Orders+ (Sample - Superstore).hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Orders_EA0F737E03A94677A74D9E5B7E7941E1",
+          "hyper_table_reference": "\"Extract\".\"Orders_EA0F737E03A94677A74D9E5B7E7941E1\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\materialized_source\\tables\\01__Extract__Orders_EA0F737E03A94677A74D9E5B7E7941E1.csv",
+          "row_count": 9994,
+          "column_count": 21,
+          "columns": [
+            {
+              "name": "Row ID",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Mode",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Segment",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Country",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "City",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "State",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Postal Code",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Region",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sub-Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product Name",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sales",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Quantity",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Discount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Profit",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "Returns_E011FE9BD3F74DA9952847F7CABEB52C",
+          "hyper_table_reference": "\"Extract\".\"Returns_E011FE9BD3F74DA9952847F7CABEB52C\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\materialized_source\\tables\\01__Extract__Returns_E011FE9BD3F74DA9952847F7CABEB52C.csv",
+          "row_count": 296,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "Returned",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "People_62EA7E85AF8A4985A567F01694A8D7EC",
+          "hyper_table_reference": "\"Extract\".\"People_62EA7E85AF8A4985A567F01694A8D7EC\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\materialized_source\\tables\\01__Extract__People_62EA7E85AF8A4985A567F01694A8D7EC.csv",
+          "row_count": 4,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "Person",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Region",
+              "hyper_type": "TEXT"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 1,
+    "table_count": 3,
+    "total_row_count": 10294,
+    "total_column_count": 25
+  },
+  "review_items": []
+}

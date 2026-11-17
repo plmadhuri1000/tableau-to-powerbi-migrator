@@ -1,0 +1,193 @@
+{
+  "source_worksheets": 12,
+  "native_worksheet_visuals": 0,
+  "review_previews": 3,
+  "suppressed_worksheets": 9,
+  "other_report_visuals": 30,
+  "worksheets": [
+    {
+      "visual_key": "V001",
+      "source_worksheet_name": "Customer Distribution",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_CALCULATION_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:Nr. of Orders per Customers",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V002",
+      "source_worksheet_name": "KPI Customers",
+      "planned_status": "PLANNED",
+      "actual_status": "REVIEW_PREVIEW",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:PY Customers ",
+        "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Customers]}",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Orders",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Customers",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT"
+      ]
+    },
+    {
+      "visual_key": "V003",
+      "source_worksheet_name": "KPI Orders",
+      "planned_status": "PLANNED",
+      "actual_status": "REVIEW_PREVIEW",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:PY Orders ",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Orders",
+        "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Orders]}",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT"
+      ]
+    },
+    {
+      "visual_key": "V004",
+      "source_worksheet_name": "KPI Profit",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Profit]}",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Profit",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V005",
+      "source_worksheet_name": "KPI Quantity",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:CY Quantity",
+        "CALCULATION_NOT_MATERIALIZABLE:{SUM([Quantity])}",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Quantity",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V006",
+      "source_worksheet_name": "KPI Sales",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "FILTER_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Sales",
+        "CALCULATION_NOT_MATERIALIZABLE:{[% Diff Sales]}",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Quantity",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V007",
+      "source_worksheet_name": "KPI Sales Per Customers",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:{[CY Sales per Customer]}",
+        "CALCULATION_NOT_MATERIALIZABLE:Min/Max Sales per Customers",
+        "MIXED_MARK_LAYERS_REQUIRE_EXPLICIT_RECONSTRUCTION",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V008",
+      "source_worksheet_name": "Legend KPI",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V009",
+      "source_worksheet_name": "Legend Subcategory",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "reasons": [
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V010",
+      "source_worksheet_name": "Subcategory Comparison",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "FILTER_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:KPI CY Less PY",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V011",
+      "source_worksheet_name": "Top Customers",
+      "planned_status": "PLANNED",
+      "actual_status": "SUPPRESSED",
+      "target_visual_type": "TABLE",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "TABLEAU_SPECIAL_FIELD_USAGE",
+        "TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED",
+        "CALCULATION_NOT_MATERIALIZABLE:CY Orders",
+        "CALCULATION_NOT_MATERIALIZABLE:INDEX()",
+        "CALCULATION_NOT_MATERIALIZABLE:CY Profit",
+        "TABLEAU_INDEX_PARTITION_ADDRESS_SORT_NOT_PROVEN",
+        "PLANNED_WORKSHEET_NOT_EMITTED",
+        "SOURCE_WORKSHEET_NOT_MATERIALIZED"
+      ]
+    },
+    {
+      "visual_key": "V012",
+      "source_worksheet_name": "Weekly Trends",
+      "planned_status": "PLANNED",
+      "actual_status": "REVIEW_PREVIEW",
+      "target_visual_type": "LINE_CHART",
+      "reasons": [
+        "AXIS_BINDING_UNRESOLVED",
+        "CALCULATION_NOT_MATERIALIZABLE:KPI Sales Avg",
+        "CALCULATION_NOT_MATERIALIZABLE:KPI Profit Avg ",
+        "TABLEAU_WEEK_GRAIN_NOT_MATERIALIZED:Order Date",
+        "PARTIAL_REVIEW_PREVIEW_NOT_EQUIVALENT"
+      ]
+    }
+  ],
+  "physically_verified": true
+}

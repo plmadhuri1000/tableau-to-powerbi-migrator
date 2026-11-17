@@ -1,0 +1,71 @@
+table 'hourly_heatmap.csv'
+	lineageTag: 8c39589b-d209-484c-8357-977c35c26bbb
+
+	column day_of_week
+		dataType: string
+		lineageTag: 917a15f7-f658-4019-8efd-4c42ba948f2f
+		summarizeBy: none
+		sourceColumn: "day_of_week"
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_of_week_num
+		dataType: int64
+		lineageTag: 77f1f63c-000e-45bf-8e58-ac00ff6fe8a0
+		summarizeBy: none
+		sourceColumn: "day_of_week_num"
+
+		annotation SummarizationSetBy = Automatic
+
+	column hour_of_day
+		dataType: int64
+		lineageTag: f8947fd4-718d-4839-937c-3d99242bdf5d
+		summarizeBy: none
+		sourceColumn: "hour_of_day"
+
+		annotation SummarizationSetBy = Automatic
+
+	column tx_count
+		dataType: int64
+		lineageTag: 3966dc2c-2f16-41d9-b424-b26a8459ddbe
+		summarizeBy: sum
+		sourceColumn: "tx_count"
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_volume
+		dataType: double
+		lineageTag: f7372874-ccf3-489d-adc4-1d3a7c243b00
+		summarizeBy: sum
+		sourceColumn: "total_volume"
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day = SWITCH(LOWER('hourly_heatmap.csv'[day_of_week]), "monday", DATE(2024, 1, 1), "tuesday", DATE(2024, 1, 2), "wednesday", DATE(2024, 1, 3), "thursday", DATE(2024, 1, 4), "friday", DATE(2024, 1, 5), "saturday", DATE(2024, 1, 6), "sunday", DATE(2024, 1, 7), BLANK())
+		dataType: dateTime
+		lineageTag: 3a14bd81-3d3a-44df-8279-af884a9e9ce1
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'hourly_heatmap.csv_Partition' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(
+			        Binary.Decompress(
+			            Binary.FromText(
+			                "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",
+			                BinaryEncoding.Base64
+			            ),
+			            Compression.GZip
+			        ),
+			        [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+			    ),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Selected = Table.SelectColumns(Promoted, {"day_of_week", "day_of_week_num", "hour_of_day", "tx_count", "total_volume"}, MissingField.UseNull),
+			    Typed = Table.TransformColumnTypes(Selected, {{"day_of_week", type text}, {"day_of_week_num", Int64.Type}, {"hour_of_day", Int64.Type}, {"tx_count", Int64.Type}, {"total_volume", type number}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

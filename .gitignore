@@ -1,0 +1,46 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.toml
+.streamlit/secrets.toml
+
+
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Windows and editor files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Local installation files
+pip-wheel-metadata/
+*.egg-info/
+
+
+
+# Local application cache
+.cache/
+
+

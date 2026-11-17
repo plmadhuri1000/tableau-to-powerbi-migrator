@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "dd983d0d20f9efcb5fc2",
+  "position": {
+    "x": 2.4064,
+    "y": 381.59999999999997,
+    "z": 8,
+    "height": 102.4,
+    "width": 205.5936,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Select Metric CF"
+                }
+              },
+              "queryRef": "MigrationMeasures.Select Metric CF",
+              "nativeQueryRef": "Select Metric CF"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales kpi'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a30c732b4e74d21d4a24",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "MigrationMeasures"
+              }
+            },
+            "Property": "Select Metric CF"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "m",
+              "Entity": "MigrationMeasures",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Between": {
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "m"
+                        }
+                      },
+                      "Property": "Select Metric CF"
+                    }
+                  },
+                  "LowerBound": {
+                    "Literal": {
+                      "Value": "2297200.8602999463D"
+                    }
+                  },
+                  "UpperBound": {
+                    "Literal": {
+                      "Value": "2297200.8602999463D"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V013"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Sales kpi"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

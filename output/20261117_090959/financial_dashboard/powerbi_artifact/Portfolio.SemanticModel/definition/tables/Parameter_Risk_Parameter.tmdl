@@ -1,0 +1,21 @@
+table Parameter_Risk_Parameter
+	lineageTag: e1eed4d3-4bba-4c0f-a2b6-753f9382238d
+
+	column Value
+		dataType: string
+		lineageTag: 429189b6-d3ff-4498-b98f-baef1e418310
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_Risk_Parameter_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{"HIGH"}, {"LOW"}, {"MEDIUM"}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

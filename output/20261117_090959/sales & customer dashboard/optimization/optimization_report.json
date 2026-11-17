@@ -1,0 +1,272 @@
+{
+  "analysis_type": "POWER_BI_OPTIMIZATION_ANALYSIS",
+  "generation_status": "COMPLETED",
+  "workbook_name": "sales dashboard",
+  "optimization_status": "COMPLETED_WITH_RECOMMENDATIONS",
+  "analysis_method": "DETERMINISTIC_BEST_PRACTICE_AND_MIGRATION_REVIEW",
+  "automatic_changes_applied": false,
+  "rationale": "Optimization analysis completed with high-priority recommendations.",
+  "summary": {
+    "recommendation_count": 9,
+    "high_priority_count": 4,
+    "medium_priority_count": 4,
+    "low_priority_count": 1,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "DAX": 1,
+      "MODEL": 3,
+      "SECURITY": 1,
+      "VISUAL": 3,
+      "PERFORMANCE": 1
+    }
+  },
+  "model_analysis": {
+    "table_count": 4,
+    "field_count": 24,
+    "relationship_count": 3,
+    "parameter_count": 1,
+    "wide_table_count": 0,
+    "relationship_review_count": 3,
+    "parameter_review_count": 1
+  },
+  "dax_analysis": {
+    "calculation_count": 44,
+    "generated_count": 21,
+    "review_required_count": 23,
+    "used_review_required_count": 23,
+    "unused_review_required_count": 0,
+    "review_generated_count": 0,
+    "text_measure_count": 0,
+    "iterator_measure_count": 15,
+    "broad_filter_measure_count": 0,
+    "raw_division_measure_count": 0,
+    "year_scan_measure_count": 16,
+    "iterator_pattern_counts": {
+      "SUMX": 4,
+      "FILTER": 15
+    },
+    "broad_filter_table_counts": {}
+  },
+  "visual_analysis": {
+    "visual_count": 12,
+    "dashboard_count": 2,
+    "review_visual_count": 10,
+    "unsupported_visual_count": 0,
+    "filtered_visual_count": 10,
+    "high_binding_visual_count": 10,
+    "visual_type_counts": {
+      "TABLE": 2,
+      "LINE_CHART": 7,
+      "MULTI_ROW_CARD": 2,
+      "CLUSTERED_BAR_CHART": 1
+    }
+  },
+  "security_analysis": {
+    "security_status": "NOT_ASSESSED",
+    "evidence_count": 0,
+    "rls_generated": false
+  },
+  "artifact_analysis": {
+    "deferred_filter_count": 0,
+    "omitted_calculation_count": 0,
+    "runtime_binding_removal_count": 0
+  },
+  "recommendations": [
+    {
+      "code": "DAX_REVIEW_ITEMS_REMAIN",
+      "category": "DAX",
+      "priority": "HIGH",
+      "title": "Review unresolved DAX translations",
+      "rationale": "Some Tableau calculations remain review-gated and require semantic validation.",
+      "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior.",
+      "affected_objects": [
+        "CY Customers",
+        "CY Orders",
+        "CY Profit",
+        "CY Quantity",
+        "INDEX()",
+        "KPI CY Less PY",
+        "KPI Profit Avg",
+        "KPI Sales Avg",
+        "Min/Max Customers",
+        "Min/Max Orders",
+        "Min/Max Profit",
+        "Min/Max Quantity",
+        "Min/Max Sales",
+        "Min/Max Sales per Customers",
+        "Nr. of Orders per Customers",
+        "PY Customers",
+        "PY Orders",
+        "{SUM([Quantity])}",
+        "{[% Diff Customers]}",
+        "{[% Diff Orders]}",
+        "{[% Diff Profit]}",
+        "{[% Diff Sales]}",
+        "{[CY Sales per Customer]}"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "RELATIONSHIP_SEMANTICS_REVIEW",
+      "category": "MODEL",
+      "priority": "HIGH",
+      "title": "Validate Power BI relationship semantics",
+      "rationale": "Source topology was migrated, but target cardinality, filter direction, active state, or key-role semantics remain review-gated.",
+      "developer_action": "Validate one-side uniqueness, cardinality, cross-filter direction, and active state against Tableau behavior and business expectations.",
+      "affected_objects": [
+        "relationship_1",
+        "relationship_2",
+        "relationship_3"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "SECURITY_DEVELOPER_REVIEW",
+      "category": "SECURITY",
+      "priority": "HIGH",
+      "title": "Complete Power BI security review",
+      "rationale": "Security cannot be considered complete from workbook metadata alone.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment.",
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "VISUAL_SEMANTIC_REVIEW",
+      "category": "VISUAL",
+      "priority": "HIGH",
+      "title": "Validate review-required visuals",
+      "rationale": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+      "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau.",
+      "affected_objects": [
+        "Customer Distribution",
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers",
+        "Subcategory Comparison",
+        "Top Customers",
+        "Weekly Trends"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DATE_MODEL_OPTIMIZATION_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Consider a dedicated date dimension",
+      "rationale": "Several migrated measures derive year logic directly from the fact-table date column. A date dimension can improve consistency and time intelligence design.",
+      "developer_action": "Evaluate whether a proper date dimension and standard time-intelligence measures can replace repeated fact-table date scanning without changing Tableau semantics.",
+      "affected_objects": [
+        "% Diff Customers",
+        "% Diff Orders",
+        "% Diff Profit",
+        "% Diff Quantity",
+        "% Diff Sales",
+        "CY Sales",
+        "CY Sales per Customer",
+        "Order Date (Year)",
+        "PY Profit",
+        "PY Quantity",
+        "PY Sales",
+        "PY Sales per Customer",
+        "{COUNTD([CY Customers])}",
+        "{COUNTD([CY Orders])}",
+        "{SUM([CY Profit])}",
+        "{SUM([CY Sales])}"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "PARAMETER_BEHAVIOR_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Validate migrated parameter behavior",
+      "rationale": "A Power BI parameter artifact can be generated even when the complete Tableau interaction behavior still requires review.",
+      "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions.",
+      "affected_objects": [
+        " Select Year"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "ITERATOR_DAX_REVIEW",
+      "category": "PERFORMANCE",
+      "priority": "MEDIUM",
+      "title": "Review iterator-heavy DAX",
+      "rationale": "Iterator functions such as SUMX, AVERAGEX, MAXX, and FILTER can be appropriate, but repeated use across large tables can increase query cost.",
+      "developer_action": "Use Performance Analyzer and DAX query diagnostics to confirm whether iterator patterns are material performance bottlenecks before rewriting them.",
+      "affected_objects": [
+        "PY Profit",
+        "PY Quantity",
+        "PY Sales",
+        "CY Sales",
+        "PY Sales per Customer",
+        "% Diff Sales",
+        "{SUM([CY Sales])}",
+        "CY Sales per Customer",
+        "% Diff Customers",
+        "{COUNTD([CY Customers])}",
+        "% Diff Orders",
+        "{COUNTD([CY Orders])}",
+        "% Diff Profit",
+        "{SUM([CY Profit])}",
+        "% Diff Quantity"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DASHBOARD_LAYOUT_REVIEW",
+      "category": "VISUAL",
+      "priority": "MEDIUM",
+      "title": "Review dashboard layout fidelity",
+      "rationale": "Tableau placements were used as source evidence and transformed into Power BI coordinates, but pixel-perfect layout equivalence is not guaranteed.",
+      "developer_action": "Review spacing, overlap, titles, responsive behavior, alignment, and page readability in Power BI Desktop.",
+      "affected_objects": [
+        "Customer Dashboard",
+        "Sales Dashboard"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "HIGH_BINDING_VISUAL_REVIEW",
+      "category": "VISUAL",
+      "priority": "LOW",
+      "title": "Review visually dense report objects",
+      "rationale": "Visuals with many bound fields or calculations can become harder to maintain and may increase query complexity.",
+      "developer_action": "Confirm every bound field is needed and simplify only where the intended Tableau behavior is preserved.",
+      "affected_objects": [
+        "Customer Distribution",
+        "KPI Customers",
+        "KPI Orders",
+        "KPI Profit",
+        "KPI Quantity",
+        "KPI Sales",
+        "KPI Sales Per Customers",
+        "Subcategory Comparison",
+        "Top Customers",
+        "Weekly Trends"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    }
+  ],
+  "optimization_rules": {
+    "business_logic_not_modified": true,
+    "review_required_semantics_not_auto_optimized": true,
+    "performance_recommendations_require_measurement": true,
+    "column_removal_requires_usage_confirmation": true,
+    "relationship_changes_require_semantic_validation": true
+  }
+}

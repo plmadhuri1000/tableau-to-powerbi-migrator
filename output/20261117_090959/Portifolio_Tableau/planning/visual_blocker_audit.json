@@ -1,0 +1,42 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "Portifolio_Tableau": 1
+  },
+  "issues": [
+    {
+      "workbook": "Portifolio_Tableau",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Loss-Making Orders %",
+      "affected_worksheets": [
+        "Loss Rate by Discount Band"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "Portifolio_Tableau",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "Loss Rate by Discount Band"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "Portifolio_Tableau",
+      "source_worksheet_name": "Loss Rate by Discount Band",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Loss-Making Orders %"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

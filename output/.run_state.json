@@ -1,0 +1,28 @@
+{
+  "pid": 6592,
+  "started_at": "2026-11-17T09:09:58",
+  "log": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\run_20261117_090958.log",
+  "command": [
+    "C:\\Users\\3323466\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+    "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\src\\main.py",
+    "--stop-file",
+    "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\run_20261117_090958.stop",
+    "--selected-workbook",
+    "financial_dashboard.twbx",
+    "--selected-workbook",
+    "HR Data.twbx",
+    "--selected-workbook",
+    "KPI Designs.twbx",
+    "--selected-workbook",
+    "Portifolio_Tableau.twbx",
+    "--selected-workbook",
+    "sales & customer dashboard.twbx",
+    "--selected-workbook",
+    "Sample_Superstore.twbx",
+    "--selected-workbook",
+    "TABLEAU ASSIGNMENTS.twbx"
+  ],
+  "result_path": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\run_20261117_090958.result.json",
+  "stop_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\run_20261117_090958.stop",
+  "resume_run": null
+}

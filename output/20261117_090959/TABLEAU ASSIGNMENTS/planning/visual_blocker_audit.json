@@ -1,0 +1,299 @@
+{
+  "audit_type": "VISUAL_SEMANTIC_BLOCKER_AUDIT",
+  "notice": "Diagnostic only. Blocked visuals remain blocked; no DAX semantic parity is asserted. Counts overlap and are not additive.",
+  "blocked_worksheets_by_workbook": {
+    "TABLEAU ASSIGNMENT 123": 8
+  },
+  "issues": [
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "FILTER_NOT_PLANNED",
+      "source_reference": "F001",
+      "affected_worksheets": [
+        "AS..5(3)",
+        "Sales kpi"
+      ],
+      "affected_count": 2
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Current year profit",
+      "affected_worksheets": [
+        "AS..5(5)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Customer Group",
+      "affected_worksheets": [
+        "AS..5(4)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "KPI Field",
+      "affected_worksheets": [
+        "AS..5(5)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Order as per customer",
+      "affected_worksheets": [
+        "AS..5(3)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "source_reference": "Selected  Value",
+      "affected_worksheets": [
+        "SBCat"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "Order as per customer (bin)",
+      "affected_worksheets": [
+        "AS..5(3)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "source_reference": "View By",
+      "affected_worksheets": [
+        "AS...6(1)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "EXISTING_HARD_REVIEW_REASON",
+      "source_reference": "TABLEAU_SPECIAL_FILTER_MEMBER_UNRESOLVED",
+      "affected_worksheets": [
+        "AS..5(1)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "FIELD_BINDING_NOT_PLANNED",
+      "source_reference": "Product Groups",
+      "affected_worksheets": [
+        "AS...6(2)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "source_reference": "None",
+      "affected_worksheets": [
+        "AS...6(1)"
+      ],
+      "affected_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "UNCLASSIFIED_REVIEW_REASON",
+      "source_reference": "AXIS_TARGET_BINDING_MISSING",
+      "affected_worksheets": [
+        "AS...6(2)"
+      ],
+      "affected_count": 1
+    }
+  ],
+  "blocker_code_summary": [
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_NOT_MATERIALIZABLE",
+      "affected_count": 4,
+      "affected_worksheets": [
+        "AS..5(3)",
+        "AS..5(4)",
+        "AS..5(5)",
+        "SBCat"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+      "affected_count": 2,
+      "affected_worksheets": [
+        "AS...6(1)",
+        "AS..5(3)"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "FILTER_NOT_PLANNED",
+      "affected_count": 2,
+      "affected_worksheets": [
+        "AS..5(3)",
+        "Sales kpi"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "EXISTING_HARD_REVIEW_REASON",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "AS..5(1)"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "FIELD_BINDING_NOT_PLANNED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "AS...6(2)"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "AS...6(1)"
+      ]
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "code": "UNCLASSIFIED_REVIEW_REASON",
+      "affected_count": 1,
+      "affected_worksheets": [
+        "AS...6(2)"
+      ]
+    }
+  ],
+  "worksheet_details": [
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS..5(3)",
+      "target_visual_type": "CLUSTERED_COLUMN_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Order as per customer"
+        },
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "Order as per customer (bin)"
+        },
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 3
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS...6(1)",
+      "target_visual_type": null,
+      "blockers": [
+        {
+          "code": "CALCULATION_SEMANTIC_REVIEW_REQUIRED",
+          "source_reference": "View By"
+        },
+        {
+          "code": "TARGET_VISUAL_TYPE_NOT_SUPPORTED",
+          "source_reference": "None"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS...6(2)",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "FIELD_BINDING_NOT_PLANNED",
+          "source_reference": "Product Groups"
+        },
+        {
+          "code": "UNCLASSIFIED_REVIEW_REASON",
+          "source_reference": "AXIS_TARGET_BINDING_MISSING"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS..5(5)",
+      "target_visual_type": "MULTI_ROW_CARD",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Current year profit"
+        },
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "KPI Field"
+        }
+      ],
+      "blocker_count": 2
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS..5(1)",
+      "target_visual_type": "MATRIX",
+      "blockers": [
+        {
+          "code": "EXISTING_HARD_REVIEW_REASON",
+          "source_reference": "TABLEAU_SPECIAL_FILTER_MEMBER_UNRESOLVED"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "AS..5(4)",
+      "target_visual_type": "PIE_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Customer Group"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "SBCat",
+      "target_visual_type": "CLUSTERED_BAR_CHART",
+      "blockers": [
+        {
+          "code": "CALCULATION_NOT_MATERIALIZABLE",
+          "source_reference": "Selected  Value"
+        }
+      ],
+      "blocker_count": 1
+    },
+    {
+      "workbook": "TABLEAU ASSIGNMENT 123",
+      "source_worksheet_name": "Sales kpi",
+      "target_visual_type": "KPI",
+      "blockers": [
+        {
+          "code": "FILTER_NOT_PLANNED",
+          "source_reference": "F001"
+        }
+      ],
+      "blocker_count": 1
+    }
+  ]
+}

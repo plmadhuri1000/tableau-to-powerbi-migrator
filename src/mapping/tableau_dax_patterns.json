@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "description": "Reviewable table of Tableau calculation forms and their DAX equivalents. Each entry carries a hand-checked example; tests/test_pattern_library.py evaluates every entry with the parity evaluators.",
+  "patterns": [
+    {
+      "id": "SUM_COLUMN",
+      "tableau": "SUM([Sales])",
+      "dax": "SUM('Orders'[Sales])",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Sales=10,5,7",
+      "expected": 22
+    },
+    {
+      "id": "COUNTD_TO_DISTINCTCOUNT",
+      "tableau": "COUNTD([Customer ID])",
+      "dax": "DISTINCTCOUNTNOBLANK('Orders'[Customer ID])",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Customer ID=a,a,b",
+      "expected": 2
+    },
+    {
+      "id": "RATIO_OF_SUMS",
+      "tableau": "SUM([Sales]) / SUM([Quantity])",
+      "dax": "DIVIDE(SUM('Orders'[Sales]), SUM('Orders'[Quantity]))",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Sales=10,5,7;Quantity=2,1,4",
+      "expected": "22/7"
+    },
+    {
+      "id": "GRAND_TOTAL_LOD",
+      "tableau": "{FIXED : SUM([Sales])}",
+      "dax": "SUM('Orders'[Sales])",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Sales=10,5,7",
+      "expected": 22
+    },
+    {
+      "id": "CONDITIONAL_SUM_ELSE_ZERO",
+      "tableau": "SUM(IF [Profit] < 0 THEN [Profit] ELSE 0 END)",
+      "dax": "SUMX('Orders', IF('Orders'[Profit] < 0, 'Orders'[Profit], 0))",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Profit=-3,4,1",
+      "expected": -3
+    },
+    {
+      "id": "DIMENSIONAL_FIXED_LOD",
+      "tableau": "{FIXED [Customer ID] : SUM([Sales])}",
+      "dax": "CALCULATE(SUM('Orders'[Sales]), ALLEXCEPT('Orders', 'Orders'[Customer ID]))",
+      "status": "NEEDS_REVIEW",
+      "rows": "",
+      "expected": null,
+      "note": "Tableau side is refused by the evaluator (dimensional scope). Not confirmed by any check until the Tableau side is computed."
+    },
+    {
+      "id": "DATA_COLUMN_SELECTEDVALUE",
+      "tableau": "IF YEAR([Order Date]) = 2023 THEN [Customer ID] END",
+      "dax": "SELECTEDVALUE('Orders'[Customer ID])",
+      "status": "FORBIDDEN",
+      "rows": "",
+      "expected": null,
+      "note": "Row-level value with no aggregate. Returns one value or blank in a visual. Must be withheld, never translated as a measure."
+    },
+    {
+      "id": "PERIOD_CONDITIONAL_SUM",
+      "tableau": "SUM(IF YEAR([Order Date]) = 2023 THEN [Sales] END)",
+      "dax": "CALCULATE(SUM('Orders'[Sales]), FILTER('Orders', YEAR('Orders'[Order Date]) = 2023))",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Order Date=2022-03-01,2023-05-01,2023-06-01;Sales=10,5,7",
+      "expected": 12,
+      "note": "The year is a literal here. A parameter-driven year uses SELECTEDVALUE on the parameter table."
+    },
+    {
+      "id": "CONDITIONAL_COUNTD_RATIO",
+      "tableau": "COUNTD(IF [Profit] < 0 THEN [Order ID] END) / COUNTD([Order ID])",
+      "dax": "DIVIDE(CALCULATE(DISTINCTCOUNTNOBLANK('Orders'[Order ID]), FILTER('Orders', 'Orders'[Profit] < 0)), DISTINCTCOUNTNOBLANK('Orders'[Order ID]))",
+      "status": "TABLEAU_SIDE_CHECKED",
+      "rows": "Profit=-3,4,1;Order ID=1,2,2",
+      "expected": "1/2",
+      "note": "Conditional distinct count. A zero denominator is handled by DIVIDE with an alternative value."
+    }
+  ]
+}

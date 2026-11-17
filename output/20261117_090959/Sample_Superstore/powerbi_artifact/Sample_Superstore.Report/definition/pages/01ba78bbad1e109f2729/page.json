@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "01ba78bbad1e109f2729",
+  "displayName": "Sample SuperStore Dashboard",
+  "displayOption": "FitToPage",
+  "height": 960,
+  "width": 1280
+}

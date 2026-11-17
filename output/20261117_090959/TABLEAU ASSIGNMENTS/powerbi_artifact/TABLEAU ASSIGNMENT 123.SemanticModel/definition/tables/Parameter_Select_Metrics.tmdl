@@ -1,0 +1,21 @@
+table Parameter_Select_Metrics
+	lineageTag: 3042f2f7-5d50-4e7c-8460-bb91006c0810
+
+	column Value
+		dataType: string
+		lineageTag: accf45ca-7b53-4a28-a345-73008667c413
+		summarizeBy: none
+		sourceColumn: "Value"
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Parameter_Select_Metrics_Partition = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Value"}, {{"Sales"}, {"Profit"}, {"Orders"}}),
+			    Typed = Table.TransformColumnTypes(Source, {{"Value", type text}})
+			in
+			    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "1ba47ff8874f2533d5f3",
+  "position": {
+    "x": 24.0,
+    "y": 2072.0,
+    "z": 13,
+    "height": 216.0,
+    "width": 1232.0,
+    "tabOrder": 13
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Min/Max Profit  -  REVIEW_ONLY_WINDOW_EXTREMA"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Axis: 'Orders'[Order Date__TableauMonthOfYear]"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "NOT converted into the model. Check values against Tableau before adopting this DAX."
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Check: Validate Tableau partition, sort, date grain, and filter-order semantics"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "VAR __Value = [CY Profit]"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "VAR __Maximum = MAXX(ALLSELECTED('Orders'[Order Date__TableauMonthOfYear]), CALCULATE([CY Profit]))"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "VAR __Minimum = MINX(ALLSELECTED('Orders'[Order Date__TableauMonthOfYear]), CALCULATE([CY Profit]))"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "RETURN IF(__Value = __Maximum || __Value = __Minimum, __Value, BLANK())"
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " "
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

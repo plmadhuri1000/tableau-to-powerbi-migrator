@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "2508194c81f72ff2aff2",
+  "position": {
+    "x": 24.0,
+    "y": 24.0,
+    "z": 0,
+    "height": 300.0,
+    "width": 604.0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "top_accounts.csv"
+                    }
+                  },
+                  "Property": "account_type"
+                }
+              },
+              "queryRef": "top_accounts.csv.account_type",
+              "nativeQueryRef": "account_type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "top_accounts.csv"
+                    }
+                  },
+                  "Property": "risk_profile"
+                }
+              },
+              "queryRef": "top_accounts.csv.risk_profile",
+              "nativeQueryRef": "risk_profile"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "top_accounts.csv"
+                        }
+                      },
+                      "Property": "fraud_count"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(top_accounts.csv.fraud_count)",
+              "nativeQueryRef": "Sum of fraud_count"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "top_accounts.csv"
+                    }
+                  },
+                  "Property": "TableauCOUNTD_fa8f906f7c9f"
+                }
+              },
+              "queryRef": "top_accounts.csv.TableauCOUNTD_fa8f906f7c9f",
+              "nativeQueryRef": "TableauCOUNTD_fa8f906f7c9f"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PREVIEW - REVIEW REQUIRED | Accounts Risk'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V001"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Accounts Risk"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "true"
+    }
+  ]
+}

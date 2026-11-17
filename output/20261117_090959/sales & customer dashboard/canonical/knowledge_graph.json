@@ -1,0 +1,3931 @@
+{
+  "schema_version": "1.3",
+  "graph_type": "tableau_migration_knowledge_graph",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "sales & customer dashboard.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "canonical_schema_version": "1.4",
+  "statistics": {
+    "node_count": 92,
+    "edge_count": 395,
+    "node_types": {
+      "workbook": 1,
+      "datasource": 1,
+      "physical_object": 4,
+      "field": 24,
+      "calculation": 44,
+      "source_relationship": 3,
+      "parameter": 1,
+      "worksheet": 12,
+      "dashboard": 2
+    },
+    "relationships": {
+      "CONTAINS": 16,
+      "HAS_PHYSICAL_OBJECT": 4,
+      "HAS_FIELD": 24,
+      "HAS_BOUND_FIELD": 24,
+      "HAS_CALCULATION": 44,
+      "HAS_SOURCE_RELATIONSHIP": 3,
+      "FIRST_ENDPOINT": 3,
+      "SECOND_ENDPOINT": 3,
+      "FIRST_RELATIONSHIP_FIELD": 3,
+      "SECOND_RELATIONSHIP_FIELD": 3,
+      "DEPENDS_ON": 39,
+      "REFERENCES_FIELD": 22,
+      "REFERENCES_PARAMETER": 12,
+      "USES_PARAMETER": 12,
+      "USES": 170,
+      "CONTAINS_WORKSHEET": 13
+    }
+  },
+  "diagnostics": {
+    "formula_reference_occurrences": 111,
+    "resolved_formula_reference_count": 111,
+    "unresolved_formula_reference_count": 0,
+    "ambiguous_formula_reference_count": 0,
+    "self_reference_count": 0,
+    "unresolved_worksheet_dependency_count": 0,
+    "ambiguous_worksheet_dependency_count": 0,
+    "physical_bound_field_count": 24,
+    "unresolved_physical_field_binding_count": 0,
+    "source_relationship_count": 3,
+    "resolved_source_relationship_count": 3,
+    "unresolved_source_relationship_count": 0,
+    "unresolved_formula_references": [],
+    "ambiguous_formula_references": [],
+    "self_references": [],
+    "unresolved_worksheet_dependencies": [],
+    "ambiguous_worksheet_dependencies": [],
+    "unresolved_physical_field_bindings": [],
+    "unresolved_source_relationships": [],
+    "quality_status": "PASS",
+    "warnings": []
+  },
+  "nodes": [
+    {
+      "id": "sales dashboard::workbook::sales dashboard",
+      "type": "workbook",
+      "name": "sales dashboard"
+    },
+    {
+      "id": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "type": "datasource",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "name": "Sales DataSource"
+    },
+    {
+      "id": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "type": "physical_object",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "name": "Customers",
+      "relation_type": "table",
+      "relation_name": "Customers.csv",
+      "physical_table": "[Customers#csv]",
+      "connection_id": "textscan.09g44aj0jn9cc31abarar1h4i9ud",
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "Customer ID",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "Customer Name",
+          "datatype": "string",
+          "ordinal": "1"
+        }
+      ]
+    },
+    {
+      "id": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "type": "physical_object",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "name": "Location",
+      "relation_type": "table",
+      "relation_name": "Location.csv",
+      "physical_table": "[Location#csv]",
+      "connection_id": "textscan.09g44aj0jn9cc31abarar1h4i9ud",
+      "column_count": 5,
+      "columns": [
+        {
+          "name": "Postal Code",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "City",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "State",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "Region",
+          "datatype": "string",
+          "ordinal": "3"
+        },
+        {
+          "name": "Country/Region",
+          "datatype": "string",
+          "ordinal": "4"
+        }
+      ]
+    },
+    {
+      "id": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "type": "physical_object",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "name": "Orders",
+      "relation_type": "table",
+      "relation_name": "Orders.csv",
+      "physical_table": "[Orders#csv]",
+      "connection_id": "textscan.09g44aj0jn9cc31abarar1h4i9ud",
+      "column_count": 13,
+      "columns": [
+        {
+          "name": "Row ID",
+          "datatype": "integer",
+          "ordinal": "0"
+        },
+        {
+          "name": "Order ID",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "Order Date",
+          "datatype": "date",
+          "ordinal": "2"
+        },
+        {
+          "name": "Ship Date",
+          "datatype": "date",
+          "ordinal": "3"
+        },
+        {
+          "name": "Ship Mode",
+          "datatype": "string",
+          "ordinal": "4"
+        },
+        {
+          "name": "Customer ID",
+          "datatype": "string",
+          "ordinal": "5"
+        },
+        {
+          "name": "Segment",
+          "datatype": "string",
+          "ordinal": "6"
+        },
+        {
+          "name": "Postal Code",
+          "datatype": "integer",
+          "ordinal": "7"
+        },
+        {
+          "name": "Product ID",
+          "datatype": "string",
+          "ordinal": "8"
+        },
+        {
+          "name": "Sales",
+          "datatype": "real",
+          "ordinal": "9"
+        },
+        {
+          "name": "Quantity",
+          "datatype": "integer",
+          "ordinal": "10"
+        },
+        {
+          "name": "Discount",
+          "datatype": "real",
+          "ordinal": "11"
+        },
+        {
+          "name": "Profit",
+          "datatype": "real",
+          "ordinal": "12"
+        }
+      ]
+    },
+    {
+      "id": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "type": "physical_object",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "name": "Products",
+      "relation_type": "table",
+      "relation_name": "Products.csv",
+      "physical_table": "[Products#csv]",
+      "connection_id": "textscan.09g44aj0jn9cc31abarar1h4i9ud",
+      "column_count": 4,
+      "columns": [
+        {
+          "name": "Product ID",
+          "datatype": "string",
+          "ordinal": "0"
+        },
+        {
+          "name": "Category",
+          "datatype": "string",
+          "ordinal": "1"
+        },
+        {
+          "name": "Sub-Category",
+          "datatype": "string",
+          "ordinal": "2"
+        },
+        {
+          "name": "Product Name",
+          "datatype": "string",
+          "ordinal": "3"
+        }
+      ]
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Row ID]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Row ID]",
+      "name": "[Row ID]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Row ID",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Order ID]",
+      "name": "Order ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Order ID",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Order Date]",
+      "name": "[Order Date]",
+      "datatype": "date",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Order Date",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Date]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Ship Date]",
+      "name": "Ship Date",
+      "datatype": "date",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Date",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Mode]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Ship Mode]",
+      "name": "Ship Mode",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Ship Mode",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Customer ID]",
+      "name": "Customer ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Customer ID",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Segment]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Segment]",
+      "name": "Segment",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Segment",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Postal Code]",
+      "name": "[Postal Code]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Postal Code",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Product ID]",
+      "name": "Product ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Product ID",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Sales]",
+      "name": "Sales",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Sales",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Quantity]",
+      "name": "Quantity",
+      "datatype": "integer",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Quantity",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Discount]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Discount]",
+      "name": "Discount",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Discount",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Profit]",
+      "name": "Profit",
+      "datatype": "real",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "source_object_name": "Orders",
+      "remote_name": "Profit",
+      "parent_name": "[Orders.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID (Customers.csv)]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Customer ID (Customers.csv)]",
+      "name": "Customer ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "source_object_name": "Customers",
+      "remote_name": "Customer ID",
+      "parent_name": "[Customers.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer Name]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Customer Name]",
+      "name": "Customer Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "source_object_name": "Customers",
+      "remote_name": "Customer Name",
+      "parent_name": "[Customers.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code (Location.csv)]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Postal Code (Location.csv)]",
+      "name": "[Postal Code (Location.csv)]",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "source_object_name": "Location",
+      "remote_name": "Postal Code",
+      "parent_name": "[Location.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[City]",
+      "name": "[City]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "source_object_name": "Location",
+      "remote_name": "City",
+      "parent_name": "[Location.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[State]",
+      "name": "[State]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "source_object_name": "Location",
+      "remote_name": "State",
+      "parent_name": "[Location.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Region]",
+      "name": "[Region]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "source_object_name": "Location",
+      "remote_name": "Region",
+      "parent_name": "[Location.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Country/Region]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Country/Region]",
+      "name": "[Country/Region]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "source_object_name": "Location",
+      "remote_name": "Country/Region",
+      "parent_name": "[Location.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID (Products.csv)]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Product ID (Products.csv)]",
+      "name": "Product ID",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "source_object_name": "Products",
+      "remote_name": "Product ID",
+      "parent_name": "[Products.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Category]",
+      "name": "Category",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "source_object_name": "Products",
+      "remote_name": "Category",
+      "parent_name": "[Products.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Sub-Category]",
+      "name": "[Sub-Category]",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "source_object_name": "Products",
+      "remote_name": "Sub-Category",
+      "parent_name": "[Products.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product Name]",
+      "type": "field",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Product Name]",
+      "name": "Product Name",
+      "datatype": "string",
+      "role": null,
+      "physical_binding_status": "BOUND",
+      "source_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "source_object_name": "Products",
+      "remote_name": "Product Name",
+      "parent_name": "[Products.csv]",
+      "family": null
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[% Diff Profit (copy)_972777526803165192]",
+      "name": "% Diff Quantity",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Calculation_972777526802472966]) - SUM([CY Quantity (copy)_972777526802776071]))\r\n/ \r\nSUM([CY Quantity (copy)_972777526802776071])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[% Diff Sales (copy)_721420373243650064]",
+      "name": "% Diff Orders",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(COUNTD([Calculation_721420373198422021]) - COUNTD([CY Orders (copy)_721420373200605190]))/COUNTD([CY Orders (copy)_721420373200605190])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[% Diff Sales (copy)_972777526774366210]",
+      "name": "% Diff Profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Calculation_972777526772211712]) - SUM([CY Profit (copy)_972777526772686849]))\r\n/ \r\nSUM([CY Profit (copy)_972777526772686849])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Customers (copy)_721420373194637313]",
+      "name": "PY Customers ",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Customer ID]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Orders (copy)_721420373200605190]",
+      "name": "PY Orders ",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Order ID]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Profit (copy)_972777526772686849]",
+      "name": "PY Profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Profit]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Quantity (copy)_972777526802776071]",
+      "name": "PY Quantity",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Quantity]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Sales (copy)_1007398948515676161]",
+      "name": "PY Sales ",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1]-1 THEN [Sales]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[CY Sales per Customer (copy)_721420373195313155]",
+      "name": "PY Sales per Customer",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([CY Sales (copy)_1007398948515676161]) / COUNTD([CY Customers (copy)_721420373194637313])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948514668544]",
+      "name": "CY Sales",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Sales]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948516696066]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948516696066]",
+      "name": "Order Date (Year)",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "YEAR([Order Date])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948519219203]",
+      "name": "% Diff Sales",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(SUM([Calculation_1007398948514668544]) - SUM([CY Sales (copy)_1007398948515676161]))/SUM([CY Sales (copy)_1007398948515676161])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948535025668]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948535025668]",
+      "name": "Min/Max Sales",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF  SUM([Calculation_1007398948514668544]) = WINDOW_MAX(SUM([Calculation_1007398948514668544]))\r\nTHEN SUM([Calculation_1007398948514668544])\r\nELSEIF  SUM([Calculation_1007398948514668544]) = WINDOW_MIN(SUM([Calculation_1007398948514668544]))\r\nTHEN SUM([Calculation_1007398948514668544])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948541779975]",
+      "name": "Current Year",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[Parameters].[Parameter 1]"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153684594688]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_650770153684594688]",
+      "name": "KPI CY Less PY",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF SUM([Calculation_1007398948514668544]) < SUM([CY Sales (copy)_1007398948515676161]) THEN  ' ⬤ '\r\nELSE ''\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153708335105]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_650770153708335105]",
+      "name": "KPI Sales Avg",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF SUM([Calculation_1007398948514668544]) > WINDOW_AVG(SUM([Calculation_1007398948514668544])) THEN 'Above'\r\nELSE 'Below'\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373194264576]",
+      "name": "CY Customers",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Customer ID]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373194977282]",
+      "name": "CY Sales per Customer",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "SUM([Calculation_1007398948514668544])  / COUNTD([Calculation_721420373194264576])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373198422021]",
+      "name": "CY Orders",
+      "datatype": "string",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Order ID]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373205065735]",
+      "name": "% Diff Customers",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "(COUNTD([Calculation_721420373194264576]) - COUNTD([CY Customers (copy)_721420373194637313])) / COUNTD([CY Customers (copy)_721420373194637313])"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373208702987]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373208702987]",
+      "name": "Min/Max Orders",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF COUNTD([Calculation_721420373198422021]) = WINDOW_MAX(COUNTD([Calculation_721420373198422021]))\r\nTHEN COUNTD([Calculation_721420373198422021])\r\nELSEIF COUNTD([Calculation_721420373198422021]) = WINDOW_MIN(COUNTD([Calculation_721420373198422021]))\r\nTHEN COUNTD([Calculation_721420373198422021])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373235511308]",
+      "name": "% Diff Sales per Customer",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "([Calculation_721420373194977282] - [CY Sales per Customer (copy)_721420373195313155]) / [CY Sales per Customer (copy)_721420373195313155]"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373254098963]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373254098963]",
+      "name": "Nr. of Orders per Customers",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{ FIXED [Calculation_721420373194264576]:COUNTD([Calculation_721420373198422021]) }"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526772211712]",
+      "name": "CY Profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Profit]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526802472966]",
+      "name": "CY Quantity",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF YEAR([Order Date]) = [Parameters].[Parameter 1] THEN [Quantity]\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526815907852]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526815907852]",
+      "name": "Min/Max Quantity",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF SUM([Calculation_972777526802472966]) = WINDOW_MAX(SUM([Calculation_972777526802472966])) THEN\r\n    SUM([Calculation_972777526802472966])\r\nELSEIF SUM([Calculation_972777526802472966]) = WINDOW_MIN(SUM([Calculation_972777526802472966])) THEN\r\n    SUM([Calculation_972777526802472966])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Current Year (copy)_1007398948541964296]",
+      "name": "Previous Year ",
+      "datatype": "integer",
+      "role": "dimension",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "[Parameters].[Parameter 1]-1"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[KPI Sales Avg (copy)_650770153709445122]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[KPI Sales Avg (copy)_650770153709445122]",
+      "name": "KPI Profit Avg ",
+      "datatype": "string",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF SUM([Calculation_972777526772211712]) > WINDOW_AVG(SUM([Calculation_972777526772211712])) THEN 'Above'\r\nELSE 'Below'\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Customers (copy)_721420373237055503]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Min/Max Customers (copy)_721420373237055503]",
+      "name": "Min/Max Sales per Customers",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF ([Calculation_721420373194977282]) = WINDOW_MAX([Calculation_721420373194977282])\r\nTHEN ([Calculation_721420373194977282])\r\nELSEIF ([Calculation_721420373194977282]) = WINDOW_MIN([Calculation_721420373194977282])\r\nTHEN ([Calculation_721420373194977282])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Orders (copy)_721420373273571353]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Min/Max Orders (copy)_721420373273571353]",
+      "name": "Min/Max Customers",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF COUNTD([Calculation_721420373194264576]) = WINDOW_MAX(COUNTD([Calculation_721420373194264576]))\r\nTHEN COUNTD([Calculation_721420373194264576])\r\nELSEIF COUNTD([Calculation_721420373194264576]) = WINDOW_MIN(COUNTD([Calculation_721420373194264576]))\r\nTHEN COUNTD([Calculation_721420373194264576])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Sales (copy)_972777526779850755]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Min/Max Sales (copy)_972777526779850755]",
+      "name": "Min/Max Profit",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "IF  SUM([Calculation_972777526772211712]) = WINDOW_MAX(SUM([Calculation_972777526772211712]))\r\nTHEN SUM([Calculation_972777526772211712])\r\nELSEIF  SUM([Calculation_972777526772211712]) = WINDOW_MIN(SUM([Calculation_972777526772211712]))\r\nTHEN SUM([Calculation_972777526772211712])\r\nEND"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373206761480]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373206761480]",
+      "name": "{COUNTD([CY Customers])}",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{COUNTD([Calculation_721420373194264576])}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373207134218]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373207134218]",
+      "name": "{[% Diff Customers]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[Calculation_721420373205065735]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244915729]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373244915729]",
+      "name": "{COUNTD([CY Orders])}",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{COUNTD([Calculation_721420373198422021])}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244952594]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373244952594]",
+      "name": "{[% Diff Orders]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[% Diff Sales (copy)_721420373243650064]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781763588]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526781763588]",
+      "name": "{SUM([CY Profit])}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{SUM([Calculation_972777526772211712])}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781886469]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526781886469]",
+      "name": "{[% Diff Profit]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[% Diff Sales (copy)_972777526774366210]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806581257]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526806581257]",
+      "name": "{SUM([Quantity])}",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{SUM([Quantity])}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806630410]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_972777526806630410]",
+      "name": "{[% Diff Quantity]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[% Diff Profit (copy)_972777526803165192]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596215817]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948596215817]",
+      "name": "{SUM([CY Sales])}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{SUM([Calculation_1007398948514668544])}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596293642]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_1007398948596293642]",
+      "name": "{[% Diff Sales]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[Calculation_1007398948519219203]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236813837]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373236813837]",
+      "name": "{[CY Sales per Customer]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[Calculation_721420373194977282]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236867086]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373236867086]",
+      "name": "{[% Diff Sales per Customer]}",
+      "datatype": "real",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "{[Calculation_721420373235511308]}"
+    },
+    {
+      "id": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373258252310]",
+      "type": "calculation",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "field_id": "[Calculation_721420373258252310]",
+      "name": "INDEX()",
+      "datatype": "integer",
+      "role": "measure",
+      "physical_binding_status": "UNBOUND",
+      "source_object_id": null,
+      "source_object_name": null,
+      "remote_name": null,
+      "parent_name": null,
+      "family": null,
+      "formula": "INDEX()"
+    },
+    {
+      "id": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "type": "source_relationship",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "relationship_id": "relationship_1",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "first_object_name": "Orders",
+      "second_object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "second_object_name": "Customers",
+      "field_pairs": [
+        {
+          "left_expression": "[Customer ID]",
+          "right_expression": "[Customer ID (Customers.csv)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Customer ID]",
+          "right_expression": "[Customer ID (Customers.csv)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Customer ID]",
+            "field_id": "[Customer ID]",
+            "field_name": "Customer ID",
+            "datatype": "string",
+            "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "source_object_name": "Orders",
+            "physical_column": "Customer ID"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Customer ID (Customers.csv)]",
+            "field_id": "[Customer ID (Customers.csv)]",
+            "field_name": "Customer ID",
+            "datatype": "string",
+            "source_object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+            "source_object_name": "Customers",
+            "physical_column": "Customer ID"
+          },
+          "first_object_field": {
+            "object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "object_name": "Orders",
+            "field_id": "[Customer ID]",
+            "field_name": "Customer ID",
+            "physical_column": "Customer ID",
+            "datatype": "string"
+          },
+          "second_object_field": {
+            "object_id": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+            "object_name": "Customers",
+            "field_id": "[Customer ID (Customers.csv)]",
+            "field_name": "Customer ID",
+            "physical_column": "Customer ID",
+            "datatype": "string"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Customer ID]",
+            "attributes": {
+              "op": "[Customer ID]"
+            }
+          },
+          {
+            "operator": "[Customer ID (Customers.csv)]",
+            "attributes": {
+              "op": "[Customer ID (Customers.csv)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "type": "source_relationship",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "relationship_id": "relationship_2",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "first_object_name": "Orders",
+      "second_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "second_object_name": "Location",
+      "field_pairs": [
+        {
+          "left_expression": "[Postal Code]",
+          "right_expression": "[Postal Code (Location.csv)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Postal Code]",
+          "right_expression": "[Postal Code (Location.csv)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Postal Code]",
+            "field_id": "[Postal Code]",
+            "field_name": "[Postal Code]",
+            "datatype": "integer",
+            "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "source_object_name": "Orders",
+            "physical_column": "Postal Code"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Postal Code (Location.csv)]",
+            "field_id": "[Postal Code (Location.csv)]",
+            "field_name": "[Postal Code (Location.csv)]",
+            "datatype": "integer",
+            "source_object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+            "source_object_name": "Location",
+            "physical_column": "Postal Code"
+          },
+          "first_object_field": {
+            "object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "object_name": "Orders",
+            "field_id": "[Postal Code]",
+            "field_name": "[Postal Code]",
+            "physical_column": "Postal Code",
+            "datatype": "integer"
+          },
+          "second_object_field": {
+            "object_id": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+            "object_name": "Location",
+            "field_id": "[Postal Code (Location.csv)]",
+            "field_name": "[Postal Code (Location.csv)]",
+            "physical_column": "Postal Code",
+            "datatype": "integer"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Postal Code]",
+            "attributes": {
+              "op": "[Postal Code]"
+            }
+          },
+          {
+            "operator": "[Postal Code (Location.csv)]",
+            "attributes": {
+              "op": "[Postal Code (Location.csv)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "type": "source_relationship",
+      "source_id": "federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "relationship_id": "relationship_3",
+      "relationship_status": "SOURCE_DEFINED",
+      "physical_resolution_status": "RESOLVED",
+      "first_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "first_object_name": "Orders",
+      "second_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "second_object_name": "Products",
+      "field_pairs": [
+        {
+          "left_expression": "[Product ID]",
+          "right_expression": "[Product ID (Products.csv)]",
+          "operator": "="
+        }
+      ],
+      "resolved_field_pairs": [
+        {
+          "operator": "=",
+          "left_expression": "[Product ID]",
+          "right_expression": "[Product ID (Products.csv)]",
+          "resolution_status": "RESOLVED",
+          "endpoint_alignment": "DIRECT",
+          "left": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Product ID]",
+            "field_id": "[Product ID]",
+            "field_name": "Product ID",
+            "datatype": "string",
+            "source_object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "source_object_name": "Orders",
+            "physical_column": "Product ID"
+          },
+          "right": {
+            "resolution_status": "RESOLVED",
+            "expression": "[Product ID (Products.csv)]",
+            "field_id": "[Product ID (Products.csv)]",
+            "field_name": "Product ID",
+            "datatype": "string",
+            "source_object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+            "source_object_name": "Products",
+            "physical_column": "Product ID"
+          },
+          "first_object_field": {
+            "object_id": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+            "object_name": "Orders",
+            "field_id": "[Product ID]",
+            "field_name": "Product ID",
+            "physical_column": "Product ID",
+            "datatype": "string"
+          },
+          "second_object_field": {
+            "object_id": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+            "object_name": "Products",
+            "field_id": "[Product ID (Products.csv)]",
+            "field_name": "Product ID",
+            "physical_column": "Product ID",
+            "datatype": "string"
+          }
+        }
+      ],
+      "expression": {
+        "operator": "=",
+        "attributes": {
+          "op": "="
+        },
+        "operands": [
+          {
+            "operator": "[Product ID]",
+            "attributes": {
+              "op": "[Product ID]"
+            }
+          },
+          {
+            "operator": "[Product ID (Products.csv)]",
+            "attributes": {
+              "op": "[Product ID (Products.csv)]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sales dashboard::parameter::[Parameter 1]",
+      "type": "parameter",
+      "parameter_id": "[Parameter 1]",
+      "name": " Select Year",
+      "datatype": "integer",
+      "allowed_values": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "sales dashboard::worksheet::Customer Distribution",
+      "type": "worksheet",
+      "name": "Customer Distribution",
+      "rows": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[ctd:Calculation_721420373194264576:qk]",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[none:Calculation_721420373254098963:ok]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Customers",
+      "type": "worksheet",
+      "name": "KPI Customers",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Min/Max Orders (copy)_721420373273571353:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Line",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Orders",
+      "type": "worksheet",
+      "name": "KPI Orders",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Calculation_721420373208702987:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Profit",
+      "type": "worksheet",
+      "name": "KPI Profit",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Min/Max Sales (copy)_972777526779850755:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Line",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Quantity",
+      "type": "worksheet",
+      "name": "KPI Quantity",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Calculation_972777526815907852:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Line",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Sales",
+      "type": "worksheet",
+      "name": "KPI Sales",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Calculation_1007398948535025668:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Automatic",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "type": "worksheet",
+      "name": "KPI Sales Per Customers",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[Multiple Values] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Min/Max Customers (copy)_721420373237055503:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[mn:Order Date:qk]",
+      "mark_classes": [
+        "Line",
+        "Line",
+        "Circle"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::Legend KPI",
+      "type": "worksheet",
+      "name": "Legend KPI",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::Legend Subcategory",
+      "type": "worksheet",
+      "name": "Legend Subcategory",
+      "rows": null,
+      "columns": null,
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::Subcategory Comparison ",
+      "type": "worksheet",
+      "name": "Subcategory Comparison ",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[none:Sub-Category:nk] / [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Calculation_650770153684594688:nk])",
+      "columns": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[sum:CY Sales (copy)_1007398948515676161:qk] + ([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[sum:Calculation_1007398948514668544:qk] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[sum:Calculation_972777526772211712:qk]))",
+      "mark_classes": [
+        "Bar",
+        "Bar",
+        "Bar",
+        "Bar"
+      ],
+      "filter_count": 1
+    },
+    {
+      "id": "sales dashboard::worksheet::Top Customers",
+      "type": "worksheet",
+      "name": "Top Customers",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[usr:Calculation_721420373258252310:ok] / ([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[none:Customer Name:nk] / [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[max:Order Date:ok]))",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[:Measure Names]",
+      "mark_classes": [
+        "Automatic"
+      ],
+      "filter_count": 2
+    },
+    {
+      "id": "sales dashboard::worksheet::Weekly Trends",
+      "type": "worksheet",
+      "name": "Weekly Trends",
+      "rows": "([federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[sum:Calculation_1007398948514668544:qk] + [federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[sum:Calculation_972777526772211712:qk])",
+      "columns": "[federated.1e3oq1o09fs8m91ce4pfc0u9ez06].[wk:Order Date:qk]",
+      "mark_classes": [
+        "Automatic",
+        "Automatic",
+        "Automatic"
+      ],
+      "filter_count": 0
+    },
+    {
+      "id": "sales dashboard::dashboard::Customer Dashboard",
+      "type": "dashboard",
+      "name": "Customer Dashboard"
+    },
+    {
+      "id": "sales dashboard::dashboard::Sales Dashboard",
+      "type": "dashboard",
+      "name": "Sales Dashboard"
+    }
+  ],
+  "edges": [
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "relationship": "HAS_PHYSICAL_OBJECT"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Row ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Row ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Row ID",
+        "tableau_field_id": "[Row ID]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order ID",
+        "tableau_field_id": "[Order ID]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Order Date",
+        "tableau_field_id": "[Order Date]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Date]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Date]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Date",
+        "tableau_field_id": "[Ship Date]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Mode]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Ship Mode]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Ship Mode",
+        "tableau_field_id": "[Ship Mode]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer ID",
+        "tableau_field_id": "[Customer ID]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Segment]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Segment]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Segment",
+        "tableau_field_id": "[Segment]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Postal Code",
+        "tableau_field_id": "[Postal Code]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product ID",
+        "tableau_field_id": "[Product ID]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sales",
+        "tableau_field_id": "[Sales]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Quantity",
+        "tableau_field_id": "[Quantity]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Discount]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Discount]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Discount",
+        "tableau_field_id": "[Discount]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Profit",
+        "tableau_field_id": "[Profit]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID (Customers.csv)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID (Customers.csv)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer ID",
+        "tableau_field_id": "[Customer ID (Customers.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Customer Name",
+        "tableau_field_id": "[Customer Name]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code (Location.csv)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code (Location.csv)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Postal Code",
+        "tableau_field_id": "[Postal Code (Location.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "City",
+        "tableau_field_id": "[City]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "State",
+        "tableau_field_id": "[State]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Region",
+        "tableau_field_id": "[Region]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Country/Region]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Country/Region]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Country/Region",
+        "tableau_field_id": "[Country/Region]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID (Products.csv)]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID (Products.csv)]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product ID",
+        "tableau_field_id": "[Product ID (Products.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Category",
+        "tableau_field_id": "[Category]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Sub-Category",
+        "tableau_field_id": "[Sub-Category]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product Name]",
+      "relationship": "HAS_FIELD"
+    },
+    {
+      "from": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product Name]",
+      "relationship": "HAS_BOUND_FIELD",
+      "evidence": {
+        "physical_column": "Product Name",
+        "tableau_field_id": "[Product Name]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948516696066]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948535025668]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153684594688]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153708335105]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373208702987]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373254098963]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526815907852]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[KPI Sales Avg (copy)_650770153709445122]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Customers (copy)_721420373237055503]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Orders (copy)_721420373273571353]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Sales (copy)_972777526779850755]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373206761480]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373207134218]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244915729]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244952594]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781763588]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781886469]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806581257]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806630410]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596215817]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596293642]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236813837]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236867086]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373258252310]",
+      "relationship": "HAS_CALCULATION"
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Customer ID]",
+        "right_expression": "[Customer ID (Customers.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_1",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID (Customers.csv)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Customer ID]",
+        "right_expression": "[Customer ID (Customers.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Postal Code]",
+        "right_expression": "[Postal Code (Location.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_2",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Postal Code (Location.csv)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Postal Code]",
+        "right_expression": "[Postal Code (Location.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::datasource::federated.1e3oq1o09fs8m91ce4pfc0u9ez06",
+      "to": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "relationship": "HAS_SOURCE_RELATIONSHIP"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+      "relationship": "FIRST_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "to": "sales dashboard::physical_object::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::Products.csv_027981E28B6845B5AE439356B34FCDF3",
+      "relationship": "SECOND_ENDPOINT"
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID]",
+      "relationship": "FIRST_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Product ID]",
+        "right_expression": "[Product ID (Products.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::source_relationship::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::relationship_3",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Product ID (Products.csv)]",
+      "relationship": "SECOND_RELATIONSHIP_FIELD",
+      "evidence": {
+        "pair_index": 1,
+        "operator": "=",
+        "endpoint_alignment": "DIRECT",
+        "left_expression": "[Product ID]",
+        "right_expression": "[Product ID (Products.csv)]"
+      }
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526802472966]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Quantity (copy)_972777526802776071]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373198422021]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Orders (copy)_721420373200605190]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526772211712]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Profit (copy)_972777526772686849]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Customer ID]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Sales (copy)_1007398948515676161]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Customers (copy)_721420373194637313]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Sales]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948516696066]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Sales (copy)_1007398948515676161]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948535025668]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153684594688]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153684594688]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Sales (copy)_1007398948515676161]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153708335105]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Customer ID]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194264576]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order ID]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194264576]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Customers (copy)_721420373194637313]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373208702987]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373198422021]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194977282]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[CY Sales per Customer (copy)_721420373195313155]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373254098963]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194264576]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373254098963]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373198422021]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Profit]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Order Date]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526815907852]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526802472966]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "REFERENCES_PARAMETER",
+      "evidence": "[Parameters].[Parameter 1]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[KPI Sales Avg (copy)_650770153709445122]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526772211712]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Customers (copy)_721420373237055503]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194977282]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Orders (copy)_721420373273571353]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194264576]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Sales (copy)_972777526779850755]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526772211712]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373206761480]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194264576]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373207134218]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373205065735]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244915729]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373198422021]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244952594]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[% Diff Sales (copy)_721420373243650064]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781763588]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_972777526772211712]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781886469]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[% Diff Sales (copy)_972777526774366210]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806581257]",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "REFERENCES_FIELD",
+      "evidence": "[Quantity]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806630410]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[% Diff Profit (copy)_972777526803165192]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596215817]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948514668544]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596293642]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_1007398948519219203]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236813837]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373194977282]"
+    },
+    {
+      "from": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236867086]",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "relationship": "DEPENDS_ON",
+      "evidence": "[Calculation_721420373235511308]"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Customer Distribution",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373254098963]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Customer Distribution",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Customers",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373205065735]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373206761480]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373207134218]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373208702987]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Orders (copy)_721420373273571353]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Orders",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_721420373243650064]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Orders (copy)_721420373200605190]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373208702987]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244915729]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373244952594]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Orders",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Profit",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Sales (copy)_972777526774366210]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Profit (copy)_972777526772686849]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781763588]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526781886469]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Sales (copy)_972777526779850755]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Profit",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Quantity",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[% Diff Profit (copy)_972777526803165192]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Quantity (copy)_972777526802776071]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806581257]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526806630410]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526815907852]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Quantity",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Sales",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948535025668]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596215817]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948596293642]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526802472966]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526815907852]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Quantity]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Customers (copy)_721420373194637313]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales per Customer (copy)_721420373195313155]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194264576]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373194977282]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373235511308]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236813837]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373236867086]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Min/Max Customers (copy)_721420373237055503]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Legend KPI",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend KPI",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Legend Subcategory",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Legend Subcategory",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Subcategory Comparison ",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[CY Sales (copy)_1007398948515676161]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948519219203]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153684594688]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Current Year (copy)_1007398948541964296]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Subcategory Comparison ",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Top Customers",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373198422021]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_721420373258252310]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Customer Name]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order ID]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Top Customers",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::worksheet::Weekly Trends",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::parameter::[Parameter 1]",
+      "relationship": "USES_PARAMETER"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948514668544]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_1007398948541779975]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_650770153708335105]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Calculation_972777526772211712]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[City]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::calculation::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[KPI Sales Avg (copy)_650770153709445122]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Order Date]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Profit]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Region]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sales]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[State]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::worksheet::Weekly Trends",
+      "to": "sales dashboard::field::federated.1e3oq1o09fs8m91ce4pfc0u9ez06::[Sub-Category]",
+      "relationship": "USES"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::dashboard::Customer Dashboard",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::Customer Distribution",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::KPI Customers",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::KPI Orders",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::KPI Sales Per Customers",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::Legend KPI",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Customer Dashboard",
+      "to": "sales dashboard::worksheet::Top Customers",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::workbook::sales dashboard",
+      "to": "sales dashboard::dashboard::Sales Dashboard",
+      "relationship": "CONTAINS"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::KPI Profit",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::KPI Quantity",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::KPI Sales",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::Legend KPI",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::Legend Subcategory",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::Subcategory Comparison ",
+      "relationship": "CONTAINS_WORKSHEET"
+    },
+    {
+      "from": "sales dashboard::dashboard::Sales Dashboard",
+      "to": "sales dashboard::worksheet::Weekly Trends",
+      "relationship": "CONTAINS_WORKSHEET"
+    }
+  ]
+}

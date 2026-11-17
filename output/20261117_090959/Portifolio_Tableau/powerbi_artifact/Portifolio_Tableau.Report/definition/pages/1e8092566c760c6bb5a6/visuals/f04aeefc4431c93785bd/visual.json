@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "f04aeefc4431c93785bd",
+  "position": {
+    "x": 6.4,
+    "y": 1044.90243,
+    "z": 2000,
+    "height": 22.097569999999905,
+    "width": 1267.2,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#8a8a8a"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

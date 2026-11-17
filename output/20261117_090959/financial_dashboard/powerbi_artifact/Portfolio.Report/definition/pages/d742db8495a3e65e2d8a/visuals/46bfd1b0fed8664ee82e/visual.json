@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "46bfd1b0fed8664ee82e",
+  "position": {
+    "x": 659.4304,
+    "y": 103.86696,
+    "z": 2000,
+    "height": 36.65837,
+    "width": 104.9984,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "TXNS",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#ffffff",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "Transactions",
+                    "textStyle": {
+                      "fontSize": "8pt",
+                      "color": "#d4d4d4",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

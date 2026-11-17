@@ -1,0 +1,15 @@
+﻿run_id,workbook,object_type,source_object,target_object,status,authorship,python_validation_or_promotion,review_required,details
+20261117_090959,HR Data,calculation,Age (bin),Age (bin),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,HR Data,calculation,Attrition Count,Attrition Count,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,HR Data,calculation,Attrition Count (2),Attrition Count (2),Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,HR Data,calculation,MIN(1),,Not converted,not converted,-,false,no candidate DAX was produced; the candidate DAX failed validation
+20261117_090959,HR Data,calculation,Attrition Rate,Attrition Rate,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,HR Data,calculation,Active Employees,Active Employees,Converted - trusted,AI,deterministic validator,false,-
+20261117_090959,HR Data,worksheet,Attrition Rate by Gender For Different Age Group,Pie chart,Suppressed,not generated,,false,MIN(1) (no safe DAX could be generated for it)
+20261117_090959,HR Data,worksheet,Attrition by Gender,Clustered bar chart,Generated,unrecorded,,true,
+20261117_090959,HR Data,worksheet,Department Wise Attrition,Pie chart,Generated,unrecorded,,false,
+20261117_090959,HR Data,worksheet,Education Field Wise Attrition,Clustered bar chart,Generated,unrecorded,,false,
+20261117_090959,HR Data,worksheet,Job Satisfaction Rating,Matrix,Generated,unrecorded,,false,
+20261117_090959,HR Data,worksheet,KPI,None,Suppressed,not generated,,true,
+20261117_090959,HR Data,worksheet,No. Of Employee By Age Group,Clustered column chart,Generated,unrecorded,,false,
+20261117_090959,HR Data,worksheet,kpi,Table,Generated,unrecorded,,false,

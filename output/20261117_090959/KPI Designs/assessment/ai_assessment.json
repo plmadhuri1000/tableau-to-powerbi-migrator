@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.2",
+  "assessment_type": "ai_migration_assessment_enrichment",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment",
+  "rule_based_score_modified": false,
+  "workbooks": [
+    {
+      "workbook_name": "KPI Designs",
+      "summary": "The deterministic assessment reports score 4.5, classification RED, and recommendation Manual redesign recommended; these remain the official result. The workbook contains 1 datasource, 1 physical object ([Orders$]), 304 fields, 282 calculations, 57 worksheets, and 17 dashboards. The Knowledge Graph is AVAILABLE with quality WARN. This is a static assessment, not evidence that a migration has been validated.",
+      "migration_risks": [
+        "High migration complexity is supported by 282 calculations, 57 worksheets, 17 dashboards, 59 worksheet filters, and 114 dashboard worksheet placements.",
+        "Preserve all source-facing dashboard and worksheet names exactly, including capitalization, spaces, and trailing spaces; examples include \"KPI Design\", \"Sheet 123\", and \"Profit Ratio Delta KPI \".",
+        "No target runtime, numerical parity, or functioning visual migration has been validated by the supplied evidence."
+      ],
+      "calculation_risks": [
+        "Fifteen LOD calculations, including nested FIXED expressions, require careful DAX evaluation-context translation and semantic comparison.",
+        "Nineteen table calculations use functions such as INDEX, LAST, RUNNING_SUM, LOOKUP, FIRST, and WINDOW_MAX; their results depend on partitioning and addressing that must be established per worksheet.",
+        "Twenty-two parameter-driven calculations and 49 date calculations make date boundaries, parameter behavior, and filter interactions important validation points.",
+        "The dependency graph contains 244 calculation dependencies across 179 calculations, with maximum dependency depth 4. Translation errors in shared dependencies can propagate to downstream calculations and worksheets.",
+        "High-impact calculations include Date | TF (40 worksheets, 12 dashboards), Recent Full Month (31 worksheets, 16 dashboards), and Last Year Full Month (22 worksheets, 14 dashboards). High impact indicates broader downstream consequences, not that these calculations are incorrect or non-migratable.",
+        "Spatial calculations buffer and point use MAKEPOINT and BUFFER; assess target visual and spatial-function support and verify coordinate semantics before translating.",
+        "Distinct counts, nested aggregations, null-producing conditionals, and ratio calculations need explicit semantic and edge-case checks."
+      ],
+      "interaction_risks": [
+        "Five parameters are present, including Pretend Today Is, Sales Target, Sub-Category Parameter, Top Customers, and Profit Bin Size. Preserve their supplied types and allowed values; Top Customers, Profit Bin Size, and Sales Target have no allowed values listed.",
+        "Pretend Today Is has an extensive enumerated date list, and its behavior is linked to many worksheets and calculations; preserve the supplied choices and verify how parameter changes affect dependent results.",
+        "The graph reports 46 worksheet-to-parameter uses, 22 calculation-to-parameter relationships, and 59 worksheet filters. Validate their combined behavior rather than assuming equivalent Power BI interactions.",
+        "Dashboard worksheet placement is extensive, but the input does not establish specific dashboard actions or filter directions; review interaction behavior without inventing it."
+      ],
+      "visual_risks": [
+        "Seven mark classes are present: Area, Automatic, Bar, GanttBar, Line, Shape, and Text. Reproduce each worksheet as a functioning data visual and verify its encoding and formatting.",
+        "Many worksheets have null rows and columns or use repeated Text, Shape, and GanttBar marks. Preserve the supplied axis and mark evidence; do not substitute unrelated measures or treat text, images, or page elements as migrated data visuals.",
+        "Worksheets with Automatic marks and multi-layer mark combinations require visual review because the intended Power BI visual and layering are not established by the input."
+      ],
+      "data_model_risks": [
+        "The supplied topology has one physical object, [Orders$], with 21 physical field bindings and 1 unresolved physical field binding. Resolve that binding with developer review; do not infer it from display names or similar-looking fields.",
+        "The topology reports zero source relationships and zero unresolved source relationships. No source relationship evidence is supplied, so do not invent Power BI relationships, cardinality, filter direction, key roles, or model structure.",
+        "One datasource and one physical object are distinct counts; neither implies the correct target table design. The 304-field canonical count also differs from the 21 physical bound fields and should not be treated as proof that all fields map cleanly.",
+        "The Knowledge Graph reports 624 resolved formula-reference occurrences and no unresolved formula references, but this does not resolve the separate physical field-binding issue."
+      ],
+      "security_observation": "NOT_ASSESSED: deterministic security metadata is unavailable; no security conclusion can be drawn.",
+      "automation_candidates": [
+        "Assess straightforward literal, conditional-label, and basic aggregation calculations for direct translation only after their field bindings and required semantics are confirmed.",
+        "Use the resolved calculation dependency graph to organize translation and regression checks, prioritizing shared dependencies and worksheet/dashboard impact."
+      ],
+      "developer_review_items": [
+        "Resolve the one unresolved physical field binding against authoritative source metadata; do not guess a field mapping.",
+        "Review calculation translations for LODs, table calculations, parameter-driven logic, date boundaries, distinct counts, and spatial functions, including worksheet-specific context and ordering.",
+        "Confirm parameter defaults and intended behavior where not supplied, especially for parameters with empty allowed-value lists.",
+        "Review target data-model design using authoritative source evidence; the supplied topology does not establish target relationships or relationship semantics.",
+        "Verify all worksheet and dashboard names exactly, and review each functioning visual, filter, and parameter interaction against the Tableau source."
+      ],
+      "redesign_candidates": [
+        "Plan a deliberate redesign assessment for the workbook's dense KPI and dashboard composition, including its varied mark classes and repeated layered visuals; retain source names and documented behavior while redesigning.",
+        "Assess whether LOD- and table-calculation-heavy logic should remain as measures or require a different target implementation after business semantics and visual context are confirmed."
+      ],
+      "recommended_next_actions": [
+        "Resolve the physical field binding and confirm the source schema before building target model objects.",
+        "Inventory and prioritize high-impact calculations, beginning with Date | TF, Recent Full Month, and Last Year Full Month; translate their dependency chains and verify results in their dependent worksheet contexts.",
+        "Specify parameter defaults and interaction requirements, then test parameter and filter behavior across the linked worksheets and dashboards.",
+        "Build visuals while preserving exact Tableau names and supplied mark/axis evidence; explicitly flag any worksheet whose required calculation lacks a validated translation.",
+        "Run calculation-level, interaction-level, and visual comparisons against Tableau before claiming parity or migration validation."
+      ],
+      "confidence": 0.94
+    }
+  ]
+}

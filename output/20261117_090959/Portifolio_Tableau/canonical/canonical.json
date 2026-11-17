@@ -1,0 +1,2948 @@
+{
+  "schema_version": "1.4",
+  "source": {
+    "platform": "Tableau",
+    "input_file": "Portifolio_Tableau.twbx",
+    "metadata_schema_version": "0.2"
+  },
+  "workbooks": [
+    {
+      "name": "Portifolio_Tableau",
+      "definition_file": "Portifolio_Tableau.twb",
+      "tableau_version": "18.1",
+      "source_build": "2026.2.1 (20262.26.0708.1337)",
+      "data_sources": [
+        {
+          "id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "name": "superstore",
+          "physical_objects": [
+            {
+              "id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+              "name": "superstore.csv",
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "relation_type": "table",
+              "relation_name": "superstore.csv",
+              "physical_table": "[superstore#csv]",
+              "connection_id": "textscan.1nejz651tokgsf19x7r5g02isjek",
+              "columns": [
+                {
+                  "name": "Row ID",
+                  "datatype": "integer",
+                  "ordinal": "0"
+                },
+                {
+                  "name": "Order ID",
+                  "datatype": "string",
+                  "ordinal": "1"
+                },
+                {
+                  "name": "Order Date",
+                  "datatype": "date",
+                  "ordinal": "2"
+                },
+                {
+                  "name": "Ship Date",
+                  "datatype": "date",
+                  "ordinal": "3"
+                },
+                {
+                  "name": "Ship Mode",
+                  "datatype": "string",
+                  "ordinal": "4"
+                },
+                {
+                  "name": "Customer ID",
+                  "datatype": "string",
+                  "ordinal": "5"
+                },
+                {
+                  "name": "Customer Name",
+                  "datatype": "string",
+                  "ordinal": "6"
+                },
+                {
+                  "name": "Segment",
+                  "datatype": "string",
+                  "ordinal": "7"
+                },
+                {
+                  "name": "Country",
+                  "datatype": "string",
+                  "ordinal": "8"
+                },
+                {
+                  "name": "City",
+                  "datatype": "string",
+                  "ordinal": "9"
+                },
+                {
+                  "name": "State",
+                  "datatype": "string",
+                  "ordinal": "10"
+                },
+                {
+                  "name": "Postal Code",
+                  "datatype": "string",
+                  "ordinal": "11"
+                },
+                {
+                  "name": "Region",
+                  "datatype": "string",
+                  "ordinal": "12"
+                },
+                {
+                  "name": "Product ID",
+                  "datatype": "string",
+                  "ordinal": "13"
+                },
+                {
+                  "name": "Category",
+                  "datatype": "string",
+                  "ordinal": "14"
+                },
+                {
+                  "name": "Sub-Category",
+                  "datatype": "string",
+                  "ordinal": "15"
+                },
+                {
+                  "name": "Product Name",
+                  "datatype": "string",
+                  "ordinal": "16"
+                },
+                {
+                  "name": "Sales",
+                  "datatype": "real",
+                  "ordinal": "17"
+                },
+                {
+                  "name": "Quantity",
+                  "datatype": "integer",
+                  "ordinal": "18"
+                },
+                {
+                  "name": "Discount",
+                  "datatype": "real",
+                  "ordinal": "19"
+                },
+                {
+                  "name": "Profit",
+                  "datatype": "real",
+                  "ordinal": "20"
+                }
+              ]
+            }
+          ],
+          "relationships": [],
+          "mapped_images": []
+        }
+      ],
+      "fields": [
+        {
+          "id": "[Row ID]",
+          "name": "Row ID",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Row ID",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Order ID]",
+          "name": "Order ID",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Order ID",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Order Date]",
+          "name": "Order Date",
+          "datatype": "date",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Order Date",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Ship Date]",
+          "name": "Ship Date",
+          "datatype": "date",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Ship Date",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Ship Mode]",
+          "name": "Ship Mode",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Ship Mode",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Customer ID]",
+          "name": "Customer ID",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Customer ID",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Customer Name]",
+          "name": "Customer Name",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Customer Name",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Segment]",
+          "name": "Segment",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Segment",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Country]",
+          "name": "[Country]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Country",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[City]",
+          "name": "[City]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "City",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[State]",
+          "name": "[State]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "State",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Postal Code]",
+          "name": "[Postal Code]",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Postal Code",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Region]",
+          "name": "Region",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Region",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Product ID]",
+          "name": "Product ID",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Product ID",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Category]",
+          "name": "Category",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Category",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Sub-Category]",
+          "name": "Sub-Category",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Sub-Category",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Product Name]",
+          "name": "Product Name",
+          "datatype": "string",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Product Name",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Sales]",
+          "name": "[Sales]",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Sales",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Quantity]",
+          "name": "Quantity",
+          "datatype": "integer",
+          "role": null,
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Quantity",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Discount]",
+          "name": "[Discount]",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Discount",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Profit]",
+          "name": "[Profit]",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "BOUND",
+          "source_object_id": "superstore.csv_EB1E7C480A4E4778938A3C048B19BC80",
+          "source_object_name": "superstore.csv",
+          "remote_name": "Profit",
+          "parent_name": "[superstore.csv]",
+          "family": null
+        },
+        {
+          "id": "[Calculation_1081400412794880]",
+          "name": "Total Orders",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679443968]",
+          "name": "Profit Margin %",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679505409]",
+          "name": "Profit or Loss",
+          "datatype": "string",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679591426]",
+          "name": "Avg Discount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679665155]",
+          "name": "YoY Sales Growth",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679734788]",
+          "name": "Running Total of Sales",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679775749]",
+          "name": "Cumulative % of Sales",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_2233413679841286]",
+          "name": "3-Month Moving Average",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000101]",
+          "name": "Days to Ship",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000102]",
+          "name": "Total Customers",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000103]",
+          "name": "Avg Order Value",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000104]",
+          "name": "Revenue per Customer",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000201]",
+          "name": "Discount Band",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000202]",
+          "name": "Loss-Making Orders %",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000203]",
+          "name": "Revenue Lost to Discount",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        },
+        {
+          "id": "[Calculation_900000000000204]",
+          "name": "Loss from Unprofitable Orders",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "source_object_id": null,
+          "source_object_name": null,
+          "remote_name": null,
+          "parent_name": null,
+          "family": null
+        }
+      ],
+      "calculations": [
+        {
+          "id": "[Calculation_1081400412794880]",
+          "name": "Total Orders",
+          "formula": "COUNTD([Order ID])",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679443968]",
+          "name": "Profit Margin %",
+          "formula": "SUM([Profit]) / SUM([Sales])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679505409]",
+          "name": "Profit or Loss",
+          "formula": "IF SUM([Profit]) < 0 THEN \"Loss\" ELSE \"Profit\" END",
+          "datatype": "string",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679591426]",
+          "name": "Avg Discount",
+          "formula": "AVG([Discount])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679665155]",
+          "name": "YoY Sales Growth",
+          "formula": "(SUM([Sales]) - LOOKUP(SUM([Sales]), -1)) / LOOKUP(SUM([Sales]), -1)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679734788]",
+          "name": "Running Total of Sales",
+          "formula": "RUNNING_SUM(SUM([Sales]))",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679775749]",
+          "name": "Cumulative % of Sales",
+          "formula": "RUNNING_SUM(SUM([Sales])) / TOTAL(SUM([Sales]))",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_2233413679841286]",
+          "name": "3-Month Moving Average",
+          "formula": "WINDOW_AVG(SUM([Sales]), -2, 0)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000101]",
+          "name": "Days to Ship",
+          "formula": "DATEDIFF('day', [Order Date], [Ship Date])",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000102]",
+          "name": "Total Customers",
+          "formula": "COUNTD([Customer ID])",
+          "datatype": "integer",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000103]",
+          "name": "Avg Order Value",
+          "formula": "SUM([Sales]) / COUNTD([Order ID])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000104]",
+          "name": "Revenue per Customer",
+          "formula": "SUM([Sales]) / COUNTD([Customer ID])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000201]",
+          "name": "Discount Band",
+          "formula": "IF [Discount] = 0 THEN \"1. No discount\" ELSEIF [Discount] <= 0.1 THEN \"2. Up to 10%\" ELSEIF [Discount] <= 0.2 THEN \"3. 11-20%\" ELSEIF [Discount] <= 0.3 THEN \"4. 21-30%\" ELSE \"5. Over 30%\" END",
+          "datatype": "string",
+          "role": "dimension",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000202]",
+          "name": "Loss-Making Orders %",
+          "formula": "COUNTD(IF [Profit] < 0 THEN [Order ID] END) / COUNTD([Order ID])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000203]",
+          "name": "Revenue Lost to Discount",
+          "formula": "SUM([Sales] * [Discount])",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        },
+        {
+          "id": "[Calculation_900000000000204]",
+          "name": "Loss from Unprofitable Orders",
+          "formula": "SUM(IF [Profit] < 0 THEN [Profit] END)",
+          "datatype": "real",
+          "role": "measure",
+          "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+          "physical_binding_status": "UNBOUND",
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null
+        }
+      ],
+      "parameters": [],
+      "worksheets": [
+        {
+          "name": "Avg Days to Ship",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Calculation_900000000000101:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+              "direction": "ASC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Calculation_900000000000101:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_900000000000101]",
+                "[Category]",
+                "[Order Date]",
+                "[Region]",
+                "[Ship Date]",
+                "[Ship Mode]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Category Profitability",
+          "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk] / [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk])",
+          "columns": null,
+          "mark_classes": [
+            "Square"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]",
+                "[Sub-Category]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Customers by Segment",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000102:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000103:qk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000102:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_900000000000102]",
+                "[Calculation_900000000000103]",
+                "[Category]",
+                "[Customer ID]",
+                "[Order Date]",
+                "[Order ID]",
+                "[Region]",
+                "[Sales]",
+                "[Segment]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Discount by Category",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Discount:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Discount:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Discount]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Discount vs Margin",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[avg:Discount:qk]",
+          "mark_classes": [
+            "Circle"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679505409:nk]"
+            },
+            {
+              "channel": "SIZE",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [
+            {
+              "id": "refline10",
+              "axis_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+              "value_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+              "formula": "constant",
+              "value": "0.0",
+              "scope": "per-pane",
+              "label_type": "automatic",
+              "z_order": "1"
+            }
+          ],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Calculation_2233413679505409]",
+                "[Category]",
+                "[Discount]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]",
+                "[Sub-Category]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "KPIs",
+          "rows": null,
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Multiple Values]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "union",
+                  "level": null,
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_1081400412794880:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "union",
+                      "{http://www.tableausoftware.com/xml/user}op": "manual"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_1081400412794880:qk]\""
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_1081400412794880]",
+                "[Calculation_2233413679443968]",
+                "[Calculation_2233413679665155]",
+                "[Calculation_2233413679734788]",
+                "[Calculation_2233413679775749]",
+                "[Category]",
+                "[Order Date]",
+                "[Order ID]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Loss Rate by Discount Band",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000202:qk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Calculation_900000000000201:nk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_900000000000201]",
+                "[Calculation_900000000000202]",
+                "[Category]",
+                "[Discount]",
+                "[Order Date]",
+                "[Order ID]",
+                "[Profit]",
+                "[Region]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Margin Trend",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[tmn:Order Date:qk]",
+          "mark_classes": [
+            "Line"
+          ],
+          "mark_encodings": [],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Margin by Segment and Region",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+          "mark_classes": [
+            "Square"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]",
+                "[Segment]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Money at Stake",
+          "rows": null,
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+          "mark_classes": [
+            "Automatic"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Multiple Values]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "union",
+                  "level": null,
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000203:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000204:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "union",
+                      "{http://www.tableausoftware.com/xml/user}op": "manual"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000203:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000204:qk]\""
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_900000000000203]",
+                "[Calculation_900000000000204]",
+                "[Category]",
+                "[Discount]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pareto",
+          "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk] + [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679775749:qk])",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+          "mark_classes": [
+            "Automatic",
+            "Bar",
+            "Line"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "reference_lines": [
+            {
+              "id": "refline0",
+              "axis_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679775749:qk]",
+              "value_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679775749:qk]",
+              "formula": "constant",
+              "value": "0.80000000000000004",
+              "scope": "per-pane",
+              "label_type": "automatic",
+              "z_order": "1"
+            }
+          ],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679775749]",
+                "[Category]",
+                "[Order Date]",
+                "[Region]",
+                "[Sales]",
+                "[Sub-Category]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profit by State",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Latitude (generated)]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[Longitude (generated)]",
+          "mark_classes": [
+            "Multipolygon"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]"
+            },
+            {
+              "channel": "LOD",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Country:nk]"
+            },
+            {
+              "channel": "LOD",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:State:nk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Category]",
+                "[Country]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[State]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Profit by Sub-Category",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679505409:nk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Sub-Category:nk]",
+              "direction": "ASC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]"
+            }
+          ],
+          "reference_lines": [
+            {
+              "id": "refline11",
+              "axis_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]",
+              "value_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]",
+              "formula": "constant",
+              "value": "0.0",
+              "scope": "per-pane",
+              "label_type": "automatic",
+              "z_order": "1"
+            }
+          ],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679505409]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sub-Category]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Region x Category",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+          "mark_classes": [
+            "Square"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            },
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Revenue per Customer by Region",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000104:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000102:qk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_900000000000104:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_900000000000102]",
+                "[Calculation_900000000000104]",
+                "[Category]",
+                "[Customer ID]",
+                "[Order Date]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sales Trend",
+          "rows": "([federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk] + [federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679841286:qk])",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[tmn:Order Date:qk]",
+          "mark_classes": [
+            "Bar",
+            "Bar",
+            "Line"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [
+            {
+              "filter_class": "categorical",
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]",
+              "included_values": null,
+              "min": null,
+              "max": null,
+              "group_filters": [
+                {
+                  "function": "union",
+                  "level": null,
+                  "member": null,
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679841286:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                },
+                {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]\"",
+                  "action_filter": null,
+                  "count": null,
+                  "end": null,
+                  "units": null,
+                  "expression": null,
+                  "direction": null
+                }
+              ],
+              "raw_filter": {
+                "tag": "filter",
+                "attributes": {
+                  "class": "categorical",
+                  "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[:Measure Names]"
+                },
+                "children": [
+                  {
+                    "tag": "groupfilter",
+                    "attributes": {
+                      "function": "union",
+                      "{http://www.tableausoftware.com/xml/user}op": "manual"
+                    },
+                    "children": [
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679841286:qk]\""
+                        }
+                      },
+                      {
+                        "tag": "groupfilter",
+                        "attributes": {
+                          "function": "member",
+                          "level": "[:Measure Names]",
+                          "member": "\"[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]\""
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "filter_count": 1,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679841286]",
+                "[Category]",
+                "[Order Date]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Segment Performance",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Segment:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]",
+                "[Segment]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ship Mode Performance",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679443968:qk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Ship Mode:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679443968]",
+                "[Category]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]",
+                "[Ship Mode]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Top Customers",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Customer Name:nk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "COLOR",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679505409:nk]"
+            }
+          ],
+          "computed_sorts": [
+            {
+              "column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Customer Name:nk]",
+              "direction": "DESC",
+              "using": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]"
+            }
+          ],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679505409]",
+                "[Category]",
+                "[Customer Name]",
+                "[Order Date]",
+                "[Profit]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Yearly Growth",
+          "rows": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Sales:qk]",
+          "columns": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[yr:Order Date:ok]",
+          "mark_classes": [
+            "Bar"
+          ],
+          "mark_encodings": [
+            {
+              "channel": "TEXT",
+              "source_column": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[usr:Calculation_2233413679665155:qk]"
+            }
+          ],
+          "computed_sorts": [],
+          "reference_lines": [],
+          "tooltip_sheet_references": [],
+          "filters": [],
+          "filter_count": 0,
+          "data_source_dependencies": [
+            {
+              "source_id": "federated.16w0p6v0q6rwfk17lnc7v18z6fqj",
+              "fields": [
+                "[Calculation_2233413679665155]",
+                "[Category]",
+                "[Order Date]",
+                "[Region]",
+                "[Sales]"
+              ]
+            }
+          ]
+        }
+      ],
+      "dashboards": [
+        {
+          "name": "Commercial Analysis",
+          "worksheets": [
+            "Margin Trend",
+            "Pareto",
+            "Profit by Sub-Category",
+            "Region x Category",
+            "Sales Trend",
+            "Segment Performance"
+          ],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1200,
+            "min_height": 1000,
+            "max_width": 1200,
+            "max_height": 1000,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "1000",
+                "maxwidth": "1200",
+                "minheight": "1000",
+                "minwidth": "1200",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "502",
+              "worksheet_name": "Margin Trend",
+              "normalized_worksheet_name": "Margin Trend",
+              "x": 500,
+              "y": 6418,
+              "width": 49000,
+              "height": 21739,
+              "show_title": null,
+              "raw_placement": {
+                "h": "21739",
+                "id": "502",
+                "name": "Margin Trend",
+                "w": "49000",
+                "x": "500",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "503",
+              "worksheet_name": "Pareto",
+              "normalized_worksheet_name": "Pareto",
+              "x": 500,
+              "y": 28674,
+              "width": 54000,
+              "height": 34162,
+              "show_title": null,
+              "raw_placement": {
+                "h": "34162",
+                "id": "503",
+                "name": "Pareto",
+                "w": "54000",
+                "x": "500",
+                "y": "28674"
+              }
+            },
+            {
+              "id": "504",
+              "worksheet_name": "Region x Category",
+              "normalized_worksheet_name": "Region x Category",
+              "x": 55200,
+              "y": 28674,
+              "width": 44300,
+              "height": 34162,
+              "show_title": null,
+              "raw_placement": {
+                "h": "34162",
+                "id": "504",
+                "name": "Region x Category",
+                "w": "44300",
+                "x": "55200",
+                "y": "28674"
+              }
+            },
+            {
+              "id": "505",
+              "worksheet_name": "Profit by Sub-Category",
+              "normalized_worksheet_name": "Profit by Sub-Category",
+              "x": 500,
+              "y": 63354,
+              "width": 54000,
+              "height": 34161,
+              "show_title": null,
+              "raw_placement": {
+                "h": "34161",
+                "id": "505",
+                "name": "Profit by Sub-Category",
+                "w": "54000",
+                "x": "500",
+                "y": "63354"
+              }
+            },
+            {
+              "id": "506",
+              "worksheet_name": "Segment Performance",
+              "normalized_worksheet_name": "Segment Performance",
+              "x": 55200,
+              "y": 63354,
+              "width": 44300,
+              "height": 34161,
+              "show_title": null,
+              "raw_placement": {
+                "h": "34161",
+                "id": "506",
+                "name": "Segment Performance",
+                "w": "44300",
+                "x": "55200",
+                "y": "63354"
+              }
+            },
+            {
+              "id": "904",
+              "worksheet_name": "Sales Trend",
+              "normalized_worksheet_name": "Sales Trend",
+              "x": 50200,
+              "y": 6418,
+              "width": 49300,
+              "height": 21739,
+              "show_title": null,
+              "raw_placement": {
+                "h": "21739",
+                "id": "904",
+                "name": "Sales Trend",
+                "w": "49300",
+                "x": "50200",
+                "y": "6418"
+              }
+            }
+          ],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "501",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+              "text_runs": [
+                {
+                  "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                  "fontcolor": "#8a8a8a",
+                  "fontsize": "9",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 500,
+              "y": 97929,
+              "width": 99000,
+              "height": 2071,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "2071",
+                "id": "501",
+                "type-v2": "text",
+                "w": "99000",
+                "x": "500",
+                "y": "97929",
+                "_normalized_type": "text",
+                "_title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+                "_text_runs": [
+                  {
+                    "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                    "fontcolor": "#8a8a8a",
+                    "fontsize": "9",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1202",
+              "zone_type": "bitmap",
+              "asset_path": "Image/tab_cabecalho_2_commercial_analysis.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 5797,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "5797",
+                "id": "1202",
+                "param": "Image/tab_cabecalho_2_commercial_analysis.png",
+                "type-v2": "bitmap",
+                "w": "100000",
+                "x": "0",
+                "y": "0",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            }
+          ]
+        },
+        {
+          "name": "Customers",
+          "worksheets": [
+            "Customers by Segment",
+            "Margin by Segment and Region",
+            "Revenue per Customer by Region",
+            "Top Customers"
+          ],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1200,
+            "min_height": 1000,
+            "max_width": 1200,
+            "max_height": 1000,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "1000",
+                "maxwidth": "1200",
+                "minheight": "1000",
+                "minwidth": "1200",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "19",
+              "worksheet_name": "Customers by Segment",
+              "normalized_worksheet_name": "Customers by Segment",
+              "x": 500,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "19",
+                "mode": "checkdropdown",
+                "name": "Customers by Segment",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "500",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "20",
+              "worksheet_name": "Customers by Segment",
+              "normalized_worksheet_name": "Customers by Segment",
+              "x": 33733,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "20",
+                "mode": "checkdropdown",
+                "name": "Customers by Segment",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "33733",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "21",
+              "worksheet_name": "Customers by Segment",
+              "normalized_worksheet_name": "Customers by Segment",
+              "x": 66966,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "21",
+                "mode": "checkdropdown",
+                "name": "Customers by Segment",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[yr:Order Date:ok]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "66966",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "611",
+              "worksheet_name": "Customers by Segment",
+              "normalized_worksheet_name": "Customers by Segment",
+              "x": 500,
+              "y": 13457,
+              "width": 49000,
+              "height": 40373,
+              "show_title": null,
+              "raw_placement": {
+                "h": "40373",
+                "id": "611",
+                "name": "Customers by Segment",
+                "w": "49000",
+                "x": "500",
+                "y": "13457"
+              }
+            },
+            {
+              "id": "612",
+              "worksheet_name": "Margin by Segment and Region",
+              "normalized_worksheet_name": "Margin by Segment and Region",
+              "x": 50200,
+              "y": 13457,
+              "width": 49300,
+              "height": 40373,
+              "show_title": null,
+              "raw_placement": {
+                "h": "40373",
+                "id": "612",
+                "name": "Margin by Segment and Region",
+                "w": "49300",
+                "x": "50200",
+                "y": "13457"
+              }
+            },
+            {
+              "id": "613",
+              "worksheet_name": "Revenue per Customer by Region",
+              "normalized_worksheet_name": "Revenue per Customer by Region",
+              "x": 500,
+              "y": 54347,
+              "width": 49000,
+              "height": 42961,
+              "show_title": null,
+              "raw_placement": {
+                "h": "42961",
+                "id": "613",
+                "name": "Revenue per Customer by Region",
+                "w": "49000",
+                "x": "500",
+                "y": "54347"
+              }
+            },
+            {
+              "id": "906",
+              "worksheet_name": "Top Customers",
+              "normalized_worksheet_name": "Top Customers",
+              "x": 50200,
+              "y": 54347,
+              "width": 49300,
+              "height": 42961,
+              "show_title": null,
+              "raw_placement": {
+                "h": "42961",
+                "id": "906",
+                "name": "Top Customers",
+                "w": "49300",
+                "x": "50200",
+                "y": "54347"
+              }
+            }
+          ],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "600",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+              "text_runs": [
+                {
+                  "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                  "fontcolor": "#8a8a8a",
+                  "fontsize": "9",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 500,
+              "y": 97929,
+              "width": 99000,
+              "height": 2071,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "2071",
+                "id": "600",
+                "type-v2": "text",
+                "w": "99000",
+                "x": "500",
+                "y": "97929",
+                "_normalized_type": "text",
+                "_title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+                "_text_runs": [
+                  {
+                    "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                    "fontcolor": "#8a8a8a",
+                    "fontsize": "9",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1203",
+              "zone_type": "bitmap",
+              "asset_path": "Image/tab_cabecalho_3_customers.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 5797,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "5797",
+                "id": "1203",
+                "param": "Image/tab_cabecalho_3_customers.png",
+                "type-v2": "bitmap",
+                "w": "100000",
+                "x": "0",
+                "y": "0",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            }
+          ]
+        },
+        {
+          "name": "Executive Summary",
+          "worksheets": [
+            "Category Profitability",
+            "Discount vs Margin",
+            "KPIs",
+            "Money at Stake",
+            "Profit by State",
+            "Yearly Growth"
+          ],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1200,
+            "min_height": 1000,
+            "max_width": 1200,
+            "max_height": 1000,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "1000",
+                "maxwidth": "1200",
+                "minheight": "1000",
+                "minwidth": "1200",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "19",
+              "worksheet_name": "Profit by State",
+              "normalized_worksheet_name": "Profit by State",
+              "x": 500,
+              "y": 6243,
+              "width": 24225,
+              "height": 6345,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6345",
+                "id": "19",
+                "mode": "checkdropdown",
+                "name": "Profit by State",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "24225",
+                "x": "500",
+                "y": "6243"
+              }
+            },
+            {
+              "id": "20",
+              "worksheet_name": "Profit by State",
+              "normalized_worksheet_name": "Profit by State",
+              "x": 25425,
+              "y": 6243,
+              "width": 24225,
+              "height": 6345,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6345",
+                "id": "20",
+                "mode": "checkdropdown",
+                "name": "Profit by State",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "24225",
+                "x": "25425",
+                "y": "6243"
+              }
+            },
+            {
+              "id": "21",
+              "worksheet_name": "Profit by State",
+              "normalized_worksheet_name": "Profit by State",
+              "x": 50350,
+              "y": 6243,
+              "width": 24225,
+              "height": 6345,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6345",
+                "id": "21",
+                "mode": "checkdropdown",
+                "name": "Profit by State",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[yr:Order Date:ok]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "24225",
+                "x": "50350",
+                "y": "6243"
+              }
+            },
+            {
+              "id": "13",
+              "worksheet_name": "Profit by State",
+              "normalized_worksheet_name": "Profit by State",
+              "x": 75275,
+              "y": 6243,
+              "width": 24225,
+              "height": 6345,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6345",
+                "id": "13",
+                "name": "Profit by State",
+                "pane-specification-id": "0",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[sum:Profit:qk]",
+                "type-v2": "color",
+                "w": "24225",
+                "x": "75275",
+                "y": "6243"
+              }
+            },
+            {
+              "id": "3",
+              "worksheet_name": "KPIs",
+              "normalized_worksheet_name": "KPIs",
+              "x": 500,
+              "y": 13091,
+              "width": 59000,
+              "height": 11078,
+              "show_title": false,
+              "raw_placement": {
+                "h": "11078",
+                "id": "3",
+                "name": "KPIs",
+                "show-title": "false",
+                "w": "59000",
+                "x": "500",
+                "y": "13091"
+              }
+            },
+            {
+              "id": "12",
+              "worksheet_name": "Profit by State",
+              "normalized_worksheet_name": "Profit by State",
+              "x": 500,
+              "y": 24672,
+              "width": 57500,
+              "height": 33736,
+              "show_title": null,
+              "raw_placement": {
+                "h": "33736",
+                "id": "12",
+                "name": "Profit by State",
+                "w": "57500",
+                "x": "500",
+                "y": "24672"
+              }
+            },
+            {
+              "id": "17",
+              "worksheet_name": "Category Profitability",
+              "normalized_worksheet_name": "Category Profitability",
+              "x": 58700,
+              "y": 24672,
+              "width": 40800,
+              "height": 33736,
+              "show_title": null,
+              "raw_placement": {
+                "h": "33736",
+                "id": "17",
+                "name": "Category Profitability",
+                "w": "40800",
+                "x": "58700",
+                "y": "24672"
+              }
+            },
+            {
+              "id": "501",
+              "worksheet_name": "Discount vs Margin",
+              "normalized_worksheet_name": "Discount vs Margin",
+              "x": 55200,
+              "y": 58912,
+              "width": 44300,
+              "height": 35750,
+              "show_title": null,
+              "raw_placement": {
+                "h": "35750",
+                "id": "501",
+                "name": "Discount vs Margin",
+                "w": "44300",
+                "x": "55200",
+                "y": "58912"
+              }
+            },
+            {
+              "id": "901",
+              "worksheet_name": "Money at Stake",
+              "normalized_worksheet_name": "Money at Stake",
+              "x": 60200,
+              "y": 13091,
+              "width": 39300,
+              "height": 11078,
+              "show_title": false,
+              "raw_placement": {
+                "h": "11078",
+                "id": "901",
+                "name": "Money at Stake",
+                "show-title": "false",
+                "w": "39300",
+                "x": "60200",
+                "y": "13091"
+              }
+            },
+            {
+              "id": "902",
+              "worksheet_name": "Yearly Growth",
+              "normalized_worksheet_name": "Yearly Growth",
+              "x": 500,
+              "y": 58912,
+              "width": 54000,
+              "height": 35750,
+              "show_title": null,
+              "raw_placement": {
+                "h": "35750",
+                "id": "902",
+                "name": "Yearly Growth",
+                "w": "54000",
+                "x": "500",
+                "y": "58912"
+              }
+            }
+          ],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "23",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "10 of 49 states lose money. Orders discounted above 30% lose money 83% of the time - break-even sits at roughly 20%.",
+              "text_runs": [
+                {
+                  "text": "10 of 49 states lose money.  Orders discounted above 30% lose money 83% of the time - break-even sits at roughly 20%.",
+                  "fontcolor": "#5c6270",
+                  "fontsize": "11",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 500,
+              "y": 95166,
+              "width": 99000,
+              "height": 2618,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "2618",
+                "id": "23",
+                "type-v2": "text",
+                "w": "99000",
+                "x": "500",
+                "y": "95166",
+                "_normalized_type": "text",
+                "_title_text": "10 of 49 states lose money. Orders discounted above 30% lose money 83% of the time - break-even sits at roughly 20%.",
+                "_text_runs": [
+                  {
+                    "text": "10 of 49 states lose money.  Orders discounted above 30% lose money 83% of the time - break-even sits at roughly 20%.",
+                    "fontcolor": "#5c6270",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "990",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+              "text_runs": [
+                {
+                  "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                  "fontcolor": "#8a8a8a",
+                  "fontsize": "9",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 500,
+              "y": 97985,
+              "width": 99000,
+              "height": 2015,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "2015",
+                "id": "990",
+                "type-v2": "text",
+                "w": "99000",
+                "x": "500",
+                "y": "97985",
+                "_normalized_type": "text",
+                "_title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+                "_text_runs": [
+                  {
+                    "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                    "fontcolor": "#8a8a8a",
+                    "fontsize": "9",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1201",
+              "zone_type": "bitmap",
+              "asset_path": "Image/tab_cabecalho_1_executive_summary.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 5639,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "5639",
+                "id": "1201",
+                "param": "Image/tab_cabecalho_1_executive_summary.png",
+                "type-v2": "bitmap",
+                "w": "100000",
+                "x": "0",
+                "y": "0",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            }
+          ]
+        },
+        {
+          "name": "Home",
+          "worksheets": [],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1200,
+            "min_height": 1000,
+            "max_width": 1200,
+            "max_height": 1000,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "1000",
+                "maxwidth": "1200",
+                "minheight": "1000",
+                "minwidth": "1200",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "1999",
+              "zone_type": "bitmap",
+              "asset_path": "Image/tab_home.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 100000,
+              "is_scaled": "1",
+              "raw_zone": {
+                "h": "100000",
+                "id": "1999",
+                "is-scaled": "1",
+                "param": "Image/tab_home.png",
+                "type-v2": "bitmap",
+                "w": "100000",
+                "x": "0",
+                "y": "0",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            }
+          ]
+        },
+        {
+          "name": "Price & Discount",
+          "worksheets": [
+            "Avg Days to Ship",
+            "Discount by Category",
+            "Loss Rate by Discount Band",
+            "Ship Mode Performance"
+          ],
+          "size": {
+            "sizing_mode": "fixed",
+            "min_width": 1200,
+            "min_height": 1000,
+            "max_width": 1200,
+            "max_height": 1000,
+            "preset_index": null,
+            "raw_size": {
+              "tag": "size",
+              "attributes": {
+                "maxheight": "1000",
+                "maxwidth": "1200",
+                "minheight": "1000",
+                "minwidth": "1200",
+                "sizing-mode": "fixed"
+              }
+            }
+          },
+          "worksheet_placements": [
+            {
+              "id": "19",
+              "worksheet_name": "Ship Mode Performance",
+              "normalized_worksheet_name": "Ship Mode Performance",
+              "x": 500,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "19",
+                "mode": "checkdropdown",
+                "name": "Ship Mode Performance",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Region:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "500",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "20",
+              "worksheet_name": "Ship Mode Performance",
+              "normalized_worksheet_name": "Ship Mode Performance",
+              "x": 33733,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "20",
+                "mode": "checkdropdown",
+                "name": "Ship Mode Performance",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[none:Category:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "33733",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "21",
+              "worksheet_name": "Ship Mode Performance",
+              "normalized_worksheet_name": "Ship Mode Performance",
+              "x": 66966,
+              "y": 6418,
+              "width": 32533,
+              "height": 6521,
+              "show_title": null,
+              "raw_placement": {
+                "h": "6521",
+                "id": "21",
+                "mode": "checkdropdown",
+                "name": "Ship Mode Performance",
+                "param": "[federated.16w0p6v0q6rwfk17lnc7v18z6fqj].[yr:Order Date:ok]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "32533",
+                "x": "66966",
+                "y": "6418"
+              }
+            },
+            {
+              "id": "611",
+              "worksheet_name": "Ship Mode Performance",
+              "normalized_worksheet_name": "Ship Mode Performance",
+              "x": 500,
+              "y": 53312,
+              "width": 32600,
+              "height": 43996,
+              "show_title": null,
+              "raw_placement": {
+                "h": "43996",
+                "id": "611",
+                "name": "Ship Mode Performance",
+                "w": "32600",
+                "x": "500",
+                "y": "53312"
+              }
+            },
+            {
+              "id": "612",
+              "worksheet_name": "Avg Days to Ship",
+              "normalized_worksheet_name": "Avg Days to Ship",
+              "x": 33800,
+              "y": 53312,
+              "width": 32600,
+              "height": 43996,
+              "show_title": null,
+              "raw_placement": {
+                "h": "43996",
+                "id": "612",
+                "name": "Avg Days to Ship",
+                "w": "32600",
+                "x": "33800",
+                "y": "53312"
+              }
+            },
+            {
+              "id": "613",
+              "worksheet_name": "Discount by Category",
+              "normalized_worksheet_name": "Discount by Category",
+              "x": 67100,
+              "y": 53312,
+              "width": 32400,
+              "height": 43996,
+              "show_title": null,
+              "raw_placement": {
+                "h": "43996",
+                "id": "613",
+                "name": "Discount by Category",
+                "w": "32400",
+                "x": "67100",
+                "y": "53312"
+              }
+            },
+            {
+              "id": "908",
+              "worksheet_name": "Loss Rate by Discount Band",
+              "normalized_worksheet_name": "Loss Rate by Discount Band",
+              "x": 500,
+              "y": 13457,
+              "width": 99000,
+              "height": 39338,
+              "show_title": null,
+              "raw_placement": {
+                "h": "39338",
+                "id": "908",
+                "name": "Loss Rate by Discount Band",
+                "w": "99000",
+                "x": "500",
+                "y": "13457"
+              }
+            }
+          ],
+          "parameter_controls": [],
+          "static_zones": [
+            {
+              "id": "600",
+              "zone_type": "text",
+              "asset_path": null,
+              "title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+              "text_runs": [
+                {
+                  "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                  "fontcolor": "#8a8a8a",
+                  "fontsize": "9",
+                  "fontname": null,
+                  "bold": null,
+                  "italic": null,
+                  "underline": null
+                }
+              ],
+              "x": 500,
+              "y": 97929,
+              "width": 99000,
+              "height": 2071,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "2071",
+                "id": "600",
+                "type-v2": "text",
+                "w": "99000",
+                "x": "500",
+                "y": "97929",
+                "_normalized_type": "text",
+                "_title_text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales | portfolio demonstration, not a production report",
+                "_text_runs": [
+                  {
+                    "text": "Source: Sample Superstore - 9,994 order lines, 2015-2018, US$2,297,201 in sales  |  portfolio demonstration, not a production report",
+                    "fontcolor": "#8a8a8a",
+                    "fontsize": "9",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1204",
+              "zone_type": "bitmap",
+              "asset_path": "Image/tab_cabecalho_4_price_discount.png",
+              "title_text": null,
+              "text_runs": [],
+              "x": 0,
+              "y": 0,
+              "width": 100000,
+              "height": 5797,
+              "is_scaled": null,
+              "raw_zone": {
+                "h": "5797",
+                "id": "1204",
+                "param": "Image/tab_cabecalho_4_price_discount.png",
+                "type-v2": "bitmap",
+                "w": "100000",
+                "x": "0",
+                "y": "0",
+                "_normalized_type": "bitmap",
+                "_title_text": null,
+                "_text_runs": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

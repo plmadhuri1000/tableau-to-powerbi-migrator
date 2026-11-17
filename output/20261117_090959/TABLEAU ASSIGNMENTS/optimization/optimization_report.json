@@ -1,0 +1,199 @@
+{
+  "analysis_type": "POWER_BI_OPTIMIZATION_ANALYSIS",
+  "generation_status": "COMPLETED",
+  "workbook_name": "TABLEAU ASSIGNMENT 123",
+  "optimization_status": "COMPLETED_WITH_RECOMMENDATIONS",
+  "analysis_method": "DETERMINISTIC_BEST_PRACTICE_AND_MIGRATION_REVIEW",
+  "automatic_changes_applied": false,
+  "rationale": "Optimization analysis completed with high-priority recommendations.",
+  "summary": {
+    "recommendation_count": 7,
+    "high_priority_count": 4,
+    "medium_priority_count": 2,
+    "low_priority_count": 1,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "DAX": 1,
+      "MODEL": 2,
+      "SECURITY": 1,
+      "VISUAL": 3
+    }
+  },
+  "model_analysis": {
+    "table_count": 5,
+    "field_count": 38,
+    "relationship_count": 3,
+    "parameter_count": 4,
+    "wide_table_count": 0,
+    "relationship_review_count": 3,
+    "parameter_review_count": 4
+  },
+  "dax_analysis": {
+    "calculation_count": 26,
+    "generated_count": 7,
+    "review_required_count": 19,
+    "used_review_required_count": 7,
+    "unused_review_required_count": 12,
+    "review_generated_count": 0,
+    "text_measure_count": 0,
+    "iterator_measure_count": 0,
+    "broad_filter_measure_count": 0,
+    "raw_division_measure_count": 0,
+    "year_scan_measure_count": 0,
+    "iterator_pattern_counts": {},
+    "broad_filter_table_counts": {}
+  },
+  "visual_analysis": {
+    "visual_count": 16,
+    "dashboard_count": 2,
+    "review_visual_count": 8,
+    "unsupported_visual_count": 0,
+    "filtered_visual_count": 6,
+    "high_binding_visual_count": 5,
+    "visual_type_counts": {
+      "UNKNOWN": 1,
+      "CLUSTERED_BAR_CHART": 3,
+      "MATRIX": 1,
+      "TABLE": 1,
+      "CLUSTERED_COLUMN_CHART": 1,
+      "PIE_CHART": 2,
+      "MULTI_ROW_CARD": 1,
+      "LINE_CHART": 2,
+      "FILLED_MAP": 1,
+      "KPI": 3
+    }
+  },
+  "security_analysis": {
+    "security_status": "NOT_ASSESSED",
+    "evidence_count": 2,
+    "rls_generated": false
+  },
+  "artifact_analysis": {
+    "deferred_filter_count": 0,
+    "omitted_calculation_count": 0,
+    "runtime_binding_removal_count": 2
+  },
+  "recommendations": [
+    {
+      "code": "DAX_REVIEW_ITEMS_REMAIN",
+      "category": "DAX",
+      "priority": "HIGH",
+      "title": "Review unresolved DAX translations",
+      "rationale": "Some Tableau calculations remain review-gated and require semantic validation.",
+      "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior.",
+      "affected_objects": [
+        "Current year profit",
+        "Customer Group",
+        "KPI Field",
+        "Order as per customer",
+        "Order as per customer (bin)",
+        "Selected Value",
+        "View By"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "RELATIONSHIP_SEMANTICS_REVIEW",
+      "category": "MODEL",
+      "priority": "HIGH",
+      "title": "Validate Power BI relationship semantics",
+      "rationale": "Source topology was migrated, but target cardinality, filter direction, active state, or key-role semantics remain review-gated.",
+      "developer_action": "Validate one-side uniqueness, cardinality, cross-filter direction, and active state against Tableau behavior and business expectations.",
+      "affected_objects": [
+        "relationship_1",
+        "relationship_1",
+        "relationship_2"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "SECURITY_DEVELOPER_REVIEW",
+      "category": "SECURITY",
+      "priority": "HIGH",
+      "title": "Complete Power BI security review",
+      "rationale": "Security cannot be considered complete from workbook metadata alone.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment.",
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "VISUAL_SEMANTIC_REVIEW",
+      "category": "VISUAL",
+      "priority": "HIGH",
+      "title": "Validate review-required visuals",
+      "rationale": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+      "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau.",
+      "affected_objects": [
+        "AS...6(1)",
+        "AS...6(2)",
+        "AS..5(1)",
+        "AS..5(3)",
+        "AS..5(4)",
+        "AS..5(5)",
+        "SBCat",
+        "Sales kpi"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "PARAMETER_BEHAVIOR_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Validate migrated parameter behavior",
+      "rationale": "A Power BI parameter artifact can be generated even when the complete Tableau interaction behavior still requires review.",
+      "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions.",
+      "affected_objects": [
+        "Metrics",
+        "View By",
+        "Metric",
+        "Select Metrics"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DASHBOARD_LAYOUT_REVIEW",
+      "category": "VISUAL",
+      "priority": "MEDIUM",
+      "title": "Review dashboard layout fidelity",
+      "rationale": "Tableau placements were used as source evidence and transformed into Power BI coordinates, but pixel-perfect layout equivalence is not guaranteed.",
+      "developer_action": "Review spacing, overlap, titles, responsive behavior, alignment, and page readability in Power BI Desktop.",
+      "affected_objects": [
+        "AS..5(5)",
+        "Dashboard"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "HIGH_BINDING_VISUAL_REVIEW",
+      "category": "VISUAL",
+      "priority": "LOW",
+      "title": "Review visually dense report objects",
+      "rationale": "Visuals with many bound fields or calculations can become harder to maintain and may increase query complexity.",
+      "developer_action": "Confirm every bound field is needed and simplify only where the intended Tableau behavior is preserved.",
+      "affected_objects": [
+        "AS...6(1)",
+        "AS..5(5)",
+        "Order By State",
+        "SBCat",
+        "Sls By Segment"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    }
+  ],
+  "optimization_rules": {
+    "business_logic_not_modified": true,
+    "review_required_semantics_not_auto_optimized": true,
+    "performance_recommendations_require_measurement": true,
+    "column_removal_requires_usage_confirmation": true,
+    "relationship_changes_require_semantic_validation": true
+  }
+}

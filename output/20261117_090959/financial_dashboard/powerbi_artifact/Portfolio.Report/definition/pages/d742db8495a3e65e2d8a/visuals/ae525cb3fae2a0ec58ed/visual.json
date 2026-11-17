@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "ae525cb3fae2a0ec58ed",
+  "position": {
+    "x": 353.86879999999996,
+    "y": 124.63467,
+    "z": 15,
+    "height": 189.4,
+    "width": 127.7952,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "multiRowCard",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Current Year Profit Volume"
+                }
+              },
+              "queryRef": "MigrationMeasures.Current Year Profit Volume",
+              "nativeQueryRef": "Current Year Profit Volume"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Percentage Difference In Volume"
+                }
+              },
+              "queryRef": "MigrationMeasures.Percentage Difference In Volume",
+              "nativeQueryRef": "Percentage Difference In Volume"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V010"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Volume"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "false"
+    }
+  ]
+}

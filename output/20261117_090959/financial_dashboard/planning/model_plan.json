@@ -1,0 +1,2250 @@
+{
+  "schema_version": "1.4",
+  "plan_type": "power_bi_semantic_model_plan",
+  "architecture": "hybrid_deterministic_physical_topology_plus_batched_ai",
+  "source_context": "canonical_model+knowledge_graph+complexity_assessment+ai_assessment",
+  "generation_status": "PLANNING_ONLY",
+  "table_mapping_method": "DETERMINISTIC_PHYSICAL_OBJECT_MAPPING",
+  "field_mapping_method": "DETERMINISTIC_PHYSICAL_BINDING",
+  "relationship_mapping_method": "DETERMINISTIC_SOURCE_TOPOLOGY",
+  "calculation_modeling_method": "BATCHED_AI_REASONING_WITH_DETERMINISTIC_DEPENDENCIES",
+  "calculation_batch_size": 10,
+  "strict_calculation_coverage": true,
+  "strict_relationship_coverage": true,
+  "relationships_planned": true,
+  "relationships_generated": false,
+  "relationship_target_semantics_inferred": false,
+  "dax_generated": false,
+  "pbip_generated": false,
+  "workbooks": [
+    {
+      "workbook_name": "Portfolio",
+      "model_strategy": {
+        "approach": "Preserve the five supplied physical tables as separate target tables; do not infer relationships or collapse tables. Treat the target model as requiring manual redesign review.",
+        "summary": "The supplied deterministic assessment is RED (overall score 3.75) and recommends manual redesign. Five physical tables and no source relationships are reported; target relationships and model semantics are not established.",
+        "rationale": "Keep the supplied physical-object mappings unchanged. The absence of source relationships does not establish that no target relationships are needed, and the evidence does not support inventing any."
+      },
+      "tables": [
+        {
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_data_source_name": "hourly_heatmap",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_table": "[hourly_heatmap#csv]",
+          "relation_type": "table",
+          "connection_id": "textscan.1bcrkik1xxaa0619b30wh00922b5",
+          "target_table": "hourly_heatmap.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_data_source_name": "channel_performance",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_table": null,
+          "relation_type": "join",
+          "connection_id": null,
+          "target_table": "channel_performance.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_data_source_name": "merchant_categories",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_table": "[merchant_categories#csv]",
+          "relation_type": "table",
+          "connection_id": "textscan.128s30d0p4aumq13ahv5a0pm0i82",
+          "target_table": "merchant_categories.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_data_source_name": "monthly_trends",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_table": "[monthly_trends#csv]",
+          "relation_type": "table",
+          "connection_id": "textscan.0f3dn6i1qv04bw11cdbsg1pwd4jg",
+          "target_table": "monthly_trends.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        },
+        {
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_data_source_name": "top_accounts",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_table": "[top_accounts#csv]",
+          "relation_type": "table",
+          "connection_id": "textscan.1gm6zmr0q5eqq91dxmpc70bhbmx7",
+          "target_table": "top_accounts.csv",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Direct deterministic mapping from the validated Tableau physical object."
+        }
+      ],
+      "field_mappings": [
+        {
+          "source_field_id": "[day_of_week]",
+          "source_field_name": "Day Of Week",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_column": "day_of_week",
+          "physical_binding_status": "BOUND",
+          "target_table": "hourly_heatmap.csv",
+          "target_field_name": "day_of_week",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[day_of_week_num]",
+          "source_field_name": "Day Of Week Num",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_column": "day_of_week_num",
+          "physical_binding_status": "BOUND",
+          "target_table": "hourly_heatmap.csv",
+          "target_field_name": "day_of_week_num",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[hour_of_day]",
+          "source_field_name": "Hour Of Day",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_column": "hour_of_day",
+          "physical_binding_status": "BOUND",
+          "target_table": "hourly_heatmap.csv",
+          "target_field_name": "hour_of_day",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_count]",
+          "source_field_name": "Tx Count",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_column": "tx_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "hourly_heatmap.csv",
+          "target_field_name": "tx_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[total_volume]",
+          "source_field_name": "Total Volume",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+          "source_object_name": "hourly_heatmap.csv",
+          "source_physical_column": "total_volume",
+          "physical_binding_status": "BOUND",
+          "target_table": "hourly_heatmap.csv",
+          "target_field_name": "total_volume",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[channel]",
+          "source_field_name": "Channel",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "channel",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "channel",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[channel_label]",
+          "source_field_name": "Channel Label",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "channel_label",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "channel_label",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[account_type]",
+          "source_field_name": "Account Type",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "account_type",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "account_type",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_count]",
+          "source_field_name": "Tx Count",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "tx_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "tx_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[total_volume]",
+          "source_field_name": "Total Volume",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "total_volume",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "total_volume",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[avg_amount]",
+          "source_field_name": "Avg Amount",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "avg_amount",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "avg_amount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[pct_of_total]",
+          "source_field_name": "Pct Of Total",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "pct_of_total",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "pct_of_total",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[path]",
+          "source_field_name": "Path",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+          "source_object_name": "channel_performance.csv",
+          "source_physical_column": "path",
+          "physical_binding_status": "BOUND",
+          "target_table": "channel_performance.csv",
+          "target_field_name": "path",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[merchant_category]",
+          "source_field_name": "Merchant Category",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "merchant_category",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "merchant_category",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_count]",
+          "source_field_name": "Tx Count",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "tx_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "tx_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[total_volume]",
+          "source_field_name": "Total Volume",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "total_volume",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "total_volume",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[avg_amount]",
+          "source_field_name": "Avg Amount",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "avg_amount",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "avg_amount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[fraud_count]",
+          "source_field_name": "Fraud Count",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "fraud_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "fraud_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[fraud_rate]",
+          "source_field_name": "Fraud Rate",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "fraud_rate",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "fraud_rate",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[rank]",
+          "source_field_name": "Rank",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+          "source_object_name": "merchant_categories.csv",
+          "source_physical_column": "rank",
+          "physical_binding_status": "BOUND",
+          "target_table": "merchant_categories.csv",
+          "target_field_name": "rank",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_year]",
+          "source_field_name": "Tx Year",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "tx_year",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "tx_year",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_month]",
+          "source_field_name": "Tx Month",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "tx_month",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "tx_month",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[transaction_type]",
+          "source_field_name": "Transaction Type",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "transaction_type",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "transaction_type",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_count]",
+          "source_field_name": "Tx Count",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "tx_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "tx_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[total_volume]",
+          "source_field_name": "Total Volume",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "total_volume",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "total_volume",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[avg_amount]",
+          "source_field_name": "Avg Amount",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "avg_amount",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "avg_amount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[year_month]",
+          "source_field_name": "Year Month",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "year_month",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "year_month",
+          "target_object_type": "COLUMN",
+          "datatype": "date",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[mom_volume_pct]",
+          "source_field_name": "Mom Volume Pct",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+          "source_object_name": "monthly_trends.csv",
+          "source_physical_column": "mom_volume_pct",
+          "physical_binding_status": "BOUND",
+          "target_table": "monthly_trends.csv",
+          "target_field_name": "mom_volume_pct",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[account_id]",
+          "source_field_name": "Account Id",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "account_id",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "account_id",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[account_type]",
+          "source_field_name": "Account Type",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "account_type",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "account_type",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[risk_profile]",
+          "source_field_name": "Risk Profile",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "risk_profile",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "risk_profile",
+          "target_object_type": "COLUMN",
+          "datatype": "string",
+          "role": "dimension",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[tx_count]",
+          "source_field_name": "Tx Count",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "tx_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "tx_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[total_volume]",
+          "source_field_name": "Total Volume",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "total_volume",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "total_volume",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[avg_amount]",
+          "source_field_name": "Avg Amount",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "avg_amount",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "avg_amount",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[max_single_tx]",
+          "source_field_name": "Max Single Tx",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "max_single_tx",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "max_single_tx",
+          "target_object_type": "COLUMN",
+          "datatype": "real",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[fraud_count]",
+          "source_field_name": "Fraud Count",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "fraud_count",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "fraud_count",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        },
+        {
+          "source_field_id": "[rank]",
+          "source_field_name": "Rank",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+          "source_object_name": "top_accounts.csv",
+          "source_physical_column": "rank",
+          "physical_binding_status": "BOUND",
+          "target_table": "top_accounts.csv",
+          "target_field_name": "rank",
+          "target_object_type": "COLUMN",
+          "datatype": "integer",
+          "role": "measure",
+          "status": "PLANNED",
+          "mapping_method": "DETERMINISTIC",
+          "rationale": "Physical Tableau field mapped deterministically using validated object-id and remote-name evidence."
+        }
+      ],
+      "relationships": [],
+      "relationship_assessment": {
+        "status": "REVIEW_REQUIRED",
+        "rationale": "No source relationships are supplied. Review whether additional source relationship evidence is needed for the intended target model; do not infer target relationships, endpoints, cardinality, filter direction, or active state."
+      },
+      "calculation_mappings": [
+        {
+          "source_calculation_id": "[Calculation_0208706954313736]",
+          "source_calculation_name": "Day ",
+          "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+              "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+              "source_object_name": "hourly_heatmap.csv",
+              "target_table": "hourly_heatmap.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "hourly_heatmap.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Day ",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+              "id": "[day_of_week]",
+              "name": "Day Of Week",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "hourly_heatmap.csv_B6347F3DF8E94361AB704D1E5941D575",
+              "source_object_name": "hourly_heatmap.csv",
+              "physical_column": "day_of_week"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Derives a date from the row-level day-of-week field in one source table."
+        },
+        {
+          "source_calculation_id": "[Calculation_0922977995186188]",
+          "source_calculation_name": "Index",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Index",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "INDEX() is a table calculation whose result depends on Tableau addressing and partitioning."
+        },
+        {
+          "source_calculation_id": "[Calculation_0922977995317261]",
+          "source_calculation_name": "Tx Value",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "source_object_name": "channel_performance.csv",
+              "target_table": "channel_performance.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Tx Value",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "id": "[tx_count]",
+              "name": "Tx Count",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "source_object_name": "channel_performance.csv",
+              "physical_column": "tx_count"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "WINDOW_MAX depends on Tableau table-calculation context, which is not established by the supplied evidence."
+        },
+        {
+          "source_calculation_id": "[Calculation_0922977995493390]",
+          "source_calculation_name": "Rows",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "source_object_name": "channel_performance.csv",
+              "target_table": "channel_performance.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Rows",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "id": "[Calculation_0922977995186188]",
+              "name": "Index"
+            },
+            {
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "id": "[Calculation_0922977995317261]",
+              "name": "Tx Value"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Depends on Index and Tx Value, including table-calculation behavior whose evaluation context is unspecified."
+        },
+        {
+          "source_calculation_id": "[Path (bin)]",
+          "source_calculation_name": "Path (bin)",
+          "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "source_object_name": "channel_performance.csv",
+              "target_table": "channel_performance.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "channel_performance.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Path (bin)",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "id": "[path]",
+              "name": "Path",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "channel_performance.csv_6DDDD68D7FF04C62A8703BDBBB11FF10",
+              "source_object_name": "channel_performance.csv",
+              "physical_column": "path"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "bin",
+          "bin_size": "1",
+          "bin_peg": "0",
+          "bin_decimals": "0",
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Tableau calculation metadata identifies this field as a bin; it is materialized as a calculated column while preserving the source bin size/peg metadata."
+        },
+        {
+          "source_calculation_id": "[Calculation_0208706924564482]",
+          "source_calculation_name": "[X Axis - Rank]",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "[X Axis - Rank]",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "MIN(0.0) is an aggregate constant with measure semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0208706924806147]",
+          "source_calculation_name": "X Axis - Text ",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "X Axis - Text ",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "MIN(0.0) is an aggregate constant with measure semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0208706924941316]",
+          "source_calculation_name": "X Axis - Bar",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "X Axis - Bar",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "MIN(0.0) is an aggregate constant with measure semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0208706928971781]",
+          "source_calculation_name": "CY Volume",
+          "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+              "source_object_name": "merchant_categories.csv",
+              "target_table": "merchant_categories.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "CY Volume",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "id": "[merchant_category]",
+              "name": "Merchant Category",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+              "source_object_name": "merchant_categories.csv",
+              "physical_column": "merchant_category"
+            },
+            {
+              "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "id": "[total_volume]",
+              "name": "Total Volume",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "merchant_categories.csv_E205F5D0475845B9B6C4972D8E4F2491",
+              "source_object_name": "merchant_categories.csv",
+              "physical_column": "total_volume"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The FIXED LOD expression requires validation of its level-of-detail behavior in the target model."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889985499140]",
+          "source_calculation_name": "Min(0.0)",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Min(0.0)",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Min(0.0) is an aggregate constant with measure semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889985904645]",
+          "source_calculation_name": "Current Year Profit",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year Profit",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[tx_count]",
+              "name": "Tx Count",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "tx_count"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This aggregation is filtered by the Current Year parameter; validate the equivalent control and behavior."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889990430726]",
+          "source_calculation_name": "Current Year trx",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year trx",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[tx_count]",
+              "name": "Tx Count",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "tx_count"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This aggregation is filtered by the Current Year parameter; validate the equivalent control and behavior."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889990877191]",
+          "source_calculation_name": "Previous Year trx",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Previous Year trx",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[tx_count]",
+              "name": "Tx Count",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "tx_count"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This aggregation uses the year before the Current Year parameter; validate the equivalent control and behavior."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889991122952]",
+          "source_calculation_name": "Differences trx",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Differences trx",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889990430726]",
+              "name": "Current Year trx"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889990877191]",
+              "name": "Previous Year trx"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This difference depends on current- and previous-year calculations driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889991389193]",
+          "source_calculation_name": "Color difference in trx",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Color difference in trx",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889991122952]",
+              "name": "Differences trx"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This text result depends on the parameter-driven difference calculation."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889992347658]",
+          "source_calculation_name": "Percentage Difference In trx",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Percentage Difference In trx",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889990430726]",
+              "name": "Current Year trx"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889990877191]",
+              "name": "Previous Year trx"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This percentage depends on parameter-driven year calculations; validate behavior for zero or null previous-year values."
+        },
+        {
+          "source_calculation_id": "[Calculation_0730013218402304]",
+          "source_calculation_name": "Total Volume  ",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Total Volume  ",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[total_volume]",
+              "name": "Total Volume",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "total_volume"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This is a sum over a field from one source table, consistent with a measure."
+        },
+        {
+          "source_calculation_id": "[Calculation_0784920136671232]",
+          "source_calculation_name": "X",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "X",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This is a constant numeric scalar with a measure role."
+        },
+        {
+          "source_calculation_id": "[Calculation_0784920136794113]",
+          "source_calculation_name": "Y",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Y",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This is a constant numeric scalar with a measure role."
+        },
+        {
+          "source_calculation_id": "[Current Year Profit (copy)_0922977976049666]",
+          "source_calculation_name": "Current Year Profit Volume",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year Profit Volume",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[total_volume]",
+              "name": "Total Volume",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "total_volume"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "This aggregation is filtered by the Current Year parameter; validate the equivalent control and behavior."
+        },
+        {
+          "source_calculation_id": "[Current Year Profit Volume (copy)_0922977985568772]",
+          "source_calculation_name": "Current Year Profit Avg",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year Profit Avg",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[avg_amount]",
+              "name": "Avg Amount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "avg_amount"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Conditional aggregation is driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Current Year Volume (copy)_0922977985863686]",
+          "source_calculation_name": "Current Year Avg",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year Avg",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[avg_amount]",
+              "name": "Avg Amount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "avg_amount"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Conditional aggregation is driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+          "source_calculation_name": "Current Year Volume",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Current Year Volume",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[total_volume]",
+              "name": "Total Volume",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "total_volume"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Conditional aggregation is driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+          "source_calculation_name": "Percentage Difference In Avg",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Percentage Difference In Avg",
+          "target_object_type": "MEASURE",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Current Year Volume (copy)_0922977985863686]",
+              "name": "Current Year Avg"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Previous Year Volume (copy)_0922977985945607]",
+              "name": "Previous Year Avg"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The ratio is measure-like, but its formula references volume calculations while its dependencies identify average calculations."
+        },
+        {
+          "source_calculation_id": "[Percentage Difference In trx (copy)_0922977976344579]",
+          "source_calculation_name": "Percentage Difference In Volume",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Percentage Difference In Volume",
+          "target_object_type": "MEASURE",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Current Year trx (copy)_0922977972490240]",
+              "name": "Current Year Volume"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Previous Year trx (copy)_0922977975717889]",
+              "name": "Previous Year Volume"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The ratio is measure-like, but its formula references transaction calculations while its dependencies identify volume calculations."
+        },
+        {
+          "source_calculation_id": "[Previous Year Volume (copy)_0922977985945607]",
+          "source_calculation_name": "Previous Year Avg",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Previous Year Avg",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[avg_amount]",
+              "name": "Avg Amount",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "avg_amount"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Conditional aggregation for the prior year is driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Previous Year trx (copy)_0922977975717889]",
+          "source_calculation_name": "Previous Year Volume",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Previous Year Volume",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[year_month]",
+              "name": "Year Month",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "year_month"
+            },
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[total_volume]",
+              "name": "Total Volume",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "total_volume"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 1]",
+              "name": "Current Year"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Conditional aggregation for the prior year is driven by the Current Year parameter."
+        },
+        {
+          "source_calculation_id": "[Tx Year (copy) (date)]",
+          "source_calculation_name": "[Tx Year (copy) (date)]",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "monthly_trends.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "[Tx Year (copy) (date)]",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Tx Year (copy)_0208706969559049]",
+              "name": "Tx Year (copy)"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "Constructs a date from the row-level Tx Year calculation."
+        },
+        {
+          "source_calculation_id": "[Tx Year (copy)_0208706969559049]",
+          "source_calculation_name": "Tx Year (copy)",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "monthly_trends.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Tx Year (copy)",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[tx_year]",
+              "name": "Tx Year",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "physical_column": "tx_year"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "References a single source-table year field and has dimension-level semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889985028097]",
+          "source_calculation_name": "Min(-1.0)",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "NOT_APPLICABLE",
+          "target_table_placement_rationale": "Measure home-table placement is deferred; no synthetic measure table is invented.",
+          "target_name": "Min(-1.0)",
+          "target_object_type": "MEASURE",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The formula is a constant aggregation with measure semantics."
+        },
+        {
+          "source_calculation_id": "[Calculation_0922977987624971]",
+          "source_calculation_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Current Year Volume (copy)_0922977985863686]",
+              "name": "Current Year Avg"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "WINDOW_MAX is a table calculation whose addressing and partitioning behavior is not established by the supplied evidence."
+        },
+        {
+          "source_calculation_id": "[Calculation_0147889995083788]",
+          "source_calculation_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+          "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "source_object_id": "monthly_trends.csv_E477363FC9364D5E9270CCCB6A4F8AA9",
+              "source_object_name": "monthly_trends.csv",
+              "target_table": "monthly_trends.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [
+            {
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "id": "[Calculation_0147889990430726]",
+              "name": "Current Year trx"
+            }
+          ],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "WINDOW_MAX is a table calculation whose addressing and partitioning behavior is not established by the supplied evidence."
+        },
+        {
+          "source_calculation_id": "[Calculation_0613946879557633]",
+          "source_calculation_name": "Int Risk",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "target_table": "top_accounts.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Int Risk",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "id": "[Calculation_0613946881798146]",
+              "name": "Risk | int"
+            }
+          ],
+          "referenced_fields": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "id": "[account_type]",
+              "name": "Account Type",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "physical_column": "account_type"
+            },
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "id": "[risk_profile]",
+              "name": "Risk Profile",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "physical_column": "risk_profile"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 2]",
+              "name": "Risk Parameter"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The row-level logic depends on the Risk Parameter, so its equivalent user control and behavior require validation."
+        },
+        {
+          "source_calculation_id": "[Calculation_0613946881798146]",
+          "source_calculation_name": "Risk | int",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "target_table": "top_accounts.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": "top_accounts.csv",
+          "target_table_placement_status": "PLANNED",
+          "target_table_placement_rationale": "Calculated-column placement is supported by a single resolved physical source table.",
+          "target_name": "Risk | int",
+          "target_object_type": "CALCULATED_COLUMN",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "id": "[account_type]",
+              "name": "Account Type",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "physical_column": "account_type"
+            }
+          ],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "PLANNED",
+          "ai_status": "PLANNED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The conditional expression uses only Account Type from one source table and has no parameter or aggregation dependency."
+        },
+        {
+          "source_calculation_id": "[Calculation_0613946884128772]",
+          "source_calculation_name": "Risk | TF",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "referenced_source_tables": [
+            {
+              "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "target_table": "top_accounts.csv",
+              "table_mapping_status": "PLANNED"
+            }
+          ],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "Risk | TF",
+          "target_object_type": "PARAMETER_DEPENDENT",
+          "dependencies": [],
+          "referenced_fields": [
+            {
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "id": "[risk_profile]",
+              "name": "Risk Profile",
+              "physical_binding_status": "BOUND",
+              "source_object_id": "top_accounts.csv_B9B26535041448288A18B691076E398B",
+              "source_object_name": "top_accounts.csv",
+              "physical_column": "risk_profile"
+            }
+          ],
+          "referenced_parameters": [
+            {
+              "id": "[Parameter 2]",
+              "name": "Risk Parameter"
+            }
+          ],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The boolean expression compares Risk Profile with the Risk Parameter, requiring validation of equivalent parameter behavior."
+        },
+        {
+          "source_calculation_id": "[Calculation_0613946885046277]",
+          "source_calculation_name": "TRUE",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "TRUE",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The constant dimension has no referenced source table, so its target object placement cannot be established."
+        },
+        {
+          "source_calculation_id": "[Calculation_0613946885099526]",
+          "source_calculation_name": "FALSE",
+          "source_data_source_id": "federated.08zkm120gp8the146940x0pqduh2",
+          "referenced_source_tables": [],
+          "target_table": null,
+          "target_table_placement_status": "REVIEW_REQUIRED",
+          "target_table_placement_rationale": "Target-table placement is intentionally deferred for this calculation classification.",
+          "target_name": "FALSE",
+          "target_object_type": "REVIEW_REQUIRED",
+          "dependencies": [],
+          "referenced_fields": [],
+          "referenced_parameters": [],
+          "calculation_class": "tableau",
+          "bin_size": null,
+          "bin_peg": null,
+          "bin_decimals": null,
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "mapping_method": "AI_REASONING_WITH_DETERMINISTIC_TRACEABILITY",
+          "rationale": "The constant dimension has no referenced source table, so its target object placement cannot be established."
+        }
+      ],
+      "parameter_mappings": [
+        {
+          "source_parameter_id": "[Parameter 1]",
+          "source_parameter_name": "Current Year",
+          "datatype": "integer",
+          "domain_type": "list",
+          "default_value": 2024,
+          "allowed_values": [
+            2022,
+            2023,
+            2024
+          ],
+          "range": null,
+          "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+          "target_table": "Parameter_Current_Year",
+          "target_column": "Value",
+          "target_binding_status": "PLANNED",
+          "behavior_review_status": "REVIEW_REQUIRED",
+          "behavior_review_required": true,
+          "status": "PLANNED",
+          "mapping_method": "AI_STRATEGY_WITH_DETERMINISTIC_BINDING",
+          "rationale": "The parameter is an integer with three explicit allowed values and a default of 2024. Review whether the target control preserves this discrete list and the behavior of calculations that depend on it."
+        },
+        {
+          "source_parameter_id": "[Parameter 2]",
+          "source_parameter_name": "Risk Parameter",
+          "datatype": "string",
+          "domain_type": "list",
+          "default_value": "MEDIUM",
+          "allowed_values": [
+            "HIGH",
+            "LOW",
+            "MEDIUM"
+          ],
+          "range": null,
+          "target_strategy": "POWER_BI_TEXT_SELECTOR",
+          "target_table": "Parameter_Risk_Parameter",
+          "target_column": "Value",
+          "target_binding_status": "PLANNED",
+          "behavior_review_status": "PLANNED",
+          "behavior_review_required": false,
+          "status": "PLANNED",
+          "mapping_method": "AI_STRATEGY_WITH_DETERMINISTIC_BINDING",
+          "rationale": "The string parameter has explicit allowed values and a default, supporting a text selector with those choices. Validate its use in dependent calculations during calculation translation."
+        }
+      ],
+      "assumptions": [
+        "The five supplied physical-object-to-target-table mappings are retained unchanged.",
+        "Parameter choices and defaults are preserved as supplied."
+      ],
+      "developer_review_items": [
+        "Confirm whether additional source relationship evidence exists for the intended target model.",
+        "Review parameter-dependent calculation behavior, including the discrete Current Year choices.",
+        "Validate Tableau LOD and table-calculation semantics, calculation dependencies, and percentage calculations with zero or null denominators.",
+        "Review the channel_performance.csv physical object, whose physical_table and connection_id are null despite its relation_type being join.",
+        "Verify worksheet dependencies and preserve every Tableau-facing dashboard and worksheet name exactly."
+      ],
+      "unsupported_or_uncertain_items": [
+        "The supplied evidence does not establish target relationships, keys, cardinality, cross-filter direction, active state, or table roles.",
+        "Runtime parity and target-model correctness are not established by the supplied static evidence."
+      ],
+      "recommended_next_actions": [
+        "Confirm intended target-model requirements and obtain relationship evidence before defining target relationships.",
+        "Review the target table design against verified source requirements while preserving the supplied physical-table mappings.",
+        "Validate parameter controls and calculation semantics against the source workbook."
+      ],
+      "confidence": 0.91
+    }
+  ]
+}

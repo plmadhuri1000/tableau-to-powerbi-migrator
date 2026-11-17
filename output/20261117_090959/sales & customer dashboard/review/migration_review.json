@@ -1,0 +1,120 @@
+{
+  "review_type": "AI_MIGRATION_REVIEW",
+  "generation_status": "COMPLETED",
+  "workbook_name": "sales dashboard",
+  "readiness": "READY_WITH_REVIEW",
+  "deterministic_assessment": {
+    "readiness": "READY_WITH_REVIEW",
+    "hard_blockers": [],
+    "review_items": [
+      "10 worksheet visual(s) remain semantically review-required.",
+      "Security requires Power BI developer validation before deployment."
+    ],
+    "facts": {
+      "artifact_validation_status": "PASS_WITH_REVIEW",
+      "artifact_validation_errors": 0,
+      "artifact_validation_blockers": 0,
+      "optimization_blockers": 0,
+      "security_status": "NOT_ASSESSED",
+      "review_required_visual_count": 10,
+      "unsupported_visual_count": 0
+    }
+  },
+  "ai_review": {
+    "readiness": "READY_WITH_REVIEW",
+    "executive_summary": "The artifact passes structural validation with no reported deployment blockers, but this does not establish a functional migration: 9 of 12 source worksheet visuals were suppressed, 10 remain semantically review-required, and security has not been assessed.",
+    "migration_strengths": [
+      "Artifact validation passed with review; there are no reported validation errors, hard blockers, or optimization blockers.",
+      "The generated artifact contains 4 pages, 48 visuals, 7 semantic tables, 27 measures, and 3 relationships.",
+      "No unsupported visuals or unsupported DAX translations were reported."
+    ],
+    "developer_review_priorities": [
+      {
+        "priority": "HIGH",
+        "category": "VALIDATION",
+        "title": "Confirm source worksheet coverage",
+        "reason": "9 of 12 source worksheet visuals were suppressed. Structural validity and the 48-visual artifact count do not establish that the Tableau worksheets migrated as functioning data visuals.",
+        "developer_action": "Reconcile all 12 source worksheet visuals with the Power BI report, identify the suppressed visuals, and verify that each required worksheet is represented by a functioning data visual.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "VISUAL",
+        "title": "Validate review-required worksheet visuals and bindings",
+        "reason": "10 visuals remain review-required. Axis bindings are unresolved on Customer Distribution, KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, Subcategory Comparison, Top Customers, and Weekly Trends. Filter bindings are unresolved on KPI Profit, KPI Quantity, KPI Sales, and Subcategory Comparison; special Tableau filter or field semantics also need review on KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, Top Customers, and Customer Distribution. Runtime sanitization removed field bindings from KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, and Weekly Trends.",
+        "developer_action": "Inspect each named worksheet's intended axes, measures, filters, special Tableau semantics, and resulting Power BI bindings; compare values, totals, ranking, sorting, labels, and filter behavior against Tableau. Do not treat removed bindings or a structurally valid visual as proof of equivalent behavior.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "DAX",
+        "title": "Validate review-gated DAX translations",
+        "reason": "23 calculations remain review-required, including LOD-style calculations, INDEX(), KPI calculations, and customer/order/profit/sales difference calculations. Static generation does not establish semantic or numerical parity.",
+        "developer_action": "Reconcile each review-required calculation with its Tableau definition and results, paying particular attention to LOD, table calculation, ranking, parameter, and filter-context behavior before relying on dependent visuals.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "MODEL",
+        "title": "Validate relationship semantics",
+        "reason": "The source topology was migrated, but cardinality, filter direction, active state, and key-role semantics for relationship_1, relationship_2, and relationship_3 remain review-gated.",
+        "developer_action": "Verify one-side uniqueness, cardinality, cross-filter direction, and active state against source behavior and business expectations.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "HIGH",
+        "category": "SECURITY",
+        "title": "Assess Power BI security before deployment",
+        "reason": "Security status is NOT_ASSESSED, with no security evidence. Workbook metadata alone cannot establish whether Tableau user filters, permissions, or entitlement rules need Power BI equivalents.",
+        "developer_action": "Confirm source user filters, permissions, entitlement logic, and external security rules, then validate required Power BI RLS before deployment.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "MODEL",
+        "title": "Validate parameter behavior and date-model design",
+        "reason": "The migrated parameter artifact does not prove complete Tableau interaction behavior for \" Select Year\". Several measures derive year logic directly from the fact-table date column; a date dimension is suggested but must not change source semantics.",
+        "developer_action": "Test parameter defaults, allowed values, selection behavior, dependent measures, and visual reactions. Evaluate a dedicated date dimension and time-intelligence design only after confirming equivalent Tableau behavior.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "VISUAL",
+        "title": "Review dashboard layout fidelity",
+        "reason": "The Customer Dashboard and Sales Dashboard layouts were transformed from Tableau placements; pixel-perfect fidelity and responsive readability are not established.",
+        "developer_action": "Review spacing, overlap, titles, alignment, responsive behavior, and page readability in Power BI Desktop.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "MEDIUM",
+        "category": "PERFORMANCE",
+        "title": "Measure iterator-heavy DAX performance",
+        "reason": "Iterator functions may increase query cost when repeatedly used across large tables, but no performance bottleneck is established by the supplied evidence.",
+        "developer_action": "Use Performance Analyzer and DAX query diagnostics to measure the listed prior-year, current-year, and difference calculations before considering rewrites.",
+        "deployment_blocker": false
+      },
+      {
+        "priority": "LOW",
+        "category": "VISUAL",
+        "title": "Review dense visual bindings",
+        "reason": "Customer Distribution, KPI Customers, KPI Orders, KPI Profit, KPI Quantity, KPI Sales, KPI Sales Per Customers, Subcategory Comparison, Top Customers, and Weekly Trends are flagged as visually dense; this is a maintainability and query-complexity recommendation, not a confirmed defect.",
+        "developer_action": "Confirm each bound field is necessary and simplify only where the intended Tableau behavior is preserved.",
+        "deployment_blocker": false
+      }
+    ],
+    "deployment_recommendation": "Do not interpret READY_WITH_REVIEW or structural validation as proof of functional migration or semantic parity. Complete the worksheet coverage, visual binding, DAX, relationship, and security reviews before relying on the report in production; the supplied deterministic evidence identifies no deployment blockers.",
+    "confidence": 0.98,
+    "ai_proposed_readiness": "READY_WITH_REVIEW",
+    "deterministic_readiness": "READY_WITH_REVIEW",
+    "deterministic_gate_applied": false,
+    "ai_status": "COMPLETED"
+  },
+  "ai_error": null,
+  "review_rules": {
+    "deterministic_validation_authoritative": true,
+    "ai_cannot_promote_blocked_to_ready": true,
+    "ai_cannot_remove_review_requirements": true,
+    "security_review_preserved": true,
+    "human_signoff_required_before_deployment": true
+  }
+}

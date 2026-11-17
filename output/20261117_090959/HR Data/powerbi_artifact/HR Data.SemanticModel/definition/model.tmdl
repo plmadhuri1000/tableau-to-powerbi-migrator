@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["HR data", "Parameter_Bin_Size", "MigrationMeasures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'HR data'
+ref table Parameter_Bin_Size
+ref table MigrationMeasures
+
+ref cultureInfo en-US

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "7af1d5fd3c35457b36f2",
+  "position": {
+    "x": 18.1248,
+    "y": 488.34250000000003,
+    "z": 2002,
+    "height": 42.650000000000006,
+    "width": 603.7504,
+    "tabOrder": 2002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Sales & Profits by Subcategory",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "fontFamily": "Tableau Medium",
+                      "color": "#333333"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

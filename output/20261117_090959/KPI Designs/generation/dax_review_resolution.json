@@ -1,0 +1,3093 @@
+{
+  "resolution_type": "SAFE_DAX_REVIEW_PROMOTION",
+  "promoted_dax_count": 22,
+  "promoted_dax": [
+    {
+      "source_calculation_id": "[Calculation_149603971972755474]",
+      "source_calculation_name": "Date | TF",
+      "target_name": "Date | TF",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622069006363]",
+      "source_calculation_name": "\"Sales\"",
+      "target_name": "\"Sales\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161512648765]",
+      "source_calculation_name": "TRUE",
+      "target_name": "TRUE",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161512661055]",
+      "source_calculation_name": "FALSE",
+      "target_name": "FALSE",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161516437570]",
+      "source_calculation_name": "Sub-Category | TF",
+      "target_name": "Sub-Category | TF",
+      "method": "DETERMINISTIC_VALIDATED_PARAMETER_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161520963664]",
+      "source_calculation_name": "\"B\"",
+      "target_name": "\"B\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Number of Records]",
+      "source_calculation_name": "[Number of Records]",
+      "target_name": "[Number of Records]",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621830479878]",
+      "source_calculation_name": "\"Sales\"",
+      "target_name": "\"Sales\" (2)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621834887186]",
+      "source_calculation_name": "\"Customers\"",
+      "target_name": "\"Customers\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743155834902]",
+      "source_calculation_name": "\"Customers\"",
+      "target_name": "\"Customers\" (2)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743151849484]",
+      "source_calculation_name": "\"Profit\"",
+      "target_name": "\"Profit\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743154573332]",
+      "source_calculation_name": "\"Profit Margin\"",
+      "target_name": "\"Profit Margin\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743146795015]",
+      "source_calculation_name": "\"Sales\"",
+      "target_name": "\"Sales\" (3)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910305083574]",
+      "source_calculation_name": "\"Monthly Revenue\"",
+      "target_name": "\"Monthly Revenue\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910305169592]",
+      "source_calculation_name": "\"Monthly Profit\"",
+      "target_name": "\"Monthly Profit\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910305276090]",
+      "source_calculation_name": "\"Monthly Profit (%)\"",
+      "target_name": "\"Monthly Profit (%)\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910305386684]",
+      "source_calculation_name": "\"Monthly Customers\"",
+      "target_name": "\"Monthly Customers\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621832994830]",
+      "source_calculation_name": "\"Profit\"",
+      "target_name": "\"Profit\" (2)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621832781837]",
+      "source_calculation_name": "\"Margin (%)\"",
+      "target_name": "\"Margin (%)\"",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622069039133]",
+      "source_calculation_name": "\"Profit\"",
+      "target_name": "\"Profit\" (3)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622069084191]",
+      "source_calculation_name": "\"Profit Margin\"",
+      "target_name": "\"Profit Margin\" (2)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622069116961]",
+      "source_calculation_name": "\"Customers\"",
+      "target_name": "\"Customers\" (3)",
+      "method": "DETERMINISTIC_VALIDATED_CANDIDATE"
+    }
+  ],
+  "conditional_aggregate_rewrite_count": 0,
+  "conditional_aggregate_rewrites": [],
+  "contextual_candidate_count": 0,
+  "contextual_candidates": [],
+  "contextual_table_calc_candidate_count": 0,
+  "contextual_table_calc_candidates": [],
+  "period_comparison_candidate_count": 0,
+  "period_comparison_candidates": [],
+  "blocked_dax_count": 175,
+  "blocked_dax": [
+    {
+      "source_calculation_id": "[12 months (copy)_5708664401763201045]",
+      "source_calculation_name": "Current vs. Prior",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Bars  (copy)_149603969495539721]",
+      "source_calculation_name": "Labels",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation1]",
+      "source_calculation_name": "Sales | Running",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603969486077952]",
+      "source_calculation_name": "01. Bars",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603969488035845]",
+      "source_calculation_name": "03. Label",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603969492451334]",
+      "source_calculation_name": "Bars",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603969494130695]",
+      "source_calculation_name": "Bars ",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971973058579]",
+      "source_calculation_name": "Recent Full Month",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972006707249]",
+      "source_calculation_name": "Most Recent Full Month",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "WINDOW_SUGGESTION_REQUIRES_SEMANTIC_PROOF",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909229633536]",
+      "source_calculation_name": "most recent year",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909547552774]",
+      "source_calculation_name": "Rolling Month",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909548064776]",
+      "source_calculation_name": "Sales | Month | MRY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911725973718]",
+      "source_calculation_name": "R13 | TF",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911925715164]",
+      "source_calculation_name": "Order Date | Max Year | TF",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911926096093]",
+      "source_calculation_name": "Order Date | Same Year",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401744482319]",
+      "source_calculation_name": "Full Months",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401747226640]",
+      "source_calculation_name": "Last 13",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401761165329]",
+      "source_calculation_name": "Last 24",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401761370131]",
+      "source_calculation_name": "12 months",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401805078580]",
+      "source_calculation_name": "last two years",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401811013688]",
+      "source_calculation_name": "LAST() < 12",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664402162053182]",
+      "source_calculation_name": "this year full months",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664402162184255]",
+      "source_calculation_name": "last year full months",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161343266845]",
+      "source_calculation_name": "Sales | Top Bottom Point",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161343336478]",
+      "source_calculation_name": "Sales | Top Bottom Color",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161520726093]",
+      "source_calculation_name": "INDEX() | Sales | LM",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161521594450]",
+      "source_calculation_name": "INDEX() | Sales | STLY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161703932006]",
+      "source_calculation_name": "Index Filter >= 3",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161728577655]",
+      "source_calculation_name": "Profit Ratio | Top/Bottom 3 Color",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161755848853]",
+      "source_calculation_name": "Sales | % Target | 2.0",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743165718555]",
+      "source_calculation_name": "LAST() < 11",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Most Recent Full Month (copy)_149603972007493683]",
+      "source_calculation_name": "Most Recent Full Month - LY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | MRY (copy)_3034229909552242715]",
+      "source_calculation_name": "Profit Ratio | Month | MRY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | MRY (copy)_3034229909567062049]",
+      "source_calculation_name": "Customers | Month | MRY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | MRY - 1 (copy)_3034229909552242716]",
+      "source_calculation_name": "Profit Ratio | Month | MRY - 1",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | MRY - 1 (copy)_3034229909567062050]",
+      "source_calculation_name": "Customers | Month | MRY - 1",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Recent Full Month (copy)_149603971973804053]",
+      "source_calculation_name": "Last Year Full Month",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | MRY (copy)_3034229909548924937]",
+      "source_calculation_name": "Sales | Month | MRY - 1",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | MRY (copy)_3034229909551071249]",
+      "source_calculation_name": "Profit | Month | MRY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | MRY - 1 (copy)_3034229909551071250]",
+      "source_calculation_name": "Profit | Month | MRY - 1",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909232799748]",
+      "source_calculation_name": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909903626369]",
+      "source_calculation_name": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909905608837]",
+      "source_calculation_name": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911734911195]",
+      "source_calculation_name": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909958873246]",
+      "source_calculation_name": "MIN(1.0)",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664402174439489]",
+      "source_calculation_name": "MIN(1.0)",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909901385844]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909901418613]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911733506264]",
+      "source_calculation_name": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909901799543]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909901844600]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TARGET_OBJECT_TYPE_REVIEW_REQUIRED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909871583339]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909872210031]",
+      "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911932149986]",
+      "source_calculation_name": "Sales | Running | Delta %",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation1]",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Customers | % Target (copy)_3034229910297772208]",
+      "source_calculation_name": "Customers | Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Target (copy)_3034229910297772209]",
+      "source_calculation_name": "Profit | Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Target (copy)_3034229910297772207]",
+      "source_calculation_name": "Sales | Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971973562388]",
+      "source_calculation_name": "Sales | LM",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973058579]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy 2)_149603971982647323]",
+      "source_calculation_name": "Orders | LM",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973058579]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy 3)_149603971982786590]",
+      "source_calculation_name": "Customers | LM",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973058579]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy 4)_149603971983134753]",
+      "source_calculation_name": "Profit Ratio | LM",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973058579]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy)_149603971982536728]",
+      "source_calculation_name": "Profit | LM",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973058579]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972008431670]",
+      "source_calculation_name": "Sales | RM",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401466372103]",
+      "source_calculation_name": "Quantity | LM",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Customers | % Target (copy)_3034229910295949484]",
+      "source_calculation_name": "Customers | YTD Actual",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909229633536]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161829433497]",
+      "source_calculation_name": "Sales | % of Year",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229911926096093]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Target (copy)_3034229910295949485]",
+      "source_calculation_name": "Profit | YTD",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909229633536],[Calculation_3034229911926096093]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Target (copy)_3034229910295949483]",
+      "source_calculation_name": "Sales | YTD",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909229633536],[Calculation_3034229911926096093]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161350787117]",
+      "source_calculation_name": "MAX(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161350844463]",
+      "source_calculation_name": "MIN(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911734059225]",
+      "source_calculation_name": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_TABLE_CALCULATION_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909940154507]",
+      "source_calculation_name": "Sales | % Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162053182]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED",
+        "UNSAFE_SEMANTIC_REASON:TARGET_OBJECT_TYPE_REVIEW_REQUIRED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Target (copy)_3034229909959590049]",
+      "source_calculation_name": "Customers | % Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162053182]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Target (copy)_3034229909953630356]",
+      "source_calculation_name": "Profit | % Target",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162053182]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Expected (copy)_3034229909959590047]",
+      "source_calculation_name": "Customers | % Expected",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162184255]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Expected (copy)_3034229909953630359]",
+      "source_calculation_name": "Profit | % Expected",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162184255]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Target (copy)_3034229909949128847]",
+      "source_calculation_name": "Sales | % Expected",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664402162184255]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161521803348]",
+      "source_calculation_name": "INDEX() | Sales | Rank Change",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CANDIDATE_VALIDATION_ISSUES",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_6643513161520726093],[Calculation_6643513161521594450]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972008702007]",
+      "source_calculation_name": "Sales | STLY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Most Recent Full Month (copy)_149603972007493683]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909873660019]",
+      "source_calculation_name": "Sales | AM | Lines",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249],[Most Recent Full Month (copy)_149603972007493683]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | AM | Lines (copy)_3034229909902102649]",
+      "source_calculation_name": "Profit Ratio | AM | Lines",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249],[Most Recent Full Month (copy)_149603972007493683]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | AM | Lines (copy)_3034229909901475958]",
+      "source_calculation_name": "Profit | AM | Lines",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249],[Most Recent Full Month (copy)_149603972007493683]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | AM | Lines (copy)_3034229909902405754]",
+      "source_calculation_name": "Customer Name | AM | Lines",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972006707249],[Most Recent Full Month (copy)_149603972007493683]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401764810783]",
+      "source_calculation_name": "Order Date Norm",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161751912591]",
+      "source_calculation_name": "{MAX(DATEADD(\"month\", 5, DATETRUNC('month', [Order Date (Mont...",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "CONTEXT_DEPENDENT_TABLEAU_SEMANTICS"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909552156696]",
+      "source_calculation_name": "Profit Ratio | Month | YoY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | MRY (copy)_3034229909552242715],[Profit | Month | MRY - 1 (copy)_3034229909552242716]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909566914590]",
+      "source_calculation_name": "Customers | Month | YoY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | MRY (copy)_3034229909567062049],[Profit | Month | MRY - 1 (copy)_3034229909567062050]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971973980182]",
+      "source_calculation_name": "Sales | LY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Quantity | LM (copy)_5708664401734963208]",
+      "source_calculation_name": "Quantity | LMLY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LY (copy 2)_149603971982647324]",
+      "source_calculation_name": "Orders | LY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LY (copy 3)_149603971982786591]",
+      "source_calculation_name": "Customers | LY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LY (copy 4)_149603971983134754]",
+      "source_calculation_name": "Profit Ratio | LY",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LY (copy)_149603971982536729]",
+      "source_calculation_name": "Profit | LY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Recent Full Month (copy)_149603971973804053]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909549035530]",
+      "source_calculation_name": "Sales | Month | YoY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909548064776],[Sales | Month | MRY (copy)_3034229909548924937]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | YoY (copy)_3034229909551362069]",
+      "source_calculation_name": "Profit | Month | YoY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | Month | MRY (copy)_3034229909551071249],[Sales | Month | MRY - 1 (copy)_3034229909551071250]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910298378418]",
+      "source_calculation_name": "Profit Ratio | Target",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | % Target (copy)_3034229910297772209],[Sales | % Target (copy)_3034229910297772207]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621834924051]",
+      "source_calculation_name": "([Customers | LM])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 3)_149603971982786590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621832609802]",
+      "source_calculation_name": "([Profit Ratio | LM])",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 4)_149603971983134753]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621833027599]",
+      "source_calculation_name": "([Profit | LM])",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy)_149603971982536728]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910296727726]",
+      "source_calculation_name": "Profit Ratio | YTD",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | % Target (copy)_3034229910295949485],[Sales | % Target (copy)_3034229910295949483]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909947469964]",
+      "source_calculation_name": "Sales | % Target | Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909940154507]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161758150808]",
+      "source_calculation_name": "Sales % Target | 3",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909940154507]",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161832013985]",
+      "source_calculation_name": "Sales | Pace Color",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909940154507],[Calculation_6643513161829433497]",
+        "UNSAFE_SEMANTIC_REASON:TABLEAU_LOD_FILTER_CONTEXT"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161850691776]",
+      "source_calculation_name": "Sales | LM | Bold",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_3034229909940154507],[Calculation_6643513161829433497]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Bold (copy)_6643513161851027649]",
+      "source_calculation_name": "Sales | LM | Normal",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_3034229909940154507],[Calculation_6643513161829433497]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Target | Capped (copy)_3034229909959590050]",
+      "source_calculation_name": "Customers | % Target | Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | % Target (copy)_3034229909959590049]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909975716005]",
+      "source_calculation_name": "Profit Ratio | % Target",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909940154507],[Sales | % Target (copy)_3034229909953630356]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Target | Capped (copy)_3034229909953630357]",
+      "source_calculation_name": "Profit | % Target | Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % Target (copy)_3034229909953630356]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909977444518]",
+      "source_calculation_name": "Profit Ratio | % Expected",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % Expected (copy)_3034229909953630359],[Sales | % Target (copy)_3034229909949128847]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161521999957]",
+      "source_calculation_name": "INDEX() | Sales | Rank Change | Arrow Up",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_6643513161521803348]"
+      ]
+    },
+    {
+      "source_calculation_id": "[INDEX() | Sales | Rank Change | Arrow Up (copy)_6643513161522229334]",
+      "source_calculation_name": "INDEX() | Sales | Rank Change | Arrow Down",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_6643513161521803348]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972008857656]",
+      "source_calculation_name": "Sales | % Change",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603972008431670],[Calculation_149603972008702007]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161142292486]",
+      "source_calculation_name": "Sales | Hit Goal | Circle",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161151594503]",
+      "source_calculation_name": "Sales | LM | Arrow Up",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161693556824]",
+      "source_calculation_name": "Sales | Goal | Dots",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Goal | Dots (copy)_6643513161699364955]",
+      "source_calculation_name": "Sales | Goal | Dots Empty",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Goal | Dots (copy)_6643513161700139100]",
+      "source_calculation_name": "Sales | Goal | stars",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Arrow Up (copy)_6643513161152462856]",
+      "source_calculation_name": "Sales | LM | Arrow Down",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603972008702007]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Delta Delta (copy)_3034229909604274227]",
+      "source_calculation_name": "Profit Ratio | LM | Delta Delta",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Profit | Month | YoY (copy)_3034229909552156696]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY | Ref + (copy)_3034229909552156697]",
+      "source_calculation_name": "Profit Ratio | Month | YoY | Ref +",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | YoY (copy)_3034229909552156696]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY | Ref - (copy)_3034229909552156698]",
+      "source_calculation_name": "Profit Ratio | Month | YoY | Ref -",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | YoY (copy)_3034229909552156696]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909565677597]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Profit | Month | YoY (copy)_3034229909552156696]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Delta Delta (copy)_3034229909604855863]",
+      "source_calculation_name": "Customers | LM | Delta Delta",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Profit | Month | YoY (copy)_3034229909566914590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY | Ref + (copy)_3034229909566914591]",
+      "source_calculation_name": "Customers | Month | YoY | Ref +",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | YoY (copy)_3034229909566914590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY | Ref - (copy)_3034229909566914592]",
+      "source_calculation_name": "Customers | Month | YoY | Ref -",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | Month | YoY (copy)_3034229909566914590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909587062819]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Profit | Month | YoY (copy)_3034229909566914590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971974103063]",
+      "source_calculation_name": "Sales | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_149603971973980182]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909841956943]",
+      "source_calculation_name": "Sales | LM | Goal",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973980182]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401735073801]",
+      "source_calculation_name": "Quantity | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664401466372103],[Quantity | LM (copy)_5708664401734963208]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Arrow Down (copy)_5708664401735217163]",
+      "source_calculation_name": "Quantity | LM | Arrow Down",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664401466372103],[Quantity | LM (copy)_5708664401734963208]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Arrow Up (copy)_5708664401735217162]",
+      "source_calculation_name": "Quantity | LM | Arrow Up",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_5708664401466372103],[Quantity | LM (copy)_5708664401734963208]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy 2)_149603971982647325]",
+      "source_calculation_name": "Orders | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 2)_149603971982647323],[Sales | LY (copy 2)_149603971982647324]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Goal (copy)_3034229909860823139]",
+      "source_calculation_name": "Customers | LM | Goal",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LY (copy 3)_149603971982786591]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy 3)_149603971982786592]",
+      "source_calculation_name": "Customers | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 3)_149603971982786590],[Sales | LY (copy 3)_149603971982786591]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621834965012]",
+      "source_calculation_name": "([Customers | LY])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LY (copy 3)_149603971982786591]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971985416228]",
+      "source_calculation_name": "Profit Ratio | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 4)_149603971983134753],[Sales | LY (copy 4)_149603971983134754]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621832642571]",
+      "source_calculation_name": "([Profit Ratio | LY])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LY (copy 4)_149603971983134754]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Goal (copy)_3034229909850624096]",
+      "source_calculation_name": "Profit Ratio | LM | Goal",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973980182],[Sales | LY (copy)_149603971982536729]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy)_149603971982536730]",
+      "source_calculation_name": "Profit | % LMLY",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy)_149603971982536728],[Sales | LY (copy)_149603971982536729]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Goal (copy)_3034229909848522840]",
+      "source_calculation_name": "Profit | LM | Goal",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LY (copy)_149603971982536729]",
+        "PARAMETER_BINDING_NOT_PLANNED:Sales Target",
+        "PARAMETER_SELECTED_VALUE_MISSING:Sales Target",
+        "UNSAFE_SEMANTIC_REASON:PARAMETER_BINDING_NOT_PLANNED"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621833056272]",
+      "source_calculation_name": "([Profit | LY])",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LY (copy)_149603971982536729]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909549494283]",
+      "source_calculation_name": "Sales | Month | YoY | Ref +",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909549035530]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909587345444]",
+      "source_calculation_name": "Sales | LM | Delta Delta",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Calculation_3034229909549035530]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | YoY | Ref + (copy)_3034229909549781004]",
+      "source_calculation_name": "Sales | Month | YoY | Ref -",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909549035530]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Delta Delta (copy)_3034229909603635249]",
+      "source_calculation_name": "Profit | LM | Delta Delta",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Sales | Month | YoY (copy)_3034229909551362069]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | YoY | Ref + (copy)_3034229909551271955]",
+      "source_calculation_name": "Profit | Month | YoY | Ref +",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | Month | YoY (copy)_3034229909551362069]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Month | YoY | Ref - (copy)_3034229909551271956]",
+      "source_calculation_name": "Profit | Month | YoY | Ref -",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | Month | YoY (copy)_3034229909551362069]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909551996951]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909547552774],[Sales | Month | YoY (copy)_3034229909551362069]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | - (copy)_6643513161318285333]",
+      "source_calculation_name": "Profit Ratio | LM | -",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy 4)_149603971983134753]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909951357073]",
+      "source_calculation_name": "Sales | % Expected vs Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_3034229909947469964],[Sales | % Target (copy)_3034229909949128847]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | % Expected vs Capped (copy)_3034229909959590048]",
+      "source_calculation_name": "Customers | % Expected vs Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | % Expected (copy)_3034229909959590047],[Profit | % Target | Capped (copy)_3034229909959590050]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | % Expected vs Capped (copy)_3034229909953630358]",
+      "source_calculation_name": "Profit | % Expected vs Capped",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % Expected (copy)_3034229909953630359],[Sales | % Target | Capped (copy)_3034229909953630357]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909604380724]",
+      "source_calculation_name": "SIGN([Profit Ratio | LM | Delta Delta])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | LM | Delta Delta (copy)_3034229909604274227]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909604814902]",
+      "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | LM | Delta Delta (copy)_3034229909604855863]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909605224505]",
+      "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | LM | Delta Delta (copy)_3034229909604855863]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909842333778]",
+      "source_calculation_name": "Sales | LM | Hit Target?",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_3034229909841956943]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911026704588]",
+      "source_calculation_name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 2)_149603971982647325]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911026749646]",
+      "source_calculation_name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 2)_149603971982647325]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909860958310]",
+      "source_calculation_name": "Customers | LM | Hit Target?",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | LM | Goal (copy)_3034229909860823139],[Sales | LM (copy 3)_149603971982786590]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088523846]",
+      "source_calculation_name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 3)_149603971982786592]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088548424]",
+      "source_calculation_name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 3)_149603971982786592]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088573002]",
+      "source_calculation_name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 3)_149603971982786592]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109462614]",
+      "source_calculation_name": "[Customers | % LMLY] > 0",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy 3)_149603971982786592]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909850554463]",
+      "source_calculation_name": "Profit Ratio | LM | Hit Target?",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Profit | LM | Goal (copy)_3034229909850624096],[Sales | LM (copy 4)_149603971983134753]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | Loc (copy)_24347621832110089]",
+      "source_calculation_name": "Profit | Loc",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085136440]",
+      "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085255226]",
+      "source_calculation_name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085279804]",
+      "source_calculation_name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109376594]",
+      "source_calculation_name": "[Profit | % LMLY] > 0",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911025393862]",
+      "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911025451208]",
+      "source_calculation_name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | % LMLY (copy)_149603971982536730]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Hit Target? (copy)_3034229909848666201]",
+      "source_calculation_name": "Profit | LM | Hit Target?",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM (copy)_149603971982536728],[Sales | LM | Goal (copy)_3034229909848522840]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909603848242]",
+      "source_calculation_name": "SIGN([Profit | LM | Delta Delta])",
+      "blockers": [
+        "UPSTREAM_DAX_NOT_GENERATED:[Sales | LM | Delta Delta (copy)_3034229909603635249]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909843132501]",
+      "source_calculation_name": "Sales | LM | Hit Target | +",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_3034229909842333778]"
+      ]
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909843193943]",
+      "source_calculation_name": "Sales | LM | Hit Target | -",
+      "blockers": [
+        "NO_CANDIDATE_DAX",
+        "CANDIDATE_VALIDATION_NOT_PASS",
+        "UPSTREAM_DAX_NOT_GENERATED:[Calculation_149603971973562388],[Calculation_3034229909842333778]"
+      ]
+    }
+  ],
+  "visual_bindings_updated": 880,
+  "artifact_dax_available_count": 161,
+  "artifact_dax_review_count": 56,
+  "artifact_dax_deferred_count": 121,
+  "artifact_dax_preview": {
+    "review_dax": [
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM (copy 2)_149603971982647323]",
+        "source_calculation_name": "Orders | LM",
+        "target_name": "Orders | LM",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM (copy 4)_149603971983134753]",
+        "source_calculation_name": "Profit Ratio | LM",
+        "target_name": "Profit Ratio | LM",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM (copy)_149603971982536728]",
+        "source_calculation_name": "Profit | LM",
+        "target_name": "Profit | LM",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603972008431670]",
+        "source_calculation_name": "Sales | RM",
+        "target_name": "Sales | RM",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909552156696]",
+        "source_calculation_name": "Profit Ratio | Month | YoY",
+        "target_name": "Profit Ratio | Month | YoY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909566914590]",
+        "source_calculation_name": "Customers | Month | YoY",
+        "target_name": "Customers | Month | YoY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LY (copy)_149603971982536729]",
+        "source_calculation_name": "Profit | LY",
+        "target_name": "Profit | LY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909549035530]",
+        "source_calculation_name": "Sales | Month | YoY",
+        "target_name": "Sales | Month | YoY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | YoY (copy)_3034229909551362069]",
+        "source_calculation_name": "Profit | Month | YoY",
+        "target_name": "Profit | Month | YoY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229910298378418]",
+        "source_calculation_name": "Profit Ratio | Target",
+        "target_name": "Profit Ratio | Target",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621834924051]",
+        "source_calculation_name": "([Customers | LM])",
+        "target_name": "([Customers | LM])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229910296727726]",
+        "source_calculation_name": "Profit Ratio | YTD",
+        "target_name": "Profit Ratio | YTD",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909947469964]",
+        "source_calculation_name": "Sales | % Target | Capped",
+        "target_name": "Sales | % Target | Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Target | Capped (copy)_3034229909959590050]",
+        "source_calculation_name": "Customers | % Target | Capped",
+        "target_name": "Customers | % Target | Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909975716005]",
+        "source_calculation_name": "Profit Ratio | % Target",
+        "target_name": "Profit Ratio | % Target",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Target | Capped (copy)_3034229909953630357]",
+        "source_calculation_name": "Profit | % Target | Capped",
+        "target_name": "Profit | % Target | Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909977444518]",
+        "source_calculation_name": "Profit Ratio | % Expected",
+        "target_name": "Profit Ratio | % Expected",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603972008857656]",
+        "source_calculation_name": "Sales | % Change",
+        "target_name": "Sales | % Change",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909565677597]",
+        "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "target_name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Delta Delta (copy)_3034229909604855863]",
+        "source_calculation_name": "Customers | LM | Delta Delta",
+        "target_name": "Customers | LM | Delta Delta",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909587062819]",
+        "source_calculation_name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "target_name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971974103063]",
+        "source_calculation_name": "Sales | % LMLY",
+        "target_name": "Sales | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401735073801]",
+        "source_calculation_name": "Quantity | % LMLY",
+        "target_name": "Quantity | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Arrow Down (copy)_5708664401735217163]",
+        "source_calculation_name": "Quantity | LM | Arrow Down",
+        "target_name": "Quantity | LM | Arrow Down",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Arrow Up (copy)_5708664401735217162]",
+        "source_calculation_name": "Quantity | LM | Arrow Up",
+        "target_name": "Quantity | LM | Arrow Up",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % LMLY (copy 2)_149603971982647325]",
+        "source_calculation_name": "Orders | % LMLY",
+        "target_name": "Orders | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % LMLY (copy 3)_149603971982786592]",
+        "source_calculation_name": "Customers | % LMLY",
+        "target_name": "Customers | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621834965012]",
+        "source_calculation_name": "([Customers | LY])",
+        "target_name": "([Customers | LY])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971985416228]",
+        "source_calculation_name": "Profit Ratio | % LMLY",
+        "target_name": "Profit Ratio | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621832642571]",
+        "source_calculation_name": "([Profit Ratio | LY])",
+        "target_name": "([Profit Ratio | LY])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % LMLY (copy)_149603971982536730]",
+        "source_calculation_name": "Profit | % LMLY",
+        "target_name": "Profit | % LMLY",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Delta Delta (copy)_3034229909603635249]",
+        "source_calculation_name": "Profit | LM | Delta Delta",
+        "target_name": "Profit | LM | Delta Delta",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909551996951]",
+        "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "target_name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | - (copy)_6643513161318285333]",
+        "source_calculation_name": "Profit Ratio | LM | -",
+        "target_name": "Profit Ratio | LM | -",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909951357073]",
+        "source_calculation_name": "Sales | % Expected vs Capped",
+        "target_name": "Sales | % Expected vs Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Expected vs Capped (copy)_3034229909959590048]",
+        "source_calculation_name": "Customers | % Expected vs Capped",
+        "target_name": "Customers | % Expected vs Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Expected vs Capped (copy)_3034229909953630358]",
+        "source_calculation_name": "Profit | % Expected vs Capped",
+        "target_name": "Profit | % Expected vs Capped",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909604380724]",
+        "source_calculation_name": "SIGN([Profit Ratio | LM | Delta Delta])",
+        "target_name": "SIGN([Profit Ratio | LM | Delta Delta])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909604814902]",
+        "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+        "target_name": "SIGN([Customers | LM | Delta Delta])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909605224505]",
+        "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+        "target_name": "SIGN([Customers | LM | Delta Delta]) (2)",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911026704588]",
+        "source_calculation_name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+        "target_name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911026749646]",
+        "source_calculation_name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+        "target_name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909860958310]",
+        "source_calculation_name": "Customers | LM | Hit Target?",
+        "target_name": "Customers | LM | Hit Target?",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622088523846]",
+        "source_calculation_name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "target_name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622088548424]",
+        "source_calculation_name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "target_name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622088573002]",
+        "source_calculation_name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "target_name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622109462614]",
+        "source_calculation_name": "[Customers | % LMLY] > 0",
+        "target_name": "[Customers | % LMLY] > 0",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909850554463]",
+        "source_calculation_name": "Profit Ratio | LM | Hit Target?",
+        "target_name": "Profit Ratio | LM | Hit Target?",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Loc (copy)_24347621832110089]",
+        "source_calculation_name": "Profit | Loc",
+        "target_name": "Profit | Loc",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622085136440]",
+        "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "target_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622085255226]",
+        "source_calculation_name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+        "target_name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622085279804]",
+        "source_calculation_name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+        "target_name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347622109376594]",
+        "source_calculation_name": "[Profit | % LMLY] > 0",
+        "target_name": "[Profit | % LMLY] > 0",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911025393862]",
+        "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+        "target_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END (2)",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911025451208]",
+        "source_calculation_name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+        "target_name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909603848242]",
+        "source_calculation_name": "SIGN([Profit | LM | Delta Delta])",
+        "target_name": "SIGN([Profit | LM | Delta Delta])",
+        "method": "VALIDATED_CANDIDATE_WITH_SEMANTIC_REVIEW",
+        "status": "GENERATED_WITH_REVIEW"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[12 months (copy)_5708664401763201045]",
+        "source_calculation_name": "Current vs. Prior",
+        "target_name": "Current vs. Prior",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Bars  (copy)_149603969495539721]",
+        "source_calculation_name": "Labels",
+        "target_name": "Labels",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation1]",
+        "source_calculation_name": "Sales | Running",
+        "target_name": "Sales | Running",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603969486077952]",
+        "source_calculation_name": "01. Bars",
+        "target_name": "01. Bars",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603969488035845]",
+        "source_calculation_name": "03. Label",
+        "target_name": "03. Label",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603969492451334]",
+        "source_calculation_name": "Bars",
+        "target_name": "Bars",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603969494130695]",
+        "source_calculation_name": "Bars ",
+        "target_name": "Bars (2)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971973058579]",
+        "source_calculation_name": "Recent Full Month",
+        "target_name": "Recent Full Month",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603972006707249]",
+        "source_calculation_name": "Most Recent Full Month",
+        "target_name": "Most Recent Full Month",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909229633536]",
+        "source_calculation_name": "most recent year",
+        "target_name": "most recent year",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909547552774]",
+        "source_calculation_name": "Rolling Month",
+        "target_name": "Rolling Month",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909548064776]",
+        "source_calculation_name": "Sales | Month | MRY",
+        "target_name": "Sales | Month | MRY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911725973718]",
+        "source_calculation_name": "R13 | TF",
+        "target_name": "R13 | TF",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911925715164]",
+        "source_calculation_name": "Order Date | Max Year | TF",
+        "target_name": "Order Date | Max Year | TF",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911926096093]",
+        "source_calculation_name": "Order Date | Same Year",
+        "target_name": "Order Date | Same Year",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401744482319]",
+        "source_calculation_name": "Full Months",
+        "target_name": "Full Months",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401747226640]",
+        "source_calculation_name": "Last 13",
+        "target_name": "Last 13",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401761165329]",
+        "source_calculation_name": "Last 24",
+        "target_name": "Last 24",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401761370131]",
+        "source_calculation_name": "12 months",
+        "target_name": "12 months",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401805078580]",
+        "source_calculation_name": "last two years",
+        "target_name": "last two years",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401811013688]",
+        "source_calculation_name": "LAST() < 12",
+        "target_name": "LAST() < 12",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664402162053182]",
+        "source_calculation_name": "this year full months",
+        "target_name": "this year full months",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664402162184255]",
+        "source_calculation_name": "last year full months",
+        "target_name": "last year full months",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161343266845]",
+        "source_calculation_name": "Sales | Top Bottom Point",
+        "target_name": "Sales | Top Bottom Point",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161343336478]",
+        "source_calculation_name": "Sales | Top Bottom Color",
+        "target_name": "Sales | Top Bottom Color",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161520726093]",
+        "source_calculation_name": "INDEX() | Sales | LM",
+        "target_name": "INDEX() | Sales | LM",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161521594450]",
+        "source_calculation_name": "INDEX() | Sales | STLY",
+        "target_name": "INDEX() | Sales | STLY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161703932006]",
+        "source_calculation_name": "Index Filter >= 3",
+        "target_name": "Index Filter >= 3",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161728577655]",
+        "source_calculation_name": "Profit Ratio | Top/Bottom 3 Color",
+        "target_name": "Profit Ratio | Top/Bottom 3 Color",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161755848853]",
+        "source_calculation_name": "Sales | % Target | 2.0",
+        "target_name": "Sales | % Target | 2.0",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_669769743165718555]",
+        "source_calculation_name": "LAST() < 11",
+        "target_name": "LAST() < 11",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Most Recent Full Month (copy)_149603972007493683]",
+        "source_calculation_name": "Most Recent Full Month - LY",
+        "target_name": "Most Recent Full Month - LY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | MRY (copy)_3034229909552242715]",
+        "source_calculation_name": "Profit Ratio | Month | MRY",
+        "target_name": "Profit Ratio | Month | MRY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | MRY (copy)_3034229909567062049]",
+        "source_calculation_name": "Customers | Month | MRY",
+        "target_name": "Customers | Month | MRY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | MRY - 1 (copy)_3034229909552242716]",
+        "source_calculation_name": "Profit Ratio | Month | MRY - 1",
+        "target_name": "Profit Ratio | Month | MRY - 1",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | MRY - 1 (copy)_3034229909567062050]",
+        "source_calculation_name": "Customers | Month | MRY - 1",
+        "target_name": "Customers | Month | MRY - 1",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Recent Full Month (copy)_149603971973804053]",
+        "source_calculation_name": "Last Year Full Month",
+        "target_name": "Last Year Full Month",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | MRY (copy)_3034229909548924937]",
+        "source_calculation_name": "Sales | Month | MRY - 1",
+        "target_name": "Sales | Month | MRY - 1",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | MRY (copy)_3034229909551071249]",
+        "source_calculation_name": "Profit | Month | MRY",
+        "target_name": "Profit | Month | MRY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | MRY - 1 (copy)_3034229909551071250]",
+        "source_calculation_name": "Profit | Month | MRY - 1",
+        "target_name": "Profit | Month | MRY - 1",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909232799748]",
+        "source_calculation_name": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "target_name": "DATEPART(\"month\", DATETRUNC('month', [Order Date])) - {MIN(DA...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909903626369]",
+        "source_calculation_name": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+        "target_name": "COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} ...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909905608837]",
+        "source_calculation_name": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+        "target_name": "IF COUNTD(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} A...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911734911195]",
+        "source_calculation_name": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+        "target_name": "(ZN(COUNTD([Customer Name])) - LOOKUP(ZN(COUNTD([Customer Nam...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909958873246]",
+        "source_calculation_name": "MIN(1.0)",
+        "target_name": "MIN(1.0) (6)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664402174439489]",
+        "source_calculation_name": "MIN(1.0)",
+        "target_name": "MIN(1.0) (7)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909901385844]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909901418613]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911733506264]",
+        "source_calculation_name": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+        "target_name": "(ZN(SUM([Profit])) - LOOKUP(ZN(SUM([Profit])), FIRST())) / AB...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909901799543]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE... (2)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909901844600]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or... (2)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909871583339]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date])) - 1} THE... (3)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909872210031]",
+        "source_calculation_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or...",
+        "target_name": "SUM(IF YEAR([Order Date]) = {YEAR(MAX([Order Date]))} AND [Or... (3)",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911932149986]",
+        "source_calculation_name": "Sales | Running | Delta %",
+        "target_name": "Sales | Running | Delta %",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Customers | % Target (copy)_3034229910297772208]",
+        "source_calculation_name": "Customers | Target",
+        "target_name": "Customers | Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Target (copy)_3034229910297772209]",
+        "source_calculation_name": "Profit | Target",
+        "target_name": "Profit | Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Target (copy)_3034229910297772207]",
+        "source_calculation_name": "Sales | Target",
+        "target_name": "Sales | Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971973562388]",
+        "source_calculation_name": "Sales | LM",
+        "target_name": "Sales | LM",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM (copy 3)_149603971982786590]",
+        "source_calculation_name": "Customers | LM",
+        "target_name": "Customers | LM",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401466372103]",
+        "source_calculation_name": "Quantity | LM",
+        "target_name": "Quantity | LM",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Customers | % Target (copy)_3034229910295949484]",
+        "source_calculation_name": "Customers | YTD Actual",
+        "target_name": "Customers | YTD Actual",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161829433497]",
+        "source_calculation_name": "Sales | % of Year",
+        "target_name": "Sales | % of Year",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Target (copy)_3034229910295949485]",
+        "source_calculation_name": "Profit | YTD",
+        "target_name": "Profit | YTD",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Target (copy)_3034229910295949483]",
+        "source_calculation_name": "Sales | YTD",
+        "target_name": "Sales | YTD",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971971100685]",
+        "source_calculation_name": "buffer",
+        "target_name": "buffer",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971971411982]",
+        "source_calculation_name": "point",
+        "target_name": "point",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161350787117]",
+        "source_calculation_name": "MAX(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+        "target_name": "MAX(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161350844463]",
+        "source_calculation_name": "MIN(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+        "target_name": "MIN(ZN(LOOKUP([Profit Ratio],0))*1.2, ZN(LOOKUP([Profit Ratio...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229911734059225]",
+        "source_calculation_name": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+        "target_name": "(ZN([Profit Ratio]) - LOOKUP(ZN([Profit Ratio]), FIRST())) / ...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909940154507]",
+        "source_calculation_name": "Sales | % Target",
+        "target_name": "Sales | % Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Target (copy)_3034229909959590049]",
+        "source_calculation_name": "Customers | % Target",
+        "target_name": "Customers | % Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Target (copy)_3034229909953630356]",
+        "source_calculation_name": "Profit | % Target",
+        "target_name": "Profit | % Target",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | % Expected (copy)_3034229909959590047]",
+        "source_calculation_name": "Customers | % Expected",
+        "target_name": "Customers | % Expected",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Expected (copy)_3034229909953630359]",
+        "source_calculation_name": "Profit | % Expected",
+        "target_name": "Profit | % Expected",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | % Target (copy)_3034229909949128847]",
+        "source_calculation_name": "Sales | % Expected",
+        "target_name": "Sales | % Expected",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161521803348]",
+        "source_calculation_name": "INDEX() | Sales | Rank Change",
+        "target_name": "INDEX() | Sales | Rank Change",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603972008702007]",
+        "source_calculation_name": "Sales | STLY",
+        "target_name": "Sales | STLY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909873660019]",
+        "source_calculation_name": "Sales | AM | Lines",
+        "target_name": "Sales | AM | Lines",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | AM | Lines (copy)_3034229909902102649]",
+        "source_calculation_name": "Profit Ratio | AM | Lines",
+        "target_name": "Profit Ratio | AM | Lines",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | AM | Lines (copy)_3034229909901475958]",
+        "source_calculation_name": "Profit | AM | Lines",
+        "target_name": "Profit | AM | Lines",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | AM | Lines (copy)_3034229909902405754]",
+        "source_calculation_name": "Customer Name | AM | Lines",
+        "target_name": "Customer Name | AM | Lines",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_5708664401764810783]",
+        "source_calculation_name": "Order Date Norm",
+        "target_name": "Order Date Norm",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161751912591]",
+        "source_calculation_name": "{MAX(DATEADD(\"month\", 5, DATETRUNC('month', [Order Date (Mont...",
+        "target_name": "{MAX(DATEADD(\"month\", 5, DATETRUNC('month', [Order Date (Mont...",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_149603971973980182]",
+        "source_calculation_name": "Sales | LY",
+        "target_name": "Sales | LY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Quantity | LM (copy)_5708664401734963208]",
+        "source_calculation_name": "Quantity | LMLY",
+        "target_name": "Quantity | LMLY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LY (copy 2)_149603971982647324]",
+        "source_calculation_name": "Orders | LY",
+        "target_name": "Orders | LY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LY (copy 3)_149603971982786591]",
+        "source_calculation_name": "Customers | LY",
+        "target_name": "Customers | LY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LY (copy 4)_149603971983134754]",
+        "source_calculation_name": "Profit Ratio | LY",
+        "target_name": "Profit Ratio | LY",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621832609802]",
+        "source_calculation_name": "([Profit Ratio | LM])",
+        "target_name": "([Profit Ratio | LM])",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621833027599]",
+        "source_calculation_name": "([Profit | LM])",
+        "target_name": "([Profit | LM])",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161758150808]",
+        "source_calculation_name": "Sales % Target | 3",
+        "target_name": "Sales % Target | 3",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161832013985]",
+        "source_calculation_name": "Sales | Pace Color",
+        "target_name": "Sales | Pace Color",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161850691776]",
+        "source_calculation_name": "Sales | LM | Bold",
+        "target_name": "Sales | LM | Bold",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Bold (copy)_6643513161851027649]",
+        "source_calculation_name": "Sales | LM | Normal",
+        "target_name": "Sales | LM | Normal",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161521999957]",
+        "source_calculation_name": "INDEX() | Sales | Rank Change | Arrow Up",
+        "target_name": "INDEX() | Sales | Rank Change | Arrow Up",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[INDEX() | Sales | Rank Change | Arrow Up (copy)_6643513161522229334]",
+        "source_calculation_name": "INDEX() | Sales | Rank Change | Arrow Down",
+        "target_name": "INDEX() | Sales | Rank Change | Arrow Down",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161142292486]",
+        "source_calculation_name": "Sales | Hit Goal | Circle",
+        "target_name": "Sales | Hit Goal | Circle",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161151594503]",
+        "source_calculation_name": "Sales | LM | Arrow Up",
+        "target_name": "Sales | LM | Arrow Up",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_6643513161693556824]",
+        "source_calculation_name": "Sales | Goal | Dots",
+        "target_name": "Sales | Goal | Dots",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Goal | Dots (copy)_6643513161699364955]",
+        "source_calculation_name": "Sales | Goal | Dots Empty",
+        "target_name": "Sales | Goal | Dots Empty",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Goal | Dots (copy)_6643513161700139100]",
+        "source_calculation_name": "Sales | Goal | stars",
+        "target_name": "Sales | Goal | stars",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Arrow Up (copy)_6643513161152462856]",
+        "source_calculation_name": "Sales | LM | Arrow Down",
+        "target_name": "Sales | LM | Arrow Down",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Delta Delta (copy)_3034229909604274227]",
+        "source_calculation_name": "Profit Ratio | LM | Delta Delta",
+        "target_name": "Profit Ratio | LM | Delta Delta",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY | Ref + (copy)_3034229909552156697]",
+        "source_calculation_name": "Profit Ratio | Month | YoY | Ref +",
+        "target_name": "Profit Ratio | Month | YoY | Ref +",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY | Ref - (copy)_3034229909552156698]",
+        "source_calculation_name": "Profit Ratio | Month | YoY | Ref -",
+        "target_name": "Profit Ratio | Month | YoY | Ref -",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY | Ref + (copy)_3034229909566914591]",
+        "source_calculation_name": "Customers | Month | YoY | Ref +",
+        "target_name": "Customers | Month | YoY | Ref +",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | Month | YoY | Ref - (copy)_3034229909566914592]",
+        "source_calculation_name": "Customers | Month | YoY | Ref -",
+        "target_name": "Customers | Month | YoY | Ref -",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909841956943]",
+        "source_calculation_name": "Sales | LM | Goal",
+        "target_name": "Sales | LM | Goal",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Goal (copy)_3034229909860823139]",
+        "source_calculation_name": "Customers | LM | Goal",
+        "target_name": "Customers | LM | Goal",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Profit | LM | Goal (copy)_3034229909850624096]",
+        "source_calculation_name": "Profit Ratio | LM | Goal",
+        "target_name": "Profit Ratio | LM | Goal",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Goal (copy)_3034229909848522840]",
+        "source_calculation_name": "Profit | LM | Goal",
+        "target_name": "Profit | LM | Goal",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_24347621833056272]",
+        "source_calculation_name": "([Profit | LY])",
+        "target_name": "([Profit | LY])",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909549494283]",
+        "source_calculation_name": "Sales | Month | YoY | Ref +",
+        "target_name": "Sales | Month | YoY | Ref +",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909587345444]",
+        "source_calculation_name": "Sales | LM | Delta Delta",
+        "target_name": "Sales | LM | Delta Delta",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | YoY | Ref + (copy)_3034229909549781004]",
+        "source_calculation_name": "Sales | Month | YoY | Ref -",
+        "target_name": "Sales | Month | YoY | Ref -",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | YoY | Ref + (copy)_3034229909551271955]",
+        "source_calculation_name": "Profit | Month | YoY | Ref +",
+        "target_name": "Profit | Month | YoY | Ref +",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | Month | YoY | Ref - (copy)_3034229909551271956]",
+        "source_calculation_name": "Profit | Month | YoY | Ref -",
+        "target_name": "Profit | Month | YoY | Ref -",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909842333778]",
+        "source_calculation_name": "Sales | LM | Hit Target?",
+        "target_name": "Sales | LM | Hit Target?",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Sales | LM | Hit Target? (copy)_3034229909848666201]",
+        "source_calculation_name": "Profit | LM | Hit Target?",
+        "target_name": "Profit | LM | Hit Target?",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909843132501]",
+        "source_calculation_name": "Sales | LM | Hit Target | +",
+        "target_name": "Sales | LM | Hit Target | +",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      },
+      {
+        "workbook_name": "KPI Designs",
+        "source_calculation_id": "[Calculation_3034229909843193943]",
+        "source_calculation_name": "Sales | LM | Hit Target | -",
+        "target_name": "Sales | LM | Hit Target | -",
+        "method": "NONE",
+        "status": "DEFERRED_TO_DEVELOPER"
+      }
+    ],
+    "summary": {
+      "review_dax_generated": 56,
+      "review_dax_unresolved": 121
+    }
+  }
+}

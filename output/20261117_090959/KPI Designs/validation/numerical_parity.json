@@ -1,0 +1,3114 @@
+{
+  "validation_type": "NUMERICAL_PARITY_VALIDATION",
+  "schema_version": "1.0",
+  "generation_status": "COMPLETED",
+  "summary": {
+    "status": "PASS_WITH_REVIEW",
+    "validation_mode": "STATIC_EMULATION_PLUS_OPTIONAL_POWER_BI_RUNTIME_SNAPSHOT",
+    "data_tables_checked": 1,
+    "data_table_matches": 0,
+    "data_table_mismatches": 0,
+    "data_table_review_required": 1,
+    "calculation_checks": 161,
+    "calculation_matches": 1,
+    "calculation_mismatches": 0,
+    "calculation_review_required": 122,
+    "verdicts": {
+      "CONFIRMED": 1,
+      "MATCH_NEEDS_REVIEW": 0,
+      "MISMATCH": 0,
+      "NOT_EVALUABLE": 122,
+      "NOT_APPLICABLE": 38
+    },
+    "total_mismatch_count": 0,
+    "total_review_required_count": 123,
+    "runtime_checked": false,
+    "runtime_status": "NOT_RUN",
+    "runtime_checks": 0,
+    "runtime_matches": 0,
+    "runtime_tableau_supplied": 0
+  },
+  "data_materialization_checks": [
+    {
+      "target_table": "Migrated Data",
+      "mapped_column_count": 21,
+      "status": "REVIEW_REQUIRED",
+      "issues": [
+        "INCOMPLETE_SOURCE_COLUMN_COVERAGE"
+      ]
+    }
+  ],
+  "calculation_checks": [
+    {
+      "source_calculation_id": "[Calculation_149603969487507459]",
+      "source_calculation_name": "02. Background",
+      "target_name": "02. Background",
+      "source_formula": "IF [Region] = \"South\" OR [Region] = \"West\"\nTHEN [Category]\nELSE \"None\"\nEND",
+      "artifact_dax_expression": "IF('Migrated Data'[Region] = \"South\" || 'Migrated Data'[Region] = \"West\", 'Migrated Data'[Category], \"None\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603969495052296]",
+      "source_calculation_name": "color",
+      "target_name": "color",
+      "source_formula": "IF [Region] = 'South'\nOR [Region] = \"East\"\nTHEN [Category]\nELSE \"Background\"\nEND",
+      "artifact_dax_expression": "IF('Migrated Data'[Region] = \"South\" || 'Migrated Data'[Region] = \"East\", 'Migrated Data'[Category], \"Background\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971972755474]",
+      "source_calculation_name": "Date | TF",
+      "target_name": "Date | TF",
+      "source_formula": "[Order Date] <= [Parameters].[Parameter 3]",
+      "artifact_dax_expression": "'Migrated Data'[Order Date] <= SELECTEDVALUE('Parameter_Pretend_Today_Is'[Value], \"#2020-05-18#\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "MIN(0.0)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Sales\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_5571209093911105]",
+      "source_calculation_name": "Profit Ratio",
+      "target_name": "Profit Ratio",
+      "source_formula": "SUM([Profit])/SUM([Sales])",
+      "artifact_dax_expression": "DIVIDE(SUM('Migrated Data'[Profit]), SUM('Migrated Data'[Sales]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": true,
+        "value": 0.1261270675680435,
+        "reason": null,
+        "method": "TABLEAU_AGGREGATE_EVALUATOR"
+      },
+      "target_static_evaluation": {
+        "supported": true,
+        "value": 0.1261270675680435,
+        "reason": null
+      },
+      "absolute_difference": 0.0,
+      "effective_tolerance": 1e-06,
+      "status": "MATCH",
+      "verdict": "CONFIRMED",
+      "verdict_reason": "BOTH_SIDES_COMPUTED_AND_EQUAL"
+    },
+    {
+      "target_name": "TRUE",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "FALSE",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161516437570]",
+      "source_calculation_name": "Sub-Category | TF",
+      "target_name": "Sub-Category | TF",
+      "source_formula": "[Sub-Category] = [Parameters].[Sub-Category Parameter]",
+      "artifact_dax_expression": "'Migrated Data'[Sub-Category] = SELECTEDVALUE('Parameter_Sub_Category_Parameter'[Value], \"Appliances\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "\"B\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "[Number of Records]",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Order Date (Months)]",
+      "source_calculation_name": "[Order Date (Months)]",
+      "target_name": "[Order Date (Months)]",
+      "source_formula": "DATE(DATETRUNC('month', [Order Date]))",
+      "artifact_dax_expression": "IF(ISBLANK('Migrated Data'[Order Date]), BLANK(), DATE(YEAR('Migrated Data'[Order Date]), MONTH('Migrated Data'[Order Date]), 1))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Profit (bin)]",
+      "source_calculation_name": "Profit (bin)",
+      "target_name": "Profit (bin)",
+      "source_formula": "[Profit]",
+      "artifact_dax_expression": "'Migrated Data'[Profit]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909932925065]",
+      "source_calculation_name": "FLOAT(DATEPART('month', [Order Date]))",
+      "target_name": "FLOAT(DATEPART('month', [Order Date]))",
+      "source_formula": "FLOAT(DATEPART('month', [Order Date]))",
+      "artifact_dax_expression": "DATEPART(\"month\", 'Migrated Data'[Order Date])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "\"Sales\" (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Customers\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(.5)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909593219120]",
+      "source_calculation_name": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ...",
+      "target_name": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 ...",
+      "source_formula": "(IF [Region] = \"West\" THEN 0 ELSEIF [Region] = \"East\" THEN 1 END)",
+      "artifact_dax_expression": "IF('Migrated Data'[Region] = \"West\", 0, IF('Migrated Data'[Region] = \"East\", 1, BLANK()))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(0.0) (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(0.0) (3)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Customers\" (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Profit\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Profit Margin\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Sales\" (3)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(0.0) (4)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Monthly Revenue\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Monthly Profit\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Monthly Profit (%)\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Monthly Customers\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (3)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (4)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (5)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909932740743]",
+      "source_calculation_name": "FLOAT(DATEPART('month', [Order Date]))",
+      "target_name": "FLOAT(DATEPART('month', [Order Date])) (2)",
+      "source_formula": "FLOAT(DATEPART('month', [Order Date]))",
+      "artifact_dax_expression": "MONTH('Migrated Data'[Order Date])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "\"Profit\" (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (8)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909932855432]",
+      "source_calculation_name": "FLOAT(DATEPART('month', [Order Date]))",
+      "target_name": "FLOAT(DATEPART('month', [Order Date])) (3)",
+      "source_formula": "FLOAT(DATEPART('month', [Order Date]))",
+      "artifact_dax_expression": "1.0 * MONTH('Migrated Data'[Order Date])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "\"Margin (%)\"",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (9)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909932650630]",
+      "source_calculation_name": "FLOAT(DATEPART('month', [Order Date]))",
+      "target_name": "FLOAT(DATEPART('month', [Order Date])) (4)",
+      "source_formula": "FLOAT(DATEPART('month', [Order Date]))",
+      "artifact_dax_expression": "MONTH('Migrated Data'[Order Date])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "target_name": "MIN(1.0) (10)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(-2.5)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "1.5",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Profit\" (3)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Profit Margin\" (2)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "\"Customers\" (3)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(0.0) (5)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(.015)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "target_name": "MIN(-1.0)",
+      "status": "NOT_APPLICABLE",
+      "verdict": "NOT_APPLICABLE",
+      "verdict_reason": "CONSTANT_FORMULA_NO_DATA_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy 2)_149603971982647323]",
+      "source_calculation_name": "Orders | LM",
+      "target_name": "Orders | LM",
+      "source_formula": "IF [Calculation_149603971973058579]\nTHEN [Order ID]\nEND",
+      "artifact_dax_expression": "IF([Recent Full Month], 'Migrated Data'[Order ID], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy 4)_149603971983134753]",
+      "source_calculation_name": "Profit Ratio | LM",
+      "target_name": "Profit Ratio | LM",
+      "source_formula": "SUM(IF [Calculation_149603971973058579]\nTHEN [Profit]\nEND)\n/\nSUM(IF [Calculation_149603971973058579]\nTHEN [Sales]\nEND)",
+      "artifact_dax_expression": "DIVIDE(SUMX('Migrated Data', IF([Recent Full Month], 'Migrated Data'[Profit], BLANK())), SUMX('Migrated Data', IF([Recent Full Month], 'Migrated Data'[Sales], BLANK())))",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM (copy)_149603971982536728]",
+      "source_calculation_name": "Profit | LM",
+      "target_name": "Profit | LM",
+      "source_formula": "IF [Calculation_149603971973058579]\nTHEN [Profit]\nEND",
+      "artifact_dax_expression": "IF([Recent Full Month], 'Migrated Data'[Profit], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972008431670]",
+      "source_calculation_name": "Sales | RM",
+      "target_name": "Sales | RM",
+      "source_formula": "SUM(\n    IF [Calculation_149603972006707249]\n    THEN [Sales]\n    END\n)",
+      "artifact_dax_expression": "SUMX('Migrated Data', IF([Most Recent Full Month], 'Migrated Data'[Sales], BLANK()))",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909552156696]",
+      "source_calculation_name": "Profit Ratio | Month | YoY",
+      "target_name": "Profit Ratio | Month | YoY",
+      "source_formula": "([Profit | Month | MRY (copy)_3034229909552242715] - [Profit | Month | MRY - 1 (copy)_3034229909552242716]) / [Profit | Month | MRY - 1 (copy)_3034229909552242716]",
+      "artifact_dax_expression": "([Profit Ratio | Month | MRY] - [Profit Ratio | Month | MRY - 1]) / [Profit Ratio | Month | MRY - 1]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | Month | YoY (copy)_3034229909566914590]",
+      "source_calculation_name": "Customers | Month | YoY",
+      "target_name": "Customers | Month | YoY",
+      "source_formula": "([Profit | Month | MRY (copy)_3034229909567062049] - [Profit | Month | MRY - 1 (copy)_3034229909567062050]) / [Profit | Month | MRY - 1 (copy)_3034229909567062050]",
+      "artifact_dax_expression": "DIVIDE([Customers | Month | MRY] - [Customers | Month | MRY - 1], [Customers | Month | MRY - 1])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | LY (copy)_149603971982536729]",
+      "source_calculation_name": "Profit | LY",
+      "target_name": "Profit | LY",
+      "source_formula": "IF [Recent Full Month (copy)_149603971973804053]\nTHEN [Profit]\nEND",
+      "artifact_dax_expression": "IF([Last Year Full Month], 'Migrated Data'[Profit])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909549035530]",
+      "source_calculation_name": "Sales | Month | YoY",
+      "target_name": "Sales | Month | YoY",
+      "source_formula": "([Calculation_3034229909548064776] - [Sales | Month | MRY (copy)_3034229909548924937]) / [Sales | Month | MRY (copy)_3034229909548924937]",
+      "artifact_dax_expression": "DIVIDE([Sales | Month | MRY] - [Sales | Month | MRY - 1], [Sales | Month | MRY - 1])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | Month | YoY (copy)_3034229909551362069]",
+      "source_calculation_name": "Profit | Month | YoY",
+      "target_name": "Profit | Month | YoY",
+      "source_formula": "([Sales | Month | MRY (copy)_3034229909551071249] - [Sales | Month | MRY - 1 (copy)_3034229909551071250]) / [Sales | Month | MRY - 1 (copy)_3034229909551071250]",
+      "artifact_dax_expression": "DIVIDE([Profit | Month | MRY] - [Profit | Month | MRY - 1], [Profit | Month | MRY - 1])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910298378418]",
+      "source_calculation_name": "Profit Ratio | Target",
+      "target_name": "Profit Ratio | Target",
+      "source_formula": "[Profit | % Target (copy)_3034229910297772209] / [Sales | % Target (copy)_3034229910297772207]",
+      "artifact_dax_expression": "DIVIDE([Profit | Target], [Sales | Target])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621834924051]",
+      "source_calculation_name": "([Customers | LM])",
+      "target_name": "([Customers | LM])",
+      "source_formula": "([Sales | LM (copy 3)_149603971982786590])",
+      "artifact_dax_expression": "[Customers | LM]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM > 0 (copy)_6643513161318285331]",
+      "source_calculation_name": "Profit Ratio | LM > 0",
+      "target_name": "Profit Ratio | LM > 0",
+      "source_formula": "[Sales | LM (copy 4)_149603971983134753] > 0",
+      "artifact_dax_expression": "[Profit Ratio | LM] > 0",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161317425168]",
+      "source_calculation_name": "Profit | LM > 0",
+      "target_name": "Profit | LM > 0",
+      "source_formula": "SUM([Sales | LM (copy)_149603971982536728]) > 0",
+      "artifact_dax_expression": "SUM('Migrated Data'[Profit | LM]) > 0",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910296727726]",
+      "source_calculation_name": "Profit Ratio | YTD",
+      "target_name": "Profit Ratio | YTD",
+      "source_formula": "[Profit | % Target (copy)_3034229910295949485]/[Sales | % Target (copy)_3034229910295949483]",
+      "artifact_dax_expression": "DIVIDE([Profit | YTD], [Sales | YTD])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909947469964]",
+      "source_calculation_name": "Sales | % Target | Capped",
+      "target_name": "Sales | % Target | Capped",
+      "source_formula": "IF [Calculation_3034229909940154507] < 1\nTHEN [Calculation_3034229909940154507] \nELSE 1\nEND",
+      "artifact_dax_expression": "IF([Sales | % Target] < 1, [Sales | % Target], 1)",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % Target | Capped (copy)_3034229909959590050]",
+      "source_calculation_name": "Customers | % Target | Capped",
+      "target_name": "Customers | % Target | Capped",
+      "source_formula": "IF [Profit | % Target (copy)_3034229909959590049] < 1\nTHEN [Profit | % Target (copy)_3034229909959590049] \nELSE 1\nEND",
+      "artifact_dax_expression": "IF([Customers | % Target] < 1, [Customers | % Target], 1)",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909975716005]",
+      "source_calculation_name": "Profit Ratio | % Target",
+      "target_name": "Profit Ratio | % Target",
+      "source_formula": "[Sales | % Target (copy)_3034229909953630356]/[Calculation_3034229909940154507]",
+      "artifact_dax_expression": "DIVIDE([Profit | % Target], [Sales | % Target])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % Target | Capped (copy)_3034229909953630357]",
+      "source_calculation_name": "Profit | % Target | Capped",
+      "target_name": "Profit | % Target | Capped",
+      "source_formula": "IF [Sales | % Target (copy)_3034229909953630356] < 1\nTHEN [Sales | % Target (copy)_3034229909953630356] \nELSE 1\nEND",
+      "artifact_dax_expression": "IF([Profit | % Target] < 1, [Profit | % Target], 1)",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909977444518]",
+      "source_calculation_name": "Profit Ratio | % Expected",
+      "target_name": "Profit Ratio | % Expected",
+      "source_formula": "[Sales | % Expected (copy)_3034229909953630359]  /  [Sales | % Target (copy)_3034229909949128847]",
+      "artifact_dax_expression": "DIVIDE([Profit | % Expected], [Sales | % Expected])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972008857656]",
+      "source_calculation_name": "Sales | % Change",
+      "target_name": "Sales | % Change",
+      "source_formula": "([Calculation_149603972008431670] - [Calculation_149603972008702007])/[Calculation_149603972008702007]",
+      "artifact_dax_expression": "DIVIDE([Sales | RM] - [Sales | STLY], [Sales | STLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909565677597]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+      "target_name": "IF [Rolling Month] = 11 THEN [Profit Ratio | Month | YoY] END",
+      "source_formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909552156696] END",
+      "artifact_dax_expression": "IF([Rolling Month] = 11, [Profit Ratio | Month | YoY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Delta Delta (copy)_3034229909604855863]",
+      "source_calculation_name": "Customers | LM | Delta Delta",
+      "target_name": "Customers | LM | Delta Delta",
+      "source_formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909566914590] END",
+      "artifact_dax_expression": "IF([Rolling Month] = 11, [Customers | Month | YoY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909587062819]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+      "target_name": "IF [Rolling Month] = 11 THEN [Customers | Month | YoY] END",
+      "source_formula": "IF [Calculation_3034229909547552774] = 11 THEN [Profit | Month | YoY (copy)_3034229909566914590] END",
+      "artifact_dax_expression": "IF([Rolling Month] = 11, [Customers | Month | YoY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971974103063]",
+      "source_calculation_name": "Sales | % LMLY",
+      "target_name": "Sales | % LMLY",
+      "source_formula": "(SUM([Calculation_149603971973562388]) - SUM([Calculation_149603971973980182]))/SUM([Calculation_149603971973980182])",
+      "artifact_dax_expression": "DIVIDE([Sales | LM] - [Sales | LY], [Sales | LY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_5708664401735073801]",
+      "source_calculation_name": "Quantity | % LMLY",
+      "target_name": "Quantity | % LMLY",
+      "source_formula": "(SUM([Calculation_5708664401466372103]) - SUM([Quantity | LM (copy)_5708664401734963208]))\n/\nSUM([Quantity | LM (copy)_5708664401734963208])",
+      "artifact_dax_expression": "DIVIDE([Quantity | LM] - [Quantity | LMLY], [Quantity | LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Arrow Down (copy)_5708664401735217163]",
+      "source_calculation_name": "Quantity | LM | Arrow Down",
+      "target_name": "Quantity | LM | Arrow Down",
+      "source_formula": "IF SUM([Calculation_5708664401466372103]) < SUM([Quantity | LM (copy)_5708664401734963208])\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF([Quantity | LM] < [Quantity | LMLY], \"▼\")",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Arrow Up (copy)_5708664401735217162]",
+      "source_calculation_name": "Quantity | LM | Arrow Up",
+      "target_name": "Quantity | LM | Arrow Up",
+      "source_formula": "IF SUM([Calculation_5708664401466372103]) > SUM([Quantity | LM (copy)_5708664401734963208])\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF([Quantity | LM] > [Quantity | LMLY], \"▲\")",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy 2)_149603971982647325]",
+      "source_calculation_name": "Orders | % LMLY",
+      "target_name": "Orders | % LMLY",
+      "source_formula": "(COUNTD([Sales | LM (copy 2)_149603971982647323]) - COUNTD([Sales | LY (copy 2)_149603971982647324]))/COUNTD([Sales | LY (copy 2)_149603971982647324])",
+      "artifact_dax_expression": "DIVIDE(DISTINCTCOUNT('Migrated Data'[Orders | LM]) - DISTINCTCOUNT('Migrated Data'[Orders | LY]), DISTINCTCOUNT('Migrated Data'[Orders | LY]))",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy 3)_149603971982786592]",
+      "source_calculation_name": "Customers | % LMLY",
+      "target_name": "Customers | % LMLY",
+      "source_formula": "([Sales | LM (copy 3)_149603971982786590] - [Sales | LY (copy 3)_149603971982786591])/[Sales | LY (copy 3)_149603971982786591]",
+      "artifact_dax_expression": "DIVIDE([Customers | LM] - [Customers | LY], [Customers | LY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621834965012]",
+      "source_calculation_name": "([Customers | LY])",
+      "target_name": "([Customers | LY])",
+      "source_formula": "([Sales | LY (copy 3)_149603971982786591])",
+      "artifact_dax_expression": "[Customers | LY]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971985416228]",
+      "source_calculation_name": "Profit Ratio | % LMLY",
+      "target_name": "Profit Ratio | % LMLY",
+      "source_formula": "([Sales | LM (copy 4)_149603971983134753] - [Sales | LY (copy 4)_149603971983134754])/[Sales | LY (copy 4)_149603971983134754]",
+      "artifact_dax_expression": "DIVIDE([Profit Ratio | LM] - [Profit Ratio | LY], [Profit Ratio | LY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621832642571]",
+      "source_calculation_name": "([Profit Ratio | LY])",
+      "target_name": "([Profit Ratio | LY])",
+      "source_formula": "([Sales | LY (copy 4)_149603971983134754])",
+      "artifact_dax_expression": "[Profit Ratio | LY]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY (copy)_149603971982536730]",
+      "source_calculation_name": "Profit | % LMLY",
+      "target_name": "Profit | % LMLY",
+      "source_formula": "(SUM([Sales | LM (copy)_149603971982536728]) - SUM([Sales | LY (copy)_149603971982536729]))/SUM([Sales | LY (copy)_149603971982536729])",
+      "artifact_dax_expression": "DIVIDE(SUM('Migrated Data'[Profit | LM]) - SUM('Migrated Data'[Profit | LY]), SUM('Migrated Data'[Profit | LY]))",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Delta Delta (copy)_3034229909603635249]",
+      "source_calculation_name": "Profit | LM | Delta Delta",
+      "target_name": "Profit | LM | Delta Delta",
+      "source_formula": "IF [Calculation_3034229909547552774] = 11 THEN [Sales | Month | YoY (copy)_3034229909551362069] END",
+      "artifact_dax_expression": "IF([Rolling Month] = 11, [Profit | Month | YoY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909551996951]",
+      "source_calculation_name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+      "target_name": "IF [Rolling Month] = 11 THEN [Profit | Month | YoY] END",
+      "source_formula": "IF [Calculation_3034229909547552774] = 11 THEN [Sales | Month | YoY (copy)_3034229909551362069] END",
+      "artifact_dax_expression": "IF([Rolling Month] = 11, [Profit | Month | YoY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | + (copy)_6643513161318285332]",
+      "source_calculation_name": "Profit Ratio | LM | +",
+      "target_name": "Profit Ratio | LM | +",
+      "source_formula": "IF [Profit | LM > 0 (copy)_6643513161318285331]\nTHEN [Sales | LM (copy 4)_149603971983134753]\nEND",
+      "artifact_dax_expression": "IF([Profit Ratio | LM > 0], [Profit Ratio | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | - (copy)_6643513161318285333]",
+      "source_calculation_name": "Profit Ratio | LM | -",
+      "target_name": "Profit Ratio | LM | -",
+      "source_formula": "IF NOT [Profit | LM > 0 (copy)_6643513161318285331]\nTHEN [Sales | LM (copy 4)_149603971983134753]\nEND",
+      "artifact_dax_expression": "IF(NOT([Profit Ratio | LM > 0]), [Profit Ratio | LM])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_6643513161317765137]",
+      "source_calculation_name": "Profit | LM | +",
+      "target_name": "Profit | LM | +",
+      "source_formula": "IF [Calculation_6643513161317425168]\nTHEN SUM([Sales | LM (copy)_149603971982536728])\nEND",
+      "artifact_dax_expression": "IF([Profit | LM > 0], 'Migrated Data'[Profit | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | + (copy)_6643513161317941266]",
+      "source_calculation_name": "Profit | LM | -",
+      "target_name": "Profit | LM | -",
+      "source_formula": "IF NOT [Calculation_6643513161317425168]\nTHEN SUM([Sales | LM (copy)_149603971982536728])\nEND",
+      "artifact_dax_expression": "IF(NOT([Profit | LM > 0]), 'Migrated Data'[Profit | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909951357073]",
+      "source_calculation_name": "Sales | % Expected vs Capped",
+      "target_name": "Sales | % Expected vs Capped",
+      "source_formula": "[Sales | % Target (copy)_3034229909949128847] < [Calculation_3034229909947469964]",
+      "artifact_dax_expression": "[Sales | % Expected] < [Sales | % Target | Capped]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % Expected vs Capped (copy)_3034229909959590048]",
+      "source_calculation_name": "Customers | % Expected vs Capped",
+      "target_name": "Customers | % Expected vs Capped",
+      "source_formula": "[Profit | % Expected (copy)_3034229909959590047] < [Profit | % Target | Capped (copy)_3034229909959590050]",
+      "artifact_dax_expression": "[Customers | % Expected] < [Customers | % Target | Capped]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % Expected vs Capped (copy)_3034229909953630358]",
+      "source_calculation_name": "Profit | % Expected vs Capped",
+      "target_name": "Profit | % Expected vs Capped",
+      "source_formula": "[Sales | % Expected (copy)_3034229909953630359] < [Sales | % Target | Capped (copy)_3034229909953630357]",
+      "artifact_dax_expression": "[Profit | % Expected] < [Profit | % Target | Capped]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229910200299689]",
+      "source_calculation_name": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+      "target_name": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+      "source_formula": "[Calculation_3034229909975716005] > [Calculation_3034229909977444518]",
+      "artifact_dax_expression": "[Profit Ratio | % Target] > [Profit Ratio | % Expected]",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603972009545785]",
+      "source_calculation_name": "Sales | % Change | Up",
+      "target_name": "Sales | % Change | Up",
+      "source_formula": "IF [Calculation_149603972008857656] > 0\nTHEN \"↑\"\nEND",
+      "artifact_dax_expression": "IF([Sales | % Change] > 0, \"↑\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % Change | Up (copy)_149603972009779258]",
+      "source_calculation_name": "Sales | % Change | Down",
+      "target_name": "Sales | % Change | Down",
+      "source_formula": "IF [Calculation_149603972008857656] < 0\nTHEN \"↓\"\nEND",
+      "artifact_dax_expression": "IF([Sales | % Change] < 0, \"↓\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909604380724]",
+      "source_calculation_name": "SIGN([Profit Ratio | LM | Delta Delta])",
+      "target_name": "SIGN([Profit Ratio | LM | Delta Delta])",
+      "source_formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604274227])",
+      "artifact_dax_expression": "SIGN([Profit Ratio | LM | Delta Delta])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909604814902]",
+      "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+      "target_name": "SIGN([Customers | LM | Delta Delta])",
+      "source_formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604855863])",
+      "artifact_dax_expression": "SIGN([Customers | LM | Delta Delta])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909605224505]",
+      "source_calculation_name": "SIGN([Customers | LM | Delta Delta])",
+      "target_name": "SIGN([Customers | LM | Delta Delta]) (2)",
+      "source_formula": "SIGN([Profit | LM | Delta Delta (copy)_3034229909604855863])",
+      "artifact_dax_expression": "SIGN([Customers | LM | Delta Delta])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_149603971986042917]",
+      "source_calculation_name": "Sales | % LMLY | Up",
+      "target_name": "Sales | % LMLY | Up",
+      "source_formula": "IF [Calculation_149603971974103063] > 0\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] > 0, \"▲\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347621828538370]",
+      "source_calculation_name": "Sales | Loc",
+      "target_name": "Sales | Loc",
+      "source_formula": "IF [Calculation_149603971974103063] > 0\nTHEN 1\nELSEIF [Calculation_149603971974103063] < 0\nTHEN -1\nELSE 0\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] > 0, 1, IF([Sales | % LMLY] < 0, -1, 0))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_669769743148417032]",
+      "source_calculation_name": "Sales | % LMLY | +",
+      "target_name": "Sales | % LMLY | +",
+      "source_formula": "IF [Calculation_149603971974103063] > 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] > 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | + (copy)_669769743148613641]",
+      "source_calculation_name": "Sales | % LMLY | -",
+      "target_name": "Sales | % LMLY | -",
+      "source_formula": "IF [Calculation_149603971974103063] < 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] < 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | - (copy)_669769743148720138]",
+      "source_calculation_name": "Sales | % LMLY | =",
+      "target_name": "Sales | % LMLY | =",
+      "source_formula": "IF [Calculation_149603971974103063] = 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] == 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | %LMLY | Up (copy)_149603971986407462]",
+      "source_calculation_name": "Sales | % LMLY | Down",
+      "target_name": "Sales | % LMLY | Down",
+      "source_formula": "IF [Calculation_149603971974103063] <= 0\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Sales | % LMLY]) && [Sales | % LMLY] <= 0, \"▼\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622073385007]",
+      "source_calculation_name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+      "target_name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971974103063] > 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] > 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622073438257]",
+      "source_calculation_name": "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+      "target_name": "IF [Sales | % LMLY] < 0 THEN [Sales | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971974103063] < 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF([Sales | % LMLY] < 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622073487411]",
+      "source_calculation_name": "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+      "target_name": "IF [Sales | % LMLY] = 0 THEN [Sales | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971974103063] = 0\nTHEN [Calculation_149603971974103063]\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Sales | % LMLY]) && [Sales | % LMLY] = 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109323344]",
+      "source_calculation_name": "[Sales | % LMLY] > 0",
+      "target_name": "[Sales | % LMLY] > 0",
+      "source_formula": "[Calculation_149603971974103063] > 0",
+      "artifact_dax_expression": "[Sales | % LMLY] > 0",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911020335297]",
+      "source_calculation_name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END",
+      "target_name": "IF [Sales | % LMLY] > 0 THEN [Sales | % LMLY] END (2)",
+      "source_formula": "IF [Calculation_149603971974103063] > 0 THEN [Calculation_149603971974103063] END",
+      "artifact_dax_expression": "IF([Sales | % LMLY] > 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911020441796]",
+      "source_calculation_name": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+      "target_name": "IF [Sales | % LMLY] <= 0 THEN [Sales | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971974103063] <= 0 THEN [Calculation_149603971974103063] END",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Sales | % LMLY]) && [Sales | % LMLY] <= 0, [Sales | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | Down (copy)_149603971990478893]",
+      "source_calculation_name": "Orders | % LMLY | Down",
+      "target_name": "Orders | % LMLY | Down",
+      "source_formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] <= 0\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] <= 0, \"▼\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | Up (copy)_149603971990478894]",
+      "source_calculation_name": "Orders | % LMLY | Up",
+      "target_name": "Orders | % LMLY | Up",
+      "source_formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] > 0\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] > 0, \"▲\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911026704588]",
+      "source_calculation_name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+      "target_name": "IF [Orders | % LMLY] > 0 THEN [Orders | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] > 0 THEN [Sales | % LMLY (copy 2)_149603971982647325] END",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] > 0, [Orders | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911026749646]",
+      "source_calculation_name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+      "target_name": "IF [Orders | % LMLY] <= 0 THEN [Orders | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy 2)_149603971982647325] <= 0 THEN [Sales | % LMLY (copy 2)_149603971982647325] END",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Orders | % LMLY]) && [Orders | % LMLY] <= 0, [Orders | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909860958310]",
+      "source_calculation_name": "Customers | LM | Hit Target?",
+      "target_name": "Customers | LM | Hit Target?",
+      "source_formula": "([Sales | LM (copy 3)_149603971982786590]) > ([Profit | LM | Goal (copy)_3034229909860823139])",
+      "artifact_dax_expression": "NOT ISBLANK([Customers | LM]) && NOT ISBLANK([Customers | LM | Goal]) && [Customers | LM] > [Customers | LM | Goal]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | Loc (copy)_24347621835255829]",
+      "source_calculation_name": "Customers | Loc",
+      "target_name": "Customers | Loc",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN 1\nELSEIF [Sales | % LMLY (copy 3)_149603971982786592] < 0\nTHEN -1\nELSE 0\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] > 0, 1, IF([Customers | % LMLY] < 0, -1, 0))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | + (copy)_669769743155896343]",
+      "source_calculation_name": "Customers | % LMLY | +",
+      "target_name": "Customers | % LMLY | +",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] > 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | - (copy)_669769743155896344]",
+      "source_calculation_name": "Customers | % LMLY | -",
+      "target_name": "Customers | % LMLY | -",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] < 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] < 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | = (copy)_669769743155896345]",
+      "source_calculation_name": "Customers | % LMLY | =",
+      "target_name": "Customers | % LMLY | =",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] = 0\nTHEN [Sales | % LMLY (copy 3)_149603971982786592]\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] = 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | Down (copy)_149603971987460140]",
+      "source_calculation_name": "Customers | % LMLY | Down",
+      "target_name": "Customers | % LMLY | Down",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] <= 0\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] <= 0, \"▼\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | Up (copy)_149603971987460139]",
+      "source_calculation_name": "Customers | % LMLY | Up",
+      "target_name": "Customers | % LMLY | Up",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF([Customers | % LMLY] > 0, \"▲\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088523846]",
+      "source_calculation_name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+      "target_name": "IF [Customers | % LMLY] > 0 THEN [Customers | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] > 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+      "artifact_dax_expression": "IF([Customers | % LMLY] > 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088548424]",
+      "source_calculation_name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+      "target_name": "IF [Customers | % LMLY] < 0 THEN [Customers | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] < 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+      "artifact_dax_expression": "IF([Customers | % LMLY] < 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622088573002]",
+      "source_calculation_name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+      "target_name": "IF [Customers | % LMLY] = 0 THEN [Customers | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy 3)_149603971982786592] = 0 THEN [Sales | % LMLY (copy 3)_149603971982786592] END",
+      "artifact_dax_expression": "IF([Customers | % LMLY] = 0, [Customers | % LMLY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109462614]",
+      "source_calculation_name": "[Customers | % LMLY] > 0",
+      "target_name": "[Customers | % LMLY] > 0",
+      "source_formula": "[Sales | % LMLY (copy 3)_149603971982786592] > 0",
+      "artifact_dax_expression": "[Customers | % LMLY] > 0",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | + (copy)_669769743154176016]",
+      "source_calculation_name": "Profit Ratio | % LMLY | +",
+      "target_name": "Profit Ratio | % LMLY | +",
+      "source_formula": "IF [Calculation_149603971985416228] > 0\nTHEN [Calculation_149603971985416228]\nEND",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] > 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | - (copy)_669769743154176017]",
+      "source_calculation_name": "Profit Ratio | % LMLY | -",
+      "target_name": "Profit Ratio | % LMLY | -",
+      "source_formula": "IF [Calculation_149603971985416228] < 0\nTHEN [Calculation_149603971985416228]\nEND",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] < 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | = (copy)_669769743154176018]",
+      "source_calculation_name": "Profit Ratio | % LMLY | =",
+      "target_name": "Profit Ratio | % LMLY | =",
+      "source_formula": "IF [Calculation_149603971985416228] = 0\nTHEN [Calculation_149603971985416228]\nEND",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] = 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | Down (copy)_149603971987124265]",
+      "source_calculation_name": "Profit Ratio | % LMLY | Down",
+      "target_name": "Profit Ratio | % LMLY | Down",
+      "source_formula": "IF [Calculation_149603971985416228] <= 0\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Profit Ratio | % LMLY]) && [Profit Ratio | % LMLY] <= 0, \"▼\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | % LMLY | Up (copy)_149603971987124266]",
+      "source_calculation_name": "Profit Ratio | % LMLY | Up",
+      "target_name": "Profit Ratio | % LMLY | Up",
+      "source_formula": "IF [Calculation_149603971985416228] > 0\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Profit Ratio | % LMLY]) && [Profit Ratio | % LMLY] > 0, \"▲\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | Loc (copy)_24347621833248785]",
+      "source_calculation_name": "Profit Ratio | Loc",
+      "target_name": "Profit Ratio | Loc",
+      "source_formula": "IF [Calculation_149603971985416228] > 0\nTHEN 1\nELSEIF [Calculation_149603971985416228] < 0\nTHEN -1\nELSE 0\nEND",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] > 0, 1, IF([Profit Ratio | % LMLY] < 0, -1, 0))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622086742078]",
+      "source_calculation_name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+      "target_name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971985416228] > 0 THEN [Calculation_149603971985416228] END",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] > 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622086787136]",
+      "source_calculation_name": "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+      "target_name": "IF [Profit Ratio | % LMLY] < 0 THEN [Profit Ratio | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971985416228] < 0 THEN [Calculation_149603971985416228] END",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] < 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622086832194]",
+      "source_calculation_name": "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+      "target_name": "IF [Profit Ratio | % LMLY] = 0 THEN [Profit Ratio | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971985416228] = 0 THEN [Calculation_149603971985416228] END",
+      "artifact_dax_expression": "IF(NOT ISBLANK([Profit Ratio | % LMLY]) && [Profit Ratio | % LMLY] = 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109425748]",
+      "source_calculation_name": "[Profit Ratio | % LMLY] > 0",
+      "target_name": "[Profit Ratio | % LMLY] > 0",
+      "source_formula": "[Calculation_149603971985416228] > 0",
+      "artifact_dax_expression": "IF(ISBLANK([Profit Ratio | % LMLY]), BLANK(), [Profit Ratio | % LMLY] > 0)",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911025905865]",
+      "source_calculation_name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END",
+      "target_name": "IF [Profit Ratio | % LMLY] > 0 THEN [Profit Ratio | % LMLY] END (2)",
+      "source_formula": "IF [Calculation_149603971985416228] > 0 THEN [Calculation_149603971985416228] END",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] > 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911026217163]",
+      "source_calculation_name": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+      "target_name": "IF [Profit Ratio | % LMLY] <= 0 THEN [Profit Ratio | % LMLY] END",
+      "source_formula": "IF [Calculation_149603971985416228] <= 0 THEN [Calculation_149603971985416228] END",
+      "artifact_dax_expression": "IF([Profit Ratio | % LMLY] <= 0, [Profit Ratio | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target? (copy)_3034229909850554463]",
+      "source_calculation_name": "Profit Ratio | LM | Hit Target?",
+      "target_name": "Profit Ratio | LM | Hit Target?",
+      "source_formula": "([Sales | LM (copy 4)_149603971983134753]) > ([Profit | LM | Goal (copy)_3034229909850624096])",
+      "artifact_dax_expression": "[Profit Ratio | LM] > [Profit Ratio | LM | Goal]",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_33073340874137602]",
+      "source_calculation_name": "Total Percentage",
+      "target_name": "Total Percentage",
+      "source_formula": "(\n  IIF([Calculation_149603971974103063] > 0, 1, 0) +\n  IIF([Sales | % LMLY (copy)_149603971982536730] > 0, 1, 0) +\n  IIF([Calculation_5708664401735073801] > 0, 1, 0)\n)/3",
+      "artifact_dax_expression": "(IF(ISBLANK([Sales | % LMLY]), BLANK(), IF([Sales | % LMLY] > 0, 1, 0)) + IF(ISBLANK([Profit | % LMLY]), BLANK(), IF([Profit | % LMLY] > 0, 1, 0)) + IF(ISBLANK([Quantity | % LMLY]), BLANK(), IF([Quantity | % LMLY] > 0, 1, 0))) / 3",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | + (copy)_669769743151890445]",
+      "source_calculation_name": "Profit | % LMLY | +",
+      "target_name": "Profit | % LMLY | +",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] > 0, [Profit | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | - (copy)_669769743151890446]",
+      "source_calculation_name": "Profit | % LMLY | -",
+      "target_name": "Profit | % LMLY | -",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] < 0, [Profit | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | = (copy)_669769743151890447]",
+      "source_calculation_name": "Profit | % LMLY | =",
+      "target_name": "Profit | % LMLY | =",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] = 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] = 0, [Profit | % LMLY], BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | Down (copy)_149603971986604072]",
+      "source_calculation_name": "Profit | % LMLY | Down",
+      "target_name": "Profit | % LMLY | Down",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] <= 0\nTHEN \"▼\"\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] <= 0, \"▼\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | % LMLY | Up (copy)_149603971986604071]",
+      "source_calculation_name": "Profit | % LMLY | Up",
+      "target_name": "Profit | % LMLY | Up",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN \"▲\"\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] > 0, \"▲\", BLANK())",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | Loc (copy)_24347621832110089]",
+      "source_calculation_name": "Profit | Loc",
+      "target_name": "Profit | Loc",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN 1\nELSEIF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN -1\nELSE 0\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] > 0, 1, IF([Profit | % LMLY] < 0, -1, 0))",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085136440]",
+      "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "target_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] > 0, [Profit | % LMLY], BLANK())",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085255226]",
+      "source_calculation_name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+      "target_name": "IF [Profit | % LMLY] < 0 THEN [Profit | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] < 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] < 0, [Profit | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622085279804]",
+      "source_calculation_name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+      "target_name": "IF [Profit | % LMLY] = 0 THEN [Profit | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] = 0\nTHEN [Sales | % LMLY (copy)_149603971982536730]\nEND",
+      "artifact_dax_expression": "IF([Profit | % LMLY] = 0, [Profit | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_24347622109376594]",
+      "source_calculation_name": "[Profit | % LMLY] > 0",
+      "target_name": "[Profit | % LMLY] > 0",
+      "source_formula": "[Sales | % LMLY (copy)_149603971982536730] > 0",
+      "artifact_dax_expression": "[Profit | % LMLY] > 0",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911025393862]",
+      "source_calculation_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END",
+      "target_name": "IF [Profit | % LMLY] > 0 THEN [Profit | % LMLY] END (2)",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] > 0 THEN [Sales | % LMLY (copy)_149603971982536730] END",
+      "artifact_dax_expression": "IF([Profit | % LMLY] > 0, [Profit | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229911025451208]",
+      "source_calculation_name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+      "target_name": "IF [Profit | % LMLY] <= 0 THEN [Profit | % LMLY] END",
+      "source_formula": "IF [Sales | % LMLY (copy)_149603971982536730] <= 0 THEN [Sales | % LMLY (copy)_149603971982536730] END",
+      "artifact_dax_expression": "IF([Profit | % LMLY] <= 0, [Profit | % LMLY])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909591572518]",
+      "source_calculation_name": "SIGN([Sales | LM | Delta Delta])",
+      "target_name": "SIGN([Sales | LM | Delta Delta])",
+      "source_formula": "SIGN([Calculation_3034229909587345444])",
+      "artifact_dax_expression": "SIGN([Sales | LM | Delta Delta])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909606346811]",
+      "source_calculation_name": "SIGN([Sales | LM | Delta Delta])",
+      "target_name": "SIGN([Sales | LM | Delta Delta]) (2)",
+      "source_formula": "SIGN([Calculation_3034229909587345444])",
+      "artifact_dax_expression": "SIGN([Sales | LM | Delta Delta])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_3034229909603848242]",
+      "source_calculation_name": "SIGN([Profit | LM | Delta Delta])",
+      "target_name": "SIGN([Profit | LM | Delta Delta])",
+      "source_formula": "SIGN([Sales | LM | Delta Delta (copy)_3034229909603635249])",
+      "artifact_dax_expression": "SIGN([Profit | LM | Delta Delta])",
+      "semantic_review_required": true,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target | + (copy)_3034229909860958308]",
+      "source_calculation_name": "Customers | LM | Hit Target | +",
+      "target_name": "Customers | LM | Hit Target | +",
+      "source_formula": "IF [Profit | LM | Hit Target? (copy)_3034229909860958310] THEN ([Sales | LM (copy 3)_149603971982786590]) END",
+      "artifact_dax_expression": "IF([Customers | LM | Hit Target?], [Customers | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target | - (copy)_3034229909860958309]",
+      "source_calculation_name": "Customers | LM | Hit Target | -",
+      "target_name": "Customers | LM | Hit Target | -",
+      "source_formula": "IF NOT [Profit | LM | Hit Target? (copy)_3034229909860958310] THEN ([Sales | LM (copy 3)_149603971982786590]) END",
+      "artifact_dax_expression": "IF(NOT [Customers | LM | Hit Target?], [Customers | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target | + (copy)_3034229909850554461]",
+      "source_calculation_name": "Profit Ratio | LM | Hit Target | +",
+      "target_name": "Profit Ratio | LM | Hit Target | +",
+      "source_formula": "IF [Profit | LM | Hit Target? (copy)_3034229909850554463] THEN [Sales | LM (copy 4)_149603971983134753] END",
+      "artifact_dax_expression": "IF([Profit Ratio | LM | Hit Target?], [Profit Ratio | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Profit | LM | Hit Target | - (copy)_3034229909850554462]",
+      "source_calculation_name": "Profit Ratio | LM | Hit Target | -",
+      "target_name": "Profit Ratio | LM | Hit Target | -",
+      "source_formula": "IF NOT [Profit | LM | Hit Target? (copy)_3034229909850554463] THEN [Sales | LM (copy 4)_149603971983134753] END",
+      "artifact_dax_expression": "IF(NOT [Profit Ratio | LM | Hit Target?], [Profit Ratio | LM])",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Calculation_33073340874698755]",
+      "source_calculation_name": "Alert Dot",
+      "target_name": "Alert Dot",
+      "source_formula": "IF [Calculation_33073340874137602]<1\nTHEN '●'\nELSE ''\nEND",
+      "artifact_dax_expression": "IF([Total Percentage] < 1, \"●\", \"\")",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_DEPENDENCY_NOT_EVALUABLE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_DEPENDENCY_NOT_EVALUABLE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Hit Target | + (copy)_3034229909848666202]",
+      "source_calculation_name": "Profit | LM | Hit Target | +",
+      "target_name": "Profit | LM | Hit Target | +",
+      "source_formula": "IF [Sales | LM | Hit Target? (copy)_3034229909848666201] THEN SUM([Sales | LM (copy)_149603971982536728]) END",
+      "artifact_dax_expression": "IF([Profit | LM | Hit Target?], SUM('Migrated Data'[Profit | LM]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    },
+    {
+      "source_calculation_id": "[Sales | LM | Hit Target | - (copy)_3034229909848666203]",
+      "source_calculation_name": "Profit | LM | Hit Target | -",
+      "target_name": "Profit | LM | Hit Target | -",
+      "source_formula": "IF NOT [Sales | LM | Hit Target? (copy)_3034229909848666201] THEN SUM([Sales | LM (copy)_149603971982536728]) END",
+      "artifact_dax_expression": "IF(NOT [Profit | LM | Hit Target?], SUM('Migrated Data'[Profit | LM]))",
+      "semantic_review_required": false,
+      "source_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+        "method": "STATIC_SOURCE_EVALUATION"
+      },
+      "target_static_evaluation": {
+        "supported": false,
+        "value": null,
+        "reason": "DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+      },
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_SOURCE_EXPRESSION",
+      "verdict": "NOT_EVALUABLE",
+      "verdict_reason": "TABLEAU:UNSUPPORTED_SOURCE_EXPRESSION; POWERBI:DAX_ROW_CONTEXT_OR_COLUMN_REFERENCE"
+    }
+  ],
+  "power_bi_runtime_validation": {
+    "status": "NOT_RUN",
+    "runtime_checked": false,
+    "reason": "No Power BI runtime value snapshot was supplied. Static parity does not execute the Power BI formula engine.",
+    "checks": []
+  },
+  "rules": {
+    "absolute_tolerance": 1e-06,
+    "relative_tolerance": 1e-06,
+    "rounding_tolerance": 0.01,
+    "static_emulation_is_not_power_bi_runtime_execution": true,
+    "context_sensitive_tableau_semantics_remain_review_required": true
+  }
+}

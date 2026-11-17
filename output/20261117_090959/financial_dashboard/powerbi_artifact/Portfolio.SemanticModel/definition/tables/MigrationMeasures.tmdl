@@ -1,0 +1,87 @@
+table MigrationMeasures
+	lineageTag: 810a56fc-5a84-4c1a-88fb-dffa83dd8c81
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: 1beed904-be0e-421a-ad1b-11d04acd176e
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure '[X Axis - Rank]' = 0.0
+		lineageTag: 0e06bc03-a63e-409f-97ab-2c8d6cb52f3a
+
+	measure 'X Axis - Text' = 0.0
+		lineageTag: 3cba44b6-2edb-480a-a003-ddba7664331a
+
+	measure 'X Axis - Bar' = 0.0
+		lineageTag: 1d524943-10a8-49e9-9168-187c22be9456
+
+	measure 'Min(0.0)' = 0.0
+		lineageTag: 9a2e213c-19b1-4bdc-b675-e44cd51b24b0
+
+	measure 'Current Year Profit' = CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: c298109b-4a66-49cd-9a94-4d507248ffca
+
+	measure 'Current Year trx' = CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: 0e5e9ea6-5516-4ea7-b877-3232fe00d421
+
+	measure 'Previous Year trx' = CALCULATE(SUM('monthly_trends.csv'[tx_count]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))
+		lineageTag: cc4efdd2-468f-466d-b87d-8c0fc48f4a93
+
+	measure 'Total Volume' = SUM('monthly_trends.csv'[total_volume])
+		lineageTag: 761b4506-cb33-4166-b58f-4598aa5720ef
+
+	measure X = 1080
+		lineageTag: 5d0b93ed-033f-456a-9484-370aa97d8968
+
+	measure Y = 1460
+		lineageTag: 9fdc7dac-645d-42c8-8c44-830e81e349ce
+
+	measure 'Current Year Profit Volume' = CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: 5300ed32-bad0-4937-b45a-4c95a00416ec
+
+	measure 'Current Year Profit Avg' = CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: ddaf17da-71f2-4a16-b8d2-1e99244a9f5a
+
+	measure 'Current Year Avg' = CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: 9cb9156f-aaec-41f6-934b-2eadb05b71be
+
+	measure 'Current Year Volume' = CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024))))
+		lineageTag: de4c362f-ff23-45c2-9189-71dd51be4d10
+
+	measure 'Previous Year Avg' = CALCULATE(SUM('monthly_trends.csv'[avg_amount]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))
+		lineageTag: 82361447-dec2-4d9c-890d-5f396e39c3f2
+
+	measure 'Previous Year Volume' = CALCULATE(SUM('monthly_trends.csv'[total_volume]), FILTER('monthly_trends.csv', YEAR('monthly_trends.csv'[year_month]) = IF(HASONEVALUE('Parameter_Current_Year'[Value]), SELECTEDVALUE('Parameter_Current_Year'[Value]), IF(ISFILTERED('Parameter_Current_Year'[Value]), BLANK(), 2024)) - 1))
+		lineageTag: fe680b65-092b-43e7-b105-93f64495d84a
+
+	measure 'Min(-1.0)' = -1.0
+		lineageTag: e4d8be19-9774-4bb8-b8f6-17f054c74c70
+
+	measure 'Risk | TF' = 'top_accounts.csv'[risk_profile] = SELECTEDVALUE('Parameter_Risk_Parameter'[Value], "MEDIUM")
+		lineageTag: e4723dc9-e396-4b22-a327-f0801d3e0ff6
+
+	measure 'Differences trx' = [Current Year trx] - [Previous Year trx]
+		lineageTag: 0f8c6dec-8103-4cd9-904d-40f1adf289c1
+
+	measure 'Percentage Difference In trx' = DIVIDE([Current Year trx] - [Previous Year trx], [Previous Year trx])
+		lineageTag: d144f36b-bc69-44a8-b0ab-e45c0f46dd30
+
+	measure 'Percentage Difference In Avg' = DIVIDE([Current Year Avg] - [Previous Year Avg], [Previous Year Avg])
+		lineageTag: 21900f75-3ada-48ac-bc05-482062b15346
+
+	measure 'Percentage Difference In Volume' = DIVIDE([Current Year Volume] - [Previous Year Volume], [Previous Year Volume])
+		lineageTag: 976d71f1-92a4-4b32-8d67-6884cde7ae44
+
+	measure 'Color difference in trx' = SWITCH(TRUE(), [Differences trx] < 0, "negative", [Differences trx] > 0, "positive", "equal")
+		lineageTag: 18d003c9-a921-4656-a22a-6dc2ccec87cc
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

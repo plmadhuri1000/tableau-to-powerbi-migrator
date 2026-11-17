@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "d93d3d6c1f92b660d2ee",
+  "position": {
+    "x": 652.0,
+    "y": 24.0,
+    "z": 1,
+    "height": 300.0,
+    "width": 604.0,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Current Year Profit Avg"
+                }
+              },
+              "queryRef": "MigrationMeasures.Current Year Profit Avg",
+              "nativeQueryRef": "Current Year Profit Avg"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MigrationMeasures"
+                    }
+                  },
+                  "Property": "Percentage Difference In Avg"
+                }
+              },
+              "queryRef": "MigrationMeasures.Percentage Difference In Avg",
+              "nativeQueryRef": "Percentage Difference In Avg"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PREVIEW - REVIEW REQUIRED | Avg'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "annotations": [
+    {
+      "name": "TableauSourceVisualKey",
+      "value": "V002"
+    },
+    {
+      "name": "TableauSourceWorksheet",
+      "value": "Avg"
+    },
+    {
+      "name": "TableauReviewPreview",
+      "value": "true"
+    }
+  ]
+}

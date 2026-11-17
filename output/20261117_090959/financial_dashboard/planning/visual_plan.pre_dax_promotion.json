@@ -1,0 +1,4533 @@
+{
+  "plan_type": "power_bi_visual_migration_plan",
+  "generation_status": "PLANNING_COMPLETE",
+  "planning_method": "AI_VISUAL_REASONING_WITH_DETERMINISTIC_CANONICAL_BINDINGS",
+  "strict_worksheet_coverage": true,
+  "report_generated": false,
+  "pbir_generated": false,
+  "pbip_generated": false,
+  "pbix_generated": false,
+  "summary": {
+    "worksheet_count": 13,
+    "planned_visual_count": 0,
+    "review_required_visual_count": 13,
+    "unsupported_visual_count": 0,
+    "dashboard_count": 1,
+    "review_required_dashboard_count": 1,
+    "dashboard_layout_evidence_available_count": 1
+  },
+  "workbooks": [
+    {
+      "workbook_name": "Portfolio",
+      "summary": {
+        "worksheet_count": 13,
+        "planned_visual_count": 0,
+        "review_required_visual_count": 13,
+        "unsupported_visual_count": 0,
+        "dashboard_count": 1,
+        "review_required_dashboard_count": 1,
+        "dashboard_layout_evidence_available_count": 1
+      },
+      "visuals": [
+        {
+          "visual_key": "V001",
+          "source_worksheet_name": "Accounts Risk",
+          "source_visual_evidence": {
+            "rows": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+            "columns": "([federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk] * ([federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk] + [federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]))",
+            "row_axis": {
+              "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "token": "none:account_type:nk",
+              "field_name": "account_type",
+              "source_field_id": "[account_type]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'top_accounts.csv'[account_type]",
+              "target_table": "top_accounts.csv",
+              "target_column": "account_type",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "none:account_type:nk",
+                "field_name": "account_type",
+                "source_field_id": "[account_type]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[account_type]",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_type",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "none:risk_profile:nk",
+                "field_name": "risk_profile",
+                "source_field_id": "[risk_profile]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[risk_profile]",
+                "target_table": "top_accounts.csv",
+                "target_column": "risk_profile",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              },
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "sum:fraud_count:qk",
+                "field_name": "fraud_count",
+                "source_field_id": "[fraud_count]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[fraud_count]",
+                "target_table": "top_accounts.csv",
+                "target_column": "fraud_count",
+                "target_name": null,
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": null
+              },
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "sum:fraud_count:qk",
+                "field_name": "fraud_count",
+                "source_field_id": "[fraud_count]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[fraud_count]",
+                "target_table": "top_accounts.csv",
+                "target_column": "fraud_count",
+                "target_name": null,
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk] * ([federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk] + [federated.08zkm120gp8the146940x0pqduh2].[sum:fraud_count:qk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "GanttBar",
+              "Bar",
+              "GanttBar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[ctd:account_id:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [
+              "Table Accounts"
+            ],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": null,
+          "target_title": "Accounts Risk",
+          "ai_suggested_title": "Accounts Risk",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[account_id]",
+                "source_field_name": "Account Id",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_id",
+                "target_reference": "'top_accounts.csv'[account_id]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[account_type]",
+                "source_field_name": "Account Type",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_type",
+                "target_reference": "'top_accounts.csv'[account_type]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[fraud_count]",
+                "source_field_name": "Fraud Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "top_accounts.csv",
+                "target_column": "fraud_count",
+                "target_reference": "'top_accounts.csv'[fraud_count]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[risk_profile]",
+                "source_field_name": "Risk Profile",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "risk_profile",
+                "target_reference": "'top_accounts.csv'[risk_profile]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED",
+            "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION"
+          ],
+          "review_notes": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "rationale": "The column axis is an unresolved compound expression mixing a categorical field and duplicated measures, so no deterministic Power BI visual can be planned."
+        },
+        {
+          "visual_key": "V002",
+          "source_worksheet_name": "Avg",
+          "source_visual_evidence": {
+            "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+            "columns": null,
+            "row_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985028097:qk",
+                "field_name": "Calculation_0147889985028097",
+                "source_field_id": "[Calculation_0147889985028097]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(-1.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "column_axis_components": [],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic",
+              "Text",
+              "Shape",
+              "Text"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Profit Volume (copy)_0922977985568772:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Percentage Difference In Volume (copy)_0922977985748997:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": null,
+          "target_title": "Avg",
+          "ai_suggested_title": "Avg",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[avg_amount]",
+                "source_field_name": "Avg Amount",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "avg_amount",
+                "target_reference": "'monthly_trends.csv'[avg_amount]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985028097]",
+                "source_calculation_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(-1.0)",
+                "target_name": "Min(-1.0)",
+                "target_reference": "[Min(-1.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985499140]",
+                "source_calculation_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(0.0)",
+                "target_name": "Min(0.0)",
+                "target_reference": "[Min(0.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year Profit Volume (copy)_0922977985568772]",
+                "source_calculation_name": "Current Year Profit Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+                "target_name": "Current Year Profit Avg",
+                "target_reference": "[Current Year Profit Avg]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year Volume (copy)_0922977985863686]",
+                "source_calculation_name": "Current Year Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+                "target_name": "Current Year Avg",
+                "target_reference": "[Current Year Avg]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Percentage Difference In Volume (copy)_0922977985748997]",
+                "source_calculation_name": "Percentage Difference In Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "([Current Year Volume (copy)_0922977985863686] - [Previous Year Volume (copy)_0922977985945607]) / ([Previous Year Volume (copy)_0922977985945607])",
+                "target_name": "Percentage Difference In Avg",
+                "target_reference": "[Percentage Difference In Avg]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Previous Year Volume (copy)_0922977985945607]",
+                "source_calculation_name": "Previous Year Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [avg_amount] END)",
+                "target_name": "Previous Year Avg",
+                "target_reference": "[Previous Year Avg]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED",
+            "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION"
+          ],
+          "review_notes": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "rationale": "The row axis is a compound generated-calculation expression with no deterministically valid measure mapping, so no supported visual can be planned."
+        },
+        {
+          "visual_key": "V003",
+          "source_worksheet_name": "Avg category",
+          "source_visual_evidence": {
+            "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+            "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0922977987624971:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Volume (copy)_0922977985863686:qk])",
+            "row_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "none:transaction_type:nk",
+              "field_name": "transaction_type",
+              "source_field_id": "[transaction_type]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'monthly_trends.csv'[transaction_type]",
+              "target_table": "monthly_trends.csv",
+              "target_column": "transaction_type",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "none:transaction_type:nk",
+                "field_name": "transaction_type",
+                "source_field_id": "[transaction_type]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0922977987624971:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0922977987624971:qk",
+                "field_name": "Calculation_0922977987624971",
+                "source_field_id": "[Calculation_0922977987624971]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[WINDOW_MAX(([Current Year Avg]]))*1.5]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Volume (copy)_0922977985863686:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Current Year Volume (copy)_0922977985863686:qk",
+                "field_name": "Current Year Volume (copy)_0922977985863686",
+                "source_field_id": "[Current Year Volume (copy)_0922977985863686]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Current Year Avg]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Current Year Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0922977987624971:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Volume (copy)_0922977985863686:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Bar",
+              "Bar",
+              "Bar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[none:transaction_type:nk]",
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                  "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                  "token": "none:transaction_type:nk",
+                  "field_name": "transaction_type",
+                  "source_field_id": "[transaction_type]",
+                  "aggregation_token": "none",
+                  "type_token": "nk",
+                  "token_suffix": [
+                    "nk"
+                  ],
+                  "special_field": null,
+                  "binding_kind": "FIELD",
+                  "binding_status": "PLANNED",
+                  "target_reference": "'monthly_trends.csv'[transaction_type]",
+                  "target_table": "monthly_trends.csv",
+                  "target_column": "transaction_type",
+                  "target_name": null,
+                  "source_datatype": "string",
+                  "source_role": "dimension",
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "PLANNED",
+                "review_reason": null
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "target_title": "Avg category",
+          "ai_suggested_title": "Avg category",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[avg_amount]",
+                "source_field_name": "Avg Amount",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "avg_amount",
+                "target_reference": "'monthly_trends.csv'[avg_amount]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[transaction_type]",
+                "source_field_name": "Transaction Type",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0922977987624971]",
+                "source_calculation_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "WINDOW_MAX(([Current Year Volume (copy)_0922977985863686]))*1.5",
+                "target_name": "WINDOW_MAX(([Current Year Avg]))*1.5",
+                "target_reference": "[WINDOW_MAX(([Current Year Avg]]))*1.5]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year Volume (copy)_0922977985863686]",
+                "source_calculation_name": "Current Year Avg",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [avg_amount] END)",
+                "target_name": "Current Year Avg",
+                "target_reference": "[Current Year Avg]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "AXIS_BINDING_UNRESOLVED",
+            "CALCULATION_REVIEW_REQUIRED"
+          ],
+          "rationale": "The likely intent is a categorical bar comparison by transaction_type, but the column axis combines a review-required calculation and current-year measure, so the metric semantics are not fully resolved."
+        },
+        {
+          "visual_key": "V004",
+          "source_worksheet_name": "Background",
+          "source_visual_evidence": {
+            "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136794113:qk]",
+            "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136671232:qk]",
+            "row_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136794113:qk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "none:Calculation_0784920136794113:qk",
+              "field_name": "Calculation_0784920136794113",
+              "source_field_id": "[Calculation_0784920136794113]",
+              "aggregation_token": "none",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk"
+              ],
+              "special_field": null,
+              "binding_kind": "CALCULATION",
+              "binding_status": "GENERATED",
+              "target_reference": "[Y]",
+              "target_table": null,
+              "target_column": null,
+              "target_name": "Y",
+              "source_datatype": "integer",
+              "source_role": "measure",
+              "translation_status": "GENERATED"
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136794113:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "none:Calculation_0784920136794113:qk",
+                "field_name": "Calculation_0784920136794113",
+                "source_field_id": "[Calculation_0784920136794113]",
+                "aggregation_token": "none",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Y]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Y",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136671232:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "none:Calculation_0784920136671232:qk",
+                "field_name": "Calculation_0784920136671232",
+                "source_field_id": "[Calculation_0784920136671232]",
+                "aggregation_token": "none",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[X]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "X",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:Calculation_0784920136671232:qk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "none:Calculation_0784920136671232:qk",
+              "field_name": "Calculation_0784920136671232",
+              "source_field_id": "[Calculation_0784920136671232]",
+              "aggregation_token": "none",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk"
+              ],
+              "special_field": null,
+              "binding_kind": "CALCULATION",
+              "binding_status": "GENERATED",
+              "target_reference": "[X]",
+              "target_table": null,
+              "target_column": null,
+              "target_name": "X",
+              "source_datatype": "integer",
+              "source_role": "measure",
+              "translation_status": "GENERATED"
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": null,
+          "target_title": "Background",
+          "ai_suggested_title": "Background",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "UNSUPPORTED",
+          "target_context": {
+            "fields": [],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0784920136671232]",
+                "source_calculation_name": "X",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "1080",
+                "target_name": "X",
+                "target_reference": "[X]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0784920136794113]",
+                "source_calculation_name": "Y",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "1460",
+                "target_name": "Y",
+                "target_reference": "[Y]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AI_UNSUPPORTED_REQUIRES_DETERMINISTIC_CONFIRMATION"
+          ],
+          "review_notes": [],
+          "rationale": "This is a pair of generated constant coordinates, not a supported source data visual with valid field semantics for Power BI."
+        },
+        {
+          "visual_key": "V005",
+          "source_worksheet_name": "Channel TX",
+          "source_visual_evidence": {
+            "rows": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+            "columns": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]",
+            "row_axis": {
+              "raw_expression": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "token": "usr:Calculation_0922977995493390:qk:2",
+              "field_name": "Calculation_0922977995493390",
+              "source_field_id": "[Calculation_0922977995493390]",
+              "aggregation_token": "usr",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk",
+                "2"
+              ],
+              "special_field": null,
+              "binding_kind": "CALCULATION",
+              "binding_status": "REVIEW_REQUIRED",
+              "target_reference": "[Rows]",
+              "target_table": null,
+              "target_column": null,
+              "target_name": "Rows",
+              "source_datatype": "integer",
+              "source_role": "measure",
+              "translation_status": "REVIEW_REQUIRED"
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "token": "usr:Calculation_0922977995493390:qk:2",
+                "field_name": "Calculation_0922977995493390",
+                "source_field_id": "[Calculation_0922977995493390]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk",
+                  "2"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Rows]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Rows",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "token": "none:channel_label:nk",
+                "field_name": "channel_label",
+                "source_field_id": "[channel_label]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'channel_performance.csv'[channel_label]",
+                "target_table": "channel_performance.csv",
+                "target_column": "channel_label",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]",
+              "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+              "token": "none:channel_label:nk",
+              "field_name": "channel_label",
+              "source_field_id": "[channel_label]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'channel_performance.csv'[channel_label]",
+              "target_table": "channel_performance.csv",
+              "target_column": "channel_label",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Shape"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "SHAPE",
+                "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:channel_label:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[sum:tx_count:qk]"
+              },
+              {
+                "channel": "LOD",
+                "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[none:Path (bin):ok]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "quantitative",
+                "source_column": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+                "included_values": "non-null",
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [],
+                "members": [],
+                "group_filters": [],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.1ky4hcc0v57dqo0zr0zwr0avqvyy].[usr:Calculation_0922977995493390:qk:2]",
+                  "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                  "token": "usr:Calculation_0922977995493390:qk:2",
+                  "field_name": "Calculation_0922977995493390",
+                  "source_field_id": "[Calculation_0922977995493390]",
+                  "aggregation_token": "usr",
+                  "type_token": "qk",
+                  "token_suffix": [
+                    "qk",
+                    "2"
+                  ],
+                  "special_field": null,
+                  "binding_kind": "CALCULATION",
+                  "binding_status": "REVIEW_REQUIRED",
+                  "target_reference": "[Rows]",
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": "Rows",
+                  "source_datatype": "integer",
+                  "source_role": "measure",
+                  "translation_status": "REVIEW_REQUIRED"
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_ADVANCED_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_CALCULATION_REVIEW_REQUIRED"
+              }
+            ]
+          },
+          "target_visual_type": "TABLE",
+          "target_title": "Channel TX",
+          "ai_suggested_title": "Channel TX",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_field_id": "[channel_label]",
+                "source_field_name": "Channel Label",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "channel_performance.csv",
+                "target_column": "channel_label",
+                "target_reference": "'channel_performance.csv'[channel_label]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_field_id": "[path]",
+                "source_field_name": "Path",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "channel_performance.csv",
+                "target_column": "path",
+                "target_reference": "'channel_performance.csv'[path]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_field_id": "[tx_count]",
+                "source_field_name": "Tx Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "channel_performance.csv",
+                "target_column": "tx_count",
+                "target_reference": "'channel_performance.csv'[tx_count]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_calculation_id": "[Calculation_0922977995186188]",
+                "source_calculation_name": "Index",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "350000- INDEX()",
+                "target_name": "Index",
+                "target_reference": "[Index]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_calculation_id": "[Calculation_0922977995317261]",
+                "source_calculation_name": "Tx Value",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "WINDOW_MAX(MAX([tx_count]))",
+                "target_name": "Tx Value",
+                "target_reference": "[Tx Value]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_calculation_id": "[Calculation_0922977995493390]",
+                "source_calculation_name": "Rows",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "IF [Calculation_0922977995186188] <= [Calculation_0922977995317261] then\n[Calculation_0922977995186188]\nELSE\nNULL\nEND",
+                "target_name": "Rows",
+                "target_reference": "[Rows]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1ky4hcc0v57dqo0zr0zwr0avqvyy",
+                "source_calculation_id": "[Path (bin)]",
+                "source_calculation_name": "Path (bin)",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "source_formula": "[path]",
+                "target_name": "Path (bin)",
+                "target_reference": "'channel_performance.csv'[Path (bin)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_CALCULATION_REVIEW_REQUIRED",
+            "FILTER_CALCULATION_REVIEW_REQUIRED"
+          ],
+          "review_notes": [
+            "AXIS_CALCULATION_REVIEW_REQUIRED",
+            "FILTER_CALCULATION_REVIEW_REQUIRED"
+          ],
+          "rationale": "The chart intent appears to be a channel summary with text-valued output, but the row-side calculation and filter are review-required and do not provide a deterministic Power BI visual mapping."
+        },
+        {
+          "visual_key": "V006",
+          "source_worksheet_name": "Days Week",
+          "source_visual_evidence": {
+            "rows": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk] + [federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk])",
+            "columns": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[dy:Calculation_0208706954313736:ok] / [federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk])",
+            "row_axis": {
+              "raw_expression": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk] + [federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "token": "sum:total_volume:qk",
+                "field_name": "total_volume",
+                "source_field_id": "[total_volume]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'hourly_heatmap.csv'[total_volume]",
+                "target_table": "hourly_heatmap.csv",
+                "target_column": "total_volume",
+                "target_name": null,
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": null
+              },
+              {
+                "raw_expression": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "token": "sum:total_volume:qk",
+                "field_name": "total_volume",
+                "source_field_id": "[total_volume]",
+                "aggregation_token": "sum",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'hourly_heatmap.csv'[total_volume]",
+                "target_table": "hourly_heatmap.csv",
+                "target_column": "total_volume",
+                "target_name": null,
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[dy:Calculation_0208706954313736:ok]",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "token": "dy:Calculation_0208706954313736:ok",
+                "field_name": "Calculation_0208706954313736",
+                "source_field_id": "[Calculation_0208706954313736]",
+                "aggregation_token": "dy",
+                "type_token": "ok",
+                "token_suffix": [
+                  "ok"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "'hourly_heatmap.csv'[Day]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Day",
+                "source_datatype": "datetime",
+                "source_role": "dimension",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk]",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "token": "none:day_of_week:nk",
+                "field_name": "day_of_week",
+                "source_field_id": "[day_of_week]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'hourly_heatmap.csv'[day_of_week]",
+                "target_table": "hourly_heatmap.csv",
+                "target_column": "day_of_week",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": true,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.0se6z0605uzf9f1cakfyq07p8mas].[dy:Calculation_0208706954313736:ok] / [federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Line",
+              "Circle",
+              "Bar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]"
+              },
+              {
+                "channel": "LOD",
+                "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[none:day_of_week:nk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.0se6z0605uzf9f1cakfyq07p8mas].[sum:total_volume:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": "LINE_CHART",
+          "target_title": "Days Week",
+          "ai_suggested_title": "Days Week",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "source_field_id": "[day_of_week]",
+                "source_field_name": "Day Of Week",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "hourly_heatmap.csv",
+                "target_column": "day_of_week",
+                "target_reference": "'hourly_heatmap.csv'[day_of_week]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "hourly_heatmap.csv",
+                "target_column": "total_volume",
+                "target_reference": "'hourly_heatmap.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.0se6z0605uzf9f1cakfyq07p8mas",
+                "source_calculation_id": "[Calculation_0208706954313736]",
+                "source_calculation_name": "Day ",
+                "source_datatype": "datetime",
+                "source_role": "dimension",
+                "source_formula": "DATEADD(\n    'day',\n    CASE LOWER([day_of_week])   \n        WHEN 'monday'    THEN 0\n        WHEN 'tuesday'   THEN 1\n        WHEN 'wednesday' THEN 2\n        WHEN 'thursday'  THEN 3\n        WHEN 'friday'    THEN 4\n        WHEN 'saturday'  THEN 5\n        WHEN 'sunday'    THEN 6\n    END,\n    #2024-01-01#   \n)",
+                "target_name": "Day",
+                "target_reference": "'hourly_heatmap.csv'[Day]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "rationale": "The date-like Day and total_volume pairing suggests a trend line, but the column axis is a compound date/dimension expression that is not deterministically translatable without review."
+        },
+        {
+          "visual_key": "V007",
+          "source_worksheet_name": "Merchant",
+          "source_visual_evidence": {
+            "rows": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]",
+            "columns": "([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924564482:qk] + ([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924806147:qk] + [federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924941316:qk]))",
+            "row_axis": {
+              "raw_expression": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]",
+              "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+              "token": "none:merchant_category:nk",
+              "field_name": "merchant_category",
+              "source_field_id": "[merchant_category]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'merchant_categories.csv'[merchant_category]",
+              "target_table": "merchant_categories.csv",
+              "target_column": "merchant_category",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "token": "none:merchant_category:nk",
+                "field_name": "merchant_category",
+                "source_field_id": "[merchant_category]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'merchant_categories.csv'[merchant_category]",
+                "target_table": "merchant_categories.csv",
+                "target_column": "merchant_category",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924564482:qk]",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "token": "usr:Calculation_0208706924564482:qk",
+                "field_name": "Calculation_0208706924564482",
+                "source_field_id": "[Calculation_0208706924564482]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[[X Axis - Rank]]]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "[X Axis - Rank]",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924806147:qk]",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "token": "usr:Calculation_0208706924806147:qk",
+                "field_name": "Calculation_0208706924806147",
+                "source_field_id": "[Calculation_0208706924806147]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[X Axis - Text]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "X Axis - Text",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924941316:qk]",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "token": "usr:Calculation_0208706924941316:qk",
+                "field_name": "Calculation_0208706924941316",
+                "source_field_id": "[Calculation_0208706924941316]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[X Axis - Bar]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "X Axis - Bar",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924564482:qk] + ([federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924806147:qk] + [federated.0f3kpys168hbf21an9oxv0q6gz8l].[usr:Calculation_0208706924941316:qk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Shape",
+              "Shape",
+              "Shape",
+              "GanttBar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[sum:rank:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[none:merchant_category:nk]"
+              },
+              {
+                "channel": "SIZE",
+                "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[win:usr:Calculation_0208706928971781:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.0f3kpys168hbf21an9oxv0q6gz8l].[sum:total_volume:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": "TABLE",
+          "target_title": "Merchant",
+          "ai_suggested_title": "Merchant",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_field_id": "[merchant_category]",
+                "source_field_name": "Merchant Category",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "merchant_categories.csv",
+                "target_column": "merchant_category",
+                "target_reference": "'merchant_categories.csv'[merchant_category]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_field_id": "[rank]",
+                "source_field_name": "Rank",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "merchant_categories.csv",
+                "target_column": "rank",
+                "target_reference": "'merchant_categories.csv'[rank]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "merchant_categories.csv",
+                "target_column": "total_volume",
+                "target_reference": "'merchant_categories.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_calculation_id": "[Calculation_0208706924564482]",
+                "source_calculation_name": "[X Axis - Rank]",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "MIN(0.0)",
+                "target_name": "[X Axis - Rank]",
+                "target_reference": "[[X Axis - Rank]]]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_calculation_id": "[Calculation_0208706924806147]",
+                "source_calculation_name": "X Axis - Text ",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "MIN(0.0)",
+                "target_name": "X Axis - Text",
+                "target_reference": "[X Axis - Text]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_calculation_id": "[Calculation_0208706924941316]",
+                "source_calculation_name": "X Axis - Bar",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "MIN(0.0)",
+                "target_name": "X Axis - Bar",
+                "target_reference": "[X Axis - Bar]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.0f3kpys168hbf21an9oxv0q6gz8l",
+                "source_calculation_id": "[Calculation_0208706928971781]",
+                "source_calculation_name": "CY Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM({FIXED [merchant_category] : SUM ([total_volume])})",
+                "target_name": "CY Volume",
+                "target_reference": "[CY Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              }
+            ],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve all three column-axis components in their supplied nested order; the axis binding is unresolved.",
+            "CY Volume is used for SIZE and is marked REVIEW_REQUIRED, so its FIXED calculation is not validated.",
+            "The source uses Shape and GanttBar marks; a table is only a review candidate, not an equivalent rendering."
+          ],
+          "rationale": "A table can show the supplied merchant category, rank, and total-volume text encodings, but the compound axis and size calculation do not establish a validated chart mapping."
+        },
+        {
+          "visual_key": "V008",
+          "source_worksheet_name": "Table Accounts",
+          "source_visual_evidence": {
+            "rows": "([federated.08zkm120gp8the146940x0pqduh2].[none:account_id:ok] / ([federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk] / [federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]))",
+            "columns": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+            "row_axis": {
+              "raw_expression": "([federated.08zkm120gp8the146940x0pqduh2].[none:account_id:ok] / ([federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk] / [federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_id:ok]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "none:account_id:ok",
+                "field_name": "account_id",
+                "source_field_id": "[account_id]",
+                "aggregation_token": "none",
+                "type_token": "ok",
+                "token_suffix": [
+                  "ok"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[account_id]",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_id",
+                "target_name": null,
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "translation_status": null
+              },
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:account_type:nk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "none:account_type:nk",
+                "field_name": "account_type",
+                "source_field_id": "[account_type]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[account_type]",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_type",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              },
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[none:risk_profile:nk]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": "none:risk_profile:nk",
+                "field_name": "risk_profile",
+                "source_field_id": "[risk_profile]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'top_accounts.csv'[risk_profile]",
+                "target_table": "top_accounts.csv",
+                "target_column": "risk_profile",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "token": ":Measure Names",
+                "field_name": null,
+                "source_field_id": null,
+                "aggregation_token": null,
+                "type_token": null,
+                "token_suffix": [],
+                "special_field": "Measure Names",
+                "binding_kind": "TABLEAU_SPECIAL_FIELD",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": null,
+                "target_table": null,
+                "target_column": null,
+                "target_name": null,
+                "source_datatype": null,
+                "source_role": null,
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+              "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+              "token": ":Measure Names",
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": "Measure Names",
+              "binding_kind": "TABLEAU_SPECIAL_FIELD",
+              "binding_status": "REVIEW_REQUIRED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[Multiple Values]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 2,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "union",
+                  "member"
+                ],
+                "members": [
+                  "[federated.08zkm120gp8the146940x0pqduh2].[sum:avg_amount:qk]",
+                  "[federated.08zkm120gp8the146940x0pqduh2].[sum:total_volume:qk]",
+                  "[federated.08zkm120gp8the146940x0pqduh2].[sum:tx_count:qk]"
+                ],
+                "group_filters": [
+                  {
+                    "function": "union",
+                    "level": null,
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.08zkm120gp8the146940x0pqduh2].[sum:avg_amount:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.08zkm120gp8the146940x0pqduh2].[sum:total_volume:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "member",
+                    "level": "[:Measure Names]",
+                    "member": "[federated.08zkm120gp8the146940x0pqduh2].[sum:tx_count:qk]",
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[:Measure Names]",
+                  "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                  "token": ":Measure Names",
+                  "field_name": null,
+                  "source_field_id": null,
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": "Measure Names",
+                  "binding_kind": "TABLEAU_SPECIAL_FIELD",
+                  "binding_status": "REVIEW_REQUIRED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [
+                  {
+                    "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[sum:avg_amount:qk]",
+                    "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                    "token": "sum:avg_amount:qk",
+                    "field_name": "avg_amount",
+                    "source_field_id": "[avg_amount]",
+                    "aggregation_token": "sum",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "FIELD",
+                    "binding_status": "PLANNED",
+                    "target_reference": "'top_accounts.csv'[avg_amount]",
+                    "target_table": "top_accounts.csv",
+                    "target_column": "avg_amount",
+                    "target_name": null,
+                    "source_datatype": "real",
+                    "source_role": "measure",
+                    "translation_status": null
+                  },
+                  {
+                    "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[sum:total_volume:qk]",
+                    "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                    "token": "sum:total_volume:qk",
+                    "field_name": "total_volume",
+                    "source_field_id": "[total_volume]",
+                    "aggregation_token": "sum",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "FIELD",
+                    "binding_status": "PLANNED",
+                    "target_reference": "'top_accounts.csv'[total_volume]",
+                    "target_table": "top_accounts.csv",
+                    "target_column": "total_volume",
+                    "target_name": null,
+                    "source_datatype": "real",
+                    "source_role": "measure",
+                    "translation_status": null
+                  },
+                  {
+                    "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[sum:tx_count:qk]",
+                    "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                    "token": "sum:tx_count:qk",
+                    "field_name": "tx_count",
+                    "source_field_id": "[tx_count]",
+                    "aggregation_token": "sum",
+                    "type_token": "qk",
+                    "token_suffix": [
+                      "qk"
+                    ],
+                    "special_field": null,
+                    "binding_kind": "FIELD",
+                    "binding_status": "PLANNED",
+                    "target_reference": "'top_accounts.csv'[tx_count]",
+                    "target_table": "top_accounts.csv",
+                    "target_column": "tx_count",
+                    "target_name": null,
+                    "source_datatype": "integer",
+                    "source_role": "measure",
+                    "translation_status": null
+                  }
+                ],
+                "target_strategy": "POWER_BI_EXPLICIT_FIELD_SELECTION",
+                "migration_status": "PLANNED",
+                "review_reason": null
+              },
+              {
+                "filter_key": "F002",
+                "filter_class": "categorical",
+                "source_column": "[federated.08zkm120gp8the146940x0pqduh2].[Tooltip (Account Type,Risk Profile)]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "crossjoin",
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "crossjoin",
+                    "level": null,
+                    "member": null,
+                    "action_filter": "[Action - Table Accounts]",
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "level-members",
+                    "level": "[account_type]",
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  },
+                  {
+                    "function": "level-members",
+                    "level": "[risk_profile]",
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": "[Action - Table Accounts]",
+                "binding": {
+                  "raw_expression": "[federated.08zkm120gp8the146940x0pqduh2].[Tooltip (Account Type,Risk Profile)]",
+                  "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                  "token": "Tooltip (Account Type,Risk Profile)",
+                  "field_name": "Tooltip (Account Type,Risk Profile)",
+                  "source_field_id": "[Tooltip (Account Type,Risk Profile)]",
+                  "aggregation_token": null,
+                  "type_token": null,
+                  "token_suffix": [],
+                  "special_field": null,
+                  "binding_kind": "UNRESOLVED",
+                  "binding_status": "UNRESOLVED",
+                  "target_reference": null,
+                  "target_table": null,
+                  "target_column": null,
+                  "target_name": null,
+                  "source_datatype": null,
+                  "source_role": null,
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "REVIEW_REQUIRED",
+                "review_reason": "FILTER_BINDING_UNRESOLVED"
+              }
+            ]
+          },
+          "target_visual_type": "TABLE",
+          "target_title": "Table Accounts",
+          "ai_suggested_title": "Table Accounts",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[account_id]",
+                "source_field_name": "Account Id",
+                "source_datatype": "integer",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_id",
+                "target_reference": "'top_accounts.csv'[account_id]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[account_type]",
+                "source_field_name": "Account Type",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "account_type",
+                "target_reference": "'top_accounts.csv'[account_type]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[avg_amount]",
+                "source_field_name": "Avg Amount",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "top_accounts.csv",
+                "target_column": "avg_amount",
+                "target_reference": "'top_accounts.csv'[avg_amount]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[risk_profile]",
+                "source_field_name": "Risk Profile",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "top_accounts.csv",
+                "target_column": "risk_profile",
+                "target_reference": "'top_accounts.csv'[risk_profile]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "top_accounts.csv",
+                "target_column": "total_volume",
+                "target_reference": "'top_accounts.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.08zkm120gp8the146940x0pqduh2",
+                "source_field_id": "[tx_count]",
+                "source_field_name": "Tx Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "top_accounts.csv",
+                "target_column": "tx_count",
+                "target_reference": "'top_accounts.csv'[tx_count]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [],
+            "parameters": [],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED",
+            "TABLEAU_SPECIAL_FIELD_USAGE",
+            "FILTER_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve the row components in order: account_id / (account_type / risk_profile); the full expression is unresolved.",
+            "Measure Names is not a Power BI field. Its supplied filter members are SUM(avg_amount), SUM(total_volume), then SUM(tx_count), each bound to a target field.",
+            "The Action - Table Accounts filter is unresolved and marked REVIEW_REQUIRED; do not treat it as migrated."
+          ],
+          "rationale": "The automatic text-mark view suggests a table, but its compound row expression and Measure Names shelf require review."
+        },
+        {
+          "visual_key": "V009",
+          "source_worksheet_name": "Trx",
+          "source_visual_evidence": {
+            "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+            "columns": null,
+            "row_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985028097:qk",
+                "field_name": "Calculation_0147889985028097",
+                "source_field_id": "[Calculation_0147889985028097]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(-1.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "column_axis_components": [],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic",
+              "Text",
+              "Shape",
+              "Text"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985904645:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889992347658:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": "MULTI_ROW_CARD",
+          "target_title": "Trx",
+          "ai_suggested_title": "Trx",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[tx_count]",
+                "source_field_name": "Tx Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "tx_count",
+                "target_reference": "'monthly_trends.csv'[tx_count]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985028097]",
+                "source_calculation_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(-1.0)",
+                "target_name": "Min(-1.0)",
+                "target_reference": "[Min(-1.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985499140]",
+                "source_calculation_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(0.0)",
+                "target_name": "Min(0.0)",
+                "target_reference": "[Min(0.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985904645]",
+                "source_calculation_name": "Current Year Profit",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+                "target_name": "Current Year Profit",
+                "target_reference": "[Current Year Profit]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889990430726]",
+                "source_calculation_name": "Current Year trx",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+                "target_name": "Current Year trx",
+                "target_reference": "[Current Year trx]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889990877191]",
+                "source_calculation_name": "Previous Year trx",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [tx_count] END)",
+                "target_name": "Previous Year trx",
+                "target_reference": "[Previous Year trx]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889992347658]",
+                "source_calculation_name": "Percentage Difference In trx",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "([Calculation_0147889990430726] - [Calculation_0147889990877191]) / ([Calculation_0147889990877191])",
+                "target_name": "Percentage Difference In trx",
+                "target_reference": "[Percentage Difference In trx]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve the row-axis expression in its supplied order, including both occurrences of Min(0.0); do not reduce it to one component.",
+            "Current Year Profit and Percentage Difference In trx are used as text encodings and are marked REVIEW_REQUIRED; their executable measures are unvalidated.",
+            "The Current Year parameter has a planned target binding, but that does not validate the dependent calculations."
+          ],
+          "rationale": "Text marks suggest a multi-row card, but the text calculations are not validated and the compound row axis does not establish a data grouping."
+        },
+        {
+          "visual_key": "V010",
+          "source_worksheet_name": "Volume",
+          "source_visual_evidence": {
+            "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+            "columns": null,
+            "row_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk] + ([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]))",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985028097:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985028097:qk",
+                "field_name": "Calculation_0147889985028097",
+                "source_field_id": "[Calculation_0147889985028097]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(-1.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889985499140:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889985499140:qk",
+                "field_name": "Calculation_0147889985499140",
+                "source_field_id": "[Calculation_0147889985499140]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "GENERATED",
+                "target_reference": "[Min(0.0)]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "GENERATED"
+              }
+            ],
+            "column_axis_components": [],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": null,
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "EMPTY",
+              "binding_status": "NOT_APPLICABLE",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic",
+              "Text",
+              "Shape",
+              "Text"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year Profit (copy)_0922977976049666:qk]"
+              },
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Percentage Difference In trx (copy)_0922977976344579:qk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": "MULTI_ROW_CARD",
+          "target_title": "Volume",
+          "ai_suggested_title": "Volume",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "total_volume",
+                "target_reference": "'monthly_trends.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985028097]",
+                "source_calculation_name": "Min(-1.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(-1.0)",
+                "target_name": "Min(-1.0)",
+                "target_reference": "[Min(-1.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889985499140]",
+                "source_calculation_name": "Min(0.0)",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "Min(0.0)",
+                "target_name": "Min(0.0)",
+                "target_reference": "[Min(0.0)]",
+                "translation_status": "GENERATED",
+                "dax_available": true,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year Profit (copy)_0922977976049666]",
+                "source_calculation_name": "Current Year Profit Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+                "target_name": "Current Year Profit Volume",
+                "target_reference": "[Current Year Profit Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+                "source_calculation_name": "Current Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+                "target_name": "Current Year Volume",
+                "target_reference": "[Current Year Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Percentage Difference In trx (copy)_0922977976344579]",
+                "source_calculation_name": "Percentage Difference In Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "([Current Year trx (copy)_0922977972490240] - [Previous Year trx (copy)_0922977975717889]) / ([Previous Year trx (copy)_0922977975717889])",
+                "target_name": "Percentage Difference In Volume",
+                "target_reference": "[Percentage Difference In Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Previous Year trx (copy)_0922977975717889]",
+                "source_calculation_name": "Previous Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)",
+                "target_name": "Previous Year Volume",
+                "target_reference": "[Previous Year Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve the row-axis expression in its supplied order, including both occurrences of Min(0.0); do not reduce it to one component.",
+            "Current Year Profit Volume and Percentage Difference In Volume are used as text encodings and are marked REVIEW_REQUIRED; their executable measures are unvalidated.",
+            "The Current Year parameter has a planned target binding, but that does not validate the dependent calculations."
+          ],
+          "rationale": "Text marks suggest a multi-row card, but its text calculations are unvalidated and the compound row axis does not establish a data grouping."
+        },
+        {
+          "visual_key": "V011",
+          "source_worksheet_name": "Volume Month",
+          "source_visual_evidence": {
+            "rows": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Previous Year trx (copy)_0922977975717889:qk])",
+            "columns": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[mn:year_month:qk]",
+            "row_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Previous Year trx (copy)_0922977975717889:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Current Year trx (copy)_0922977972490240:qk",
+                "field_name": "Current Year trx (copy)_0922977972490240",
+                "source_field_id": "[Current Year trx (copy)_0922977972490240]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Current Year Volume]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Current Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Previous Year trx (copy)_0922977975717889:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Previous Year trx (copy)_0922977975717889:qk",
+                "field_name": "Previous Year trx (copy)_0922977975717889",
+                "source_field_id": "[Previous Year trx (copy)_0922977975717889]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Previous Year Volume]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Previous Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[mn:year_month:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "mn:year_month:qk",
+                "field_name": "year_month",
+                "source_field_id": "[year_month]",
+                "aggregation_token": "mn",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_name": null,
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "compound_row_axis": true,
+            "compound_column_axis": false,
+            "column_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[mn:year_month:qk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "mn:year_month:qk",
+              "field_name": "year_month",
+              "source_field_id": "[year_month]",
+              "aggregation_token": "mn",
+              "type_token": "qk",
+              "token_suffix": [
+                "qk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'monthly_trends.csv'[year_month]",
+              "target_table": "monthly_trends.csv",
+              "target_column": "year_month",
+              "target_name": null,
+              "source_datatype": "date",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Automatic",
+              "Automatic",
+              "Automatic"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "COLOR",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[:Measure Names]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 0,
+            "filters": []
+          },
+          "target_visual_type": "LINE_CHART",
+          "target_title": "Volume Month",
+          "ai_suggested_title": "Volume Month",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "total_volume",
+                "target_reference": "'monthly_trends.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+                "source_calculation_name": "Current Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+                "target_name": "Current Year Volume",
+                "target_reference": "[Current Year Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Previous Year trx (copy)_0922977975717889]",
+                "source_calculation_name": "Previous Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1]-1 THEN [total_volume] END)",
+                "target_name": "Previous Year Volume",
+                "target_reference": "[Previous Year Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve the row expression as Current Year Volume + Previous Year Volume; both calculations are marked REVIEW_REQUIRED and must not be treated as validated.",
+            "Measure Names is used for COLOR and has no target field binding.",
+            "The Year Month date binding is planned; date sorting and trend semantics still need confirmation."
+          ],
+          "rationale": "A date axis and two year-based measures support a trend candidate, but the compound measure expression and calculations are unresolved."
+        },
+        {
+          "visual_key": "V012",
+          "source_worksheet_name": "Volume category",
+          "source_visual_evidence": {
+            "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+            "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk])",
+            "row_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "none:transaction_type:nk",
+              "field_name": "transaction_type",
+              "source_field_id": "[transaction_type]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'monthly_trends.csv'[transaction_type]",
+              "target_table": "monthly_trends.csv",
+              "target_column": "transaction_type",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "none:transaction_type:nk",
+                "field_name": "transaction_type",
+                "source_field_id": "[transaction_type]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889995083788:qk",
+                "field_name": "Calculation_0147889995083788",
+                "source_field_id": "[Calculation_0147889995083788]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[WINDOW_MAX(([Current Year trx]]))*1.5]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Current Year trx (copy)_0922977972490240:qk",
+                "field_name": "Current Year trx (copy)_0922977972490240",
+                "source_field_id": "[Current Year trx (copy)_0922977972490240]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Current Year Volume]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Current Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Current Year trx (copy)_0922977972490240:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Bar",
+              "Bar",
+              "Bar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[none:transaction_type:nk]",
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                  "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                  "token": "none:transaction_type:nk",
+                  "field_name": "transaction_type",
+                  "source_field_id": "[transaction_type]",
+                  "aggregation_token": "none",
+                  "type_token": "nk",
+                  "token_suffix": [
+                    "nk"
+                  ],
+                  "special_field": null,
+                  "binding_kind": "FIELD",
+                  "binding_status": "PLANNED",
+                  "target_reference": "'monthly_trends.csv'[transaction_type]",
+                  "target_table": "monthly_trends.csv",
+                  "target_column": "transaction_type",
+                  "target_name": null,
+                  "source_datatype": "string",
+                  "source_role": "dimension",
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "PLANNED",
+                "review_reason": null
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "target_title": "Volume category",
+          "ai_suggested_title": "Volume category",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[total_volume]",
+                "source_field_name": "Total Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "total_volume",
+                "target_reference": "'monthly_trends.csv'[total_volume]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[transaction_type]",
+                "source_field_name": "Transaction Type",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[tx_count]",
+                "source_field_name": "Tx Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "tx_count",
+                "target_reference": "'monthly_trends.csv'[tx_count]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889990430726]",
+                "source_calculation_name": "Current Year trx",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+                "target_name": "Current Year trx",
+                "target_reference": "[Current Year trx]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889995083788]",
+                "source_calculation_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "WINDOW_MAX(([Calculation_0147889990430726]))*1.5",
+                "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "target_reference": "[WINDOW_MAX(([Current Year trx]]))*1.5]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Current Year trx (copy)_0922977972490240]",
+                "source_calculation_name": "Current Year Volume",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [total_volume] END)",
+                "target_name": "Current Year Volume",
+                "target_reference": "[Current Year Volume]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Preserve the column-axis expression in order: WINDOW_MAX(([Current Year trx]))*1.5 + Current Year Volume.",
+            "WINDOW_MAX has no available DAX translation and lacks validated partition context; Current Year Volume is also marked REVIEW_REQUIRED.",
+            "The transaction_type filter is bound and marked PLANNED, but no member values are supplied."
+          ],
+          "rationale": "The Bar marks and transaction-type dimension support a bar-chart candidate, but the full compound measure axis is not validated."
+        },
+        {
+          "visual_key": "V013",
+          "source_worksheet_name": "trx category",
+          "source_visual_evidence": {
+            "rows": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+            "columns": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889990430726:qk])",
+            "row_axis": {
+              "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+              "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+              "token": "none:transaction_type:nk",
+              "field_name": "transaction_type",
+              "source_field_id": "[transaction_type]",
+              "aggregation_token": "none",
+              "type_token": "nk",
+              "token_suffix": [
+                "nk"
+              ],
+              "special_field": null,
+              "binding_kind": "FIELD",
+              "binding_status": "PLANNED",
+              "target_reference": "'monthly_trends.csv'[transaction_type]",
+              "target_table": "monthly_trends.csv",
+              "target_column": "transaction_type",
+              "target_name": null,
+              "source_datatype": "string",
+              "source_role": "dimension",
+              "translation_status": null
+            },
+            "row_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "none:transaction_type:nk",
+                "field_name": "transaction_type",
+                "source_field_id": "[transaction_type]",
+                "aggregation_token": "none",
+                "type_token": "nk",
+                "token_suffix": [
+                  "nk"
+                ],
+                "special_field": null,
+                "binding_kind": "FIELD",
+                "binding_status": "PLANNED",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_name": null,
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "translation_status": null
+              }
+            ],
+            "column_axis_components": [
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889995083788:qk",
+                "field_name": "Calculation_0147889995083788",
+                "source_field_id": "[Calculation_0147889995083788]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[WINDOW_MAX(([Current Year trx]]))*1.5]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              },
+              {
+                "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889990430726:qk]",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "token": "usr:Calculation_0147889990430726:qk",
+                "field_name": "Calculation_0147889990430726",
+                "source_field_id": "[Calculation_0147889990430726]",
+                "aggregation_token": "usr",
+                "type_token": "qk",
+                "token_suffix": [
+                  "qk"
+                ],
+                "special_field": null,
+                "binding_kind": "CALCULATION",
+                "binding_status": "REVIEW_REQUIRED",
+                "target_reference": "[Current Year trx]",
+                "target_table": null,
+                "target_column": null,
+                "target_name": "Current Year trx",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "translation_status": "REVIEW_REQUIRED"
+              }
+            ],
+            "compound_row_axis": false,
+            "compound_column_axis": true,
+            "column_axis": {
+              "raw_expression": "([federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889995083788:qk] + [federated.1gicadk0v3kekz18q38eb1rj2gux].[usr:Calculation_0147889990430726:qk])",
+              "source_id": null,
+              "token": null,
+              "field_name": null,
+              "source_field_id": null,
+              "aggregation_token": null,
+              "type_token": null,
+              "token_suffix": [],
+              "special_field": null,
+              "binding_kind": "UNRESOLVED",
+              "binding_status": "UNRESOLVED",
+              "target_reference": null,
+              "target_table": null,
+              "target_column": null,
+              "target_name": null,
+              "source_datatype": null,
+              "source_role": null,
+              "translation_status": null
+            },
+            "mark_classes": [
+              "Bar",
+              "Bar",
+              "Bar"
+            ],
+            "mark_encodings": [
+              {
+                "channel": "TEXT",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]"
+              }
+            ],
+            "computed_sorts": [],
+            "reference_lines": [],
+            "tooltip_sheet_references": [],
+            "filter_count": 1,
+            "filters": [
+              {
+                "filter_key": "F001",
+                "filter_class": "categorical",
+                "source_column": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                "included_values": null,
+                "minimum": null,
+                "maximum": null,
+                "group_functions": [
+                  "level-members"
+                ],
+                "members": [],
+                "group_filters": [
+                  {
+                    "function": "level-members",
+                    "level": "[none:transaction_type:nk]",
+                    "member": null,
+                    "action_filter": null,
+                    "count": null,
+                    "end": null,
+                    "units": null,
+                    "expression": null,
+                    "direction": null
+                  }
+                ],
+                "action_filter": null,
+                "binding": {
+                  "raw_expression": "[federated.1gicadk0v3kekz18q38eb1rj2gux].[none:transaction_type:nk]",
+                  "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                  "token": "none:transaction_type:nk",
+                  "field_name": "transaction_type",
+                  "source_field_id": "[transaction_type]",
+                  "aggregation_token": "none",
+                  "type_token": "nk",
+                  "token_suffix": [
+                    "nk"
+                  ],
+                  "special_field": null,
+                  "binding_kind": "FIELD",
+                  "binding_status": "PLANNED",
+                  "target_reference": "'monthly_trends.csv'[transaction_type]",
+                  "target_table": "monthly_trends.csv",
+                  "target_column": "transaction_type",
+                  "target_name": null,
+                  "source_datatype": "string",
+                  "source_role": "dimension",
+                  "translation_status": null
+                },
+                "member_bindings": [],
+                "target_strategy": "POWER_BI_BASIC_FILTER",
+                "migration_status": "PLANNED",
+                "review_reason": null
+              }
+            ]
+          },
+          "target_visual_type": "CLUSTERED_BAR_CHART",
+          "target_title": "trx category",
+          "ai_suggested_title": "trx category",
+          "status": "REVIEW_REQUIRED",
+          "ai_status": "REVIEW_REQUIRED",
+          "target_context": {
+            "fields": [
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[transaction_type]",
+                "source_field_name": "Transaction Type",
+                "source_datatype": "string",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "transaction_type",
+                "target_reference": "'monthly_trends.csv'[transaction_type]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[tx_count]",
+                "source_field_name": "Tx Count",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "target_table": "monthly_trends.csv",
+                "target_column": "tx_count",
+                "target_reference": "'monthly_trends.csv'[tx_count]",
+                "mapping_status": "PLANNED"
+              },
+              {
+                "kind": "FIELD",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_field_id": "[year_month]",
+                "source_field_name": "Year Month",
+                "source_datatype": "date",
+                "source_role": "dimension",
+                "target_table": "monthly_trends.csv",
+                "target_column": "year_month",
+                "target_reference": "'monthly_trends.csv'[year_month]",
+                "mapping_status": "PLANNED"
+              }
+            ],
+            "calculations": [
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889990430726]",
+                "source_calculation_name": "Current Year trx",
+                "source_datatype": "integer",
+                "source_role": "measure",
+                "source_formula": "SUM(IF YEAR([year_month]) = [Parameters].[Parameter 1] THEN [tx_count] END)",
+                "target_name": "Current Year trx",
+                "target_reference": "[Current Year trx]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": true
+              },
+              {
+                "kind": "CALCULATION",
+                "source_id": "federated.1gicadk0v3kekz18q38eb1rj2gux",
+                "source_calculation_id": "[Calculation_0147889995083788]",
+                "source_calculation_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "source_datatype": "real",
+                "source_role": "measure",
+                "source_formula": "WINDOW_MAX(([Calculation_0147889990430726]))*1.5",
+                "target_name": "WINDOW_MAX(([Current Year trx]))*1.5",
+                "target_reference": "[WINDOW_MAX(([Current Year trx]]))*1.5]",
+                "translation_status": "REVIEW_REQUIRED",
+                "dax_available": false,
+                "candidate_dax_available": false
+              }
+            ],
+            "parameters": [
+              {
+                "kind": "PARAMETER",
+                "source_parameter_id": "[Parameter 1]",
+                "source_parameter_name": "Current Year",
+                "target_strategy": "POWER_BI_NUMERIC_PARAMETER",
+                "target_table": "Parameter_Current_Year",
+                "target_column": "Value",
+                "target_reference": "'Parameter_Current_Year'[Value]",
+                "target_binding_status": "PLANNED"
+              }
+            ],
+            "unresolved_references": []
+          },
+          "review_reasons": [
+            "AXIS_BINDING_UNRESOLVED"
+          ],
+          "review_notes": [
+            "Resolve and validate both axis calculations, including the WINDOW_MAX partitioning and addressing semantics, before migration. Current Year trx depends on the Current Year parameter."
+          ],
+          "rationale": "Bar comparison by transaction_type is supported, but the compound column axis includes both Current Year trx and WINDOW_MAX(Current Year trx)*1.5; their translations are unresolved, and the WINDOW_MAX addressing context is unspecified."
+        }
+      ],
+      "dashboards": [
+        {
+          "dashboard_key": "D001",
+          "source_dashboard_name": "Dashboard 2",
+          "status": "REVIEW_REQUIRED",
+          "visuals": [
+            {
+              "visual_key": "V001",
+              "source_worksheet_name": "Accounts Risk",
+              "target_visual_type": null,
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "146",
+                "source_worksheet_name": "Accounts Risk",
+                "normalized_worksheet_name": "accounts risk",
+                "x": 59984,
+                "y": 78839,
+                "width": 35849,
+                "height": 17419,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V002",
+              "source_worksheet_name": "Avg",
+              "target_visual_type": null,
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "53",
+                "source_worksheet_name": "Avg",
+                "normalized_worksheet_name": "avg",
+                "x": 4020,
+                "y": 13161,
+                "width": 9198,
+                "height": 20000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V003",
+              "source_worksheet_name": "Avg category",
+              "target_visual_type": "CLUSTERED_BAR_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "56",
+                "source_worksheet_name": "Avg category",
+                "normalized_worksheet_name": "avg category",
+                "x": 13218,
+                "y": 13161,
+                "width": 11721,
+                "height": 20000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V004",
+              "source_worksheet_name": "Background",
+              "target_visual_type": null,
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "11",
+                "source_worksheet_name": "Background",
+                "normalized_worksheet_name": "background",
+                "x": 0,
+                "y": 0,
+                "width": 100000,
+                "height": 100000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V005",
+              "source_worksheet_name": "Channel TX",
+              "target_visual_type": "TABLE",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "67",
+                "source_worksheet_name": "Channel TX",
+                "normalized_worksheet_name": "channel tx",
+                "x": 75144,
+                "y": 13290,
+                "width": 21329,
+                "height": 20387,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V006",
+              "source_worksheet_name": "Days Week",
+              "target_visual_type": "LINE_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "16",
+                "source_worksheet_name": "Days Week",
+                "normalized_worksheet_name": "days week",
+                "x": 5739,
+                "y": 76129,
+                "width": 47327,
+                "height": 20000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V007",
+              "source_worksheet_name": "Merchant",
+              "target_visual_type": "TABLE",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "17",
+                "source_worksheet_name": "Merchant",
+                "normalized_worksheet_name": "merchant",
+                "x": 53815,
+                "y": 43742,
+                "width": 41345,
+                "height": 24258,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V009",
+              "source_worksheet_name": "Trx",
+              "target_visual_type": "MULTI_ROW_CARD",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "19",
+                "source_worksheet_name": "Trx",
+                "normalized_worksheet_name": "trx",
+                "x": 51354,
+                "y": 13161,
+                "width": 9984,
+                "height": 19484,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V010",
+              "source_worksheet_name": "Volume",
+              "target_visual_type": "MULTI_ROW_CARD",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "45",
+                "source_worksheet_name": "Volume",
+                "normalized_worksheet_name": "volume",
+                "x": 27646,
+                "y": 13161,
+                "width": 9984,
+                "height": 20000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V011",
+              "source_worksheet_name": "Volume Month",
+              "target_visual_type": "LINE_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "94",
+                "source_worksheet_name": "Volume Month",
+                "normalized_worksheet_name": "volume month",
+                "x": 4512,
+                "y": 44903,
+                "width": 49057,
+                "height": 19742,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V012",
+              "source_worksheet_name": "Volume category",
+              "target_visual_type": "CLUSTERED_BAR_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "42",
+                "source_worksheet_name": "Volume category",
+                "normalized_worksheet_name": "volume category",
+                "x": 37630,
+                "y": 13161,
+                "width": 10935,
+                "height": 20000,
+                "show_title": false
+              }
+            },
+            {
+              "visual_key": "V013",
+              "source_worksheet_name": "trx category",
+              "target_visual_type": "CLUSTERED_BAR_CHART",
+              "status": "REVIEW_REQUIRED",
+              "source_placement": {
+                "source_placement_id": "25",
+                "source_worksheet_name": "trx category",
+                "normalized_worksheet_name": "trx category",
+                "x": 61338,
+                "y": 13161,
+                "width": 10935,
+                "height": 19484,
+                "show_title": false
+              }
+            }
+          ],
+          "missing_source_worksheets": [],
+          "missing_source_placements": [],
+          "review_reasons": [
+            "DASHBOARD_CONTAINS_REVIEW_REQUIRED_VISUALS"
+          ],
+          "source_layout": {
+            "coordinate_space": "TABLEAU_LAYOUT_COORDINATE_SPACE",
+            "dashboard_size": {
+              "sizing_mode": "automatic",
+              "min_width": null,
+              "min_height": null,
+              "max_width": null,
+              "max_height": null,
+              "preset_index": null
+            },
+            "worksheet_placements": [
+              {
+                "source_placement_id": "11",
+                "source_worksheet_name": "Background",
+                "normalized_worksheet_name": "background",
+                "x": 0,
+                "y": 0,
+                "width": 100000,
+                "height": 100000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "16",
+                "source_worksheet_name": "Days Week",
+                "normalized_worksheet_name": "days week",
+                "x": 5739,
+                "y": 76129,
+                "width": 47327,
+                "height": 20000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "17",
+                "source_worksheet_name": "Merchant",
+                "normalized_worksheet_name": "merchant",
+                "x": 53815,
+                "y": 43742,
+                "width": 41345,
+                "height": 24258,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "19",
+                "source_worksheet_name": "Trx",
+                "normalized_worksheet_name": "trx",
+                "x": 51354,
+                "y": 13161,
+                "width": 9984,
+                "height": 19484,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "25",
+                "source_worksheet_name": "trx category",
+                "normalized_worksheet_name": "trx category",
+                "x": 61338,
+                "y": 13161,
+                "width": 10935,
+                "height": 19484,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "45",
+                "source_worksheet_name": "Volume",
+                "normalized_worksheet_name": "volume",
+                "x": 27646,
+                "y": 13161,
+                "width": 9984,
+                "height": 20000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "42",
+                "source_worksheet_name": "Volume category",
+                "normalized_worksheet_name": "volume category",
+                "x": 37630,
+                "y": 13161,
+                "width": 10935,
+                "height": 20000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "53",
+                "source_worksheet_name": "Avg",
+                "normalized_worksheet_name": "avg",
+                "x": 4020,
+                "y": 13161,
+                "width": 9198,
+                "height": 20000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "56",
+                "source_worksheet_name": "Avg category",
+                "normalized_worksheet_name": "avg category",
+                "x": 13218,
+                "y": 13161,
+                "width": 11721,
+                "height": 20000,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "67",
+                "source_worksheet_name": "Channel TX",
+                "normalized_worksheet_name": "channel tx",
+                "x": 75144,
+                "y": 13290,
+                "width": 21329,
+                "height": 20387,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "94",
+                "source_worksheet_name": "Volume Month",
+                "normalized_worksheet_name": "volume month",
+                "x": 4512,
+                "y": 44903,
+                "width": 49057,
+                "height": 19742,
+                "show_title": false
+              },
+              {
+                "source_placement_id": "146",
+                "source_worksheet_name": "Accounts Risk",
+                "normalized_worksheet_name": "accounts risk",
+                "x": 59984,
+                "y": 78839,
+                "width": 35849,
+                "height": 17419,
+                "show_title": false
+              }
+            ],
+            "parameter_controls": [],
+            "static_zones": [
+              {
+                "source_zone_id": "48",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "TXNS Transactions",
+                "text_runs": [
+                  {
+                    "text": "TXNS",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " Transactions",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 51518,
+                "y": 10968,
+                "width": 8203,
+                "height": 3871,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "49",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Amount Volume",
+                "text_runs": [
+                  {
+                    "text": "Amount ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Volume",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 27810,
+                "y": 10839,
+                "width": 10172,
+                "height": 3484,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "50",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Financial Analytics Dashboard",
+                "text_runs": [
+                  {
+                    "text": "Financial Analytics Dashboard",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "36",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 3938,
+                "y": 774,
+                "width": 67514,
+                "height": 6323,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "51",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "AVG Volume",
+                "text_runs": [
+                  {
+                    "text": "AVG ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Volume",
+                    "fontcolor": "#d4d4d4",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 4102,
+                "y": 11097,
+                "width": 10172,
+                "height": 3484,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "68",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "TXNS Channel",
+                "text_runs": [
+                  {
+                    "text": "TXNS ",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Channel",
+                    "fontcolor": "#e6e6e6",
+                    "fontsize": "8",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 75144,
+                "y": 11097,
+                "width": 10172,
+                "height": 3484,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "80",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Rank",
+                "text_runs": [
+                  {
+                    "text": "Rank",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 61280,
+                "y": 40774,
+                "width": 4676,
+                "height": 2452,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "81",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Merchant Category",
+                "text_runs": [
+                  {
+                    "text": "Merchant Category",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 67350,
+                "y": 40774,
+                "width": 11649,
+                "height": 2323,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "82",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Total Volume",
+                "text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "11",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 83593,
+                "y": 40903,
+                "width": 10500,
+                "height": 2194,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "89",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Total Volume Month/Year",
+                "text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Month/Year",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 4676,
+                "y": 40774,
+                "width": 16079,
+                "height": 3871,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "90",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Total Volume Day/Week",
+                "text_runs": [
+                  {
+                    "text": "Total Volume",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Day/Week",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 5086,
+                "y": 75097,
+                "width": 15587,
+                "height": 3871,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "91",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Account Risk",
+                "text_runs": [
+                  {
+                    "text": "Account",
+                    "fontcolor": "#005064",
+                    "fontsize": "14",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "Risk",
+                    "fontcolor": "#30b1d4",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 60049,
+                "y": 75355,
+                "width": 15587,
+                "height": 3871,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "95",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "• 2023 • 2024",
+                "text_runs": [
+                  {
+                    "text": "• ",
+                    "fontcolor": "#fdc484",
+                    "fontsize": "20",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2023        ",
+                    "fontcolor": "#005064",
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "•",
+                    "fontcolor": "#db5e20",
+                    "fontsize": "20",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2024",
+                    "fontcolor": "#005064",
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": null,
+                    "fontsize": "10",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 22395,
+                "y": 65548,
+                "width": 14684,
+                "height": 2452,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "100",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Reporting Period 2024",
+                "text_runs": [
+                  {
+                    "text": "Reporting Period",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": " ",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": null,
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  },
+                  {
+                    "text": "2024",
+                    "fontcolor": "#c0c0c0",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 5818,
+                "y": 5806,
+                "width": 13208,
+                "height": 2968,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "101",
+                "zone_type": "bitmap",
+                "asset_path": "Image/date_range_97dp_999999_FILL0_wght400_GRAD0_opsz48.png",
+                "title_text": null,
+                "text_runs": [],
+                "x": 4184,
+                "y": 5935,
+                "width": 1723,
+                "height": 2452,
+                "is_scaled": "1"
+              },
+              {
+                "source_zone_id": "104",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Designed By: Ludin Castillo",
+                "text_runs": [
+                  {
+                    "text": "Designed By: Ludin Castillo",
+                    "fontcolor": "#005064",
+                    "fontsize": null,
+                    "fontname": "Bradley Hand",
+                    "bold": null,
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 84742,
+                "y": 97548,
+                "width": 13043,
+                "height": 2194,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "75",
+                "zone_type": "dashboard-object",
+                "asset_path": "Image/download_for_offline_97dp_FFFFFF_FILL0_wght400_GRAD0_opsz48.png",
+                "title_text": null,
+                "text_runs": [],
+                "x": 78917,
+                "y": 2323,
+                "width": 2987,
+                "height": 5290,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "111",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Donwload",
+                "text_runs": [
+                  {
+                    "text": "Donwload",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 81904,
+                "y": 2323,
+                "width": 5703,
+                "height": 5290,
+                "is_scaled": null
+              },
+              {
+                "source_zone_id": "115",
+                "zone_type": "bitmap",
+                "asset_path": "Image/linkedin_logo_icon_189254.png",
+                "title_text": null,
+                "text_runs": [],
+                "x": 87607,
+                "y": 2323,
+                "width": 3381,
+                "height": 5290,
+                "is_scaled": "1"
+              },
+              {
+                "source_zone_id": "116",
+                "zone_type": "text",
+                "asset_path": null,
+                "title_text": "Connect",
+                "text_runs": [
+                  {
+                    "text": "Connect",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "12",
+                    "fontname": null,
+                    "bold": "true",
+                    "italic": null,
+                    "underline": null
+                  }
+                ],
+                "x": 90988,
+                "y": 2323,
+                "width": 5074,
+                "height": 5290,
+                "is_scaled": null
+              }
+            ]
+          },
+          "layout_evidence_status": "WORKSHEET_PLACEMENTS_AVAILABLE",
+          "layout_fidelity": "WORKSHEET_AND_STATIC_ZONE_PLACEMENT",
+          "layout_generation_status": "SOURCE_PLACEMENTS_READY_FOR_TRANSFORMATION",
+          "target_layout_generated": false
+        }
+      ]
+    }
+  ]
+}

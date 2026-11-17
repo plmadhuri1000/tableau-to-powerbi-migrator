@@ -1,0 +1,44 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "b5deaba842714526c9b8",
+  "position": {
+    "x": 768.6271999999999,
+    "y": 713.61185,
+    "z": 2010,
+    "height": 36.65837,
+    "width": 199.5136,
+    "tabOrder": 2010
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Account",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#005064"
+                    }
+                  },
+                  {
+                    "value": "Risk",
+                    "textStyle": {
+                      "color": "#30b1d4"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

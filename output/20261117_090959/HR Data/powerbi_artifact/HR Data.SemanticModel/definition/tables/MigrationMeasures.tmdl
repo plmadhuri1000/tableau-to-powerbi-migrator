@@ -1,0 +1,24 @@
+table MigrationMeasures
+	lineageTag: 8abf7906-d3f5-412d-9e3e-35414a5ab74c
+
+	column _MeasureAnchor
+		dataType: string
+		isHidden
+		lineageTag: 633e67b1-0350-432b-b86f-5902ce1d07db
+		summarizeBy: none
+		sourceColumn: "_MeasureAnchor"
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Attrition Rate' = DIVIDE(SUM('HR data'[Attrition Count]), SUM('HR data'[Employee Count]))
+		lineageTag: 1b02383b-a157-4e28-83c0-77a79c125111
+
+	measure 'Active Employees' = SUM('HR data'[Employee Count]) - SUM('HR data'[Attrition Count])
+		lineageTag: 8b423e53-db2e-4056-9c51-0fc751c27dfb
+
+	partition MigrationMeasures_Partition = m
+		mode: import
+		source =
+			#table({"_MeasureAnchor"}, {{"MigrationMeasures"}})
+
+	annotation PBI_ResultType = Table

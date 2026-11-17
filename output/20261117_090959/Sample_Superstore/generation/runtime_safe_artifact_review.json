@@ -1,0 +1,470 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 22,
+    "review_dax_unresolved": 0,
+    "review_visuals_forced_for_artifact": 8,
+    "deferred_filters": 4,
+    "omitted_calculations": 0
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [],
+    "materialized_review_objects": [
+      "Sales CY",
+      "Last 12 months",
+      "kpi calculation",
+      "Quantity CY",
+      "Discount CY",
+      "Quanity PY",
+      "Discount PY",
+      "Sales PY trial",
+      "Profit CY (2)",
+      "Profit PY",
+      "kpi suffix",
+      "kpi prefix",
+      "bottom_rank_asc",
+      "top_rank_desc",
+      "Avg discount CY",
+      "Discount % change",
+      "Sales % change",
+      "profit CY",
+      "Profit % change",
+      "kpi combine",
+      "top_bottom_ranks",
+      "% change kpi"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "Consumer",
+        "calculation": "kpi combine",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Consumer",
+        "calculation": "top_bottom_ranks",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Consumer",
+        "calculation": "kpi suffix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Consumer",
+        "calculation": "kpi prefix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "kpi combine",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "top_bottom_ranks",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "kpi suffix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "kpi prefix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "kpi combine",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "top_bottom_ranks",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "kpi suffix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "kpi prefix",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Avg discount CY",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Last 12 months",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Avg discount",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Last 12 months",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "profit",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "profit CY",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Last 12 months",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "Last 12 months",
+        "reason": "FILTER_ONLY_CALCULATION"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "sales",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "Sales CY (2)",
+        "reason": "NOT_NUMERIC_CHART_VALUE",
+        "source_datatype": "string"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "Consumer",
+        "calculation": "kpi calculation"
+      },
+      {
+        "visual": "Consumer",
+        "calculation": "bottom_rank_asc"
+      },
+      {
+        "visual": "Consumer",
+        "calculation": "top_rank_desc"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "kpi calculation"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "bottom_rank_asc"
+      },
+      {
+        "visual": "Corporate",
+        "calculation": "top_rank_desc"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "kpi calculation"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "bottom_rank_asc"
+      },
+      {
+        "visual": "HomeOffice",
+        "calculation": "top_rank_desc"
+      },
+      {
+        "visual": "Sheet 10",
+        "calculation": "kpi calculation"
+      },
+      {
+        "visual": "Sheet 6",
+        "calculation": "kpi calculation"
+      },
+      {
+        "visual": "Sheet 6",
+        "calculation": "kpi combine"
+      },
+      {
+        "visual": "Sheet 6",
+        "calculation": "kpi suffix"
+      },
+      {
+        "visual": "Sheet 6",
+        "calculation": "kpi prefix"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Sales CY"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Sales % change"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Discount % change"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Discount CY"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Discount PY"
+      },
+      {
+        "visual": "discount trend",
+        "calculation": "Sales PY trial"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Sales CY"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Sales % change"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Profit % change"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Sales PY trial"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Profit CY (2)"
+      },
+      {
+        "visual": "profit trend",
+        "calculation": "Profit PY"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Sales CY"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Sales % change"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Quantity CY"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Quanity PY"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Quantity % change"
+      },
+      {
+        "visual": "quantity trend",
+        "calculation": "Sales PY trial"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "Sales CY"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "Sales % change"
+      },
+      {
+        "visual": "sales trend",
+        "calculation": "Sales PY trial"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "discount trend",
+        "field": "Quantity",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "discount trend",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "profit trend",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "quantity trend",
+        "field": "Sales",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "Consumer",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "Corporate",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "HomeOffice",
+        "visual_type": "CLUSTERED_BAR_CHART"
+      },
+      {
+        "visual": "discount trend",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "profit trend",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "quantity trend",
+        "visual_type": "LINE_CHART"
+      },
+      {
+        "visual": "sales trend",
+        "visual_type": "LINE_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "Consumer",
+        "workbook": "Sample_Superstore",
+        "removed": 4
+      },
+      {
+        "visual": "Corporate",
+        "workbook": "Sample_Superstore",
+        "removed": 4
+      },
+      {
+        "visual": "HomeOffice",
+        "workbook": "Sample_Superstore",
+        "removed": 4
+      },
+      {
+        "visual": "discount trend",
+        "workbook": "Sample_Superstore",
+        "removed": 3
+      },
+      {
+        "visual": "profit trend",
+        "workbook": "Sample_Superstore",
+        "removed": 3
+      },
+      {
+        "visual": "quantity trend",
+        "workbook": "Sample_Superstore",
+        "removed": 1
+      },
+      {
+        "visual": "sales trend",
+        "workbook": "Sample_Superstore",
+        "removed": 3
+      }
+    ],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "discount trend",
+        "workbook": "Sample_Superstore",
+        "removed": 2
+      },
+      {
+        "visual": "profit trend",
+        "workbook": "Sample_Superstore",
+        "removed": 1
+      },
+      {
+        "visual": "quantity trend",
+        "workbook": "Sample_Superstore",
+        "removed": 1
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [],
+  "visuals_withheld_unconverted_axis": [],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "APPLIED",
+    "formats_applied": 1,
+    "data_categories_applied": 4,
+    "unmapped_formats": [],
+    "changes": [
+      {
+        "table": "MigrationMeasures",
+        "object": "kpi calculation",
+        "kind": "measure",
+        "property": "formatString",
+        "value": "0.0%"
+      },
+      {
+        "table": "Orders",
+        "object": "Country",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "Orders",
+        "object": "City",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "City"
+      },
+      {
+        "table": "Orders",
+        "object": "State",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "StateOrProvince"
+      },
+      {
+        "table": "Orders",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      }
+    ],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 6\nColumns      : 27\nCalculated cols: 0\nMeasures     : 7\nParameters   : 2\nPages        : 4\nVisuals      : 7\nReview items : 55\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\powerbi_artifact\\Sample_Superstore.pbip"
+}

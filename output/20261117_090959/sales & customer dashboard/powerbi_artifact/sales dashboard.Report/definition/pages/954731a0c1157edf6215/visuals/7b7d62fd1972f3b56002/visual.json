@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "7b7d62fd1972f3b56002",
+  "position": {
+    "x": 658.1247999999999,
+    "y": 488.34250000000003,
+    "z": 2004,
+    "height": 34.12,
+    "width": 603.7504,
+    "tabOrder": 2004
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Sales & Profit Trends Over Time",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "fontFamily": "Tableau Medium",
+                      "color": "#212121"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

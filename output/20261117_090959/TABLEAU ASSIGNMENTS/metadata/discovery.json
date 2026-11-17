@@ -1,0 +1,197 @@
+{
+  "input_file": "TABLEAU ASSIGNMENTS.twbx",
+  "packaged_files": [
+    "TABLEAU ASSIGNMENT 123.twb",
+    "Data/TableauTemp/#TableauTemp_1so87lc0insi2i1fjwop30jo07sh.hyper",
+    "Data/TableauTemp/#TableauTemp_19lievs1faeho818sbvjn0ln7lou.hyper",
+    "Image/DASHBOARD.jpg",
+    "Image/OnFilter.png",
+    "Image/OffFilter.png"
+  ],
+  "hyper_files": [
+    "Data/TableauTemp/#TableauTemp_1so87lc0insi2i1fjwop30jo07sh.hyper",
+    "Data/TableauTemp/#TableauTemp_19lievs1faeho818sbvjn0ln7lou.hyper"
+  ],
+  "workbooks": [
+    {
+      "worksheets": [
+        "AS...6(1)",
+        "AS...6(2)",
+        "AS..5(1)",
+        "AS..5(2)",
+        "AS..5(3)",
+        "AS..5(4)",
+        "AS..5(5)",
+        "AS..6(1)",
+        "Order By State",
+        "Order By Trend",
+        "RRATE",
+        "SBCat",
+        "Sales kpi",
+        "Sls By Segment",
+        "TOP5",
+        "pmargin kpi"
+      ],
+      "dashboards": [
+        "AS..5(5)  ",
+        "Dashboard "
+      ],
+      "data_sources": [
+        {
+          "id": "federated.10c2pzr06w0fcz171cqqb0eazgd8",
+          "name": "Orders (sample_-_superstore)",
+          "declared_column_count": 41,
+          "calculated_fields": [
+            {
+              "id": "[Calculation_1044835178485805056]",
+              "name": "Profit Margin",
+              "formula": "SUM([Profit])/SUM([Sales])"
+            },
+            {
+              "id": "[Calculation_1044835178486972419]",
+              "name": "Metric Title",
+              "formula": "CASE [Parameters].[Sales Parameter]\r\n  WHEN 'Sales' THEN 'Sales'\r\n  WHEN 'Profit' THEN 'Profit'\r\n  WHEN '# Orders' THEN 'Number of Orders'\r\nEND"
+            },
+            {
+              "id": "[Calculation_1044835178496471048]",
+              "name": "Calculation1",
+              "formula": "SUM([Sales])/TOTAL(SUM([Sales]))"
+            },
+            {
+              "id": "[Calculation_1044835178496847882]",
+              "name": "Calculation2",
+              "formula": "SUM([Sales]) / TOTAL(SUM([Sales]))"
+            },
+            {
+              "id": "[Calculation_1044835178501206029]",
+              "name": " selected metric value",
+              "formula": "IF [Parameters].[Sales Parameter]='Sales' THEN SUM([Sales])\r\nELSEIF [Parameters].[Sales Parameter]='Profit' THEN SUM([Profit])\r\nELSEIF [Parameters].[Sales Parameter]='Quantity' THEN SUM([Quantity])\r\nEND"
+            },
+            {
+              "id": "[Calculation_1044835178577412111]",
+              "name": "Calculation3",
+              "formula": "(ZN([Calculation_1044835178577096718]) - LOOKUP(ZN([Calculation_1044835178577096718]), -1)) / ABS(LOOKUP(ZN([Calculation_1044835178577096718]), -1))"
+            },
+            {
+              "id": "[Calculation_1044835178577846288]",
+              "name": "Calculation4",
+              "formula": "COUNTD([Order ID (Returns)])/COUNTD([Order ID])"
+            },
+            {
+              "id": "[Calculation_1044835178584571921]",
+              "name": "metricas for ranking",
+              "formula": "IF [Parameters].[Sales Parameter]='Sales' THEN [Sales]\r\nELSEIF [Parameters].[Sales Parameter]='Profit' THEN [Profit]\r\nELSE 1 END"
+            },
+            {
+              "id": "[Calculation_1044835178589204498]",
+              "name": " product sales total",
+              "formula": "{ FIXED [Product Name] : SUM([Sales]) }"
+            },
+            {
+              "id": "[Calculation_1044835178590924819]",
+              "name": "product profit total",
+              "formula": "{ FIXED [Product Name] : SUM([Profit]) }"
+            },
+            {
+              "id": "[Calculation_1044835178591137812]",
+              "name": "product order total",
+              "formula": "{ FIXED [Product Name] : COUNTD([Order ID]) }"
+            },
+            {
+              "id": "[Calculation_1044835178591309845]",
+              "name": "Product metric tools",
+              "formula": "IF [Parameters].[Sales Parameter] = 'Sales' THEN\r\n    [Calculation_1044835178589204498]\r\nELSEIF [Parameters].[Sales Parameter] = 'Profit' THEN\r\n    [Calculation_1044835178590924819]\r\nELSE\r\n    [Calculation_1044835178591137812]\r\nEND"
+            },
+            {
+              "id": "[Calculation_1044835178607570972]",
+              "name": "Selected  Value",
+              "formula": "CASE [Parameters].[Product Groups Parameter]\r\nWHEN \"Sales\" THEN [Sales]\r\nWHEN \"Profit\" THEN [Profit]\r\nWHEN \"Quantity\" THEN [Quantity]\r\nEND"
+            },
+            {
+              "id": "[Calculation_1044835178669559841]",
+              "name": "Dummy",
+              "formula": "1"
+            },
+            {
+              "id": "[Calculation_1423418957683609600]",
+              "name": "Select Metric CF",
+              "formula": "CASE [Parameters].[total previous year profit Parameter]\r\nWHEN \"Sales\" THEN SUM([Sales])\r\nWHEN \"Profit\" THEN SUM([Profit])\r\nWHEN \"Orders\" THEN COUNTD([Order ID])\r\nEND"
+            },
+            {
+              "id": "[Calculation_1521935263109967873]",
+              "name": "Order as per customer",
+              "formula": "{FIXED[Customer ID]:COUNTD([Order ID])}"
+            },
+            {
+              "id": "[Calculation_1521935263121551364]",
+              "name": "Customer Group",
+              "formula": "IF [Customer ID Set] THEN 'Top 50 Customers'\r\nELSE 'Other Customers'\r\nEND"
+            },
+            {
+              "id": "[Calculation_3407817607251013632]",
+              "name": "Current year profit",
+              "formula": "IF YEAR([Order Date]) = {FIXED : MAX(YEAR([Order Date]))} THEN [Profit] END"
+            },
+            {
+              "id": "[Calculation_3407817607251599361]",
+              "name": "previous year profit",
+              "formula": "IF YEAR([Order Date]) = {FIXED : MAX(YEAR([Order Date])) - 1} THEN [Profit] END"
+            },
+            {
+              "id": "[Calculation_3407817607251935234]",
+              "name": "Total current year profit",
+              "formula": "SUM([Calculation_3407817607251013632])"
+            },
+            {
+              "id": "[Calculation_3407817607252365315]",
+              "name": "total previous year profit",
+              "formula": "SUM([Calculation_3407817607251599361])"
+            },
+            {
+              "id": "[Calculation_3407817607252615172]",
+              "name": "% growth",
+              "formula": "([Calculation_3407817607251935234] - [Calculation_3407817607252365315]) / [Calculation_3407817607252365315]"
+            },
+            {
+              "id": "[Calculation_3407817607267926022]",
+              "name": "KPI Field",
+              "formula": "IF [Calculation_3407817607251935234] > [Calculation_3407817607252365315] THEN\r\n\"▲ +\" + STR(ROUND([Calculation_3407817607252615172]*100, 2)) + \"%\"\r\nELSE\r\n\"▼ -ve \" + STR(ROUND([Calculation_3407817607252615172]*100, 2)) + \"%\"\r\nEND"
+            },
+            {
+              "id": "[Calculation_562105593061060608]",
+              "name": "View By",
+              "formula": "CASE [Parameters].[Quantity Parameter]\r\nWHEN 'Region' THEN [Region]\r\nWHEN 'Category' THEN [Category]\r\nWHEN 'Sub-Category' THEN [Sub-Category]\r\nEND"
+            },
+            {
+              "id": "[Calculation_814588649998356486]",
+              "name": "Calculation5",
+              "formula": "COUNTD([Order ID (Returns)])/COUNTD([Order ID])"
+            },
+            {
+              "id": "[Order as per customer (bin)]",
+              "name": "Order as per customer (bin)",
+              "formula": "[Calculation_1521935263109967873]"
+            },
+            {
+              "id": "[Product Name (group)]",
+              "name": "Product Groups",
+              "formula": null
+            }
+          ]
+        },
+        {
+          "id": "federated.0x12mwq17rowi11c6fnz01c4flle",
+          "name": "netflix_titles+ (netflix_titles) (2)",
+          "declared_column_count": 16,
+          "calculated_fields": []
+        }
+      ],
+      "definition_file": "TABLEAU ASSIGNMENT 123.twb"
+    }
+  ],
+  "archive_safety": {
+    "member_count": 6,
+    "total_uncompressed_bytes": 3750449,
+    "max_compression_ratio": 2.760156462893996
+  }
+}

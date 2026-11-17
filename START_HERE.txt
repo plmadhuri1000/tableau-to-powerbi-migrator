@@ -1,0 +1,119 @@
+TABLEAU TO POWER BI MIGRATION ACCELERATOR — START HERE
+====================================================
+
+PURPOSE
+-------
+Convert Tableau workbook metadata and available data into a reviewable
+Power BI Project (PBIP), plus an evidence-based Translation Summary.
+This tool supports developers; it does not guarantee one-click equivalence.
+
+A. FIRST-TIME SETUP (WINDOWS / VS CODE)
+--------------------------------------
+1. Open the folder containing src/, app/, docs/, and Templates/ in VS Code.
+2. Double-click SETUP_WINDOWS.bat once to install dependencies into your
+   existing Python installation (no virtual environment is created).
+3. Double-click START_ACCELERATOR.bat to launch the Streamlit dashboard.
+   Alternatively, from the project folder run:
+     python -m pip install -r requirements.txt streamlit pandas openpyxl
+     python -m streamlit run app/results_app.py
+4. Select the AI service used by the migration agents.
+   Gemini example:
+     $env:TABLEAU_MIGRATION_AI_PROVIDER = 'gemini'
+     $env:GEMINI_API_KEY = '<your-secret-key>'
+   Optionally set TABLEAU_MIGRATION_AI_MODEL to a compatible model ID.
+   GitHub Copilot is the default when provider is unset and requires
+   an authenticated supported Copilot SDK environment.
+5. Never paste a real API key into documentation or source control.
+
+B. RUN A MIGRATION
+------------------
+1. Place .twb or .twbx workbooks in input/ or upload them via the dashboard.
+   Check input/ first: ALL staged workbooks are processed.
+2. Run the dashboard:
+     python -m streamlit run app/results_app.py
+   Or run the command-line pipeline:
+     python -m src.main
+3. The program creates output/<timestamp>/ with a run manifest, per-workbook
+   artifacts, validation results, and readable documentation.
+4. Read the run scoreboard, then each workbook's documentation/summary.md
+   and powerbi_developer_review.md. Use actions.csv for follow-up work.
+5. Locate powerbi_artifact/*.pbip, open in Power BI Desktop and refresh
+   source data where necessary. Inspect native visual bindings, calculations,
+   filters, relationships, page layouts, and missing source objects.
+6. Complete runtime numerical comparison and human review before deploying.
+   A static validator PASS is not a Desktop rendering or parity PASS.
+
+C. READ THE STATUSES CORRECTLY
+-----------------------------
+GENERATED: an output was created, not necessarily proven equivalent.
+REVIEW_REQUIRED: evidence is insufficient to trust semantic equivalence.
+BLOCKED: an unresolved deployment blocker exists; investigate the finding.
+REVIEW_PENDING: meaningful review items remain; not release approval.
+CLEAR_FOR_RUNTIME_VALIDATION: eligible for Power BI runtime checks only.
+
+D. COMMON PROBLEMS
+-----------------
+Missing credentials -> verify environment variables in the running shell.
+Workbook missing -> check input/ and the staged files shown in the sidebar.
+Slow AI calls -> inspect the stage log and AI provenance; do not assume failure.
+Empty Power BI visuals -> refresh, check materialized tables, measure fields,
+                         visual bindings, visual review and sanitizer reports.
+A worksheet is missing -> check its plan, emission audit, and review reason.
+PBIP cannot open -> inspect validation/artifact_validation.json and Desktop
+                    error details; static success alone does not guarantee open.
+Numbers differ -> compare aggregation, filter context, relationships, date
+                  grains, Tableau LOD and table-calculation addressing.
+
+E. OPTIONAL DEVELOPMENT TESTS
+-----------------------------
+     python -m pip install -r requirements-dev.txt
+     python scripts/run_tests.py           (focused)
+     python scripts/run_tests.py --full    (complete regression)
+
+NEXT DOCUMENTS
+--------------
+README.md                    Project introduction and documentation index
+ docs/PROJECT_DOCUMENTATION.md   Detailed architecture and translation theory
+ docs/ACCELERATOR_WORKFLOW.md    Full execution and review procedure
+ docs/DASHBOARD_GUIDE.md        Streamlit dashboard and metric definitions
+ docs/VALIDATION_SCOPE.md       Validation levels and acceptance conditions
+
+IMPORTANT: The project ships without customer input and historical output.
+Keep input/, output/, .cache/, and any API secrets out of source control.
+
+
+D. HOW TO READ THE SIX DOCUMENTATION FILES
+------------------------------------------
+README.md
+  Overview, prerequisites, commands, project contents and safe-use reminders.
+START_HERE.txt
+  Exact operator sequence, initial configuration, review steps and errors.
+docs/PROJECT_DOCUMENTATION.md
+  Architecture and 20 stages; why canonical models, AI planning, DAX context,
+  relationships, visual roles, review resolvers and PBIP files are necessary.
+docs/ACCELERATOR_WORKFLOW.md
+  Operational handoffs, diagnostic flowcharts in words, evidence collection
+  and release decisions for any workbook.
+docs/DASHBOARD_GUIDE.md
+  Meaning of dynamic Translation Summary metrics; differences among
+  candidate, emitted native visual, preview and runtime-verified visual.
+docs/VALIDATION_SCOPE.md
+  Static vs semantic vs runtime validation; review gates, numeric parity,
+  acceptance evidence and non-regression criteria.
+
+E. IMPORTANT PRINCIPLES
+-----------------------
+- An AI suggestion is a proposal, not proof of correct conversion.
+- Native worksheet coverage is based on distinct source worksheets that
+  yield emitted native Power BI visuals; previews do not count.
+- Counts, labels and failure reasons must come from the current run.
+- A PBIP that opens can still have incorrect measure or filter semantics.
+- Power BI Desktop validation and accountable review are required before
+  a production claim.
+- If an output is missing, inspect the stage evidence and report the
+  specific reason rather than changing success numbers.
+
+LOCAL DASHBOARD ONLY
+--------------------
+Windows launchers included: SETUP_WINDOWS.bat (first-time install) and
+START_ACCELERATOR.bat (launch). No virtual environment is created.

@@ -1,0 +1,232 @@
+{
+  "generation_mode": "RUNTIME_SAFE_BEST_EFFORT_WITH_DEVELOPER_REVIEW",
+  "best_effort_summary": {
+    "review_dax_generated": 4,
+    "review_dax_unresolved": 15,
+    "review_visuals_forced_for_artifact": 7,
+    "deferred_filters": 2,
+    "omitted_calculations": 8
+  },
+  "dax_runtime_sanitization": {
+    "rewritten": [],
+    "deferred": [
+      {
+        "name": "Product metric tools",
+        "missing_dependencies": [
+          "product order total",
+          "product profit total",
+          "product sales total"
+        ]
+      },
+      {
+        "name": "Order as per customer (bin)",
+        "missing_dependencies": [
+          "Order as per customer"
+        ]
+      },
+      {
+        "name": "% growth",
+        "missing_dependencies": [
+          "Total current year profit",
+          "total previous year profit"
+        ]
+      }
+    ],
+    "materialized_review_objects": [
+      "Metric Title",
+      "selected metric value",
+      "Calculation4",
+      "Select Metric CF",
+      "View By",
+      "Calculation5",
+      "Product metric tools",
+      "Order as per customer (bin)"
+    ],
+    "unsafe_single_value_measures": [],
+    "tableau_count_semantics": []
+  },
+  "visual_runtime_sanitization": {
+    "calculation_bindings_removed": [
+      {
+        "visual": "AS..5(3)",
+        "calculation": "Order as per customer (bin)",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      },
+      {
+        "visual": "AS..5(5)",
+        "calculation": "% growth",
+        "reason": "DAX_NOT_RUNTIME_SAFE"
+      }
+    ],
+    "calculation_bindings_kept": [
+      {
+        "visual": "AS...6(1)",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "AS...6(1)",
+        "calculation": "View By"
+      },
+      {
+        "visual": "Order By State",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "Order By Trend",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "RRATE",
+        "calculation": "Calculation5"
+      },
+      {
+        "visual": "SBCat",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "Sales kpi",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "Sls By Segment",
+        "calculation": "Dummy"
+      },
+      {
+        "visual": "Sls By Segment",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "TOP5",
+        "calculation": "Select Metric CF"
+      },
+      {
+        "visual": "pmargin kpi",
+        "calculation": "Profit Margin"
+      }
+    ],
+    "field_bindings_removed": [
+      {
+        "visual": "Order By Trend",
+        "field": "[Profit]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      },
+      {
+        "visual": "Order By Trend",
+        "field": "[Sales]",
+        "reason": "NUMERIC_FIELD_REMOVED_FROM_LINE_CHART_CATEGORY"
+      }
+    ],
+    "visuals_sanitized": [
+      {
+        "visual": "AS..5(3)",
+        "visual_type": "CLUSTERED_COLUMN_CHART"
+      },
+      {
+        "visual": "AS..5(5)",
+        "visual_type": "MULTI_ROW_CARD"
+      },
+      {
+        "visual": "Order By Trend",
+        "visual_type": "LINE_CHART"
+      }
+    ],
+    "visuals_losing_calculation_bindings": [
+      {
+        "visual": "AS..5(3)",
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "removed": 1
+      },
+      {
+        "visual": "AS..5(5)",
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "removed": 1
+      }
+    ],
+    "visuals_losing_field_bindings": [
+      {
+        "visual": "Order By Trend",
+        "workbook": "TABLEAU ASSIGNMENT 123",
+        "removed": 2
+      }
+    ]
+  },
+  "visuals_dropped_unsafe_measure": [],
+  "helper_sheets_without_data": [
+    "RRATE",
+    "pmargin kpi"
+  ],
+  "visuals_withheld_unconverted_axis": [
+    {
+      "visual": "AS..5(3)",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Order as per customer (bin)"
+      ]
+    },
+    {
+      "visual": "AS..5(4)",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Customer Group"
+      ]
+    },
+    {
+      "visual": "AS..5(5)",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Current year profit",
+        "KPI Field"
+      ]
+    },
+    {
+      "visual": "SBCat",
+      "reason": "AXIS_DEPENDS_ON_NOT_CONVERTED_CALCULATION",
+      "calculations": [
+        "Selected  Value"
+      ]
+    }
+  ],
+  "generation_status": "GENERATED_WITH_DEVELOPER_REVIEW",
+  "report_text_cleaned_files": 0,
+  "model_enrichment": {
+    "status": "APPLIED",
+    "formats_applied": 0,
+    "data_categories_applied": 4,
+    "unmapped_formats": [],
+    "changes": [
+      {
+        "table": "Orders",
+        "object": "Country",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "Country"
+      },
+      {
+        "table": "Orders",
+        "object": "City",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "City"
+      },
+      {
+        "table": "Orders",
+        "object": "State",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "StateOrProvince"
+      },
+      {
+        "table": "Orders",
+        "object": "Postal Code",
+        "kind": "column",
+        "property": "dataCategory",
+        "value": "PostalCode"
+      }
+    ],
+    "assumptions": [
+      "Tableau currency formats without explicit decimals are mapped to 2 decimals.",
+      "Tableau format 'c,N' is mapped to a US-dollar format with N decimals."
+    ]
+  },
+  "artifact_generator_output": "POWER BI ARTIFACT GENERATION\nStatus       : GENERATED_WITH_REVIEW\nTables       : 12\nColumns      : 46\nCalculated cols: 5\nMeasures     : 13\nParameters   : 4\nPages        : 4\nVisuals      : 15\nReview items : 18\nValidation   : PASS\nPBIP         : C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\TABLEAU ASSIGNMENTS\\powerbi_artifact\\TABLEAU ASSIGNMENT 123.pbip"
+}

@@ -1,0 +1,366 @@
+{
+  "artifact_type": "POWER_BI_PROJECT",
+  "generation_status": "GENERATED_WITH_REVIEW",
+  "workbook_name": "Sample_Superstore",
+  "source_manifest": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\materialized_source\\source_manifest.json",
+  "pbip_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\powerbi_artifact\\Sample_Superstore.pbip",
+  "report_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\powerbi_artifact\\Sample_Superstore.Report",
+  "semantic_model_project": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\powerbi_artifact\\Sample_Superstore.SemanticModel",
+  "summary": {
+    "semantic_tables_generated": 6,
+    "physical_columns_generated": 27,
+    "calculated_columns_generated": 0,
+    "measures_generated": 7,
+    "parameters_generated": 2,
+    "pages_generated": 4,
+    "visuals_generated": 7,
+    "planned_visuals": 12,
+    "worksheet_visuals_generated": 5,
+    "worksheet_visual_keys_generated": [
+      "V004",
+      "V005",
+      "V006",
+      "V007",
+      "V011"
+    ],
+    "worksheet_visual_previews_generated": 0,
+    "worksheet_visual_preview_keys": [],
+    "unfiltered_diagnostic_previews_generated": 0,
+    "worksheet_visuals_suppressed": 7,
+    "worksheet_visual_keys_suppressed": [
+      "V001",
+      "V002",
+      "V003",
+      "V008",
+      "V009",
+      "V010",
+      "V012"
+    ],
+    "parameter_controls_generated": 2,
+    "static_zones_generated": 0,
+    "review_item_count": 55
+  },
+  "review_items": [
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Sales CY",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Last 12 months",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Quantity CY ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Discount CY ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Quanity PY ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Discount PY  ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Sales PY trial",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Profit CY ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Profit PY ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "bottom_rank_asc",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "top_rank_desc  ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Avg discount CY",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Discount % change ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Sales % change",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "profit CY",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "Profit % change",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_OBJECT_TYPE_DEFERRED",
+      "source": "top_bottom_ranks ",
+      "message": "Only explicitly planned measures and calculated columns are materialized; unresolved object types stay review-gated."
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "Sales CY ",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: Sales CY"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "dis CY",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: Discount CY"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "Quantity % change",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: Quanity PY, Quantity CY"
+    },
+    {
+      "code": "DAX_REFERENCES_UNMATERIALIZED_MEASURE",
+      "source": "% change kpi",
+      "message": "Withheld: DAX refers to calculation(s) not materialized: Discount % change, Profit % change, Sales % change"
+    },
+    {
+      "code": "RELATIONSHIP_SEMANTICS_REVIEW_RETAINED",
+      "source": "relationship_1",
+      "message": "Relationship topology was materialized from resolved source endpoints; explicit target cardinality/filter/active semantics remain review-gated."
+    },
+    {
+      "code": "RELATIONSHIP_FOREIGN_KEYS_UNMATCHED_REVIEW",
+      "source": "relationship_2",
+      "overlap": {
+        "columns_found": true,
+        "foreign_rows": 9994,
+        "unmatched_nonblank_rows": 9194,
+        "unmatched_nonblank_keys": 4713
+      },
+      "message": "Relationship foreign keys include unmatched values or a missing key column; verify expected Tableau behavior."
+    },
+    {
+      "code": "RELATIONSHIP_SEMANTICS_REVIEW_RETAINED",
+      "source": "relationship_2",
+      "message": "Relationship topology was materialized from resolved source endpoints; explicit target cardinality/filter/active semantics remain review-gated."
+    },
+    {
+      "code": "AUXILIARY_OVERLAY_REVIEW_GATE",
+      "source": "Sheet 6",
+      "message": "A title-hidden Tableau text-table overlay substantially covered multiple dashboard visuals on 'Sample SuperStore Dashboard'. It was moved to the 'Migration Review - Layout' page rather than materialized as an opaque Power BI table over the charts. Place it deliberately (for example as a card above each chart)."
+    },
+    {
+      "code": "AUXILIARY_OVERLAY_REVIEW_GATE",
+      "source": "Sheet 10",
+      "message": "A title-hidden Tableau text-table overlay substantially covered multiple dashboard visuals on 'Sample SuperStore Dashboard'. It was moved to the 'Migration Review - Layout' page rather than materialized as an opaque Power BI table over the charts. Place it deliberately (for example as a card above each chart)."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Corporate",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "HomeOffice",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Consumer",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "quantity trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "discount trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "sales trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "profit trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "DASHBOARD_REVIEW_GATE",
+      "source": "Sample SuperStore Dashboard",
+      "message": "Only safely planned visuals were emitted."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Consumer",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "Corporate",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "HomeOffice",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "discount trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "profit trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "quantity trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "VISUAL_BINDING_NOT_MATERIALIZED",
+      "source": "sales trend",
+      "message": "Supported visual type or complete generated binding was unavailable."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Consumer",
+      "visual_key": "V001",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Consumer",
+      "visual_key": "V001",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FIELD_USAGE', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "Corporate",
+      "visual_key": "V002",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "Corporate",
+      "visual_key": "V002",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FIELD_USAGE', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "HomeOffice",
+      "visual_key": "V003",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "HomeOffice",
+      "visual_key": "V003",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FIELD_USAGE', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "discount trend",
+      "visual_key": "V008",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "discount trend",
+      "visual_key": "V008",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "profit trend",
+      "visual_key": "V009",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "profit trend",
+      "visual_key": "V009",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "quantity trend",
+      "visual_key": "V010",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "quantity trend",
+      "visual_key": "V010",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    },
+    {
+      "code": "PLANNED_WORKSHEET_NOT_EMITTED",
+      "source": "sales trend",
+      "visual_key": "V012",
+      "message": "The worksheet was planned, but no corresponding PBIR visual was emitted. Check source encoding evidence, filter translation, runtime sanitization, unsupported visual roles, and physical-table relationship paths. This is not proof of a calculation translation failure."
+    },
+    {
+      "code": "SOURCE_WORKSHEET_NOT_MATERIALIZED",
+      "source": "sales trend",
+      "visual_key": "V012",
+      "message": "This source worksheet was neither generated nor previewed; it is explicitly suppressed for developer review. Input status=PLANNED; reason=['TABLEAU_SPECIAL_FILTER_MEMBER_REVIEW_REQUIRED', 'FILTER_CALCULATION_REVIEW_REQUIRED']."
+    }
+  ],
+  "structural_validation": {
+    "status": "PASS",
+    "issue_count": 0,
+    "issues": [],
+    "visuals_inspected": 12
+  },
+  "worksheet_emission_audit": {
+    "source_worksheets": 12,
+    "native_worksheet_visuals": 5,
+    "review_previews": 0,
+    "suppressed_worksheets": 7,
+    "other_report_visuals": 2,
+    "physically_verified": true
+  },
+  "worksheet_emission_audit_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\Sample_Superstore\\powerbi_artifact\\worksheet_emission_audit.json",
+  "data_source_portability": {
+    "embedded_extract_tables": [
+      "Orders",
+      "People",
+      "Returns"
+    ],
+    "local_path_required_tables": [],
+    "inline_limit_bytes": 8388608
+  },
+  "power_bi_desktop_validation": "NOT_RUN",
+  "pbix_generated": false
+}

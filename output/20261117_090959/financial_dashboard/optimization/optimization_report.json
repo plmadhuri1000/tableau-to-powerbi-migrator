@@ -1,0 +1,201 @@
+{
+  "analysis_type": "POWER_BI_OPTIMIZATION_ANALYSIS",
+  "generation_status": "COMPLETED",
+  "workbook_name": "Portfolio",
+  "optimization_status": "COMPLETED_WITH_RECOMMENDATIONS",
+  "analysis_method": "DETERMINISTIC_BEST_PRACTICE_AND_MIGRATION_REVIEW",
+  "automatic_changes_applied": false,
+  "rationale": "Optimization analysis completed with high-priority recommendations.",
+  "summary": {
+    "recommendation_count": 7,
+    "high_priority_count": 3,
+    "medium_priority_count": 4,
+    "low_priority_count": 0,
+    "deployment_blocker_count": 0,
+    "category_counts": {
+      "DAX": 1,
+      "SECURITY": 1,
+      "VISUAL": 2,
+      "MODEL": 2,
+      "PERFORMANCE": 1
+    }
+  },
+  "model_analysis": {
+    "table_count": 5,
+    "field_count": 37,
+    "relationship_count": 0,
+    "parameter_count": 2,
+    "wide_table_count": 0,
+    "relationship_review_count": 0,
+    "parameter_review_count": 1
+  },
+  "dax_analysis": {
+    "calculation_count": 37,
+    "generated_count": 30,
+    "review_required_count": 7,
+    "used_review_required_count": 2,
+    "unused_review_required_count": 5,
+    "review_generated_count": 0,
+    "text_measure_count": 0,
+    "iterator_measure_count": 9,
+    "broad_filter_measure_count": 0,
+    "raw_division_measure_count": 0,
+    "year_scan_measure_count": 10,
+    "iterator_pattern_counts": {
+      "FILTER": 9
+    },
+    "broad_filter_table_counts": {}
+  },
+  "visual_analysis": {
+    "visual_count": 13,
+    "dashboard_count": 1,
+    "review_visual_count": 10,
+    "unsupported_visual_count": 0,
+    "filtered_visual_count": 5,
+    "high_binding_visual_count": 0,
+    "visual_type_counts": {
+      "UNKNOWN": 3,
+      "CLUSTERED_BAR_CHART": 3,
+      "TABLE": 3,
+      "LINE_CHART": 2,
+      "MULTI_ROW_CARD": 2
+    }
+  },
+  "security_analysis": {
+    "security_status": "NOT_ASSESSED",
+    "evidence_count": 0,
+    "rls_generated": false
+  },
+  "artifact_analysis": {
+    "deferred_filter_count": 0,
+    "omitted_calculation_count": 0,
+    "runtime_binding_removal_count": 2
+  },
+  "recommendations": [
+    {
+      "code": "DAX_REVIEW_ITEMS_REMAIN",
+      "category": "DAX",
+      "priority": "HIGH",
+      "title": "Review unresolved DAX translations",
+      "rationale": "Some Tableau calculations remain review-gated and require semantic validation.",
+      "developer_action": "Reconcile each calculation against Tableau results, especially LOD, table calculation, ranking, parameter, and filter-context behavior.",
+      "affected_objects": [
+        "CY Volume",
+        "Rows"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "SECURITY_DEVELOPER_REVIEW",
+      "category": "SECURITY",
+      "priority": "HIGH",
+      "title": "Complete Power BI security review",
+      "rationale": "Security cannot be considered complete from workbook metadata alone.",
+      "developer_action": "Confirm Tableau user filters, permissions, entitlement logic, and required Power BI RLS before deployment.",
+      "affected_objects": [
+        "NOT_ASSESSED"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "VISUAL_SEMANTIC_REVIEW",
+      "category": "VISUAL",
+      "priority": "HIGH",
+      "title": "Validate review-required visuals",
+      "rationale": "These visuals contain Tableau semantics that were materialized as best-effort Power BI implementations.",
+      "developer_action": "Compare visual values, filters, parameter behavior, ranking, sorting, labels, and totals against Tableau.",
+      "affected_objects": [
+        "Accounts Risk",
+        "Avg",
+        "Avg category",
+        "Channel TX",
+        "Days Week",
+        "Merchant",
+        "Trx",
+        "Volume",
+        "Volume category",
+        "trx category"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DATE_MODEL_OPTIMIZATION_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Consider a dedicated date dimension",
+      "rationale": "Several migrated measures derive year logic directly from the fact-table date column. A date dimension can improve consistency and time intelligence design.",
+      "developer_action": "Evaluate whether a proper date dimension and standard time-intelligence measures can replace repeated fact-table date scanning without changing Tableau semantics.",
+      "affected_objects": [
+        "Current Year Avg",
+        "Current Year Profit",
+        "Current Year Profit Avg",
+        "Current Year Profit Volume",
+        "Current Year Volume",
+        "Current Year trx",
+        "Previous Year Avg",
+        "Previous Year Volume",
+        "Previous Year trx",
+        "[Tx Year (copy) (date)]"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "PARAMETER_BEHAVIOR_REVIEW",
+      "category": "MODEL",
+      "priority": "MEDIUM",
+      "title": "Validate migrated parameter behavior",
+      "rationale": "A Power BI parameter artifact can be generated even when the complete Tableau interaction behavior still requires review.",
+      "developer_action": "Test defaults, allowed values, selection behavior, dependent measures, and visual reactions.",
+      "affected_objects": [
+        "Current Year"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "ITERATOR_DAX_REVIEW",
+      "category": "PERFORMANCE",
+      "priority": "MEDIUM",
+      "title": "Review iterator-heavy DAX",
+      "rationale": "Iterator functions such as SUMX, AVERAGEX, MAXX, and FILTER can be appropriate, but repeated use across large tables can increase query cost.",
+      "developer_action": "Use Performance Analyzer and DAX query diagnostics to confirm whether iterator patterns are material performance bottlenecks before rewriting them.",
+      "affected_objects": [
+        "Current Year Profit",
+        "Current Year trx",
+        "Previous Year trx",
+        "Current Year Profit Volume",
+        "Current Year Profit Avg",
+        "Current Year Avg",
+        "Current Year Volume",
+        "Previous Year Avg",
+        "Previous Year Volume"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    },
+    {
+      "code": "DASHBOARD_LAYOUT_REVIEW",
+      "category": "VISUAL",
+      "priority": "MEDIUM",
+      "title": "Review dashboard layout fidelity",
+      "rationale": "Tableau placements were used as source evidence and transformed into Power BI coordinates, but pixel-perfect layout equivalence is not guaranteed.",
+      "developer_action": "Review spacing, overlap, titles, responsive behavior, alignment, and page readability in Power BI Desktop.",
+      "affected_objects": [
+        "Dashboard 2"
+      ],
+      "deployment_blocker": false,
+      "automatic_change_allowed": false
+    }
+  ],
+  "optimization_rules": {
+    "business_logic_not_modified": true,
+    "review_required_semantics_not_auto_optimized": true,
+    "performance_recommendations_require_measurement": true,
+    "column_removal_requires_usage_confirmation": true,
+    "relationship_changes_require_semantic_validation": true
+  }
+}

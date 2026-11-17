@@ -1,0 +1,157 @@
+{
+  "materialization_type": "TABLEAU_SOURCE_MATERIALIZATION",
+  "input_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\input\\sales & customer dashboard.twbx",
+  "input_type": "TWBX",
+  "generation_status": "MATERIALIZED",
+  "hyper_files": [
+    {
+      "archive_member": "Data/TableauTemp/TEMP_053vhmh00al34w1da5rds0k9fy3c.hyper",
+      "materialized_hyper_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\raw_hyper\\834257ff3b__TEMP_053vhmh00al34w1da5rds0k9fy3c.hyper",
+      "tables": [
+        {
+          "schema": "Extract",
+          "physical_table_name": "Customers.csv_49CE200F159E4EADBA858975486E0A5B",
+          "hyper_table_reference": "\"Extract\".\"Customers.csv_49CE200F159E4EADBA858975486E0A5B\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Customers.csv_49CE200F159E4EADBA858975486E0A5B.csv",
+          "row_count": 793,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "Customer ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer Name",
+              "hyper_type": "TEXT"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "Products.csv_027981E28B6845B5AE439356B34FCDF3",
+          "hyper_table_reference": "\"Extract\".\"Products.csv_027981E28B6845B5AE439356B34FCDF3\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Products.csv_027981E28B6845B5AE439356B34FCDF3.csv",
+          "row_count": 1894,
+          "column_count": 4,
+          "columns": [
+            {
+              "name": "Product ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sub-Category",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Product Name",
+              "hyper_type": "TEXT"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB",
+          "hyper_table_reference": "\"Extract\".\"Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Orders.csv_2F0FCFF3CF4547C6829691AD0B8DE4DB.csv",
+          "row_count": 9994,
+          "column_count": 13,
+          "columns": [
+            {
+              "name": "Row ID",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Order ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Order Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Date",
+              "hyper_type": "DATE"
+            },
+            {
+              "name": "Ship Mode",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Customer ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Segment",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Postal Code",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Product ID",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Sales",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Quantity",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "Discount",
+              "hyper_type": "DOUBLE"
+            },
+            {
+              "name": "Profit",
+              "hyper_type": "DOUBLE"
+            }
+          ]
+        },
+        {
+          "schema": "Extract",
+          "physical_table_name": "Location.csv_B004AA3603FD4F1DA35F26BD93CA5711",
+          "hyper_table_reference": "\"Extract\".\"Location.csv_B004AA3603FD4F1DA35F26BD93CA5711\"",
+          "csv_file": "C:\\Users\\3323466\\Documents\\Tableau_Migration_Accelerator\\output\\20261117_090959\\sales & customer dashboard\\materialized_source\\tables\\01__Extract__Location.csv_B004AA3603FD4F1DA35F26BD93CA5711.csv",
+          "row_count": 632,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "Postal Code",
+              "hyper_type": "BIG_INT"
+            },
+            {
+              "name": "City",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "State",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Region",
+              "hyper_type": "TEXT"
+            },
+            {
+              "name": "Country/Region",
+              "hyper_type": "TEXT"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "hyper_file_count": 1,
+    "table_count": 4,
+    "total_row_count": 13313,
+    "total_column_count": 24
+  },
+  "review_items": []
+}
